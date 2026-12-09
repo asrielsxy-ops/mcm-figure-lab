@@ -1,0 +1,21 @@
+{
+  "year": 2023,
+  "problem": "C",
+  "team": "2310767",
+  "award": "O",
+  "figure": "19",
+  "pdf_page": 22,
+  "source_url": "https://reformship.github.io/pages/3competition/4mcm/MCM%20Outstanding/2023/C/2310767.pdf",
+  "official_url": "https://www.contest.comap.org/undergraduate/contests/mcm/contests/2023/results/2023_MCM_Problem_C_Results.pdf#page=2",
+  "award_page": 2,
+  "task_url": "https://www.comap.org/membership/member-resources/item/predicting-wordle-results",
+  "data_source_url": "https://www.comap.org/membership/member-resources/item/predicting-wordle-results",
+  "question_zh": "同一个字母出现时，分别有多大比例落在五个词位？",
+  "data_basis_zh": "图 19 没有标各段数，原图 Q 约 60% 在首位、40% 在第二位。底表取五字母且七项恰好合计 100% 的记录，得到 176 行。仅筛五字母则为 356 行。作者没有提供图 19 专用筛选代码。",
+  "figure_type_zh": "26 根百分比堆叠柱，以该字母全部出现次数为各自分母。",
+  "caption": "Proportion of the 26 letters appearing in words",
+  "source_pdf_sha256": "e13acf9381338c33172cca6838c0a4a7acaec70e95d3e4d1335e009fdcaca793",
+  "award_pdf_sha256": "5b530f324f954a67bb55c3e384a6aafc6970ea6c9ea7cd43ecf625b64e24bde3",
+  "original_crop_sha256": "d88d0036ca836f19a156321beb316558a47cdb9e1c6b6f74bd804f106fbdb91c",
+  "prior_figure_in_ledger": false
+}

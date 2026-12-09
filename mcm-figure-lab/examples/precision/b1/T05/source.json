@@ -1,0 +1,20 @@
+{
+  "year": 2023,
+  "problem": "E",
+  "team": "2314817",
+  "award": "O",
+  "figure": "5",
+  "pdf_page": 8,
+  "source_url": "https://reformship.github.io/pages/3competition/4mcm/MCM%20Outstanding/2023/E/2314817.pdf",
+  "official_url": "https://www.contest.comap.org/undergraduate/contests/mcm/contests/2023/results/2023_ICM_Problem_E_Results.pdf#page=2",
+  "award_page": 2,
+  "task_url": "https://www.comap.org/membership/member-resources/item/light-pollution",
+  "question_zh": "有、无夜间人工照明时，树木展叶日期随温度怎样变化？在图示温度约 61 时相差多少天？",
+  "data_basis_zh": "2023 E 图 5（PDF 第 8 页）引用研究 [10]，本文读的是竞赛图上 34 个标记。每轴两处刻度校准，读图容差约 1 天、横坐标约 0.2。图中未给温度单位。接近 61 时约为年内第 68、88 天。这一局部差值只描述图示轨迹。",
+  "figure_type_zh": "共享坐标下两组温度与展叶日期的标记折线",
+  "caption": "Day of year when leaf buds break",
+  "source_pdf_sha256": "e1ed8543b82fa763ee79c549d4a3cdb88b53699d821f28906cf909967a603493",
+  "award_pdf_sha256": "796a18fba2c3b0b58044e708b14f03de99ec677325a49814765486e2aa457761",
+  "original_crop_sha256": "8926f91c83f5806613d273c03af90aac77cf3c1f708c8bae66acf2f12f9a7f40",
+  "prior_figure_in_ledger": false
+}

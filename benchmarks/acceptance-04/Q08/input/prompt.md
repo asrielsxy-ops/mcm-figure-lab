@@ -1,0 +1,3 @@
+For twenty repeated simulations of the same information-sharing event, how do final recipient counts fluctuate around the observed count? Which repetitions approximately reached the highest and lowest counts, and how far is the published mean from the observation?
+
+data.csv contains twenty positions sampled at known experiment numbers. In the source, row 426 means 0 recipients and row 36 means 70; rows increase downward. The center of each visible observation has about two pixels of vertical reading tolerance. Recipients are people and counts are integers. summary.csv transcribes two quantities printed separately in the study. The original simulation output is unavailable. Experiments are independent repeats of the same scenario, not successive times in one run.

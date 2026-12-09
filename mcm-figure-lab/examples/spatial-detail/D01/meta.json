@@ -1,0 +1,42 @@
+{
+  "team": "2524491",
+  "year": 2025,
+  "problem": "A",
+  "award": "F",
+  "figure": "10",
+  "pdf_page": 23,
+  "printed_page": 22,
+  "crop": [
+    93.90699768066406,
+    395.98919677734375,
+    515.1024780273438,
+    667.5659790039062
+  ],
+  "crop_scale": 3,
+  "source_url": "https://raw.githubusercontent.com/hy-0003/2025MCM-A-Finalist/main/2524491.pdf#page=23",
+  "award_url": "https://www.contest.comap.com/undergraduate/contests/mcm/contests/2025/results/2025_MCM_Problem_A_Results.pdf#page=9",
+  "pdf_sha256": "b7cb6adee120c43d494e7f56543e2695892606745359740d43fc200da6e68573",
+  "title": "体积、电阻率与磨损响应",
+  "technique": "两个连续自变量组成网格，表面高度表示磨损，三层分别表示指数 1、2、3。按原图可见轴向重建观察角。",
+  "evidence": "按论文附录参数、200×200 网格及磨损公式重算三层，高度共用同一标尺。原图逐层归一化着色，重绘在色条上标明 W (n=3)，仅指指数为 3 的曲面。",
+  "reading": "体积为 10、电阻率比为 0.1 时，三个指数下磨损值分别为 100、31.62、21.54；电阻率比为 1 时三层相交。",
+  "calibration": {
+    "basis": "paper PDF pp.23,26",
+    "width_mm": 160,
+    "original_colorbar": "last surface only; individual normalizations",
+    "source_view": "azimuth inferred from published axes; appendix camera instructions produce reverse orientation"
+  },
+  "verification": {
+    "exact_original_crop_matches_PDF_pixels": true,
+    "redraw_width_mm": 160,
+    "all_pdf_text_within_page": true,
+    "redraw_embedded_fonts": true,
+    "redraw_embedded_images": 0,
+    "redraw_vector_paths": 8072,
+    "redraw_pdf_sha256": "2605b4d7c524f8eb62bb117b94faa927dccb701efcdeab29fc407ddaf62bde6e",
+    "colorbar_scope_label": "W (n=3)",
+    "colorbar_scope_label_bbox_pt": [376.66, 35.19, 410.24, 44.51],
+    "original_crop_sha256": "8469be0455e382d39e689ba3c2cef7f574f3d1f0eabf0bf88dad7f895025d359",
+    "data_sha256": "6d94fedbd1f6b3c0c435e76044f9fd047c9e4a07090eb592e7674992e82266d1"
+  }
+}

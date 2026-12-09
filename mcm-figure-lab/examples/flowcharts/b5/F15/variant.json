@@ -1,0 +1,3025 @@
+{
+  "canvas": {
+    "width": 1100,
+    "height": 660
+  },
+  "font_family": "Arial",
+  "frames": [
+    {
+      "name": "Year 1 baseline",
+      "kind": "rect",
+      "x": 37,
+      "y": 194,
+      "w": 222,
+      "h": 5,
+      "fill": "#092760",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Calendar tick 1",
+      "kind": "ellipse",
+      "x": 140,
+      "y": 189,
+      "w": 16,
+      "h": 16,
+      "fill": "#092760",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Year 2 baseline",
+      "kind": "rect",
+      "x": 306,
+      "y": 194,
+      "w": 222,
+      "h": 5,
+      "fill": "#E6B333",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Calendar tick 2",
+      "kind": "ellipse",
+      "x": 409,
+      "y": 189,
+      "w": 16,
+      "h": 16,
+      "fill": "#E6B333",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Year 3 baseline",
+      "kind": "rect",
+      "x": 575,
+      "y": 194,
+      "w": 222,
+      "h": 5,
+      "fill": "#075F83",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Calendar tick 3",
+      "kind": "ellipse",
+      "x": 678,
+      "y": 189,
+      "w": 16,
+      "h": 16,
+      "fill": "#075F83",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Year 4 baseline",
+      "kind": "rect",
+      "x": 844,
+      "y": 194,
+      "w": 222,
+      "h": 5,
+      "fill": "#9EA9A9",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Calendar tick 4",
+      "kind": "ellipse",
+      "x": 947,
+      "y": 189,
+      "w": 16,
+      "h": 16,
+      "fill": "#9EA9A9",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Year 1 kayak medallion",
+      "kind": "ellipse",
+      "x": 47,
+      "y": 301,
+      "w": 62,
+      "h": 62,
+      "fill": "#092760",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Year 1 kayak hull 1",
+      "kind": "polygon",
+      "x": 51.655537474637576,
+      "y": 338.34171710227724,
+      "w": 10.617496479296271,
+      "h": 8.35228008115979,
+      "fill": "#FFFFFF",
+      "border": false,
+      "line_width": 1,
+      "dash": false,
+      "points": [
+        [
+          0.0,
+          0.337221
+        ],
+        [
+          0.834203,
+          1.0
+        ],
+        [
+          1.0,
+          0.662779
+        ],
+        [
+          0.165797,
+          0.0
+        ]
+      ]
+    },
+    {
+      "name": "Year 1 kayak hull 2",
+      "kind": "polygon",
+      "x": 61.39285714285714,
+      "y": 343.625,
+      "w": 31.0,
+      "h": 3.321428571428555,
+      "fill": "#FFFFFF",
+      "border": false,
+      "line_width": 1,
+      "dash": false,
+      "points": [
+        [
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "name": "Year 1 kayak hull 3",
+      "kind": "polygon",
+      "x": 91.58634298929263,
+      "y": 338.29827452358387,
+      "w": 11.577314021414736,
+      "h": 8.439165238546536,
+      "fill": "#FFFFFF",
+      "border": false,
+      "line_width": 1,
+      "dash": false,
+      "points": [
+        [
+          0.139327,
+          1.0
+        ],
+        [
+          1.0,
+          0.344045
+        ],
+        [
+          0.860673,
+          0.0
+        ],
+        [
+          0.0,
+          0.655955
+        ]
+      ]
+    },
+    {
+      "name": "Year 1 kayak head",
+      "kind": "ellipse",
+      "x": 69.14285714285714,
+      "y": 317.60714285714283,
+      "w": 6.642857142857143,
+      "h": 6.642857142857143,
+      "fill": "#FFFFFF",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Year 1 kayak body 1",
+      "kind": "polygon",
+      "x": 68.53146185688541,
+      "y": 326.0346511785071,
+      "w": 5.6513620005148795,
+      "h": 9.716411928700097,
+      "fill": "#FFFFFF",
+      "border": false,
+      "line_width": 1,
+      "dash": false,
+      "points": [
+        [
+          0.391815,
+          0.0
+        ],
+        [
+          0.0,
+          0.911565
+        ],
+        [
+          0.608185,
+          1.0
+        ],
+        [
+          1.0,
+          0.088435
+        ]
+      ]
+    },
+    {
+      "name": "Year 1 kayak body 2",
+      "kind": "polygon",
+      "x": 69.55220009965976,
+      "y": 333.693228803968,
+      "w": 9.145599800680486,
+      "h": 6.5778281063497275,
+      "fill": "#FFFFFF",
+      "border": false,
+      "line_width": 1,
+      "dash": false,
+      "points": [
+        [
+          0.0,
+          0.495057
+        ],
+        [
+          0.847402,
+          1.0
+        ],
+        [
+          1.0,
+          0.504943
+        ],
+        [
+          0.152598,
+          0.0
+        ]
+      ]
+    },
+    {
+      "name": "Year 1 kayak body 3",
+      "kind": "polygon",
+      "x": 77.74948216895105,
+      "y": 335.7820894683716,
+      "w": 8.251035662097905,
+      "h": 4.614392491828198,
+      "fill": "#FFFFFF",
+      "border": false,
+      "line_width": 1,
+      "dash": false,
+      "points": [
+        [
+          0.060724,
+          1.0
+        ],
+        [
+          1.0,
+          0.760067
+        ],
+        [
+          0.939276,
+          0.0
+        ],
+        [
+          0.0,
+          0.239933
+        ]
+      ]
+    },
+    {
+      "name": "Year 1 kayak paddle",
+      "kind": "polygon",
+      "x": 64.29436872816898,
+      "y": 320.1487255972118,
+      "w": 29.625548257947756,
+      "h": 17.059691662719274,
+      "fill": "#FFFFFF",
+      "border": false,
+      "line_width": 1,
+      "dash": false,
+      "points": [
+        [
+          0.028348,
+          1.0
+        ],
+        [
+          1.0,
+          0.091426
+        ],
+        [
+          0.971652,
+          0.0
+        ],
+        [
+          0.0,
+          0.908574
+        ]
+      ]
+    },
+    {
+      "name": "Year 1 kayak blade",
+      "kind": "polygon",
+      "x": 85.9233384981641,
+      "y": 318.1872709432157,
+      "w": 9.617608717957523,
+      "h": 7.696886684997139,
+      "fill": "#FFFFFF",
+      "border": false,
+      "line_width": 1,
+      "dash": false,
+      "points": [
+        [
+          0.194186,
+          1.0
+        ],
+        [
+          1.0,
+          0.424628
+        ],
+        [
+          0.805814,
+          0.0
+        ],
+        [
+          0.0,
+          0.575372
+        ]
+      ]
+    },
+    {
+      "name": "Year 1 kayak arms 1",
+      "kind": "polygon",
+      "x": 70.97202261352949,
+      "y": 327.5232106977314,
+      "w": 7.4130976300838824,
+      "h": 4.525007175965868,
+      "fill": "#FFFFFF",
+      "border": false,
+      "line_width": 1,
+      "dash": false,
+      "points": [
+        [
+          0.0,
+          0.510656
+        ],
+        [
+          0.896097,
+          1.0
+        ],
+        [
+          1.0,
+          0.489344
+        ],
+        [
+          0.103903,
+          0.0
+        ]
+      ]
+    },
+    {
+      "name": "Year 1 kayak arms 2",
+      "kind": "polygon",
+      "x": 77.13884495576924,
+      "y": 324.49598781291206,
+      "w": 7.258024374175804,
+      "h": 7.258024374175875,
+      "fill": "#FFFFFF",
+      "border": false,
+      "line_width": 1,
+      "dash": false,
+      "points": [
+        [
+          0.237297,
+          1.0
+        ],
+        [
+          1.0,
+          0.237297
+        ],
+        [
+          0.762703,
+          0.0
+        ],
+        [
+          0.0,
+          0.762703
+        ]
+      ]
+    },
+    {
+      "name": "Year 1 boat medallion",
+      "kind": "ellipse",
+      "x": 117,
+      "y": 301,
+      "w": 62,
+      "h": 62,
+      "fill": "#092760",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Year 1 boat sail",
+      "kind": "polygon",
+      "x": 132.5,
+      "y": 308.75,
+      "w": 15.5,
+      "h": 33.21428571428572,
+      "fill": "#FFFFFF",
+      "border": false,
+      "line_width": 1,
+      "dash": false,
+      "points": [
+        [
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          1.0
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "name": "Year 1 boat jib",
+      "kind": "polygon",
+      "x": 151.32142857142858,
+      "y": 315.39285714285717,
+      "w": 11.071428571428555,
+      "h": 25.464285714285666,
+      "fill": "#FFFFFF",
+      "border": false,
+      "line_width": 1,
+      "dash": false,
+      "points": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          1.0
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "name": "Year 1 boat mast",
+      "kind": "polygon",
+      "x": 148.49821428571428,
+      "y": 307.64285714285717,
+      "w": 1.2178571428571558,
+      "h": 36.53571428571428,
+      "fill": "#FFFFFF",
+      "border": false,
+      "line_width": 1,
+      "dash": false,
+      "points": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "name": "Year 1 boat hull",
+      "kind": "polygon",
+      "x": 124.75,
+      "y": 344.17857142857144,
+      "w": 45.39285714285714,
+      "h": 6.64285714285711,
+      "fill": "#FFFFFF",
+      "border": false,
+      "line_width": 1,
+      "dash": false,
+      "points": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0
+        ],
+        [
+          0.804878,
+          1.0
+        ],
+        [
+          0.219512,
+          1.0
+        ]
+      ]
+    },
+    {
+      "name": "Year 1 ball medallion",
+      "kind": "ellipse",
+      "x": 187,
+      "y": 301,
+      "w": 62,
+      "h": 62,
+      "fill": "#092760",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Year 1 ball player head",
+      "kind": "ellipse",
+      "x": 209.03214285714284,
+      "y": 316.38928571428573,
+      "w": 6.864285714285715,
+      "h": 6.864285714285715,
+      "fill": "#FFFFFF",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Year 1 ball ball",
+      "kind": "ellipse",
+      "x": 229.07142857142858,
+      "y": 310.9642857142857,
+      "w": 6.642857142857143,
+      "h": 6.642857142857143,
+      "fill": "#FFFFFF",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Year 1 ball shooting arm 1",
+      "kind": "polygon",
+      "x": 214.67857142857142,
+      "y": 324.9142857142857,
+      "w": 8.857142857142861,
+      "h": 3.1000000000000227,
+      "fill": "#FFFFFF",
+      "border": false,
+      "line_width": 1,
+      "dash": false,
+      "points": [
+        [
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "name": "Year 1 ball shooting arm 2",
+      "kind": "polygon",
+      "x": 222.43969877487513,
+      "y": 317.61827020344657,
+      "w": 9.942031021678304,
+      "h": 9.942031021678304,
+      "fill": "#FFFFFF",
+      "border": false,
+      "line_width": 1,
+      "dash": false,
+      "points": [
+        [
+          0.220481,
+          1.0
+        ],
+        [
+          1.0,
+          0.220481
+        ],
+        [
+          0.779519,
+          0.0
+        ],
+        [
+          0.0,
+          0.779519
+        ]
+      ]
+    },
+    {
+      "name": "Year 1 ball body 1",
+      "kind": "polygon",
+      "x": 208.22656014234087,
+      "y": 325.56497911088167,
+      "w": 8.4754511438897,
+      "h": 11.762898921093836,
+      "fill": "#FFFFFF",
+      "border": false,
+      "line_width": 1,
+      "dash": false,
+      "points": [
+        [
+          0.522517,
+          0.0
+        ],
+        [
+          0.0,
+          0.847094
+        ],
+        [
+          0.477483,
+          1.0
+        ],
+        [
+          1.0,
+          0.152906
+        ]
+      ]
+    },
+    {
+      "name": "Year 1 ball body 2",
+      "kind": "polygon",
+      "x": 206.05519693421448,
+      "y": 335.4383127528215,
+      "w": 6.17532041728532,
+      "h": 6.409088780071272,
+      "fill": "#FFFFFF",
+      "border": false,
+      "line_width": 1,
+      "dash": false,
+      "points": [
+        [
+          0.35857,
+          0.0
+        ],
+        [
+          0.0,
+          0.690983
+        ],
+        [
+          0.64143,
+          1.0
+        ],
+        [
+          1.0,
+          0.309017
+        ]
+      ]
+    },
+    {
+      "name": "Year 1 ball first leg 1",
+      "kind": "polygon",
+      "x": 207.61641986086286,
+      "y": 337.9886697362882,
+      "w": 6.3743031354171364,
+      "h": 9.058374813137902,
+      "fill": "#FFFFFF",
+      "border": false,
+      "line_width": 1,
+      "dash": false,
+      "points": [
+        [
+          0.0,
+          0.144438
+        ],
+        [
+          0.521065,
+          1.0
+        ],
+        [
+          1.0,
+          0.855562
+        ],
+        [
+          0.478935,
+          0.0
+        ]
+      ]
+    },
+    {
+      "name": "Year 1 ball first leg 2",
+      "kind": "polygon",
+      "x": 211.64034069165743,
+      "y": 344.9509533532576,
+      "w": 9.397890045256588,
+      "h": 7.312379007770517,
+      "fill": "#FFFFFF",
+      "border": false,
+      "line_width": 1,
+      "dash": false,
+      "points": [
+        [
+          0.0,
+          0.394373
+        ],
+        [
+          0.824653,
+          1.0
+        ],
+        [
+          1.0,
+          0.605627
+        ],
+        [
+          0.175347,
+          0.0
+        ]
+      ]
+    },
+    {
+      "name": "Year 1 ball second leg 1",
+      "kind": "polygon",
+      "x": 201.43683662198578,
+      "y": 337.3670610892401,
+      "w": 8.769183898885586,
+      "h": 8.087306392948392,
+      "fill": "#FFFFFF",
+      "border": false,
+      "line_width": 1,
+      "dash": false,
+      "points": [
+        [
+          0.757523,
+          0.0
+        ],
+        [
+          0.0,
+          0.684494
+        ],
+        [
+          0.242477,
+          1.0
+        ],
+        [
+          1.0,
+          0.315506
+        ]
+      ]
+    },
+    {
+      "name": "Year 1 ball second leg 2",
+      "kind": "polygon",
+      "x": 196.63859284700268,
+      "y": 342.55010709215617,
+      "w": 6.187100020280354,
+      "h": 4.364071529973387,
+      "fill": "#FFFFFF",
+      "border": false,
+      "line_width": 1,
+      "dash": false,
+      "points": [
+        [
+          0.894719,
+          0.0
+        ],
+        [
+          0.0,
+          0.253695
+        ],
+        [
+          0.105281,
+          1.0
+        ],
+        [
+          1.0,
+          0.746305
+        ]
+      ]
+    },
+    {
+      "name": "Year 1 ball non shooting arm 1",
+      "kind": "polygon",
+      "x": 206.53316923377625,
+      "y": 326.1875208896455,
+      "w": 8.540804389590335,
+      "h": 4.982101077851837,
+      "fill": "#FFFFFF",
+      "border": false,
+      "line_width": 1,
+      "dash": false,
+      "points": [
+        [
+          0.907409,
+          0.0
+        ],
+        [
+          0.0,
+          0.444448
+        ],
+        [
+          0.092591,
+          1.0
+        ],
+        [
+          1.0,
+          0.555552
+        ]
+      ]
+    },
+    {
+      "name": "Year 1 ball non shooting arm 2",
+      "kind": "polygon",
+      "x": 201.48227131136363,
+      "y": 328.76798559707794,
+      "w": 6.464028805844151,
+      "h": 6.464028805844123,
+      "fill": "#FFFFFF",
+      "border": false,
+      "line_width": 1,
+      "dash": false,
+      "points": [
+        [
+          0.68511,
+          0.0
+        ],
+        [
+          0.0,
+          0.68511
+        ],
+        [
+          0.31489,
+          1.0
+        ],
+        [
+          1.0,
+          0.31489
+        ]
+      ]
+    },
+    {
+      "name": "Year 2 archery medallion",
+      "kind": "ellipse",
+      "x": 316,
+      "y": 301,
+      "w": 62,
+      "h": 62,
+      "fill": "#A97B12",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Year 2 archery head",
+      "kind": "ellipse",
+      "x": 331.5,
+      "y": 319.82142857142856,
+      "w": 6.642857142857143,
+      "h": 6.642857142857143,
+      "fill": "#FFFFFF",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Year 2 archery shoulders 1",
+      "kind": "polygon",
+      "x": 326.8476954511239,
+      "y": 329.56198116540963,
+      "w": 9.304609097752177,
+      "h": 9.304609097752177,
+      "fill": "#FFFFFF",
+      "border": false,
+      "line_width": 1,
+      "dash": false,
+      "points": [
+        [
+          0.286068,
+          1.0
+        ],
+        [
+          1.0,
+          0.286068
+        ],
+        [
+          0.713932,
+          0.0
+        ],
+        [
+          0.0,
+          0.713932
+        ]
+      ]
+    },
+    {
+      "name": "Year 2 archery shoulders 2",
+      "kind": "polygon",
+      "x": 334.82142857142856,
+      "y": 329.0107142857143,
+      "w": 13.285714285714278,
+      "h": 3.7642857142857338,
+      "fill": "#FFFFFF",
+      "border": false,
+      "line_width": 1,
+      "dash": false,
+      "points": [
+        [
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "name": "Year 2 archery shoulders 3",
+      "kind": "polygon",
+      "x": 347.87369176739816,
+      "y": 329.02524842489964,
+      "w": 9.324045036632242,
+      "h": 4.8423602930578795,
+      "fill": "#FFFFFF",
+      "border": false,
+      "line_width": 1,
+      "dash": false,
+      "points": [
+        [
+          0.0,
+          0.771363
+        ],
+        [
+          0.949925,
+          1.0
+        ],
+        [
+          1.0,
+          0.228637
+        ],
+        [
+          0.050075,
+          0.0
+        ]
+      ]
+    },
+    {
+      "name": "Year 2 archery bow 1",
+      "kind": "polygon",
+      "x": 353.01221370267194,
+      "y": 312.7281118284391,
+      "w": 6.797001166084726,
+      "h": 8.650919200264639,
+      "fill": "#FFFFFF",
+      "border": false,
+      "line_width": 1,
+      "dash": false,
+      "points": [
+        [
+          0.0,
+          0.104141
+        ],
+        [
+          0.814435,
+          1.0
+        ],
+        [
+          1.0,
+          0.895859
+        ],
+        [
+          0.185565,
+          0.0
+        ]
+      ]
+    },
+    {
+      "name": "Year 2 archery bow 2",
+      "kind": "polygon",
+      "x": 358.418621404911,
+      "y": 320.77658142383933,
+      "w": 3.734185761606625,
+      "h": 11.375408580892781,
+      "fill": "#FFFFFF",
+      "border": false,
+      "line_width": 1,
+      "dash": false,
+      "points": [
+        [
+          0.0,
+          0.026723
+        ],
+        [
+          0.592977,
+          1.0
+        ],
+        [
+          1.0,
+          0.973277
+        ],
+        [
+          0.407023,
+          0.0
+        ]
+      ]
+    },
+    {
+      "name": "Year 2 archery bow 3",
+      "kind": "polygon",
+      "x": 358.418621404911,
+      "y": 331.8480099952679,
+      "w": 3.734185761606625,
+      "h": 11.375408580892781,
+      "fill": "#FFFFFF",
+      "border": false,
+      "line_width": 1,
+      "dash": false,
+      "points": [
+        [
+          0.592977,
+          0.0
+        ],
+        [
+          0.0,
+          0.973277
+        ],
+        [
+          0.407023,
+          1.0
+        ],
+        [
+          1.0,
+          0.026723
+        ]
+      ]
+    },
+    {
+      "name": "Year 2 archery bow 4",
+      "kind": "polygon",
+      "x": 353.01221370267194,
+      "y": 342.62096897129624,
+      "w": 6.797001166084726,
+      "h": 8.650919200264639,
+      "fill": "#FFFFFF",
+      "border": false,
+      "line_width": 1,
+      "dash": false,
+      "points": [
+        [
+          0.814435,
+          0.0
+        ],
+        [
+          0.0,
+          0.895859
+        ],
+        [
+          0.185565,
+          1.0
+        ],
+        [
+          1.0,
+          0.104141
+        ]
+      ]
+    },
+    {
+      "name": "Year 2 archery bowstring 1",
+      "kind": "polygon",
+      "x": 346.4779874939095,
+      "y": 312.9943317205395,
+      "w": 7.686882155038177,
+      "h": 19.18990798749246,
+      "fill": "#FFFFFF",
+      "border": false,
+      "line_width": 1,
+      "dash": false,
+      "points": [
+        [
+          0.864181,
+          0.0
+        ],
+        [
+          0.0,
+          0.980798
+        ],
+        [
+          0.135819,
+          1.0
+        ],
+        [
+          1.0,
+          0.019202
+        ]
+      ]
+    },
+    {
+      "name": "Year 2 archery bowstring 2",
+      "kind": "polygon",
+      "x": 346.4779874939095,
+      "y": 331.81576029196805,
+      "w": 7.686882155038177,
+      "h": 19.18990798749246,
+      "fill": "#FFFFFF",
+      "border": false,
+      "line_width": 1,
+      "dash": false,
+      "points": [
+        [
+          0.0,
+          0.019202
+        ],
+        [
+          0.864181,
+          1.0
+        ],
+        [
+          1.0,
+          0.980798
+        ],
+        [
+          0.135819,
+          0.0
+        ]
+      ]
+    },
+    {
+      "name": "Year 2 archery arrow",
+      "kind": "polygon",
+      "x": 345.89285714285717,
+      "y": 331.16964285714283,
+      "w": 22.14285714285711,
+      "h": 1.6607142857143344,
+      "fill": "#FFFFFF",
+      "border": false,
+      "line_width": 1,
+      "dash": false,
+      "points": [
+        [
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "name": "Year 2 table tennis medallion",
+      "kind": "ellipse",
+      "x": 386,
+      "y": 301,
+      "w": 62,
+      "h": 62,
+      "fill": "#A97B12",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Year 2 table tennis head",
+      "kind": "ellipse",
+      "x": 417.8857142857143,
+      "y": 317.3857142857143,
+      "w": 7.085714285714286,
+      "h": 7.085714285714286,
+      "fill": "#FFFFFF",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Year 2 table tennis back 1",
+      "kind": "polygon",
+      "x": 420.2750483968918,
+      "y": 325.5527632659892,
+      "w": 10.05704606335928,
+      "h": 8.465902039450157,
+      "fill": "#FFFFFF",
+      "border": false,
+      "line_width": 1,
+      "dash": false,
+      "points": [
+        [
+          0.0,
+          0.476893
+        ],
+        [
+          0.770604,
+          1.0
+        ],
+        [
+          1.0,
+          0.523107
+        ],
+        [
+          0.229396,
+          0.0
+        ]
+      ]
+    },
+    {
+      "name": "Year 2 table tennis back 2",
+      "kind": "polygon",
+      "x": 426.972882760604,
+      "y": 331.2647704440109,
+      "w": 6.625663050220567,
+      "h": 8.11331625483541,
+      "fill": "#FFFFFF",
+      "border": false,
+      "line_width": 1,
+      "dash": false,
+      "points": [
+        [
+          0.0,
+          0.18124
+        ],
+        [
+          0.334198,
+          1.0
+        ],
+        [
+          1.0,
+          0.81876
+        ],
+        [
+          0.665802,
+          0.0
+        ]
+      ]
+    },
+    {
+      "name": "Year 2 table tennis leg 1",
+      "kind": "polygon",
+      "x": 420.2934125066309,
+      "y": 334.186269649488,
+      "w": 10.020317843881116,
+      "h": 10.020317843881116,
+      "fill": "#FFFFFF",
+      "border": false,
+      "line_width": 1,
+      "dash": false,
+      "points": [
+        [
+          0.773429,
+          0.0
+        ],
+        [
+          0.0,
+          0.773429
+        ],
+        [
+          0.226571,
+          1.0
+        ],
+        [
+          1.0,
+          0.226571
+        ]
+      ]
+    },
+    {
+      "name": "Year 2 table tennis leg 2",
+      "kind": "polygon",
+      "x": 415.7464266791263,
+      "y": 342.06856991472955,
+      "w": 6.935718070318899,
+      "h": 7.541431599112286,
+      "fill": "#FFFFFF",
+      "border": false,
+      "line_width": 1,
+      "dash": false,
+      "points": [
+        [
+          0.638517,
+          0.0
+        ],
+        [
+          0.0,
+          0.73404
+        ],
+        [
+          0.361483,
+          1.0
+        ],
+        [
+          1.0,
+          0.26596
+        ]
+      ]
+    },
+    {
+      "name": "Year 2 table tennis arm 1",
+      "kind": "polygon",
+      "x": 414.35989653747333,
+      "y": 328.295352166871,
+      "w": 8.60163549648189,
+      "h": 5.195009951972281,
+      "fill": "#FFFFFF",
+      "border": false,
+      "line_width": 1,
+      "dash": false,
+      "points": [
+        [
+          0.900991,
+          0.0
+        ],
+        [
+          0.0,
+          0.426233
+        ],
+        [
+          0.099009,
+          1.0
+        ],
+        [
+          1.0,
+          0.573767
+        ]
+      ]
+    },
+    {
+      "name": "Year 2 table tennis arm 2",
+      "kind": "polygon",
+      "x": 405.38433009410943,
+      "y": 327.2272612033394,
+      "w": 9.945625526066863,
+      "h": 6.224049021892597,
+      "fill": "#FFFFFF",
+      "border": false,
+      "line_width": 1,
+      "dash": false,
+      "points": [
+        [
+          1.0,
+          0.533644
+        ],
+        [
+          0.109443,
+          0.0
+        ],
+        [
+          0.0,
+          0.466356
+        ],
+        [
+          0.890557,
+          1.0
+        ]
+      ]
+    },
+    {
+      "name": "Year 2 table tennis racket",
+      "kind": "ellipse",
+      "x": 399.2857142857143,
+      "y": 323.14285714285717,
+      "w": 6.642857142857143,
+      "h": 6.642857142857143,
+      "fill": "#FFFFFF",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Year 2 table tennis table",
+      "kind": "polygon",
+      "x": 395.9642857142857,
+      "y": 345.28571428571433,
+      "w": 38.75,
+      "h": 2.2142857142856656,
+      "fill": "#FFFFFF",
+      "border": false,
+      "line_width": 1,
+      "dash": false,
+      "points": [
+        [
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "name": "Year 2 table tennis ball",
+      "kind": "ellipse",
+      "x": 397.625,
+      "y": 317.05357142857144,
+      "w": 3.3214285714285716,
+      "h": 3.3214285714285716,
+      "fill": "#FFFFFF",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Year 2 shooting medallion",
+      "kind": "ellipse",
+      "x": 456,
+      "y": 301,
+      "w": 62,
+      "h": 62,
+      "fill": "#A97B12",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Year 2 shooting head",
+      "kind": "ellipse",
+      "x": 472.49642857142857,
+      "y": 317.49642857142857,
+      "w": 6.864285714285715,
+      "h": 6.864285714285715,
+      "fill": "#FFFFFF",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Year 2 shooting body 1",
+      "kind": "polygon",
+      "x": 470.07594924837025,
+      "y": 327.8241409775936,
+      "w": 9.490958646116667,
+      "h": 12.7802894733843,
+      "fill": "#FFFFFF",
+      "border": false,
+      "line_width": 1,
+      "dash": false,
+      "points": [
+        [
+          0.300086,
+          1.0
+        ],
+        [
+          1.0,
+          0.133711
+        ],
+        [
+          0.699914,
+          0.0
+        ],
+        [
+          0.0,
+          0.866289
+        ]
+      ]
+    },
+    {
+      "name": "Year 2 shooting body 2",
+      "kind": "polygon",
+      "x": 476.81428571428575,
+      "y": 327.6821428571429,
+      "w": 9.299999999999955,
+      "h": 10.849999999999966,
+      "fill": "#FFFFFF",
+      "border": false,
+      "line_width": 1,
+      "dash": false,
+      "points": [
+        [
+          0.0,
+          0.183673
+        ],
+        [
+          0.714286,
+          1.0
+        ],
+        [
+          1.0,
+          0.816327
+        ],
+        [
+          0.285714,
+          0.0
+        ]
+      ]
+    },
+    {
+      "name": "Year 2 shooting body 3",
+      "kind": "polygon",
+      "x": 484.04302027890185,
+      "y": 331.621754843518,
+      "w": 10.342530870767746,
+      "h": 7.399347455821157,
+      "fill": "#FFFFFF",
+      "border": false,
+      "line_width": 1,
+      "dash": false,
+      "points": [
+        [
+          0.143619,
+          1.0
+        ],
+        [
+          1.0,
+          0.401492
+        ],
+        [
+          0.856381,
+          0.0
+        ],
+        [
+          0.0,
+          0.598508
+        ]
+      ]
+    },
+    {
+      "name": "Year 2 shooting rifle",
+      "kind": "polygon",
+      "x": 480.2175470684895,
+      "y": 325.25445554595694,
+      "w": 29.064905863020954,
+      "h": 5.7410889080861125,
+      "fill": "#FFFFFF",
+      "border": false,
+      "line_width": 1,
+      "dash": false,
+      "points": [
+        [
+          0.009606,
+          1.0
+        ],
+        [
+          1.0,
+          0.421464
+        ],
+        [
+          0.990394,
+          0.0
+        ],
+        [
+          0.0,
+          0.578536
+        ]
+      ]
+    },
+    {
+      "name": "Year 2 shooting support 1",
+      "kind": "polygon",
+      "x": 472.88568884058196,
+      "y": 335.4618750759171,
+      "w": 9.407193747407518,
+      "h": 8.576249848165844,
+      "fill": "#FFFFFF",
+      "border": false,
+      "line_width": 1,
+      "dash": false,
+      "points": [
+        [
+          0.0,
+          0.225436
+        ],
+        [
+          0.823838,
+          1.0
+        ],
+        [
+          1.0,
+          0.774564
+        ],
+        [
+          0.176162,
+          0.0
+        ]
+      ]
+    },
+    {
+      "name": "Year 2 shooting support 2",
+      "kind": "polygon",
+      "x": 480.5060943154893,
+      "y": 333.37586824033883,
+      "w": 9.66638279759286,
+      "h": 10.533977805036614,
+      "fill": "#FFFFFF",
+      "border": false,
+      "line_width": 1,
+      "dash": false,
+      "points": [
+        [
+          0.198252,
+          1.0
+        ],
+        [
+          1.0,
+          0.159183
+        ],
+        [
+          0.801748,
+          0.0
+        ],
+        [
+          0.0,
+          0.840817
+        ]
+      ]
+    },
+    {
+      "name": "Year 3 curl medallion",
+      "kind": "ellipse",
+      "x": 585,
+      "y": 301,
+      "w": 62,
+      "h": 62,
+      "fill": "#075F83",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Year 3 curl head",
+      "kind": "ellipse",
+      "x": 620.4285714285714,
+      "y": 316.5,
+      "w": 6.642857142857143,
+      "h": 6.642857142857143,
+      "fill": "#FFFFFF",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Year 3 curl torso 1",
+      "kind": "polygon",
+      "x": 609.5235399723233,
+      "y": 324.5827942303609,
+      "w": 12.952920055353388,
+      "h": 9.298697253563944,
+      "fill": "#FFFFFF",
+      "border": false,
+      "line_width": 1,
+      "dash": false,
+      "points": [
+        [
+          0.854744,
+          0.0
+        ],
+        [
+          0.0,
+          0.595321
+        ],
+        [
+          0.145256,
+          1.0
+        ],
+        [
+          1.0,
+          0.404679
+        ]
+      ]
+    },
+    {
+      "name": "Year 3 curl torso 2",
+      "kind": "polygon",
+      "x": 603.4411218067183,
+      "y": 330.5125503781469,
+      "w": 8.510613529420425,
+      "h": 8.510613529420482,
+      "fill": "#FFFFFF",
+      "border": false,
+      "line_width": 1,
+      "dash": false,
+      "points": [
+        [
+          0.650448,
+          0.0
+        ],
+        [
+          0.0,
+          0.650448
+        ],
+        [
+          0.349552,
+          1.0
+        ],
+        [
+          1.0,
+          0.349552
+        ]
+      ]
+    },
+    {
+      "name": "Year 3 curl legs 1",
+      "kind": "polygon",
+      "x": 600.237123468594,
+      "y": 335.0585520400225,
+      "w": 9.38289591995499,
+      "h": 9.38289591995499,
+      "fill": "#FFFFFF",
+      "border": false,
+      "line_width": 1,
+      "dash": false,
+      "points": [
+        [
+          0.707975,
+          0.0
+        ],
+        [
+          0.0,
+          0.707975
+        ],
+        [
+          0.292025,
+          1.0
+        ],
+        [
+          1.0,
+          0.292025
+        ]
+      ]
+    },
+    {
+      "name": "Year 3 curl legs 2",
+      "kind": "polygon",
+      "x": 594.9642857142857,
+      "y": 341.13392857142856,
+      "w": 6.642857142857224,
+      "h": 3.875,
+      "fill": "#FFFFFF",
+      "border": false,
+      "line_width": 1,
+      "dash": false,
+      "points": [
+        [
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "name": "Year 3 curl reach 1",
+      "kind": "polygon",
+      "x": 618.5230565032901,
+      "y": 326.3738704692209,
+      "w": 8.239601279133922,
+      "h": 6.8236876329867755,
+      "fill": "#FFFFFF",
+      "border": false,
+      "line_width": 1,
+      "dash": false,
+      "points": [
+        [
+          0.0,
+          0.351
+        ],
+        [
+          0.806211,
+          1.0
+        ],
+        [
+          1.0,
+          0.649
+        ],
+        [
+          0.193789,
+          0.0
+        ]
+      ]
+    },
+    {
+      "name": "Year 3 curl reach 2",
+      "kind": "polygon",
+      "x": 624.766727612078,
+      "y": 331.20162793186154,
+      "w": 6.823687632986889,
+      "h": 8.239601279134092,
+      "fill": "#FFFFFF",
+      "border": false,
+      "line_width": 1,
+      "dash": false,
+      "points": [
+        [
+          0.0,
+          0.193789
+        ],
+        [
+          0.649,
+          1.0
+        ],
+        [
+          1.0,
+          0.806211
+        ],
+        [
+          0.351,
+          0.0
+        ]
+      ]
+    },
+    {
+      "name": "Year 3 curl broom",
+      "kind": "polygon",
+      "x": 628.5598515475062,
+      "y": 338.2396000660749,
+      "w": 6.987439762130407,
+      "h": 10.7707998678502,
+      "fill": "#FFFFFF",
+      "border": false,
+      "line_width": 1,
+      "dash": false,
+      "points": [
+        [
+          0.0,
+          0.07488
+        ],
+        [
+          0.792238,
+          1.0
+        ],
+        [
+          1.0,
+          0.92512
+        ],
+        [
+          0.207762,
+          0.0
+        ]
+      ]
+    },
+    {
+      "name": "Year 3 curl stone",
+      "kind": "polygon",
+      "x": 620.4285714285714,
+      "y": 345.72857142857146,
+      "w": 7.75,
+      "h": 3.5428571428570876,
+      "fill": "#FFFFFF",
+      "border": false,
+      "line_width": 1,
+      "dash": false,
+      "points": [
+        [
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "name": "Year 3 skate medallion",
+      "kind": "ellipse",
+      "x": 655,
+      "y": 301,
+      "w": 62,
+      "h": 62,
+      "fill": "#075F83",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Year 3 skate head",
+      "kind": "ellipse",
+      "x": 688.9892857142858,
+      "y": 312.8464285714286,
+      "w": 7.307142857142857,
+      "h": 7.307142857142857,
+      "fill": "#FFFFFF",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Year 3 skate torso 1",
+      "kind": "polygon",
+      "x": 680.8185714285714,
+      "y": 321.7478571428572,
+      "w": 10.362857142857138,
+      "h": 11.647142857142796,
+      "fill": "#FFFFFF",
+      "border": false,
+      "line_width": 1,
+      "dash": false,
+      "points": [
+        [
+          0.641026,
+          0.0
+        ],
+        [
+          0.0,
+          0.760456
+        ],
+        [
+          0.358974,
+          1.0
+        ],
+        [
+          1.0,
+          0.239544
+        ]
+      ]
+    },
+    {
+      "name": "Year 3 skate torso 2",
+      "kind": "polygon",
+      "x": 681.5250483968917,
+      "y": 329.98133469456064,
+      "w": 10.057046063359394,
+      "h": 8.465902039450157,
+      "fill": "#FFFFFF",
+      "border": false,
+      "line_width": 1,
+      "dash": false,
+      "points": [
+        [
+          0.0,
+          0.476893
+        ],
+        [
+          0.770604,
+          1.0
+        ],
+        [
+          1.0,
+          0.523107
+        ],
+        [
+          0.229396,
+          0.0
+        ]
+      ]
+    },
+    {
+      "name": "Year 3 skate arm 1",
+      "kind": "polygon",
+      "x": 680.2094672839623,
+      "y": 321.6139465609173,
+      "w": 7.152494003503875,
+      "h": 4.164964021022513,
+      "fill": "#FFFFFF",
+      "border": false,
+      "line_width": 1,
+      "dash": false,
+      "points": [
+        [
+          1.0,
+          0.265823
+        ],
+        [
+          0.071253,
+          0.0
+        ],
+        [
+          0.0,
+          0.734177
+        ],
+        [
+          0.928747,
+          1.0
+        ]
+      ]
+    },
+    {
+      "name": "Year 3 skate arm 2",
+      "kind": "polygon",
+      "x": 671.813366514021,
+      "y": 316.3458559767724,
+      "w": 9.551838400529277,
+      "h": 8.058288046455232,
+      "fill": "#FFFFFF",
+      "border": false,
+      "line_width": 1,
+      "dash": false,
+      "points": [
+        [
+          1.0,
+          0.686959
+        ],
+        [
+          0.188638,
+          0.0
+        ],
+        [
+          0.0,
+          0.313041
+        ],
+        [
+          0.811362,
+          1.0
+        ]
+      ]
+    },
+    {
+      "name": "Year 3 skate leading leg 1",
+      "kind": "polygon",
+      "x": 685.9543124241637,
+      "y": 332.86931687581006,
+      "w": 10.055660865958316,
+      "h": 9.332794819808441,
+      "fill": "#FFFFFF",
+      "border": false,
+      "line_width": 1,
+      "dash": false,
+      "points": [
+        [
+          0.0,
+          0.288224
+        ],
+        [
+          0.77071,
+          1.0
+        ],
+        [
+          1.0,
+          0.711776
+        ],
+        [
+          0.22929,
+          0.0
+        ]
+      ]
+    },
+    {
+      "name": "Year 3 skate leading leg 2",
+      "kind": "polygon",
+      "x": 693.0857142857143,
+      "y": 340.85714285714283,
+      "w": 3.5428571428572013,
+      "h": 7.75,
+      "fill": "#FFFFFF",
+      "border": false,
+      "line_width": 1,
+      "dash": false,
+      "points": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "name": "Year 3 skate trailing leg 1",
+      "kind": "polygon",
+      "x": 671.916817293373,
+      "y": 331.7780288222884,
+      "w": 12.66636541325397,
+      "h": 9.301085212566079,
+      "fill": "#FFFFFF",
+      "border": false,
+      "line_width": 1,
+      "dash": false,
+      "points": [
+        [
+          0.874081,
+          0.0
+        ],
+        [
+          0.0,
+          0.714202
+        ],
+        [
+          0.125919,
+          1.0
+        ],
+        [
+          1.0,
+          0.285798
+        ]
+      ]
+    },
+    {
+      "name": "Year 3 skate trailing leg 2",
+      "kind": "polygon",
+      "x": 665.2116432672794,
+      "y": 334.0317506152049,
+      "w": 8.362427751155337,
+      "h": 7.007927341018785,
+      "fill": "#FFFFFF",
+      "border": false,
+      "line_width": 1,
+      "dash": false,
+      "points": [
+        [
+          1.0,
+          0.631937
+        ],
+        [
+          0.205631,
+          0.0
+        ],
+        [
+          0.0,
+          0.368063
+        ],
+        [
+          0.794369,
+          1.0
+        ]
+      ]
+    },
+    {
+      "name": "Year 3 skate blade",
+      "kind": "polygon",
+      "x": 690.4285714285714,
+      "y": 349.93571428571425,
+      "w": 12.178571428571445,
+      "h": 1.7714285714286007,
+      "fill": "#FFFFFF",
+      "border": false,
+      "line_width": 1,
+      "dash": false,
+      "points": [
+        [
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "name": "Year 3 ski medallion",
+      "kind": "ellipse",
+      "x": 725,
+      "y": 301,
+      "w": 62,
+      "h": 62,
+      "fill": "#075F83",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Year 3 ski head",
+      "kind": "ellipse",
+      "x": 756.0,
+      "y": 313.17857142857144,
+      "w": 6.642857142857143,
+      "h": 6.642857142857143,
+      "fill": "#FFFFFF",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Year 3 ski body 1",
+      "kind": "polygon",
+      "x": 748.9786120765809,
+      "y": 321.98733320242013,
+      "w": 10.721347275409471,
+      "h": 12.275333595159736,
+      "fill": "#FFFFFF",
+      "border": false,
+      "line_width": 1,
+      "dash": false,
+      "points": [
+        [
+          0.722857,
+          0.0
+        ],
+        [
+          0.0,
+          0.811732
+        ],
+        [
+          0.277143,
+          1.0
+        ],
+        [
+          1.0,
+          0.188268
+        ]
+      ]
+    },
+    {
+      "name": "Year 3 ski body 2",
+      "kind": "polygon",
+      "x": 749.530481355307,
+      "y": 331.47298522893,
+      "w": 9.61760871795741,
+      "h": 7.696886684997139,
+      "fill": "#FFFFFF",
+      "border": false,
+      "line_width": 1,
+      "dash": false,
+      "points": [
+        [
+          0.0,
+          0.424628
+        ],
+        [
+          0.805814,
+          1.0
+        ],
+        [
+          1.0,
+          0.575372
+        ],
+        [
+          0.194186,
+          0.0
+        ]
+      ]
+    },
+    {
+      "name": "Year 3 ski body 3",
+      "kind": "polygon",
+      "x": 756.5801280860728,
+      "y": 336.6019099267355,
+      "w": 7.696886684997139,
+      "h": 9.617608717957523,
+      "fill": "#FFFFFF",
+      "border": false,
+      "line_width": 1,
+      "dash": false,
+      "points": [
+        [
+          0.0,
+          0.194186
+        ],
+        [
+          0.575372,
+          1.0
+        ],
+        [
+          1.0,
+          0.805814
+        ],
+        [
+          0.424628,
+          0.0
+        ]
+      ]
+    },
+    {
+      "name": "Year 3 ski arm 1",
+      "kind": "polygon",
+      "x": 756.3027507140495,
+      "y": 324.23099385681206,
+      "w": 9.358784286186847,
+      "h": 7.788012286375874,
+      "fill": "#FFFFFF",
+      "border": false,
+      "line_width": 1,
+      "dash": false,
+      "points": [
+        [
+          0.0,
+          0.289201
+        ],
+        [
+          0.828099,
+          1.0
+        ],
+        [
+          1.0,
+          0.710799
+        ],
+        [
+          0.171901,
+          0.0
+        ]
+      ]
+    },
+    {
+      "name": "Year 3 ski arm 2",
+      "kind": "polygon",
+      "x": 764.3431646889743,
+      "y": 327.3936260081499,
+      "w": 6.563670622051404,
+      "h": 4.784176555128795,
+      "fill": "#FFFFFF",
+      "border": false,
+      "line_width": 1,
+      "dash": false,
+      "points": [
+        [
+          0.156613,
+          1.0
+        ],
+        [
+          1.0,
+          0.537165
+        ],
+        [
+          0.843387,
+          0.0
+        ],
+        [
+          0.0,
+          0.462835
+        ]
+      ]
+    },
+    {
+      "name": "Year 3 ski pole",
+      "kind": "polygon",
+      "x": 760.9087226632712,
+      "y": 328.4591243607164,
+      "w": 9.003983244886285,
+      "h": 22.581751278567253,
+      "fill": "#FFFFFF",
+      "border": false,
+      "line_width": 1,
+      "dash": false,
+      "points": [
+        [
+          0.86073,
+          0.0
+        ],
+        [
+          0.0,
+          0.980564
+        ],
+        [
+          0.13927,
+          1.0
+        ],
+        [
+          1.0,
+          0.019436
+        ]
+      ]
+    },
+    {
+      "name": "Year 3 ski ski 1",
+      "kind": "polygon",
+      "x": 739.3566888297369,
+      "y": 345.4524810017309,
+      "w": 28.85805091195482,
+      "h": 2.9878951393953344,
+      "fill": "#FFFFFF",
+      "border": false,
+      "line_width": 1,
+      "dash": false,
+      "points": [
+        [
+          0.0,
+          0.629457
+        ],
+        [
+          0.997493,
+          1.0
+        ],
+        [
+          1.0,
+          0.370543
+        ],
+        [
+          0.002507,
+          0.0
+        ]
+      ]
+    },
+    {
+      "name": "Year 3 ski ski 2",
+      "kind": "polygon",
+      "x": 767.7577114913778,
+      "y": 343.336851554184,
+      "w": 7.484577017244419,
+      "h": 5.0048683202034,
+      "fill": "#FFFFFF",
+      "border": false,
+      "line_width": 1,
+      "dash": false,
+      "points": [
+        [
+          0.112461,
+          1.0
+        ],
+        [
+          1.0,
+          0.33636
+        ],
+        [
+          0.887539,
+          0.0
+        ],
+        [
+          0.0,
+          0.66364
+        ]
+      ]
+    },
+    {
+      "name": "Year 3 ski back leg 1",
+      "kind": "polygon",
+      "x": 743.2544661524021,
+      "y": 331.7842305460811,
+      "w": 8.883924838052963,
+      "h": 5.96725319355204,
+      "fill": "#FFFFFF",
+      "border": false,
+      "line_width": 1,
+      "dash": false,
+      "points": [
+        [
+          0.872362,
+          0.0
+        ],
+        [
+          0.0,
+          0.556609
+        ],
+        [
+          0.127638,
+          1.0
+        ],
+        [
+          1.0,
+          0.443391
+        ]
+      ]
+    },
+    {
+      "name": "Year 3 ski back leg 2",
+      "kind": "polygon",
+      "x": 740.2417165388773,
+      "y": 335.97342932248296,
+      "w": 4.945138350816819,
+      "h": 7.553141355034086,
+      "fill": "#FFFFFF",
+      "border": false,
+      "line_width": 1,
+      "dash": false,
+      "points": [
+        [
+          0.44777,
+          0.0
+        ],
+        [
+          0.0,
+          0.879483
+        ],
+        [
+          0.55223,
+          1.0
+        ],
+        [
+          1.0,
+          0.120517
+        ]
+      ]
+    },
+    {
+      "name": "No Games calendar",
+      "kind": "round",
+      "x": 917,
+      "y": 296,
+      "w": 76,
+      "h": 69,
+      "fill": "#FBFBF7",
+      "border": "#839191",
+      "line_width": 2,
+      "dash": false
+    },
+    {
+      "name": "Calendar header line",
+      "kind": "rect",
+      "x": 919,
+      "y": 312,
+      "w": 72,
+      "h": 3,
+      "fill": "#839191",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Calendar binding 0",
+      "kind": "round",
+      "x": 933,
+      "y": 290,
+      "w": 7,
+      "h": 16,
+      "fill": "#687676",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Calendar binding 1",
+      "kind": "round",
+      "x": 967,
+      "y": 290,
+      "w": 7,
+      "h": 16,
+      "fill": "#687676",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Idle calendar dash",
+      "kind": "polygon",
+      "x": 939.0,
+      "y": 338.5,
+      "w": 33.0,
+      "h": 3.0,
+      "fill": "#839191",
+      "border": false,
+      "line_width": 1,
+      "dash": false,
+      "points": [
+        [
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ]
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "id": "Year 1",
+      "kind": "text",
+      "label": "YEAR 1",
+      "x": 72,
+      "y": 125,
+      "w": 152,
+      "h": 44,
+      "font_size": 23,
+      "font_family": "Arial",
+      "text_color": "#414E50",
+      "bold": true
+    },
+    {
+      "id": "Year 2",
+      "kind": "text",
+      "label": "YEAR 2",
+      "x": 341,
+      "y": 125,
+      "w": 152,
+      "h": 44,
+      "font_size": 23,
+      "font_family": "Arial",
+      "text_color": "#414E50",
+      "bold": true
+    },
+    {
+      "id": "Year 3",
+      "kind": "text",
+      "label": "YEAR 3",
+      "x": 610,
+      "y": 125,
+      "w": 152,
+      "h": 44,
+      "font_size": 23,
+      "font_family": "Arial",
+      "text_color": "#414E50",
+      "bold": true
+    },
+    {
+      "id": "Year 4",
+      "kind": "text",
+      "label": "YEAR 4",
+      "x": 879,
+      "y": 125,
+      "w": 152,
+      "h": 44,
+      "font_size": 23,
+      "font_family": "Arial",
+      "text_color": "#414E50",
+      "bold": true
+    },
+    {
+      "id": "Advance to year 2 origin",
+      "kind": "text",
+      "label": "",
+      "x": 267.79999999999995,
+      "y": 195.4,
+      "w": 1.2,
+      "h": 1.2,
+      "font_size": 2,
+      "font_family": "Arial",
+      "text_color": "#252A2B",
+      "bold": false
+    },
+    {
+      "id": "Advance to year 2 destination",
+      "kind": "text",
+      "label": "",
+      "x": 299.0,
+      "y": 195.4,
+      "w": 1.2,
+      "h": 1.2,
+      "font_size": 2,
+      "font_family": "Arial",
+      "text_color": "#252A2B",
+      "bold": false
+    },
+    {
+      "id": "Advance to year 3 origin",
+      "kind": "text",
+      "label": "",
+      "x": 536.8,
+      "y": 195.4,
+      "w": 1.2,
+      "h": 1.2,
+      "font_size": 2,
+      "font_family": "Arial",
+      "text_color": "#252A2B",
+      "bold": false
+    },
+    {
+      "id": "Advance to year 3 destination",
+      "kind": "text",
+      "label": "",
+      "x": 568.0,
+      "y": 195.4,
+      "w": 1.2,
+      "h": 1.2,
+      "font_size": 2,
+      "font_family": "Arial",
+      "text_color": "#252A2B",
+      "bold": false
+    },
+    {
+      "id": "Advance to year 4 origin",
+      "kind": "text",
+      "label": "",
+      "x": 805.8,
+      "y": 195.4,
+      "w": 1.2,
+      "h": 1.2,
+      "font_size": 2,
+      "font_family": "Arial",
+      "text_color": "#252A2B",
+      "bold": false
+    },
+    {
+      "id": "Advance to year 4 destination",
+      "kind": "text",
+      "label": "",
+      "x": 837.0,
+      "y": 195.4,
+      "w": 1.2,
+      "h": 1.2,
+      "font_size": 2,
+      "font_family": "Arial",
+      "text_color": "#252A2B",
+      "bold": false
+    },
+    {
+      "id": "Season 0",
+      "kind": "text",
+      "label": "Summer",
+      "x": 30,
+      "y": 217,
+      "w": 236,
+      "h": 57,
+      "font_size": 38,
+      "font_family": "Georgia",
+      "text_color": "#092760",
+      "bold": true
+    },
+    {
+      "id": "Season 1",
+      "kind": "text",
+      "label": "Autumn",
+      "x": 299,
+      "y": 217,
+      "w": 236,
+      "h": 57,
+      "font_size": 38,
+      "font_family": "Georgia",
+      "text_color": "#8C650F",
+      "bold": true
+    },
+    {
+      "id": "Season 2",
+      "kind": "text",
+      "label": "Winter",
+      "x": 568,
+      "y": 217,
+      "w": 236,
+      "h": 57,
+      "font_size": 38,
+      "font_family": "Georgia",
+      "text_color": "#075F83",
+      "bold": true
+    },
+    {
+      "id": "Season 3",
+      "kind": "text",
+      "label": "Gap year",
+      "x": 837,
+      "y": 217,
+      "w": 236,
+      "h": 57,
+      "font_size": 38,
+      "font_family": "Georgia",
+      "text_color": "#536266",
+      "bold": true
+    },
+    {
+      "id": "Event group 0",
+      "kind": "text",
+      "label": "Athletics, three ball games\nand aquatic events",
+      "x": 26,
+      "y": 384,
+      "w": 244,
+      "h": 77,
+      "font_size": 21,
+      "font_family": "Arial",
+      "text_color": "#273437",
+      "bold": false
+    },
+    {
+      "id": "Event group 1",
+      "kind": "text",
+      "label": "Other former\nSummer events",
+      "x": 295,
+      "y": 384,
+      "w": 244,
+      "h": 77,
+      "font_size": 21,
+      "font_family": "Arial",
+      "text_color": "#273437",
+      "bold": false
+    },
+    {
+      "id": "Event group 2",
+      "kind": "text",
+      "label": "Current Winter\nprogramme",
+      "x": 564,
+      "y": 384,
+      "w": 244,
+      "h": 77,
+      "font_size": 21,
+      "font_family": "Arial",
+      "text_color": "#273437",
+      "bold": false
+    },
+    {
+      "id": "Event group 3",
+      "kind": "text",
+      "label": "No Games",
+      "x": 833,
+      "y": 384,
+      "w": 244,
+      "h": 77,
+      "font_size": 21,
+      "font_family": "Arial",
+      "text_color": "#273437",
+      "bold": false
+    },
+    {
+      "id": "Return to Summer 0 origin",
+      "kind": "text",
+      "label": "",
+      "x": 954.4,
+      "y": 466.79999999999995,
+      "w": 1.2,
+      "h": 1.2,
+      "font_size": 2,
+      "font_family": "Arial",
+      "text_color": "#252A2B",
+      "bold": false
+    },
+    {
+      "id": "Return to Summer 0 destination",
+      "kind": "text",
+      "label": "",
+      "x": 954.4,
+      "y": 511.0,
+      "w": 1.2,
+      "h": 1.2,
+      "font_size": 2,
+      "font_family": "Arial",
+      "text_color": "#252A2B",
+      "bold": false
+    },
+    {
+      "id": "Return to Summer 1 origin",
+      "kind": "text",
+      "label": "",
+      "x": 955.0,
+      "y": 510.4,
+      "w": 1.2,
+      "h": 1.2,
+      "font_size": 2,
+      "font_family": "Arial",
+      "text_color": "#252A2B",
+      "bold": false
+    },
+    {
+      "id": "Return to Summer 1 destination",
+      "kind": "text",
+      "label": "",
+      "x": 146.8,
+      "y": 510.4,
+      "w": 1.2,
+      "h": 1.2,
+      "font_size": 2,
+      "font_family": "Arial",
+      "text_color": "#252A2B",
+      "bold": false
+    },
+    {
+      "id": "Return to Summer 2 origin",
+      "kind": "text",
+      "label": "",
+      "x": 147.4,
+      "y": 511.0,
+      "w": 1.2,
+      "h": 1.2,
+      "font_size": 2,
+      "font_family": "Arial",
+      "text_color": "#252A2B",
+      "bold": false
+    },
+    {
+      "id": "Return to Summer 2 destination",
+      "kind": "text",
+      "label": "",
+      "x": 147.4,
+      "y": 466.79999999999995,
+      "w": 1.2,
+      "h": 1.2,
+      "font_size": 2,
+      "font_family": "Arial",
+      "text_color": "#252A2B",
+      "bold": false
+    },
+    {
+      "id": "Restart cycle",
+      "kind": "text",
+      "label": "Next four-year cycle",
+      "x": 418,
+      "y": 518,
+      "w": 264,
+      "h": 49,
+      "font_size": 21,
+      "font_family": "Arial",
+      "text_color": "#536466",
+      "bold": false
+    }
+  ],
+  "edges": [
+    {
+      "from": "Advance to year 2 origin",
+      "to": "Advance to year 2 destination",
+      "from_side": "right",
+      "to_side": "left",
+      "color": "#59696D",
+      "width": 2.8,
+      "arrow": true,
+      "route": "straight"
+    },
+    {
+      "from": "Advance to year 3 origin",
+      "to": "Advance to year 3 destination",
+      "from_side": "right",
+      "to_side": "left",
+      "color": "#59696D",
+      "width": 2.8,
+      "arrow": true,
+      "route": "straight"
+    },
+    {
+      "from": "Advance to year 4 origin",
+      "to": "Advance to year 4 destination",
+      "from_side": "right",
+      "to_side": "left",
+      "color": "#59696D",
+      "width": 2.8,
+      "arrow": true,
+      "route": "straight"
+    },
+    {
+      "from": "Return to Summer 0 origin",
+      "to": "Return to Summer 0 destination",
+      "from_side": "bottom",
+      "to_side": "top",
+      "color": "#819090",
+      "width": 2,
+      "arrow": false,
+      "route": "straight"
+    },
+    {
+      "from": "Return to Summer 1 origin",
+      "to": "Return to Summer 1 destination",
+      "from_side": "left",
+      "to_side": "right",
+      "color": "#819090",
+      "width": 2,
+      "arrow": false,
+      "route": "straight"
+    },
+    {
+      "from": "Return to Summer 2 origin",
+      "to": "Return to Summer 2 destination",
+      "from_side": "top",
+      "to_side": "bottom",
+      "color": "#819090",
+      "width": 2,
+      "arrow": true,
+      "route": "straight"
+    }
+  ],
+  "source_note": "The authors propose independent hosts for Summer, Autumn and Winter in three successive years. Year 4 is a gap before the cycle restarts. Three ball games means football, basketball and volleyball. The programme is a model proposal."
+}

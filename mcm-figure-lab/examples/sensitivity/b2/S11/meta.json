@@ -1,0 +1,33 @@
+{
+  "team": "2301192",
+  "year": 2023,
+  "problem": "C",
+  "award": "O",
+  "figure": "17",
+  "pdf_page": 22,
+  "printed_page": 22,
+  "crop": [
+    139.69200134277344,
+    385.21826171875,
+    455.58428955078125,
+    662.7219848632812
+  ],
+  "crop_scale": 4,
+  "sha256": "2cb5b79e75257ac88a7daf63d8ff8da03ef01504f83e02a49fbbfb09f7e775e1",
+  "pdf_sha256": "2cb5b79e75257ac88a7daf63d8ff8da03ef01504f83e02a49fbbfb09f7e775e1",
+  "original_sha256": "314c1efa46ed1f4f265ca50abd2296c85c0011d40736ba7e310b971deee346be",
+  "source_url": "https://reformship.github.io/pages/3competition/4mcm/MCM%20Outstanding/2023/C/2301192.pdf#page=22",
+  "award_evidence_url": "https://www.contest.comap.com/undergraduate/contests/mcm/contests/2023/results/",
+  "award_url": "https://www.contest.comap.com/undergraduate/contests/mcm/contests/2023/results/",
+  "source_xref": 185,
+  "question": "四个随机森林超参数分别改变、其余参数保持默认时，训练集和测试集的误差怎样响应？比较增加树数和增加深度带来的收益，判断训练误差继续下降时，测试误差是否也持续下降。",
+  "title": "随机森林的单参数 RMSE 响应",
+  "chart": "并列的四组参数敏感曲线",
+  "chart_type": "四面板单参响应，训练/测试共享身份",
+  "evidence": "digitized",
+  "reading": "树数从 1 到 20，测试 RMSE 约从 10.42 降至 6.84，而从 30 到 150 维持在约 6.6。深度从 1 增至 14，训练 RMSE 约从 7.0 降到 2.47，测试 RMSE 先从约 7.38 下降，深度 6 后在约 6.6 附近波动。",
+  "data_basis": "PDF 22 页图 17 标出 68 个候选值。按各自坐标校准，在训练、测试各自的中心实线和上下点虚线上独立读数，共 136 组三元组。部分上沿透过原稿半透明图例读出，误差约 ±0.07 RMSE，普通区段约 ±0.03。正文第 23 页说明实线是五折平均 RMSE，未说明上下界的统计定义。",
+  "refinement": "四个扫参面板恢复原稿的纵轴范围与接近原图的有效绘图区高度，共用训练和测试图例。",
+  "data_sha256": "67457cad5f871459f1e79d7ece81d4828326de3a33e451ebd0484023f51697e6",
+  "source_crop_sha256": "314c1efa46ed1f4f265ca50abd2296c85c0011d40736ba7e310b971deee346be"
+}

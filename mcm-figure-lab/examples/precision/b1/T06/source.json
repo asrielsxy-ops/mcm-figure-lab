@@ -1,0 +1,20 @@
+{
+  "year": 2022,
+  "problem": "D",
+  "team": "2218897",
+  "award": "O",
+  "figure": "10",
+  "pdf_page": 21,
+  "source_url": "https://reformship.github.io/pages/3competition/4mcm/MCM%20Outstanding/2022/D/2218897.pdf",
+  "official_url": "https://www.contest.comap.org/undergraduate/contests/mcm/contests/2022/results/2022_ICM%20Problem_D_Results.pdf#page=2",
+  "award_page": 2,
+  "task_url": "https://www.comap.org/membership/member-resources/item/data-paralysis-use-our-analysis",
+  "question_zh": "三种效用情景下，采用新指标的收益怎样随时间与成本变化？图中和正文的参数值如何取舍？",
+  "data_basis_zh": "2022 D 图 10（PDF 第 21 页）的成本图例为 β=0.5、1、1.5，正文同段列的是 1、1.5、2。按图例重绘，分别以三幅的 t、R 刻度标定九条曲线；终值按约 0.01 R 读取。式 (52) 及该段没有独立给出作图初值。",
+  "figure_type_zh": "三幅同尺度收益轨迹图",
+  "caption": "The benefit of the ICM Corporation as time passes.",
+  "source_pdf_sha256": "893fe4680ecaaf8be8098082fb4c99f71a8f974c7840e4396681cd21ed6199fe",
+  "award_pdf_sha256": "e2c22211cce45f98b6d2bab323cbc4c6455ba2a83f2e2b40734b4b34bb6876ca",
+  "original_crop_sha256": "f2c8321a92ccc25d8fd0d423123eaaa8b356db0017af1c87da4ce315b55335f8",
+  "prior_figure_in_ledger": false
+}

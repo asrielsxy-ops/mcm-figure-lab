@@ -1,0 +1,6 @@
+number_of_factors,remaining_gradient_contribution,accuracy,test_loss
+21,0.809,0.929,0.057
+22,0.646,0.896,0.088
+23,0.502,0.86,0.115
+24,0.379,0.832,0.153
+25,0.276,0.845,0.086

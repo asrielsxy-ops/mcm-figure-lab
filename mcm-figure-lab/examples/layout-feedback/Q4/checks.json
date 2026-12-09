@@ -1,0 +1,106 @@
+{
+  "case": "Q4",
+  "source_original_sha256": "ab0290434f66ccfcf57759d3a24ab74e21459065210eab37cc08dfac99374544",
+  "source_page": 16,
+  "source_figure": 7,
+  "source_team": "2300136",
+  "data_sha256": "bf0ff6c17b1d913e7455f6a16e2bb22368d908933445c0b3d50b3b1024da3f3b",
+  "four_independent_border_edges": 4,
+  "plot_rectangle_pt": [
+    52.54,
+    3.97,
+    314.25,
+    144.81
+  ],
+  "raster_objects": 0,
+  "vector_paths": 31,
+  "embedded_fonts": [
+    "STIXGeneral-Bold"
+  ],
+  "text_bounds_inside_page": true,
+  "smallest_text_pt_at_160mm_width": 8.07,
+  "layout": "从上到下 Wildlife、Human、Livestock，闭合边框、右侧四行图例，各百分数在段内正中。",
+  "sampled_colors": {
+    "Wildlife protection section": "#0E606B",
+    "Natural resources conservation section": "#1597A5",
+    "Local financial interest section": "#FFF4F2",
+    "Animal tourism interactions section": "#FEB3AE"
+  },
+  "original_interior_sample_xy": [
+    [
+      200,
+      60
+    ],
+    [
+      640,
+      60
+    ],
+    [
+      820,
+      60
+    ],
+    [
+      900,
+      60
+    ]
+  ],
+  "original_size_px": [
+    1599,
+    543
+  ],
+  "computed_segment_widths_percent": [
+    [
+      51.39368,
+      24.96937,
+      6.059977,
+      17.576973
+    ],
+    [
+      13.522252,
+      9.994963,
+      35.34529,
+      41.137495
+    ],
+    [
+      15.599812,
+      28.686913,
+      11.734383,
+      43.978891
+    ]
+  ],
+  "printed_labels_percent": [
+    [
+      51,
+      25,
+      6,
+      18
+    ],
+    [
+      14,
+      10,
+      35,
+      41
+    ],
+    [
+      16,
+      29,
+      12,
+      44
+    ]
+  ],
+  "printed_row_totals": [
+    100,
+    100,
+    101
+  ],
+  "axis_span_percent": [
+    0,
+    100
+  ],
+  "segment_geometry": "根据原文第16页三组 AHP 判断矩阵取主特征向量，按行归一至100%。段内文字使用论文公布的整数。",
+  "max_boundary_deviation_vs_original_px": 0.343,
+  "max_cross_zone_spread_pp": 37,
+  "min_horizontal_label_gap_to_edge_pt": 2.31,
+  "typeface": "Matplotlib 随附 STIXGeneral Bold，与原图 Times 系衬线粗体的字宽相配；在160 mm通栏核对。",
+  "independent_rebuild_at_2x_pixel_identical": true
+}

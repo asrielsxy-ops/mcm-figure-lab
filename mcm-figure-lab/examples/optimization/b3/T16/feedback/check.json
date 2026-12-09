@@ -1,0 +1,42 @@
+{
+  "case": "T16",
+  "main_axes": 1,
+  "programs": 16,
+  "years_per_program": 20,
+  "vectors_verified_from_export": 320,
+  "year_range": [
+    2025,
+    2044
+  ],
+  "pdf_size_mm": [
+    160,
+    114
+  ],
+  "max_pdf_vertex_deviation_pt": 1.9e-05,
+  "colors_match_source_pdf_palette": true,
+  "zero_padded_end_labels": 16,
+  "leaders_anchor_exactly_to_final_observations": 16,
+  "leader_segments_order_preserving_and_nonintersecting": true,
+  "min_edge_to_edge_gap_between_pdf_end_labels_pt": 1.455,
+  "annual_leader_ranges": {
+    "1001": [
+      2025,
+      2035
+    ],
+    "1011": [
+      2036,
+      2044
+    ]
+  },
+  "final_values": {
+    "1001": 0.8433,
+    "1011": 0.85154
+  },
+  "numerical_precision": "Annual vertices digitized from the paper's vector paths. Exact within-year crossover time unavailable.",
+  "visual_review": "两项领跑方案沿用原色且线宽较粗。十六个末端编号在图框外按终值顺序展开；彩色引线起于各自真实端点。2036 为按年度估读点得到的首次反超。",
+  "fonts_embedded": true,
+  "pure_vector_pdf": true,
+  "all_words_inside_page": true,
+  "data_sha256": "756b90346f6cb75e812a8fad657085ffb28652b751a525392d870a829d33c8f3",
+  "pdf_sha256": "b1da4f00335309ee638f2f042d5a35a509cc5c813b7a0995ff43c24497b1206c"
+}

@@ -1,0 +1,36 @@
+source_series,source,visibility,requested_t,page_x_px,page_y_px,printed_t,printed_i,t,i
+Growing network,data.csv,individually_visible,5,730,1036,,,5.32994923857868,0.023423423423423424
+Growing network,data.csv,individually_visible,8,738,1006,,,8.17258883248731,0.07747747747747748
+Growing network,data.csv,individually_visible,10,744,952,,,10.304568527918782,0.17477477477477477
+Growing network,data.csv,individually_visible,12,749,873,,,12.081218274111675,0.3171171171171171
+Growing network,data.csv,individually_visible,14,755,745,,,14.213197969543147,0.5477477477477477
+Growing network,data.csv,individually_visible,16,760,644,,,15.98984771573604,0.7297297297297297
+Growing network,data.csv,individually_visible,18,766,564,,,18.121827411167512,0.8738738738738739
+Growing network,data.csv,individually_visible,20,772,522,,,20.253807106598984,0.9495495495495495
+Growing network,data.csv,individually_visible,22,777,508,,,22.03045685279188,0.9747747747747748
+Growing network,data.csv,individually_visible,24,783,498,,,24.16243654822335,0.9927927927927928
+Growing network,data.csv,individually_visible,26,789,496,,,26.294416243654823,0.9963963963963964
+Growing network,data.csv,individually_visible,28,794,494,,,28.071065989847718,1.0
+Growing network,data.csv,individually_visible,30,800,494,,,30.20304568527919,1.0
+Current network,data.csv,individually_visible,5,730,1046,,,5.32994923857868,0.005405405405405406
+Current network,data.csv,individually_visible,10,744,1044,,,10.304568527918782,0.009009009009009009
+Current network,data.csv,individually_visible,15,758,1038,,,15.279187817258883,0.01981981981981982
+Current network,data.csv,individually_visible,20,772,1026,,,20.253807106598984,0.04144144144144144
+Current network,data.csv,individually_visible,25,786,1004,,,25.22842639593909,0.08108108108108109
+Current network,data.csv,individually_visible,30,800,961,,,30.20304568527919,0.15855855855855855
+Current network,data.csv,individually_visible,35,814,892,,,35.17766497461929,0.2828828828828829
+Current network,data.csv,individually_visible,40,828,796,,,40.152284263959395,0.45585585585585586
+Current network,data.csv,individually_visible,45,842,694,,,45.12690355329949,0.6396396396396397
+Current network,data.csv,individually_visible,50,856,612,,,50.101522842639596,0.7873873873873874
+Current network,data.csv,individually_visible,55,870,556,,,55.076142131979694,0.8882882882882883
+Current network,data.csv,individually_visible,60,884,525,,,60.0507614213198,0.9441441441441442
+Current network,data.csv,individually_visible,65,898,510,,,65.0253807106599,0.9711711711711711
+Current network,data.csv,individually_visible,70,912,502,,,70.0,0.9855855855855856
+Current network,data.csv,individually_visible,75,926,498,,,74.9746192893401,0.9927927927927928
+Current network,data.csv,individually_visible,80,940,496,,,79.94923857868021,0.9963963963963964
+Unresolved common trace,data.csv,shared_visible,130,1081,494,,,130.0507614213198,1.0
+Unresolved common trace,data.csv,shared_visible,190,1250,494,,,190.1015228426396,1.0
+Unresolved common trace,data.csv,shared_visible,260,1447,494,,,260.1015228426396,1.0
+Unresolved common trace,data.csv,shared_visible,320,1615,494,,,319.79695431472084,1.0
+Growing network,printed.csv,printed_marker,,,,36,1,36,1
+Current network,printed.csv,printed_marker,,,,108,1,108,1

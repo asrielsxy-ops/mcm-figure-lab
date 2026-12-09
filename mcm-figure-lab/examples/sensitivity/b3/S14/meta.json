@@ -1,0 +1,28 @@
+{
+  "year": "2023",
+  "problem": "A",
+  "team": "2300661",
+  "award": "O",
+  "source_url": "https://reformship.github.io/pages/3competition/4mcm/MCM%20Outstanding/2023/A/2300661.pdf",
+  "sha256": "99f5bf938c8d435543588841ae0203eef878957d005599a2189ec7da506efef4",
+  "award_evidence_url": "https://www.contest.comap.com/undergraduate/contests/mcm/contests/2023/results/",
+  "figure": "17",
+  "pdf_page": 20,
+  "award_url": "https://www.contest.comap.com/undergraduate/contests/mcm/contests/2023/results/",
+  "crop": [
+    79.29100036621094,
+    384.16400146484375,
+    534.0050048828125,
+    523
+  ],
+  "crop_scale": 3,
+  "title": "三类植物参数扰动与平均总生物量",
+  "chart": "各自纵域的三个并排参数面板",
+  "question": "分别扰动四种植物的三类初始参数，比较四十八个月平均总生物量对 ±5% 与 ±10% 的响应；哪类输入的改变影响最大？",
+  "reading": "植物 C 的初始参数 N⁰ᵢ 改变 ±10% 时，平均总生物量改变约 4.23%；同幅度 kᵢ 扰动约为 0.07%。三个面板按自己的纵轴刻度换算。",
+  "data_basis": "表 13 抄录 36 个非基准变化幅度。以原图三个面板共享的零扰动读数约 68,908 为基准，依各曲线方向恢复带符号响应和绝对值，并与每个面板可见星标独立核对。绝对生物量均为估读重建；表中 kᵢ 数值跨四种植物合并，只绘一条。",
+  "refinement": "沿用三联图、各面板局部纵域、左上 ×10⁴ 和星形试验点。色彩标识 A–D 与表 13 对齐，在图外上沿共用一次短图例。",
+  "pdf_sha256": "99f5bf938c8d435543588841ae0203eef878957d005599a2189ec7da506efef4",
+  "data_sha256": "ca520eda896c619d8a417eb1f258a864c9e5a6f0453db407ee51963bbe153366",
+  "source_crop_sha256": "b10187ce1ddcaffa4dc96018674d0e72a10a3f21cd54be7ec893ba2df0d3416e"
+}

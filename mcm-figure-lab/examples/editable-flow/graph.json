@@ -1,0 +1,14 @@
+{
+  "canvas": {"width": 660, "height": 225},
+  "font_family": "Arial",
+  "font_size": 21,
+  "nodes": [
+    {"id":"museum","label":"Museum footfall","x":28,"y":29,"w":208,"h":60},
+    {"id":"weather","label":"Local weather","x":28,"y":135,"w":208,"h":60},
+    {"id":"compare","label":"Compare by weekday","x":365,"y":82,"w":262,"h":60}
+  ],
+  "edges": [
+    {"from":"museum","to":"compare"},
+    {"from":"weather","to":"compare"}
+  ]
+}

@@ -1,0 +1,513 @@
+{
+  "canvas": {
+    "width": 1100,
+    "height": 660
+  },
+  "font_family": "Arial",
+  "font_size": 22,
+  "colors": {
+    "node": "#FFFFFF",
+    "border": "#5B7798",
+    "text": "#243648",
+    "edge": "#5B7798"
+  },
+  "nodes": [
+    {
+      "id": "historical",
+      "label": "Training set\n286 words",
+      "x": 43,
+      "y": 52,
+      "w": 255,
+      "h": 81,
+      "kind": "round",
+      "fill": "#D9E6F5",
+      "font_size": 23,
+      "bold": true,
+      "border": "#5B7798"
+    },
+    {
+      "id": "features",
+      "label": "Word features",
+      "x": 430,
+      "y": 52,
+      "w": 226,
+      "h": 81,
+      "kind": "round",
+      "fill": "#D9E6F5",
+      "font_size": 23,
+      "bold": true,
+      "border": "#5B7798"
+    },
+    {
+      "id": "new-word",
+      "label": "",
+      "x": 789,
+      "y": 33,
+      "w": 261,
+      "h": 109,
+      "kind": "round",
+      "fill": "#F8F8F3",
+      "font_size": 20,
+      "border": "#7F8677"
+    },
+    {
+      "id": "new-label",
+      "label": "New word",
+      "x": 795,
+      "y": 38,
+      "w": 249,
+      "h": 26,
+      "kind": "text",
+      "fill": "#FFFFFF",
+      "font_size": 18,
+      "text_color": "#485343",
+      "bold": true
+    },
+    {
+      "id": "raw",
+      "label": "Original features",
+      "x": 27,
+      "y": 473,
+      "w": 194,
+      "h": 60,
+      "kind": "round",
+      "fill": "#D9E6F5",
+      "font_size": 20,
+      "border": "#5B7798"
+    },
+    {
+      "id": "meta",
+      "label": "XGBoost meta-model",
+      "x": 402,
+      "y": 465,
+      "w": 280,
+      "h": 76,
+      "kind": "round",
+      "fill": "#D9E6F5",
+      "font_size": 23,
+      "bold": true,
+      "border": "#5B7798"
+    },
+    {
+      "id": "out",
+      "label": "Predicted share for one attempt bin",
+      "x": 325,
+      "y": 579,
+      "w": 434,
+      "h": 61,
+      "kind": "round",
+      "fill": "#F5D8D4",
+      "font_size": 23,
+      "bold": true,
+      "border": "#AD6761"
+    },
+    {
+      "id": "letter-1",
+      "label": "E",
+      "x": 806,
+      "y": 75,
+      "w": 42,
+      "h": 45,
+      "kind": "rect",
+      "fill": "#EFF1E7",
+      "font_size": 22,
+      "bold": true,
+      "border": "#9AA38F"
+    },
+    {
+      "id": "letter-2",
+      "label": "E",
+      "x": 852,
+      "y": 75,
+      "w": 42,
+      "h": 45,
+      "kind": "rect",
+      "fill": "#EFF1E7",
+      "font_size": 22,
+      "bold": true,
+      "border": "#9AA38F"
+    },
+    {
+      "id": "letter-3",
+      "label": "R",
+      "x": 898,
+      "y": 75,
+      "w": 42,
+      "h": 45,
+      "kind": "rect",
+      "fill": "#EFF1E7",
+      "font_size": 22,
+      "bold": true,
+      "border": "#9AA38F"
+    },
+    {
+      "id": "letter-4",
+      "label": "I",
+      "x": 944,
+      "y": 75,
+      "w": 42,
+      "h": 45,
+      "kind": "rect",
+      "fill": "#EFF1E7",
+      "font_size": 22,
+      "bold": true,
+      "border": "#9AA38F"
+    },
+    {
+      "id": "letter-5",
+      "label": "E",
+      "x": 990,
+      "y": 75,
+      "w": 42,
+      "h": 45,
+      "kind": "rect",
+      "fill": "#EFF1E7",
+      "font_size": 22,
+      "bold": true,
+      "border": "#9AA38F"
+    },
+    {
+      "id": "model-1",
+      "label": "Ridge",
+      "x": 85,
+      "y": 223,
+      "w": 174,
+      "h": 65,
+      "kind": "round",
+      "fill": "#E0ECCF",
+      "font_size": 23,
+      "bold": true,
+      "border": "#608549"
+    },
+    {
+      "id": "prediction-1",
+      "label": "P₁",
+      "x": 133,
+      "y": 332,
+      "w": 78,
+      "h": 59,
+      "kind": "round",
+      "fill": "#F5D8D4",
+      "font_size": 24,
+      "bold": true,
+      "border": "#AD6761"
+    },
+    {
+      "id": "model-2",
+      "label": "LightGBM",
+      "x": 333,
+      "y": 223,
+      "w": 174,
+      "h": 65,
+      "kind": "round",
+      "fill": "#E0ECCF",
+      "font_size": 23,
+      "bold": true,
+      "border": "#608549"
+    },
+    {
+      "id": "prediction-2",
+      "label": "P₂",
+      "x": 381,
+      "y": 332,
+      "w": 78,
+      "h": 59,
+      "kind": "round",
+      "fill": "#F5D8D4",
+      "font_size": 24,
+      "bold": true,
+      "border": "#AD6761"
+    },
+    {
+      "id": "model-3",
+      "label": "XGBoost",
+      "x": 581,
+      "y": 223,
+      "w": 174,
+      "h": 65,
+      "kind": "round",
+      "fill": "#E0ECCF",
+      "font_size": 23,
+      "bold": true,
+      "border": "#608549"
+    },
+    {
+      "id": "prediction-3",
+      "label": "P₃",
+      "x": 629,
+      "y": 332,
+      "w": 78,
+      "h": 59,
+      "kind": "round",
+      "fill": "#F5D8D4",
+      "font_size": 24,
+      "bold": true,
+      "border": "#AD6761"
+    },
+    {
+      "id": "model-4",
+      "label": "Lasso",
+      "x": 829,
+      "y": 223,
+      "w": 174,
+      "h": 65,
+      "kind": "round",
+      "fill": "#E0ECCF",
+      "font_size": 23,
+      "bold": true,
+      "border": "#608549"
+    },
+    {
+      "id": "prediction-4",
+      "label": "P₄",
+      "x": 877,
+      "y": 332,
+      "w": 78,
+      "h": 59,
+      "kind": "round",
+      "fill": "#F5D8D4",
+      "font_size": 24,
+      "bold": true,
+      "border": "#AD6761"
+    },
+    {
+      "id": "fan-branch",
+      "label": "",
+      "x": 542.0,
+      "y": 175,
+      "w": 2,
+      "h": 2,
+      "kind": "rect",
+      "fill": "#5B7798",
+      "font_size": 4,
+      "border": "#5B7798",
+      "line_width": 0.1
+    },
+    {
+      "id": "fan-1",
+      "label": "",
+      "x": 171,
+      "y": 175,
+      "w": 2,
+      "h": 2,
+      "kind": "rect",
+      "fill": "#5B7798",
+      "font_size": 4,
+      "border": "#5B7798",
+      "line_width": 0.1
+    },
+    {
+      "id": "fan-2",
+      "label": "",
+      "x": 419,
+      "y": 175,
+      "w": 2,
+      "h": 2,
+      "kind": "rect",
+      "fill": "#5B7798",
+      "font_size": 4,
+      "border": "#5B7798",
+      "line_width": 0.1
+    },
+    {
+      "id": "fan-3",
+      "label": "",
+      "x": 667,
+      "y": 175,
+      "w": 2,
+      "h": 2,
+      "kind": "rect",
+      "fill": "#5B7798",
+      "font_size": 4,
+      "border": "#5B7798",
+      "line_width": 0.1
+    },
+    {
+      "id": "fan-4",
+      "label": "",
+      "x": 915,
+      "y": 175,
+      "w": 2,
+      "h": 2,
+      "kind": "rect",
+      "fill": "#5B7798",
+      "font_size": 4,
+      "border": "#5B7798",
+      "line_width": 0.1
+    }
+  ],
+  "edges": [
+    {
+      "from": "historical",
+      "to": "features",
+      "from_side": "right",
+      "to_side": "left",
+      "route": "straight"
+    },
+    {
+      "from": "new-word",
+      "to": "features",
+      "from_side": "left",
+      "to_side": "right",
+      "route": "straight"
+    },
+    {
+      "from": "raw",
+      "to": "meta",
+      "from_side": "right",
+      "to_side": "left",
+      "route": "straight"
+    },
+    {
+      "from": "meta",
+      "to": "out",
+      "from_side": "bottom",
+      "to_side": "top",
+      "route": "straight",
+      "color": "#AD6761"
+    },
+    {
+      "from": "model-1",
+      "to": "prediction-1",
+      "from_side": "bottom",
+      "to_side": "top",
+      "route": "straight",
+      "color": "#608549"
+    },
+    {
+      "from": "prediction-1",
+      "to": "meta",
+      "from_side": "bottom",
+      "to_side": "top",
+      "route": "straight",
+      "color": "#AD6761"
+    },
+    {
+      "from": "model-2",
+      "to": "prediction-2",
+      "from_side": "bottom",
+      "to_side": "top",
+      "route": "straight",
+      "color": "#608549"
+    },
+    {
+      "from": "prediction-2",
+      "to": "meta",
+      "from_side": "bottom",
+      "to_side": "top",
+      "route": "straight",
+      "color": "#AD6761"
+    },
+    {
+      "from": "model-3",
+      "to": "prediction-3",
+      "from_side": "bottom",
+      "to_side": "top",
+      "route": "straight",
+      "color": "#608549"
+    },
+    {
+      "from": "prediction-3",
+      "to": "meta",
+      "from_side": "bottom",
+      "to_side": "top",
+      "route": "straight",
+      "color": "#AD6761"
+    },
+    {
+      "from": "model-4",
+      "to": "prediction-4",
+      "from_side": "bottom",
+      "to_side": "top",
+      "route": "straight",
+      "color": "#608549"
+    },
+    {
+      "from": "prediction-4",
+      "to": "meta",
+      "from_side": "bottom",
+      "to_side": "top",
+      "route": "straight",
+      "color": "#AD6761"
+    },
+    {
+      "from": "features",
+      "to": "fan-branch",
+      "from_side": "bottom",
+      "to_side": "top",
+      "route": "straight",
+      "arrow": false,
+      "color": "#5B7798"
+    },
+    {
+      "from": "fan-1",
+      "to": "model-1",
+      "from_side": "bottom",
+      "to_side": "top",
+      "route": "straight",
+      "color": "#5B7798"
+    },
+    {
+      "from": "fan-2",
+      "to": "model-2",
+      "from_side": "bottom",
+      "to_side": "top",
+      "route": "straight",
+      "color": "#5B7798"
+    },
+    {
+      "from": "fan-3",
+      "to": "model-3",
+      "from_side": "bottom",
+      "to_side": "top",
+      "route": "straight",
+      "color": "#5B7798"
+    },
+    {
+      "from": "fan-4",
+      "to": "model-4",
+      "from_side": "bottom",
+      "to_side": "top",
+      "route": "straight",
+      "color": "#5B7798"
+    },
+    {
+      "from": "fan-branch",
+      "to": "fan-2",
+      "from_side": "left",
+      "to_side": "right",
+      "route": "straight",
+      "arrow": false,
+      "color": "#5B7798"
+    },
+    {
+      "from": "fan-2",
+      "to": "fan-1",
+      "from_side": "left",
+      "to_side": "right",
+      "route": "straight",
+      "arrow": false,
+      "color": "#5B7798"
+    },
+    {
+      "from": "fan-branch",
+      "to": "fan-3",
+      "from_side": "right",
+      "to_side": "left",
+      "route": "straight",
+      "arrow": false,
+      "color": "#5B7798"
+    },
+    {
+      "from": "fan-3",
+      "to": "fan-4",
+      "from_side": "right",
+      "to_side": "left",
+      "route": "straight",
+      "arrow": false,
+      "color": "#5B7798"
+    }
+  ],
+  "frames": [],
+  "source_note": "2023 C | Team 2310767 | Figure 8 | PDF page 13. https://reformship.github.io/pages/3competition/4mcm/MCM%20Outstanding/2023/C/2310767.pdf#page=13"
+}

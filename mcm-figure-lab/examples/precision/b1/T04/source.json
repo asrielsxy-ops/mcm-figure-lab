@@ -1,0 +1,20 @@
+{
+  "year": 2023,
+  "problem": "C",
+  "team": "2318036",
+  "award": "O",
+  "figure": "10",
+  "pdf_page": 19,
+  "source_url": "https://reformship.github.io/pages/3competition/4mcm/MCM%20Outstanding/2023/C/2318036.pdf",
+  "official_url": "https://www.contest.comap.com/undergraduate/contests/mcm/contests/2023/results/2023_MCM_Problem_C_Results.pdf#page=2",
+  "award_page": 2,
+  "task_url": "https://www.comap.org/membership/member-resources/item/predicting-wordle-results",
+  "question_zh": "十二项单词特征与难度是什么方向的关系？哪两项分别给出最大的正值与负值？",
+  "data_basis_zh": "2023 C 图 10（PDF 第 19 页）没有柱值标签。用零线和 0.3 刻度标定十二根柱端，约得重复字母项 +0.33、频繁二项集项 −0.25。表 3 只定义符号，表 8 是分类准确率，均无法复算这些系数。",
+  "figure_type_zh": "按原特征顺序排列的正负柱形图",
+  "caption": "Each feature’s correlation with difficulty, ranked by its importance in model",
+  "source_pdf_sha256": "72f661edc7711ea3b4f76cb9bd0effec14421b3df5ccacd402dd369fb89fc8db",
+  "award_pdf_sha256": "5b530f324f954a67bb55c3e384a6aafc6970ea6c9ea7cd43ecf625b64e24bde3",
+  "original_crop_sha256": "4e95f0cc08bfd6ce9d71d1457ab1721186f8fb01b774678d4d99b089c2dae837",
+  "prior_figure_in_ledger": false
+}

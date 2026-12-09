@@ -1,0 +1,29 @@
+{
+  "printed_page": 20,
+  "chart_type": "区域最优用地方案的并列玫瑰图",
+  "evidence": "transcribed",
+  "question": "分别从农业、畜牧业和旅游业看，哪个分区配置给该行业的土地比例最高？",
+  "encoding": "每个分区占相等角度并固定类别色，半径表示该分区的用地占比。三个行业左右并列；比例的分母均为该区土地。",
+  "data_basis": "图 14 展示九区最优配置，数值从前一页图 13 的 27 个百分数逐项转录。三行因印刷取整合计 99.99%，按印刷值保存。忠实版扇长参照图 14 嵌图逐个量取，改进版用共同的百分比半径。",
+  "reading": "农业占比最高的是 TM3（70.94%），略高于 TM2 的 70.64%；畜牧业最高为 CSV4（84.36%），旅游业最高为 CSV2（83.08%）。",
+  "refinement": "沿用三个等角玫瑰图、分区颜色和次序，以同一百分比半径标定三幅，只在各行业的最大扇区旁直接标出分区与数值。",
+  "source_xref": 116,
+  "team": "2307381",
+  "year": 2023,
+  "problem": "B",
+  "award": "F",
+  "figure": "14",
+  "pdf_page": 20,
+  "crop": [
+    89.4000015258789,
+    79.32000732421875,
+    504.7200012207031,
+    227.16000366210938
+  ],
+  "crop_scale": 3,
+  "pdf_sha256": "d47cda21e6895d07044c49bde1b887841323cdfd31225efa018f14fbd216723e",
+  "original_sha256": "5ae7bfbf5c0d9b79899bf1bd2beaa25aa03c953ba9ef697e1770bff06dc45eb8",
+  "data_sha256": "10a0a0665b5afa57cc859ffc865f2cdc90c9532ef2a9fe9bfba96b99baae9532",
+  "source_url": "https://raw.githubusercontent.com/QiLong25/MCM2023-Problem-B-Finalist/main/2307381.pdf#page=20",
+  "award_url": "https://www.contest.comap.com/undergraduate/contests/mcm/contests/2023/results/2023_MCM_Problem_B_Results.pdf#page=3"
+}

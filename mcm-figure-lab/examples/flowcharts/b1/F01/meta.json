@@ -1,0 +1,31 @@
+{
+  "team": "2205329",
+  "year": "2022",
+  "problem": "C",
+  "award": "F",
+  "source_url": "https://raw.githubusercontent.com/lhj-lhj/2022-MCM-ICM-Finalist/main/2022_02_22_%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B%E8%8E%B7%E5%A5%96%E8%AE%BA%E6%96%87.pdf",
+  "award_evidence_url": "https://www.contest.comap.com/undergraduate/contests/mcm/contests/2022/results/2022_MCM_Problem_C_results.pdf#page=5",
+  "sha256": "922f65e60b4df3cd66e29eb3fc6a348ec7d30795d13092c64853263428ac150d",
+  "award_url": "https://www.contest.comap.com/undergraduate/contests/mcm/contests/2022/results/2022_MCM_Problem_C_results.pdf#page=5",
+  "pdf_sha256": "922f65e60b4df3cd66e29eb3fc6a348ec7d30795d13092c64853263428ac150d",
+  "figure": "8",
+  "pdf_page": 11,
+  "crop": [
+    88,
+    448,
+    546,
+    648
+  ],
+  "crop_scale": 3,
+  "title": "金价与比特币的每日交易初筛",
+  "reading": "置信门槛、涨跌方向与收益能否覆盖佣金必须同时满足。上涨通过全部条件才买入，下跌通过才卖出，任一条件失败均持有。",
+  "data_basis": "逐箭头核对图 8 的两条信号分支、两组共六个测试和各自失败出口。第 11 页正文给出的波动门槛 k 为 14.08%，图中概率比较使用 50% + k；此图只作行动初筛，未决定交易量。",
+  "refinement": "把涨跌两路共有的置信门槛前移，只测试一次。红、蓝两张交易指令卡分别保留方向与佣金的双条件，金色持有出口就近承接失败分支。",
+  "core_edges": [
+    "Direction +1 -> probability -> positive growth -> expected gain exceeds fee -> purchase",
+    "Direction -1 -> probability -> negative growth -> expected loss exceeds fee -> sell",
+    "Any failed test -> hold"
+  ],
+  "faithful_departures": "保留原稿 15 个操作、判定和结果节点及 14 条有向边，渐变和阴影使用同色系纯色替代，收益率与费用比较作英文缩写。",
+  "original_sha256": "b8cd62df82bbec0225daeaa279f594f0f870fbbf6bbe883bdff61416885b1eeb"
+}

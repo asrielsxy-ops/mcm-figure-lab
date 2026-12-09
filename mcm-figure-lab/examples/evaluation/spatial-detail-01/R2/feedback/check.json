@@ -1,0 +1,75 @@
+{
+  "case": "R2",
+  "stage": "用户反馈后修订",
+  "width_mm": 160.0,
+  "height_mm": 101.0,
+  "chart_type": "定量着色三维响应曲面",
+  "temperatures": 10,
+  "power_settings": 4,
+  "measured_nodes": 40,
+  "measured_cells": 27,
+  "temperature_domain_C": [
+    -10.0,
+    35.0
+  ],
+  "power_domain_W": [
+    1.0,
+    1.84
+  ],
+  "colour_scale": {
+    "map": "viridis",
+    "quantity": "Runtime (min)",
+    "position": "left of the data axes",
+    "orientation": "vertical",
+    "range_minutes": [
+      250.0,
+      520.0
+    ],
+    "ticks_minutes": [
+      250,
+      300,
+      350,
+      400,
+      450,
+      500,
+      520
+    ],
+    "single_mappable_shared_by_surface_and_bar": true,
+    "directional_lighting": false,
+    "render_facets": 1782,
+    "unique_vector_face_colours": 248,
+    "colorbar_vector_segments": 256,
+    "bar_right_figure_fraction": 0.106,
+    "data_axes_left_figure_fraction": 0.346,
+    "rendering": "27 个实测网格内作双线性插值，仅为矢量面片着色。40 个实测点与实测网格线单独标出；外侧数据不作推定。"
+  },
+  "readback": {
+    "anchors_minutes": [
+      475,
+      505,
+      515,
+      280
+    ],
+    "warming_steps_minutes": [
+      30,
+      10
+    ],
+    "power_loss_at_10C_minutes": 225,
+    "single_point_approximate_error_minutes": 10
+  },
+  "scale_swatches": {
+    "250": "#440154",
+    "300": "#423f85",
+    "350": "#2d718e",
+    "400": "#1f9e89",
+    "450": "#58c765",
+    "500": "#d0e11c",
+    "520": "#fde725"
+  },
+  "fonts_embedded": true,
+  "raster_images": 0,
+  "all_text_within_page": true,
+  "visual_review": "按论文版宽重读。左侧色柱与图面使用同一颜色映射，保留七个分钟刻度。四个白圈及近似读数可辨，十个温度位置与四条功率层可追踪。",
+  "input_sha256": "5e973dcd5b51abe9d5375fa9f2085c55cf66ecd31a95594123dcabf81d0380ba",
+  "pdf_sha256": "755e7395118a1c177eacab70c352e486b381f0f1d7f3d41e92c2b6d92c478db8"
+}

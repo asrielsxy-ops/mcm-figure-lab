@@ -1,0 +1,29 @@
+{
+  "printed_page": 15,
+  "chart_type": "离散回看窗口的终值响应与面积填充",
+  "evidence": "digitized",
+  "question": "在图示已试回看天数中，哪一个窗口的期末账户价值最高，邻近候选差多少？",
+  "encoding": "前景橙线保留原图按整数窗口顺序连接的走势，浅橙填充到零线；改进版以美元和天数明确单位。",
+  "data_basis": "从 PDF 图 12 嵌图读取亮橙线中心。用 20、80 天和 0、100k 美元校准两轴，在相邻线段内拟合整数顶点，取整至 500 美元。图面分辨精度约 1,000 美元。读数仅为本次历史运行。",
+  "reading": "已试窗口中 58 天最高，约 129 千美元，57 天与 59 天约 119.5 和 126 千美元。",
+  "refinement": "保留橙线与浅橙底，补齐细黑图框，以一个空心圈和短标签指出峰点；相邻候选用小实点标出。",
+  "source_xref": 417,
+  "team": "2208834",
+  "year": 2022,
+  "problem": "C",
+  "award": "O",
+  "figure": "12",
+  "pdf_page": 16,
+  "crop": [
+    164.2679901123047,
+    71.99797058105469,
+    447.735595703125,
+    188.8980712890625
+  ],
+  "crop_scale": 3,
+  "pdf_sha256": "918015506cdea90929ede6aae59273342d8899cfbcfe0218b379a5bdc00b3ea4",
+  "original_sha256": "c59ce8c0ce48a853331220996afd6d5f924dbbba454a123dfbff0a7b2a796af9",
+  "data_sha256": "e1472012823c78da0b08f0865b3d0eda1c4ec6cc98161701eda869d9fffb4876",
+  "source_url": "https://reformship.github.io/pages/3competition/4mcm/MCM%20Outstanding/2022/C/2208834.pdf#page=16",
+  "award_url": "https://www.contest.comap.com/undergraduate/contests/mcm/contests/2022/results/"
+}

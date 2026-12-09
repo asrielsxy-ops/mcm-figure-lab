@@ -1,0 +1,162 @@
+{
+  "Q01": {
+    "year": 2016,
+    "problem": "A",
+    "team": "46830",
+    "award": "O",
+    "paper": "https://raw.githubusercontent.com/Jackksonns/MCM-ICM-Outstanding-Papers/main/2016/A/46830.pdf#page=32",
+    "fig": "11",
+    "pdf_page": 32,
+    "award_page": "https://www.contest.comap.com/undergraduate/contests/mcm/contests/2016/results/2016_MCM_Problem_A_Results.pdf#page=2",
+    "paper_sha256": "92f4391909128a7ae0f6619bb9e2e81ee61c05ae9e879a14420af5103d270a99",
+    "crop_box_pdf_points": [
+      151,
+      75,
+      445,
+      294
+    ],
+    "crop_scale": 4,
+    "crop_sha256": "85ec81e005d6ae8b86caa1f2be6a1bac9d12c838db3e2c77b636d3aae70c31ea",
+    "official_award_sha256": "b80bffbcf9250e2f495c7fa4a8447bfcc5fdb971b087cb7ec88cf5807d1c7a50"
+  },
+  "Q02": {
+    "year": 2016,
+    "problem": "E",
+    "team": "52831",
+    "award": "O",
+    "paper": "https://raw.githubusercontent.com/Jackksonns/MCM-ICM-Outstanding-Papers/main/2016/E/52831.pdf#page=14",
+    "fig": "5",
+    "pdf_page": 14,
+    "award_page": "https://www.contest.comap.com/undergraduate/contests/mcm/contests/2016/results/2016-ICM_Problem-E-Results.pdf#page=2",
+    "paper_sha256": "df9e44687b35df0c1013e75852b9cf5b5c488fa9d1c9a24f3715be765f411abd",
+    "crop_box_pdf_points": [
+      127,
+      485,
+      485,
+      689
+    ],
+    "crop_scale": 4,
+    "crop_sha256": "02fd5b27c27a27698b176dc6d957c11ca00c260f1296906b2b98f2765e8dc3f7",
+    "official_award_sha256": "8f891d9a40c0ee9c9d8e0b9c6ba9a7ce7ba85602b3eff8754f75f345154229eb"
+  },
+  "Q03": {
+    "year": 2016,
+    "problem": "C",
+    "team": "47823",
+    "award": "O",
+    "paper": "https://raw.githubusercontent.com/Jackksonns/MCM-ICM-Outstanding-Papers/main/2016/C/47823.pdf#page=15",
+    "fig": "4",
+    "pdf_page": 15,
+    "award_page": "https://www.contest.comap.com/undergraduate/contests/mcm/contests/2016/results/2016_MCM_Problem_C_Results.pdf#page=2",
+    "paper_sha256": "59d822311cffd539a1f12db351080bccda06ffe7d86b9259d62abe59bc4cf7d6",
+    "crop_box_pdf_points": [
+      88,
+      72,
+      508,
+      720
+    ],
+    "crop_scale": 4,
+    "crop_sha256": "f3418ed0cca32ed72104751e8f5afddf33cc315096583df3f206e98debb6ac0b",
+    "official_award_sha256": "fc1fc6f98cdaca4c408091f45e08e6a411f0327d3a94c67214855fb5440f45ea"
+  },
+  "Q04": {
+    "year": 2017,
+    "problem": "E",
+    "team": "68242",
+    "award": "O",
+    "paper": "https://raw.githubusercontent.com/Jackksonns/MCM-ICM-Outstanding-Papers/main/2017/E/68242.pdf#page=13",
+    "fig": "6",
+    "pdf_page": 13,
+    "award_page": "https://www.contest.comap.com/undergraduate/contests/mcm/contests/2017/results/2017_ICM_Problem_E_Results.pdf#page=2",
+    "paper_sha256": "753e00377ae25e175f648ddd06e5b2e00d260878319e9d111d39265419ab2f67",
+    "crop_box_pdf_points": [
+      165,
+      496,
+      457,
+      666
+    ],
+    "crop_scale": 4,
+    "crop_sha256": "bb002f681ef18fdffe4ab7f0b8293af259fd654f262372d888e36243f418dbd0",
+    "official_award_sha256": "fd4bf18a31aaf98c8e718cae89f1a7462da34abc429dbc65ed2a2f2224b94368"
+  },
+  "Q05": {
+    "year": 2016,
+    "problem": "A",
+    "team": "44398",
+    "award": "O",
+    "paper": "https://raw.githubusercontent.com/Jackksonns/MCM-ICM-Outstanding-Papers/main/2016/A/44398.pdf#page=35",
+    "fig": "17",
+    "pdf_page": 35,
+    "award_page": "https://www.contest.comap.com/undergraduate/contests/mcm/contests/2016/results/2016_MCM_Problem_A_Results.pdf#page=2",
+    "paper_sha256": "137ab9e66ac2dadb5ac384d53a2092b5941ad30db6eee8216a332f68c59b412b",
+    "crop_box_pdf_points": [
+      137,
+      514,
+      457,
+      752
+    ],
+    "crop_scale": 4,
+    "crop_sha256": "383b1eab8ac2e8104919b93e6c479250a31ca0b1b924f0c2e1d81658cece6a81",
+    "official_award_sha256": "b80bffbcf9250e2f495c7fa4a8447bfcc5fdb971b087cb7ec88cf5807d1c7a50"
+  },
+  "Q06": {
+    "year": 2016,
+    "problem": "E",
+    "team": "53494",
+    "award": "O",
+    "paper": "https://raw.githubusercontent.com/Jackksonns/MCM-ICM-Outstanding-Papers/main/2016/E/53494.pdf#page=5",
+    "fig": "§2.2B（未编号）",
+    "pdf_page": 5,
+    "award_page": "https://www.contest.comap.com/undergraduate/contests/mcm/contests/2016/results/2016-ICM_Problem-E-Results.pdf#page=2",
+    "paper_sha256": "99855cf8378a4e7a2141392666c72f69d1ec53017d466bbe203c81ebe7578949",
+    "crop_box_pdf_points": [
+      300,
+      91,
+      531,
+      382
+    ],
+    "crop_scale": 4,
+    "crop_sha256": "d7038fa5ef3a5ae2bff4252bcf8fab25e72ef853d7638df0c2e58ab9be3c8641",
+    "official_award_sha256": "8f891d9a40c0ee9c9d8e0b9c6ba9a7ce7ba85602b3eff8754f75f345154229eb"
+  },
+  "Q07": {
+    "year": 2016,
+    "problem": "C",
+    "team": "50193",
+    "award": "O",
+    "paper": "https://raw.githubusercontent.com/Jackksonns/MCM-ICM-Outstanding-Papers/main/2016/C/50193.pdf#page=16",
+    "fig": "4",
+    "pdf_page": 16,
+    "award_page": "https://www.contest.comap.com/undergraduate/contests/mcm/contests/2016/results/2016_MCM_Problem_C_Results.pdf#page=2",
+    "paper_sha256": "615bc62f8765a4a90e10da3d95bf03e3205cb5e81a99bc6916d4375bb78fd488",
+    "crop_box_pdf_points": [
+      149,
+      572,
+      447,
+      775
+    ],
+    "crop_scale": 4,
+    "crop_sha256": "ff74a563f6f37b41db4b17561aff2010c5c602b2d089b9a90148df9be8c48883",
+    "official_award_sha256": "fc1fc6f98cdaca4c408091f45e08e6a411f0327d3a94c67214855fb5440f45ea"
+  },
+  "Q08": {
+    "year": 2017,
+    "problem": "E",
+    "team": "61502",
+    "award": "O",
+    "paper": "https://raw.githubusercontent.com/Jackksonns/MCM-ICM-Outstanding-Papers/main/2017/E/61502.pdf#page=9",
+    "fig": "3.1",
+    "pdf_page": 9,
+    "award_page": "https://www.contest.comap.com/undergraduate/contests/mcm/contests/2017/results/2017_ICM_Problem_E_Results.pdf#page=2",
+    "paper_sha256": "f0a50d47a2e6f10487d9cac421f00b6cb7abba906c695f19baec95a9cb36b9d0",
+    "crop_box_pdf_points": [
+      69,
+      493,
+      542,
+      638
+    ],
+    "crop_scale": 4,
+    "crop_sha256": "be7a420c19bd6c77e44e1110307c95c4f4f4a42be6b317324a015d3562854736",
+    "official_award_sha256": "fd4bf18a31aaf98c8e718cae89f1a7462da34abc429dbc65ed2a2f2224b94368"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "design": "沿用原图白底、蓝色点云及完整四边框。保留每 100 美元金价箱中位数、窄窗与极差。图内仅留短图例和一个差值标记，样本量与端点读数写在案例记录里。",
+  "scatter_color": "#1F77B4",
+  "median_bin_width_usd_per_troy_oz": 100,
+  "complete_days": 1255,
+  "gold_window_usd_per_troy_oz": [
+    1770,
+    1780
+  ],
+  "window_n": 18,
+  "bitcoin_window_range_usd": [
+    9087.98,
+    63252.63
+  ],
+  "range_difference_usd": 54164.65,
+  "inline_labels": [
+    "$100-bin median",
+    "Δ $54,165"
+  ],
+  "frames": [
+    {
+      "left": true,
+      "right": true,
+      "bottom": true,
+      "top": true
+    }
+  ],
+  "page_size_pt": [
+    392.3999938964844,
+    280.79998779296875
+  ],
+  "fonts": [
+    "DejaVuSans"
+  ],
+  "raster_image_count": 0,
+  "outside_canvas_text_count": 0,
+  "pdf_text_span_count": 14,
+  "overlapping_pdf_text_pairs": 0,
+  "data_sha256": "7f38fb0712aee86baca2ed85f0d93e48c5d4285826dfdf299b293126683e1ff9"
+}

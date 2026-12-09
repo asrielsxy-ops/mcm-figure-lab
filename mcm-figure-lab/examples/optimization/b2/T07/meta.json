@@ -1,0 +1,27 @@
+{
+  "team": "2223269",
+  "year": 2022,
+  "problem": "E",
+  "award": "O",
+  "figure": "8",
+  "pdf_page": 20,
+  "crop": [
+    128,
+    204,
+    484,
+    411
+  ],
+  "crop_scale": 3,
+  "source_url": "https://reformship.github.io/pages/3competition/4mcm/MCM%20Outstanding/2022/E/2223269.pdf#page=20",
+  "award_url": "https://www.contest.comap.com/undergraduate/contests/mcm/contests/2022/results/",
+  "pdf_sha256": "352141046fa9517f1602931c811bbf17bbefb93b337149ce9e56be0e771d127e",
+  "question": "在百年采伐优化方案中，哪一阶段采伐面积和采伐蓄积量都最低？两项指标各自在什么时候最高？",
+  "data_sha256": "9acd645a17cace43b0abbbb0cfb869cae8d597fd186b8ff146e0768539df2e2f",
+  "original_sha256": "8c2709349859c09b96b67c7c4433a9018eaf88022adbe9c3dd03ab014900eea1",
+  "printed_page": 18,
+  "reading": "2081–2100 年两项均最低，面积 105.08 m²，蓄积量 31,639.62 m³。面积最高在第五阶段，蓄积量最高在第三阶段。",
+  "data_basis": "两项指标的五期数值取自同页表 9。图 8 首期误排为 2010–2040，表 9 与规划期说明为 2021–2040。",
+  "refinement": "保留两条绿色轨迹与原图例，修正首期年份，图例补明各自所用纵轴，两条线各用同色小点标出本系列峰值。",
+  "chart_type": "双纵轴的规划分期执行曲线",
+  "source_xref": null
+}

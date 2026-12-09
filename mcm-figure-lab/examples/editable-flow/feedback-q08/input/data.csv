@@ -1,0 +1,17 @@
+current_state,subsequent_state,condition,source_detail
+Pre-school,School,starts primary school,age 5
+School,Associate studies,on high-school completion,mandatory initial degree
+Associate studies,Job search,degree completed,2 cumulative college years
+Bachelor studies,Job search,degree completed,4 cumulative college years
+Master studies,Job search,degree completed,6 cumulative college years
+Doctoral studies,Job search,degree completed,8 cumulative college years
+Job search,Working,eligible vacancy found,highest available requirement within education attained
+Job search,Unemployed,no eligible offer; remain in labor market,continue searching
+Unemployed,Job search,search again,until an eligible offer is found
+Job search,Next degree,no eligible offer; return to college,"associate to bachelor, bachelor to master, or master to doctorate"
+Job search,Unemployed,no eligible offer after doctorate,remain in job search; no further degree
+Working,Job search,underemployed and seeking a better match,remain in current job until successful
+Working,Unemployed,job loss,annual model probability 0.02
+Working,Retired,ordinary retirement,around age 70
+Working,Out of labor force,leaves work to care for children,classified in same inactive stage as retired
+Retired,Death,end of modeled life,approximately age 100

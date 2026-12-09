@@ -1,0 +1,56 @@
+{
+  "team": "2205329",
+  "year": 2022,
+  "problem": "C",
+  "award": "F",
+  "figure": "7",
+  "pdf_page": 10,
+  "printed_page": 10,
+  "source_url": "https://raw.githubusercontent.com/lhj-lhj/2022-MCM-ICM-Finalist/main/2022_02_22_%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B%E8%8E%B7%E5%A5%96%E8%AE%BA%E6%96%87.pdf#page=10",
+  "award_url": "https://www.contest.comap.com/undergraduate/contests/mcm/contests/2022/results/2022_MCM_Problem_C_results.pdf#page=5",
+  "crop": [
+    183.5,
+    554.1,
+    411.7,
+    732
+  ],
+  "crop_scale": 4,
+  "pdf_sha256": "922f65e60b4df3cd66e29eb3fc6a348ec7d30795d13092c64853263428ac150d",
+  "data_sha256": "1307211a51c270d1a09121926bb20a25b44a9797302d3247c25b7a8d844e6237",
+  "original_sha256": "63a959ad81382c0051f6d393f303a6a0fa6a2fa18918bc7293d842214c66e372",
+  "native_xref": 57,
+  "question": "给出同一日一组资产组合的风险与预期收益边界，以及研究者选中的 M。让读者定位 M，估读它的风险和预期收益，并判断从 M 沿高收益一侧前进，风险怎样变化。收益以小数表示，风险按照论文的绘图标度给出，数据来自图面估读。",
+  "chart_type": "风险与预期收益的参数边界，含作者选点 M",
+  "reading": "M 的风险约 13.7（原图标度），预期收益约 2.0%。沿高收益一侧继续移动，收益与风险同时上升。M 的位置来自原稿标记。",
+  "data_basis": "图 7 原生位图中按 2 个像素的纵向间隔取蓝色边界中心；M 取原生红色标记的中心，再与页面粉色标记核对。数据是边界估读，不是作者生成的 10,000 组组合样本。",
+  "accuracy": "风险轴约 0.10 单位/像素，收益轴约 0.000081/像素。粗线边界不支持逐组合风险收益或证明 M 的夏普比率最优；按原图照录作者选点。",
+  "refinement": "保留粉色外围、蓝色边界及 M 标记，将收益轴的小数刻度改成百分比，便于直接读出约 2%。",
+  "calibration": {
+    "x_ticks_native_px": [
+      74,
+      776
+    ],
+    "risk_values": [
+      0,
+      70
+    ],
+    "y_ticks_native_px": [
+      602.5,
+      48
+    ],
+    "expected_return": [
+      0.015,
+      0.06
+    ],
+    "marker_center_native_xy": [
+      211.0,
+      536.0
+    ],
+    "interpolated_rows_around_marker": [
+      537,
+      535
+    ],
+    "right_edge_native_x_px": 797,
+    "bounds_source": "pink frame and labels typeset separately on the full PDF page"
+  }
+}

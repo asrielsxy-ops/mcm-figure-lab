@@ -1,0 +1,1 @@
+Map how four regressors and one second-stage learner estimate a Wordle attempt-bin share from word features. Show which learners run in parallel and where their results meet. Choose a two-layer fan-out/fan-in diagram so a single stack is not confused with normalization across seven bins.

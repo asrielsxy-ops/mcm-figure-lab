@@ -1,0 +1,5 @@
+field,evidence,image_x_px,bar_top_y_px,tick_0_y_px,tick_1200_y_px,approx_missing_points,official_missing_points,signed_error_points,one_vertical_pixel_in_points
+serve_width,digitized_approximation,287,868.5,876.5,695.5,53.0,54,-1.0,6.63
+serve_depth,digitized_approximation,385,868.5,876.5,695.5,53.0,54,-1.0,6.63
+speed_mph,digitized_approximation,493,763.5,876.5,695.5,749.2,752,-2.8,6.63
+return_depth,digitized_approximation,585,679.5,876.5,695.5,1306.1,1309,-2.9,6.63

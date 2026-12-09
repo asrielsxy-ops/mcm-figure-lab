@@ -1,0 +1,1 @@
+**College basketball coaches ranked by model score.** Harry Statham (0.834) leads Danny Miles (0.718) by 0.116. Of the 14 adjacent pairs, the smallest gap is 0.002, between Lou Henson (0.519) and Eddie Sutton (0.517). Brackets mark both differences. Scores are unitless and come from the study’s published table. Differences are calculated from its three-decimal entries.

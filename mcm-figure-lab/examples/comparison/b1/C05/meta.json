@@ -1,0 +1,52 @@
+{
+  "id": "C05",
+  "team": "2507817",
+  "year": 2025,
+  "problem": "C",
+  "award": "O",
+  "source_url": "https://raw.githubusercontent.com/Jackksonns/MCM-ICM-Outstanding-Papers/main/2025/C/2507817.pdf#page=15",
+  "award_url": "https://www.contest.comap.org/undergraduate/contests/mcm/contests/2025/results/",
+  "pdf_sha256": "cace9bf3043203674c5e6f63601254c628135fbe7aff9c4689111c0f3a2630df",
+  "crop_scale": 4,
+  "figure": 13,
+  "pdf_page": 15,
+  "crop": [
+    350,
+    450,
+    509,
+    587
+  ],
+  "question": "两类一致判定和两类不一致判定各有多少条记录？",
+  "reading": "对角线两格为 1,029 和 1,663；非对角线为 373 和 136，共 509 条。横、纵轴的实际与预测身份原图未标明。",
+  "change": "保留格内原数，仅给两个类别不一致的格子加同色系细框并加粗数字。",
+  "data_basis": "按原图从上到下、从左到右逐格转录 4 个整数，两个方向的类别顺序均为 1.0、0.0。颜色取对应格子内部的众数。",
+  "selection_context": "同一获牌分类模型在某次判定下的交叉计数。四格合计 3,201，两类一致为 2,692，不一致为 509；不能由图单独区分假阳性及假阴性。",
+  "source_graphic": "二维类别计数矩阵，下方黄色至红色的短色标标示最小与最大数。保留矩形格的实际长宽比。",
+  "printed_page": 15,
+  "original_sha256": "22da87ef871cac669dd10fa11f32aa1fd760019bc0b56aaf9025131232f1e072",
+  "data_sha256": "93e9c2d95f6d1c942ac5bb136f335501862755e60ae376be7b0eed7102172295",
+  "audit": {
+    "faithful": {
+      "single_page": true,
+      "vector_paths": 139,
+      "raster_objects": 0,
+      "all_text_inside": true,
+      "fonts": [
+        "STIXGeneral-Regular"
+      ],
+      "pdf_sha256": "731570e92dcf12549e8ca47fb69a0a24a27cb027b99cc7efb3d2332ef3e0dd4d"
+    },
+    "variant": {
+      "single_page": true,
+      "vector_paths": 141,
+      "raster_objects": 0,
+      "all_text_inside": true,
+      "fonts": [
+        "STIXGeneral-Bold",
+        "STIXGeneral-Regular"
+      ],
+      "pdf_sha256": "c705200c38ab48725cada412128562e2230b83e2c63c8accb0ea4fa10d07e1d3"
+    },
+    "both_rebuild_byte_identically": true
+  }
+}

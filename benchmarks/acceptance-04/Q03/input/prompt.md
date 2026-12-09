@@ -1,0 +1,3 @@
+How does this sustainability model form the rate of change before and after the development plan takes effect? Show how the state contribution and the external input reach the rate and how that rate gives the evolving state. Where do direct and indirect plan effects enter? Which settings for these two effects recover the original dynamics while retaining the external input?
+
+data.csv describes the symbols and the published relationships. The baseline rate is the sum of the state and external contributions. Under the plan the indirect control operates on the state contribution, the direct contribution is added, and the external contribution is retained. No numeric coefficients or time samples are supplied.

@@ -1,0 +1,35 @@
+{
+  "team": "2224507",
+  "year": 2022,
+  "problem": "C",
+  "award": "O",
+  "figure": "7",
+  "pdf_page": 12,
+  "crop_pdf_points": [
+    89.75,
+    302.3499755859375,
+    505.54998779296875,
+    525.6300048828125
+  ],
+  "scale": 3,
+  "pdf_sha256": "c8422d43e33d0149a997c3cc6b91af3e726d2f3922e25abadc83c9e83a261146",
+  "award_url": "https://www.contest.comap.com/undergraduate/contests/mcm/contests/2022/results/",
+  "source_url": "https://reformship.github.io/pages/3competition/4mcm/MCM%20Outstanding/2022/C/2224507.pdf#page=12",
+  "source_crop_sha256": "38574743eebb22ae7631c92f0898fd741267875cece5ae147ecd3258d7683282",
+  "approximation": "图 7 的总览和局部各按本身的刻度取数，共 609 个采样日期。总览约 ±8 美元、局部单点约 ±3 美元；季度高点由图面采样确定。",
+  "assessment": {
+    "title": "五年账户资产与六月两种策略的差额",
+    "scope": "新论文留出",
+    "task": "找出重调规则账户的主要高点及其季度，再比较同一日两套交易规则的账户金额。",
+    "result": "盲读定位到 2020 年第三季度，高点约 1,690 美元。6 月 14 日重调账户约 1,418、经典账户约 1,409 美元，相差约 9 美元。",
+    "contrast": "首次盲画自主选了与原图相同的左上内嵌窗。母区框与引线交代日期，窗内沿用两种策略的线色和单位。原稿细窗覆盖整个春夏，盲画集中展示六月。",
+    "basis": "图 7 的总览和局部各按本身的刻度取数，共 609 个采样日期。总览约 ±8 美元、局部单点约 ±3 美元；季度高点由图面采样确定。",
+    "scores": [
+      2,
+      2,
+      2,
+      2
+    ],
+    "family": true
+  }
+}

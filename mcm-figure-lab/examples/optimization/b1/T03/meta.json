@@ -1,0 +1,71 @@
+{
+  "team": "2228168",
+  "year": 2022,
+  "problem": "B",
+  "award": "O",
+  "figure": "8",
+  "pdf_page": 17,
+  "printed_page": 15,
+  "source_url": "https://reformship.github.io/pages/3competition/4mcm/MCM%20Outstanding/2022/B/2228168.pdf#page=17",
+  "award_url": "https://www.contest.comap.com/undergraduate/contests/mcm/contests/2022/results/",
+  "pdf_sha256": "e5b8ba157ff610e73f4605e4a5a0e396d1405dd1b12f11e7ec5f842b1bdcbf39",
+  "crop": [
+    90,
+    355.76,
+    504.6,
+    573.56
+  ],
+  "crop_scale": 4,
+  "question": "这次遗传算法搜索中，已找到的最佳目标值在哪些代数段增长较快？后期趋稳在多少美元？",
+  "reading": "约第 35–50 代上升最明显，后期平台约为 4.61325×10¹⁰ 美元。轨迹表示一次搜索中已找到的最好结果。",
+  "data_basis": "作者正文将最终值记为约 4.61×10¹⁰ 美元。逐代轨迹为图面估读，后期极小改进低于图面分辨率。",
+  "refinement": "将纵轴的 Value 换为 Objective value (USD)，保留蓝色轨迹、原刻度、网格和图例。",
+  "chart_type": "遗传算法历史最优目标值的收敛折线",
+  "source_xref": 191,
+  "original_sha256": "36d5246b42a5d97fccc1907b8bcc91800eaae65926c251739f4c8674894cc435",
+  "data_sha256": "76334c7093a1e25b3fa9c10df050b2a3bf93f88970ad12176dff6e573be85fce",
+  "calibration": {
+    "native_source_px": [
+      1536,
+      807
+    ],
+    "x_ticks_px": [
+      242,
+      464,
+      687,
+      910,
+      1132,
+      1355
+    ],
+    "x_tick_values": [
+      0,
+      50,
+      100,
+      150,
+      200,
+      250
+    ],
+    "y_ticks_px": [
+      674,
+      595,
+      517,
+      438,
+      360,
+      281,
+      203,
+      124
+    ],
+    "y_tick_values_1e10": [
+      4.6115,
+      4.61175,
+      4.612,
+      4.61225,
+      4.6125,
+      4.61275,
+      4.613,
+      4.61325
+    ],
+    "digitization": "拟合刻度线性坐标变换；按蓝线像素列中心对整数代位置做局部线性拟合；半像素取整，累计最小像素纵坐标保证历史最优序列单调。",
+    "reading_resolution": "平坦处一个纵向像素约 3.18 万美元，陡升段横向一像素约 0.22 代，误差较大。六位小数用于还原曲线位置。"
+  }
+}

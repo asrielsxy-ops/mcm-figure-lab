@@ -1,0 +1,80 @@
+{
+  "original_type": "embedded raster",
+  "units": "pixel at original embedded image size",
+  "size": [
+    2122,
+    1324
+  ],
+  "roles": [
+    {
+      "role": "axis",
+      "sample": "SSE",
+      "source_ink_bbox_px": [
+        44,
+        538,
+        83,
+        627
+      ],
+      "redraw_ink_bbox_px": [
+        44,
+        538,
+        83,
+        627
+      ]
+    },
+    {
+      "role": "axis",
+      "sample": "Number of Clusters",
+      "source_ink_bbox_px": [
+        933,
+        1233,
+        1369,
+        1273
+      ],
+      "redraw_ink_bbox_px": [
+        934,
+        1233,
+        1369,
+        1273
+      ]
+    },
+    {
+      "role": "tick",
+      "sample": "3",
+      "source_ink_bbox_px": [
+        717,
+        1159,
+        744,
+        1200
+      ],
+      "redraw_ink_bbox_px": [
+        717,
+        1159,
+        744,
+        1200
+      ]
+    },
+    {
+      "role": "tick",
+      "sample": "50",
+      "source_ink_bbox_px": [
+        118,
+        178,
+        180,
+        219
+      ],
+      "redraw_ink_bbox_px": [
+        118,
+        178,
+        179,
+        219
+      ]
+    }
+  ],
+  "font_basis": "Font names are visual matches to rasterized glyphs, not original PDF font metadata.",
+  "redraw_embedded_faces": [
+    "DejaVu Sans Book",
+    "Times New Roman Regular"
+  ],
+  "redraw_image_objects": 0
+}

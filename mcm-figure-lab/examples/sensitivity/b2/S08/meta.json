@@ -1,0 +1,25 @@
+{
+  "year": "2023",
+  "problem": "D",
+  "award": "O",
+  "source_url": "https://reformship.github.io/pages/3competition/4mcm/MCM%20Outstanding/2023/D/2303967.pdf",
+  "award_evidence_url": "https://www.contest.comap.com/undergraduate/contests/mcm/contests/2023/results/",
+  "sha256": "f8f4c6d6f8f2d2441103d5b7180649646ee05ec963484c4de27090b6e7177737",
+  "team": "2303967",
+  "figure": 19,
+  "pdf_page": 23,
+  "crop": [
+    131,
+    273,
+    481,
+    420
+  ],
+  "crop_scale": 3,
+  "title": "哪一个自回归阶数同时降低三项误差",
+  "reading": "p=4 时三项预测误差同时最低；贫困、营养不足与预期寿命三项约为 0.08%、0.42%、1.03%。",
+  "data_basis": "从三条系列在 p=1–10 的 30 个圆点中心读数，用纵轴 0–4% 校准，估读约 ±0.03 个百分点。p 是 ARIMA 的整数阶数。",
+  "refinement": "三种系列色沿用原图，用细竖线对齐共同的最低点。改进版将横轴写出完整的阶数含义。",
+  "chart": "同一离散候选上的多响应最小值",
+  "data_sha256": "4ddfb19c3559d4c3f7c0c13b837e84cb2b3c5d942282c1bc9ec3d661022a1a4d",
+  "source_crop_sha256": "abafbf8fa50fa631f3c9b98b14903dc7a7dee12ef15ca48e0d55ee99bb4570a3"
+}

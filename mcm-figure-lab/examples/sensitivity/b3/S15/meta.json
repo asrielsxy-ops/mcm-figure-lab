@@ -1,0 +1,28 @@
+{
+  "year": "2023",
+  "problem": "F",
+  "team": "2305794",
+  "award": "O",
+  "source_url": "https://reformship.github.io/pages/3competition/4mcm/MCM%20Outstanding/2023/F/2305794.pdf",
+  "sha256": "c83d0bf4df82e0670e0eba05af09e1cfa79741322c3907c5a33fa2c6a0c9aaa6",
+  "award_evidence_url": "https://www.contest.comap.com/undergraduate/contests/mcm/contests/2023/results/",
+  "figure": "14",
+  "pdf_page": 23,
+  "award_url": "https://www.contest.comap.com/undergraduate/contests/mcm/contests/2023/results/",
+  "crop": [
+    88.22799682617188,
+    439.61572265625,
+    541.7657470703125,
+    596.1279907226562
+  ],
+  "crop_scale": 3,
+  "title": "劳动力与资本流动参数对跨年总产出的影响",
+  "chart": "并排时间曲线与线尾标识",
+  "question": "分别改变劳动力波动系数与转型引起的资本流动总量，比较 2021–2033 年的总产出走势。哪项参数会让情景的相对排序随时间发生反转？",
+  "reading": "λ 情景在后段基本保持排序。η 情景在 2020 年代后期至 2031 年前后发生交叉；到 2033 年，1.5η 约 90、0.9η 约 78，依图示产出尺度。",
+  "data_basis": "在 2608×900 原生图按左右各自的坐标刻度校准，按八种线色采样，直接文字和端点确认倍数。以一年八等分的位置沿印刷曲线读图，并非年度原始模型输出；交叉处遮挡的色迹留空。纵轴没有印出物理单位，沿用论文图示尺度，估读约 ±0.2。",
+  "refinement": "保留并排的蓝、绿线族与各自纵轴范围。四个倍数仍标在线尾，与对应曲线同高；年份刻度隔年显示，避免缩印重叠。",
+  "pdf_sha256": "c83d0bf4df82e0670e0eba05af09e1cfa79741322c3907c5a33fa2c6a0c9aaa6",
+  "data_sha256": "bc8558c38ea9ce3c0cac5af6cc1225b7fadeab2929d9dde30bbd7288c579fbc4",
+  "source_crop_sha256": "7f171c1936df4bd965459c205f0f3c652f31e9a4986e057a886e8d797ccd9f53"
+}

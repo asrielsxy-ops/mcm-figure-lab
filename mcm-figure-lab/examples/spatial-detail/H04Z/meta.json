@@ -1,0 +1,38 @@
+{
+  "team": "2501567",
+  "year": "2025",
+  "problem": "A",
+  "award": "O",
+  "figure": "9",
+  "pdf_page": 16,
+  "printed_page": 15,
+  "crop": [
+    98,
+    459,
+    512,
+    684
+  ],
+  "crop_scale": 3,
+  "source_url": "https://raw.githubusercontent.com/Jackksonns/MCM-ICM-Outstanding-Papers/main/2025/A/2501567.pdf#page=16",
+  "award_url": "https://www.contest.comap.org/undergraduate/contests/mcm/contests/2025/results/",
+  "pdf_sha256": "99f75a4412d9608cf56aa9689b93cb6408505ad0d86a6b24e0654ca3738d1811",
+  "title": "模型阶数最低点的框选与右侧放大",
+  "technique": "从母图相同范围取局部。折箭头由源框右下角指向右侧细节窗；另一个版本让右窗边缘的三角尖尾指回源框。两图沿用相同线色、点形和整数阶数。",
+  "outputs": {"chart.pdf": "源框向右引出折箭头", "callout.pdf": "右侧细节窗的尖尾指回源框"},
+  "callout_reference": "2022 A O 奖队 2207343 图 11、16，第 12、16 页；赛道的尖尾定位用于本例两套已有曲线。来源详见 references/spatial-detail-search.json。",
+  "evidence": "迁移练习使用 H04 封存盲测的 32 个情景内 ΔBIC 数值。放大方式由本次绘图设计，原论文图 9 采用立体分层。浅色带表示约 60 BIC 的估读量级。",
+  "reading": "一人的 k=4、两人的 k=8 对应各自最低值；右邻分别高约 10 和 50，均落在估读尺度内。",
+  "detail_window": {
+    "k": [
+      2.7,
+      10.3
+    ],
+    "delta_BIC": [
+      -35,
+      210
+    ]
+  },
+  "mode": "揭图后结构迁移",
+  "data_sha256": "7201c3b43616d1777b6c8e2490f422379d44fd747a791af406e22c0e9ac72666",
+  "original_sha256": "bb7a9eac66dce849e84a96508e7e41e261544db34771c72e6677648958887c02"
+}

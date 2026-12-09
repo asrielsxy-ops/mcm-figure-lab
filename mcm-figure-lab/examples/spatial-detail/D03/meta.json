@@ -1,0 +1,52 @@
+{
+  "team": "2218144",
+  "year": 2022,
+  "problem": "E",
+  "award": "O",
+  "figure": "10",
+  "pdf_page": 19,
+  "printed_page": 19,
+  "crop": [
+    312.7610168457031,
+    172.67849731445312,
+    454.4930419921875,
+    342.7560119628906
+  ],
+  "crop_scale": 3,
+  "source_url": "https://reformship.github.io/pages/3competition/4mcm/MCM%20Outstanding/2022/E/2218144.pdf#page=19",
+  "award_url": "https://www.contest.comap.com/undergraduate/contests/mcm/contests/2022/results/",
+  "pdf_sha256": "28d238d7861bcbb7fbfc07f582ea00e519f9d6f79cc738ab76eb2118c8c818df",
+  "title": "森林管理得分的双等值面",
+  "technique": "在三个 0–1 指标轴中画同原点的理想和年度向量，以两个向量范数为半径绘第一卦限球面。通过表面交点和半透明区分两年得分。",
+  "evidence": "三个坐标向量转录自图 10 图例。两个等值面的半径按正文的欧氏范数重算，理想向量为 (1,1,1)。",
+  "reading": "两年的范数约为 0.9689、0.8716，2025 年的等分面更靠近原点。三维点位还能分辨是哪项指标发生了变化。",
+  "calibration": {
+    "input_component_order": [
+      "CS",
+      "EV",
+      "EP"
+    ],
+    "display_axes": [
+      "EV",
+      "CS",
+      "EP"
+    ],
+    "published_norms": [
+      0.9689,
+      0.8716
+    ],
+    "positive_octant": true,
+    "view": "visually matched to published EV and CS planes",
+    "width_mm": 160
+  },
+  "verification": {
+    "exact_original_crop_matches_PDF_pixels": true,
+    "redraw_width_mm": 160,
+    "all_pdf_text_within_page": true,
+    "redraw_embedded_fonts": true,
+    "redraw_embedded_images": 0,
+    "redraw_vector_paths": 4151,
+    "original_crop_sha256": "3a5679190f65d6f90e707f219a0777e2e6097644207b4cf34b71edaa8eac8629",
+    "data_sha256": "700d48f5baf90769314904527979c41fe6c218848de4f3ce9ee31745c7c33431"
+  }
+}

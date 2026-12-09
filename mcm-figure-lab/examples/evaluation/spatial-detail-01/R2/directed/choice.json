@@ -1,0 +1,8 @@
+{
+  "case": "R2 (directed three-dimensional execution)",
+  "question": "Show the joint relationship between ambient temperature, light-load power, and battery life, then make two temperature gains at 1.00 W and one power loss at 10 °C readable.",
+  "axis_mapping": "x = ambient temperature in °C (10 sampled temperatures, 5 °C steps), y = system power in W (four settings from 1.00 to 1.84), z = time to empty in minutes. All three axes are quantitative and linear.",
+  "primary": "Orthographic three-dimensional response surface on the measured 10 × 4 rectangular grid. Use one bilinear-looking planar-cell mesh at the sampling intervals, show the original grid lines and measured vertex positions, and emphasize the 1.00 W and 10 °C cross-sections. Do not invent intermediate measured points or smooth through the rounding plateaus.",
+  "occlusion": "Place the lowest, highest-power edge nearest the reader and the highest, lowest-power edge behind it. This lets all four power rows remain visible. Use a slight horizontal viewing angle with a wide temperature axis. Outline the four requested anchors and place small minute readouts beside them in screen space. If the readouts cannot clear the mesh in the print proof, move them to a small external comparison section.",
+  "checking": "Three vertices on the 1.00 W edge read approximately 475, 505, 515 min at −10, 10, 30 °C, respectively. The fourth vertex reads about 280 min at 10 °C and 1.84 W. The differences are about +30, +10 and −225 min. Source rounding and roughly 10-minute point uncertainty preclude claiming that every adjacent marginal gain decreases."
+}

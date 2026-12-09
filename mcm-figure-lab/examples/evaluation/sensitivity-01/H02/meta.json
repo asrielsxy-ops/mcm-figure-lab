@@ -1,0 +1,31 @@
+{
+  "title": "污染上限与运量分配的联合敏感性",
+  "year": 2026,
+  "team": "2602524",
+  "problem": "B",
+  "award": "O",
+  "figure": 13,
+  "pdf_page": 23,
+  "printed_page": 23,
+  "crop": [
+    189.0,
+    72.39878845214844,
+    422.9979248046875,
+    187.72198486328125
+  ],
+  "crop_scale": 3,
+  "scope": "新论文留出，赛题曾在优化类盲测使用",
+  "holdout_level": "paper",
+  "source_url": "https://raw.githubusercontent.com/Hotpot83/MCM-2025-2026/0c8106d3c5b84b833b249678cfda2f507a9bc2f0/B%20-%20Creating%20a%20Moon%20Colony%20Using%20a%20Space%20Elevator%20System/2602524.pdf#page=23",
+  "award_url": "https://www.contest.comap.org/undergraduate/contests/mcm/contests/2026/results/index.html",
+  "pdf_sha256": "2a36e48c32da40769987e74d0ff51346ae1faea8b3d17f339bda59cbb44532ba",
+  "data_sha256": "5565624e6383a544cd17e031294ee04ac5e8bddf814b5df035610a0caf19082c",
+  "original_sha256": "fdb8f775fabb336859a01a2868cffd3d6b7855405eb4ec1bc8ae8bd3302334af",
+  "data_basis": "以原稿 1536 × 757 嵌图两坐标的标尺以及色标上的 100–900 年刻度校准。读取图内 17 个上限 × 19 个分配比例；使用邻域颜色匹配同图色标，排除压在色面上的深浅标线。只采内区，报告取整到年，估读不确定度约 ±5 年。",
+  "reading": "当 α=0.10 时，上限从 40000 增至 160000，工期约 416→130 年，缩短约 286 年。当 α=0.80 时两端均约 188 年，变化在读数误差内。低份额、严上限地区最敏感，高份额和较宽上限产生稳定区域。",
+  "question": "污染上限与运量分配的联合敏感性",
+  "chart_type": "完成工期的双参数连续色场，配等值线和有年份单位的色标，区分对上限敏感和近似稳定的区域。",
+  "evidence": "digitized-raster",
+  "source_xref": 72,
+  "reviewed_revision": "在 17 × 19 个已采样网格点构成的范围内绘制连续色面与标值等工期线。共享原稿的色彩方向，色标显示重建范围。"
+}

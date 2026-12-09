@@ -1,0 +1,28 @@
+{
+  "team": "2627351",
+  "year": "2026",
+  "problem": "C",
+  "award": "F",
+  "sha256": "ab837f28944fce38f7677fe833ed89360ff38da754e47f7f406273dfae31bf55",
+  "source_url": "https://raw.githubusercontent.com/alectimison-maker/2026MCM-ICM_C/main/2627351_submitted_paper.pdf",
+  "award_evidence_url": "https://www.contest.comap.com/undergraduate/contests/mcm/contests/2026/results/2026_MCM_Problem_C_Results.pdf",
+  "award_url": "https://www.contest.comap.com/undergraduate/contests/mcm/contests/2026/results/2026_MCM_Problem_C_Results.pdf",
+  "title": "更换模型设定后哪类系数变化最大",
+  "pdf_page": 18,
+  "figure": 9,
+  "crop": [
+    72,
+    252.35,
+    540,
+    447.35
+  ],
+  "crop_scale": 3,
+  "question": "用替代投票份额重估观众方模型，并改用周内标准化重估评委方模型。同一组年龄和职业系数在各自检验中相对基准改变了多少？找出每侧变化最大的项和接近它的项。",
+  "chart": "替代设定下的系数改变量分面横柱",
+  "data_basis": "从 PDF 矢量图直接读取两组各八个柱长。分别用左轴 0–0.14 与右轴 0–0.200 的矢量刻度间距校准，再转为四位小数；数值是系数差的绝对值，符号方向未编码。",
+  "reading": "在两侧，Model（模特职业）系数的变化都最大，观众侧约 0.1450、评委侧约 0.1942。评委侧喜剧演员的变化约 0.1896，接近该侧最大值。",
+  "refinement": "保持绿色与蓝色并排横柱，类别逐行对齐。为直接比较差值，改进版使两幅零基线横轴覆盖相同数值范围。",
+  "pdf_sha256": "ab837f28944fce38f7677fe833ed89360ff38da754e47f7f406273dfae31bf55",
+  "data_sha256": "93862008c782f97aaa124e5cb904120fd679ac967fbaba5719d83df13a04271b",
+  "source_crop_sha256": "93aef4baf4951e4574fc57ceae1775b7bb42011adfead06798ab88fb26bfa346"
+}

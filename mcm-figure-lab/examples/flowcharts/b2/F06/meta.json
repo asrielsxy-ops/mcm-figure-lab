@@ -1,0 +1,55 @@
+{
+  "year": "2025",
+  "team": "2515324",
+  "problem": "E",
+  "award": "F",
+  "school": "Beijing Institute of Technology",
+  "source_url": "https://raw.githubusercontent.com/LUKEQ420/MCM-ICM-2025-E-Nitrogen-Cycling-Model/main/paper/2515324.pdf",
+  "sha256": "2c566c95c1d4a1b4292176805253ad4f09ccfe9154e8809beb86f399347a8cdc",
+  "figure": "4",
+  "pdf_page": 7,
+  "printed_page": 7,
+  "crop": [
+    127.55899810791016,
+    359.03668212890625,
+    467.71728515625,
+    486.14300537109375
+  ],
+  "crop_scale": 3,
+  "award_url": "https://www.contest.comap.com/undergraduate/contests/mcm/contests/2025/results/2025_ICM_Problem_E_Results.pdf#page=6",
+  "title": "土壤氮如何经过分解者和食物链回流",
+  "reading": "三个氮传递环节把有机氮、分解者、无机氮和食物链相连。食物链死亡及捕食中未同化的氮返回有机库；分解者死亡也单独回到有机库。",
+  "data_basis": "对照原稿图 4 与第 7–8 页式（3）–（5），转录四个氮库、五条有向传递和六个通量表达式。原图把无机氮库到食物链箭头旁的吸收项写作 rNorg(t)N0(t)，与正文将图中过程解释为生产者吸收无机氮的叙述存在记号差异。重绘照录原图，改进版写作 Producer uptake。",
+  "refinement": "改进版把食物链置于地表线上方，土壤中的三个氮库置于下方。绿色箭头跨过地表，棕色箭头表示土壤内的转化，琥珀色短回路单独标示分解者死亡；五条路径保留原方向。",
+  "node_count": 4,
+  "directed_links": 5,
+  "undirected_links": 0,
+  "core_edges": [
+    {
+      "from": "decomposer",
+      "to": "inorganic",
+      "directed": true
+    },
+    {
+      "from": "decomposer",
+      "to": "organic",
+      "directed": true
+    },
+    {
+      "from": "food",
+      "to": "organic",
+      "directed": true
+    },
+    {
+      "from": "inorganic",
+      "to": "food",
+      "directed": true
+    },
+    {
+      "from": "organic",
+      "to": "decomposer",
+      "directed": true
+    }
+  ],
+  "original_sha256": "f6702f9d2244d98849e880d4c14204bc2a8a3d9f1503dc878402d5e101e9e3e1"
+}

@@ -1,0 +1,162 @@
+{
+  "paper_sha256": "893fe4680ecaaf8be8098082fb4c99f71a8f974c7840e4396681cd21ed6199fe",
+  "pdf_page": 20,
+  "figure": 9,
+  "coordinate_frame": "Native PDF points relative to panel center, x right, y up. Path rendering matches the printed diagram.",
+  "panels": {
+    "People": {
+      "vertices": [
+        [
+          10.108791,
+          17.508973
+        ],
+        [
+          -22.405522,
+          38.807526
+        ],
+        [
+          -43.957401,
+          0.0
+        ],
+        [
+          -16.113438,
+          -27.909332
+        ],
+        [
+          22.236507,
+          -38.51477
+        ],
+        [
+          44.590755,
+          0.0
+        ]
+      ],
+      "last_point": [
+        10.108791,
+        17.508973
+      ],
+      "rings": [
+        {
+          "radius_pt": 0.0,
+          "printed": 60
+        },
+        {
+          "radius_pt": 11.231995,
+          "printed": 70
+        },
+        {
+          "radius_pt": 22.464005,
+          "printed": 80
+        },
+        {
+          "radius_pt": 33.695999,
+          "printed": 90
+        },
+        {
+          "radius_pt": 44.928005,
+          "printed": 100
+        }
+      ]
+    },
+    "Technology": {
+      "vertices": [
+        [
+          12.542648,
+          38.602295
+        ],
+        [
+          -25.268174,
+          18.358399
+        ],
+        [
+          -22.127793,
+          -16.076812
+        ],
+        [
+          7.338424,
+          -22.585357
+        ],
+        [
+          4.356735,
+          0.0
+        ]
+      ],
+      "last_point": [
+        12.542648,
+        38.602295
+      ],
+      "rings": [
+        {
+          "radius_pt": 0.0,
+          "printed": 30
+        },
+        {
+          "radius_pt": 12.836563,
+          "printed": 50
+        },
+        {
+          "radius_pt": 25.673141,
+          "printed": 70
+        },
+        {
+          "radius_pt": 38.50972,
+          "printed": 90
+        },
+        {
+          "radius_pt": 44.927994,
+          "printed": 100
+        }
+      ]
+    },
+    "Process": {
+      "vertices": [
+        [
+          12.09848,
+          37.235321
+        ],
+        [
+          -34.789764,
+          25.276246
+        ],
+        [
+          -25.67868,
+          -18.656646
+        ],
+        [
+          1.720398,
+          -5.294799
+        ],
+        [
+          44.610596,
+          0.0
+        ]
+      ],
+      "last_point": [
+        12.542633,
+        38.602295
+      ],
+      "rings": [
+        {
+          "radius_pt": 0.0,
+          "printed": 60
+        },
+        {
+          "radius_pt": 12.836548,
+          "printed": 70
+        },
+        {
+          "radius_pt": 25.673141,
+          "printed": 80
+        },
+        {
+          "radius_pt": 38.50972,
+          "printed": 90
+        },
+        {
+          "radius_pt": 44.928009,
+          "printed": 100
+        }
+      ]
+    }
+  }
+}

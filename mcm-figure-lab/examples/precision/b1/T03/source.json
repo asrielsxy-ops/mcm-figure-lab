@@ -1,0 +1,20 @@
+{
+  "year": 2023,
+  "problem": "E",
+  "team": "2314817",
+  "award": "O",
+  "figure": "8",
+  "pdf_page": 11,
+  "source_url": "https://reformship.github.io/pages/3competition/4mcm/MCM%20Outstanding/2023/E/2314817.pdf",
+  "official_url": "https://www.contest.comap.org/undergraduate/contests/mcm/contests/2023/results/2023_ICM_Problem_E_Results.pdf#page=2",
+  "award_page": 2,
+  "task_url": "https://www.comap.org/membership/member-resources/item/light-pollution",
+  "question_zh": "经济、社会和生态三项光污染风险权重分别是多少？",
+  "data_basis_zh": "图 8 标 32%、33%、35%。同页判断矩阵以 63、65、68 两两相比，归一分母为 196。重算 32.14%、33.16%、34.69%。这三项显示合计 99.99%，由逐项四舍五入产生。",
+  "figure_type_zh": "原图为三项权重的浅立体饼，标整数百分比。",
+  "caption": "Proportion of each component",
+  "source_pdf_sha256": "e1ed8543b82fa763ee79c549d4a3cdb88b53699d821f28906cf909967a603493",
+  "award_pdf_sha256": "796a18fba2c3b0b58044e708b14f03de99ec677325a49814765486e2aa457761",
+  "original_crop_sha256": "a9938de93bd6f52e5071ce9c77032aea359aadbae9935f0932665e4c3de3662c",
+  "prior_figure_in_ledger": false
+}

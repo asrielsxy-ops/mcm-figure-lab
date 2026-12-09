@@ -1,0 +1,17 @@
+dimension,indicator_order,indicator,maturity_score
+People,1,Multi-workforce,78.000
+People,2,Proficiency,99.896
+People,3,Ability,99.136
+People,4,Turnover,88.692
+People,5,Experience,99.595
+People,6,Education level,99.700
+Technology,1,Server downtime,93.239
+Technology,2,Mean time to repair,78.663
+Technology,3,Cost breakdown,72.615
+Technology,4,Relevance,67.000
+Technology,5,Number of products,36.788
+Process,1,Data accuracy,91.000
+Process,2,Data consistency,97.000
+Process,3,Repeatability,79.453
+Process,4,Maintenance rate,38.657
+Process,5,Data masking level,99.505

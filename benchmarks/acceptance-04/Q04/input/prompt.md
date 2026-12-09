@@ -1,0 +1,3 @@
+When did growth in US household television ownership slow, and how did the pace before that change compare with the pace afterward? Does the source agree internally about the year ownership reached roughly 56%?
+
+data.csv gives approximate positions of four published observations, in source pixels with columns increasing rightward and rows downward. Column 112 corresponds to 1940 and column 789 to 2010. Row 428 corresponds to 0% and row 86 to 100%. Allow about two pixels in either direction when reading a position. text.csv separately transcribes the dates and percentages described in prose. The source supplies no underlying annual series. The two-year fields in text.csv are calendar years; the second is derived from 'four years later'.

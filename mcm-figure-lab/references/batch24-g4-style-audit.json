@@ -1,0 +1,608 @@
+{
+  "batch": "24 / group 4",
+  "status": "passed",
+  "methods": {
+    "hashes": "Original crops and accepted vector redraws are checked against the local pre-revision group manifest. All three current digests are checked against the current manifest.",
+    "geometry": "Baseline paths include curves, markers, frames, grid and legend symbols. Ordered geometry, drawing style and sequence must match; figure 19 permits only ten specified blue color replacements. New paths must be the specified rings.",
+    "text": "Every baseline text span must retain its string, origin, box, font, point size, color, flags and writing direction; added text is checked against the per-figure list.",
+    "source_colors": "Original crop coordinates are in pixels from top left; they identify a nearest raw RGB pixel within the indicated region. Distances are maximum absolute per-channel RGB differences. The figure 19 source is JPEG-derived, so the matched blue is an estimate. Figure 24's fine green grid is antialiased in the crop. PDF counts measure stroke/fill uses, including legends."
+  },
+  "figures": [
+    {
+      "number": 19,
+      "id": "2023-C-2301192-fig11",
+      "original_sha256": "6c9be34dcbb74b298eed64e54c3c28c42cc8a1cd0b0223d4e7cd0925e57c0127",
+      "redraw_sha256": "ee256afc7f80bf7a165e6c8c071ee329ed7ba7a2bf450e3bf22ed5ac1353b770",
+      "variant_sha256": "71180248e3c7dbcc87bf5c39445b968076be6ea7fd499bc2805c57fece5d07bc",
+      "original_and_redraw_match_pre_revision": true,
+      "vector_paths": {
+        "faithful_path_count": 38,
+        "revised_path_count": 39,
+        "identical_original_paths": 28,
+        "original_paths_with_only_blue_changed": 10,
+        "new_rings": [
+          {
+            "stroke": "#0001FD",
+            "box_pt": [
+              113.12,
+              126.06,
+              126.92,
+              139.85
+            ]
+          }
+        ]
+      },
+      "text": {
+        "original_selectable_spans_retained": 19,
+        "added_labels": [],
+        "all_fonts_embedded": true,
+        "embedded_families": [
+          "SimHei Regular"
+        ]
+      },
+      "original_palette_evidence": {
+        "original_crop_size_px": [
+          906,
+          495
+        ],
+        "samples": [
+          {
+            "role": "SSE 曲线、星面与新增圆圈",
+            "revised_vector_color": "#0001FD",
+            "original_region": "all",
+            "original_exact_pixels": 116,
+            "original_pixels_within_6_per_channel": 1154,
+            "sample_xy": [
+              122,
+              110
+            ],
+            "sample_rgb": "#0001FD",
+            "sample_max_channel_difference": 0,
+            "pdf_stroke_or_fill_uses": 11
+          }
+        ]
+      }
+    },
+    {
+      "number": 20,
+      "id": "2023-C-2307946-fig14",
+      "original_sha256": "e205d00422cf5535ee4a6d34cb02429f3ad6e746e3c256945cd1dd730a232554",
+      "redraw_sha256": "1d2c5bfac87c6f3ac1420773a28a1b20703455635b3aad18b81363d0cd1c3181",
+      "variant_sha256": "94c5e3b68da47651ad9f600468e2dbd0122356fa39ac0afb49041c64d242dc72",
+      "original_and_redraw_match_pre_revision": true,
+      "vector_paths": {
+        "faithful_path_count": 19,
+        "revised_path_count": 19,
+        "identical_original_paths": 19,
+        "original_paths_with_only_blue_changed": 0,
+        "new_rings": []
+      },
+      "text": {
+        "original_selectable_spans_retained": 17,
+        "added_labels": [
+          {
+            "text": "k = 4",
+            "font": "Times New Roman Regular",
+            "color": "#000000",
+            "box_pt": [
+              175.31,
+              124.01,
+              195.94,
+              135.08
+            ]
+          }
+        ],
+        "all_fonts_embedded": true,
+        "embedded_families": [
+          "DejaVu Sans Book",
+          "Times New Roman Regular"
+        ]
+      },
+      "original_palette_evidence": {
+        "original_crop_size_px": [
+          1146,
+          720
+        ],
+        "samples": [
+          {
+            "role": "SSE 曲线",
+            "revised_vector_color": "#1F77B4",
+            "original_region": "all",
+            "original_exact_pixels": 2724,
+            "original_pixels_within_6_per_channel": 3286,
+            "sample_xy": [
+              165,
+              51
+            ],
+            "sample_rgb": "#1F77B4",
+            "sample_max_channel_difference": 0,
+            "pdf_stroke_or_fill_uses": 1
+          },
+          {
+            "role": "第四个候选的点和竖线",
+            "revised_vector_color": "#FFA500",
+            "original_region": "all",
+            "original_exact_pixels": 809,
+            "original_pixels_within_6_per_channel": 826,
+            "sample_xy": [
+              506,
+              411
+            ],
+            "sample_rgb": "#FFA500",
+            "sample_max_channel_difference": 0,
+            "pdf_stroke_or_fill_uses": 3
+          }
+        ]
+      }
+    },
+    {
+      "number": 21,
+      "id": "2022-A-2207343-fig18",
+      "original_sha256": "2217d4ec8cbf515083ee0d44a9e790e4b94265d8c9330b1f76797e56064c7d96",
+      "redraw_sha256": "d9aa04e2ff884102ebb87ea52d72abe5d96a2d7da5bd544ef39b255b8530882c",
+      "variant_sha256": "196f380ddf8a66d2e099465d1ec3414f77f7792548413a7af3118e8c4c4ab103",
+      "original_and_redraw_match_pre_revision": true,
+      "vector_paths": {
+        "faithful_path_count": 27,
+        "revised_path_count": 29,
+        "identical_original_paths": 27,
+        "original_paths_with_only_blue_changed": 0,
+        "new_rings": [
+          {
+            "stroke": "#008000",
+            "box_pt": [
+              388.27,
+              12.95,
+              392.77,
+              17.45
+            ]
+          },
+          {
+            "stroke": "#1F77B4",
+            "box_pt": [
+              388.27,
+              31.36,
+              392.77,
+              35.86
+            ]
+          }
+        ]
+      },
+      "text": {
+        "original_selectable_spans_retained": 22,
+        "added_labels": [
+          {
+            "text": "≈33%",
+            "font": "Calibri Regular",
+            "color": "#008000",
+            "box_pt": [
+              349.0,
+              10.05,
+              372.57,
+              20.65
+            ]
+          },
+          {
+            "text": "≈28%",
+            "font": "Calibri Regular",
+            "color": "#1F77B4",
+            "box_pt": [
+              372.0,
+              51.05,
+              395.57,
+              61.65
+            ]
+          }
+        ],
+        "all_fonts_embedded": true,
+        "embedded_families": [
+          "Calibri",
+          "Calibri Regular",
+          "Calibri-Italic",
+          "Tahoma"
+        ]
+      },
+      "original_palette_evidence": {
+        "original_crop_size_px": [
+          830,
+          570
+        ],
+        "samples": [
+          {
+            "role": "骑手最大输出功率",
+            "revised_vector_color": "#1F77B4",
+            "original_region": "all",
+            "original_exact_pixels": 17,
+            "original_pixels_within_6_per_channel": 231,
+            "sample_xy": [
+              698,
+              123
+            ],
+            "sample_rgb": "#1F77B4",
+            "sample_max_channel_difference": 0,
+            "pdf_stroke_or_fill_uses": 3
+          },
+          {
+            "role": "风阻功率",
+            "revised_vector_color": "#008000",
+            "original_region": "all",
+            "original_exact_pixels": 36,
+            "original_pixels_within_6_per_channel": 263,
+            "sample_xy": [
+              763,
+              45
+            ],
+            "sample_rgb": "#008000",
+            "sample_max_channel_difference": 0,
+            "pdf_stroke_or_fill_uses": 3
+          }
+        ]
+      }
+    },
+    {
+      "number": 22,
+      "id": "2022-A-2211470-fig15",
+      "original_sha256": "5bea967487e29d047e75c7767bc338f904e7b435ff808dd19dc9968ae8a164c5",
+      "redraw_sha256": "2704c1d7d64c692381d2d9dedb0a3867cb9a0f54538647d63632289cf27774de",
+      "variant_sha256": "b6ba6fd06d801d584d8d4f3ce35d5464b2cb4bb07fd185291b7b08f8cf35f9be",
+      "original_and_redraw_match_pre_revision": true,
+      "vector_paths": {
+        "faithful_path_count": 48,
+        "revised_path_count": 48,
+        "identical_original_paths": 48,
+        "original_paths_with_only_blue_changed": 0,
+        "new_rings": []
+      },
+      "text": {
+        "original_selectable_spans_retained": 22,
+        "added_labels": [
+          {
+            "text": "≈−0.81%",
+            "font": "Arial Regular",
+            "color": "#0073BD",
+            "box_pt": [
+              25.8,
+              66.35,
+              52.76,
+              73.93
+            ]
+          },
+          {
+            "text": "≈+0.84%",
+            "font": "Arial Regular",
+            "color": "#0073BD",
+            "box_pt": [
+              247.0,
+              32.05,
+              273.96,
+              39.63
+            ]
+          }
+        ],
+        "all_fonts_embedded": true,
+        "embedded_families": [
+          "Arial Regular",
+          "ArialMT"
+        ]
+      },
+      "original_palette_evidence": {
+        "original_crop_size_px": [
+          1132,
+          440
+        ],
+        "samples": [
+          {
+            "role": "用时变化曲线、七个标记与新增端值",
+            "revised_vector_color": "#0073BD",
+            "original_region": "all",
+            "original_exact_pixels": 5127,
+            "original_pixels_within_6_per_channel": 5261,
+            "sample_xy": [
+              1105,
+              40
+            ],
+            "sample_rgb": "#0073BD",
+            "sample_max_channel_difference": 0,
+            "pdf_stroke_or_fill_uses": 8
+          }
+        ]
+      },
+      "overlap": {
+        "old_variant_sha256": "f8114ca3b4859bc4022948159a82f619f8eb97c07ae9b69a7123ad0461ad7128",
+        "old_labels_crossing_grid": {
+          "−0.81%": [
+            114.85
+          ],
+          "−0.76%": [
+            114.85
+          ],
+          "−0.27%": [
+            146.19
+          ],
+          "+0.13%": [
+            208.86
+          ],
+          "+0.22%": [
+            208.86
+          ],
+          "+0.84%": [
+            240.2
+          ]
+        },
+        "old_central_zero_to_marker_gap_pt": 0.68,
+        "revised_labels": {
+          "≈−0.81%": {
+            "box_pt": [
+              25.8,
+              66.35,
+              52.76,
+              73.93
+            ],
+            "clearance_to_baseline_ink_pt": 5.49
+          },
+          "≈+0.84%": {
+            "box_pt": [
+              247.0,
+              32.05,
+              273.96,
+              39.63
+            ],
+            "clearance_to_baseline_ink_pt": 2.92
+          }
+        },
+        "measurement": "Baseline rasterized at 8 px/pt. Ink has grey value below 180. Distances use new word boxes and old ink-pixel centres, including curves, markers, ticks, frames and text."
+      }
+    },
+    {
+      "number": 23,
+      "id": "2022-B-2202748-fig8",
+      "original_sha256": "d2fb27a15772ca56e5ecaecba7ebed42dcd2c547a91d29a4dd4c22a09ef4f53d",
+      "redraw_sha256": "9cf082ef1fdc12f605fa73e0f86d46db57c176d2478d7d7ed182ecae254c4294",
+      "variant_sha256": "9cf082ef1fdc12f605fa73e0f86d46db57c176d2478d7d7ed182ecae254c4294",
+      "original_and_redraw_match_pre_revision": true,
+      "vector_paths": {
+        "faithful_path_count": 50,
+        "revised_path_count": 50,
+        "identical_original_paths": 50,
+        "original_paths_with_only_blue_changed": 0,
+        "new_rings": []
+      },
+      "text": {
+        "original_selectable_spans_retained": 63,
+        "added_labels": [],
+        "all_fonts_embedded": true,
+        "embedded_families": [
+          "DengXian Regular"
+        ]
+      },
+      "original_palette_evidence": {
+        "original_crop_size_px": [
+          1122,
+          471
+        ],
+        "samples": [
+          {
+            "role": "用水／工业",
+            "revised_vector_color": "#0070C0",
+            "original_region": "left",
+            "original_exact_pixels": 1249,
+            "original_pixels_within_6_per_channel": 1249,
+            "sample_xy": [
+              436,
+              337
+            ],
+            "sample_rgb": "#0070C0",
+            "sample_max_channel_difference": 0,
+            "pdf_stroke_or_fill_uses": 5
+          },
+          {
+            "role": "用水／农业",
+            "revised_vector_color": "#C55A11",
+            "original_region": "left",
+            "original_exact_pixels": 3557,
+            "original_pixels_within_6_per_channel": 3750,
+            "sample_xy": [
+              344,
+              299
+            ],
+            "sample_rgb": "#C55A11",
+            "sample_max_channel_difference": 0,
+            "pdf_stroke_or_fill_uses": 5
+          },
+          {
+            "role": "用水／居民",
+            "revised_vector_color": "#FFC000",
+            "original_region": "left",
+            "original_exact_pixels": 21908,
+            "original_pixels_within_6_per_channel": 21942,
+            "sample_xy": [
+              254,
+              58
+            ],
+            "sample_rgb": "#FFC000",
+            "sample_max_channel_difference": 0,
+            "pdf_stroke_or_fill_uses": 10
+          },
+          {
+            "role": "用电／工业",
+            "revised_vector_color": "#4472C4",
+            "original_region": "right",
+            "original_exact_pixels": 20363,
+            "original_pixels_within_6_per_channel": 21455,
+            "sample_xy": [
+              884,
+              79
+            ],
+            "sample_rgb": "#4472C4",
+            "sample_max_channel_difference": 0,
+            "pdf_stroke_or_fill_uses": 5
+          },
+          {
+            "role": "用电／农业",
+            "revised_vector_color": "#ED7D31",
+            "original_region": "right",
+            "original_exact_pixels": 20609,
+            "original_pixels_within_6_per_channel": 20735,
+            "sample_xy": [
+              788,
+              82
+            ],
+            "sample_rgb": "#ED7D31",
+            "sample_max_channel_difference": 0,
+            "pdf_stroke_or_fill_uses": 5
+          },
+          {
+            "role": "用电／居民",
+            "revised_vector_color": "#FFC000",
+            "original_region": "right",
+            "original_exact_pixels": 4260,
+            "original_pixels_within_6_per_channel": 4260,
+            "sample_xy": [
+              816,
+              305
+            ],
+            "sample_rgb": "#FFC000",
+            "sample_max_channel_difference": 0,
+            "pdf_stroke_or_fill_uses": 10
+          }
+        ]
+      },
+      "revised_pdf_byte_identical_to_redraw": true
+    },
+    {
+      "number": 24,
+      "id": "2022-B-2213970-fig10",
+      "original_sha256": "580016d2e88968cb21e27695926c1bd02b7752536c661dd92a2a973a746d43d1",
+      "redraw_sha256": "692bf450158654e44e7c96035b38e6d17ef4e239debd2d6aff4b6f2ce2011d30",
+      "variant_sha256": "bda54670a849302ff5ac6e4a25222d490eecc53ba90709426a66954c8402f9c4",
+      "original_and_redraw_match_pre_revision": true,
+      "vector_paths": {
+        "faithful_path_count": 237,
+        "revised_path_count": 239,
+        "identical_original_paths": 237,
+        "original_paths_with_only_blue_changed": 0,
+        "new_rings": [
+          {
+            "stroke": "#515151",
+            "box_pt": [
+              133.39,
+              16.07,
+              140.99,
+              23.67
+            ]
+          },
+          {
+            "stroke": "#515151",
+            "box_pt": [
+              345.81,
+              37.85,
+              353.41,
+              45.45
+            ]
+          }
+        ]
+      },
+      "text": {
+        "original_selectable_spans_retained": 45,
+        "added_labels": [],
+        "all_fonts_embedded": true,
+        "embedded_families": [
+          "Palatino Linotype Regular",
+          "Times New Roman Regular"
+        ]
+      },
+      "original_palette_evidence": {
+        "original_crop_size_px": [
+          1290,
+          567
+        ],
+        "samples": [
+          {
+            "role": "加州",
+            "revised_vector_color": "#515151",
+            "original_region": "all",
+            "original_exact_pixels": 1488,
+            "original_pixels_within_6_per_channel": 2684,
+            "sample_xy": [
+              848,
+              42
+            ],
+            "sample_rgb": "#515151",
+            "sample_max_channel_difference": 0,
+            "pdf_stroke_or_fill_uses": 32
+          },
+          {
+            "role": "亚利桑那州",
+            "revised_vector_color": "#F14040",
+            "original_region": "all",
+            "original_exact_pixels": 1271,
+            "original_pixels_within_6_per_channel": 1520,
+            "sample_xy": [
+              1162,
+              146
+            ],
+            "sample_rgb": "#F14040",
+            "sample_max_channel_difference": 0,
+            "pdf_stroke_or_fill_uses": 30
+          },
+          {
+            "role": "新墨西哥州",
+            "revised_vector_color": "#1A6FDF",
+            "original_region": "all",
+            "original_exact_pixels": 973,
+            "original_pixels_within_6_per_channel": 1277,
+            "sample_xy": [
+              1163,
+              166
+            ],
+            "sample_rgb": "#1A6FDF",
+            "sample_max_channel_difference": 0,
+            "pdf_stroke_or_fill_uses": 30
+          },
+          {
+            "role": "科罗拉多州",
+            "revised_vector_color": "#37AD6B",
+            "original_region": "all",
+            "original_exact_pixels": 883,
+            "original_pixels_within_6_per_channel": 1122,
+            "sample_xy": [
+              1159,
+              191
+            ],
+            "sample_rgb": "#37AD6B",
+            "sample_max_channel_difference": 0,
+            "pdf_stroke_or_fill_uses": 30
+          },
+          {
+            "role": "怀俄明州",
+            "revised_vector_color": "#B177DE",
+            "original_region": "all",
+            "original_exact_pixels": 1310,
+            "original_pixels_within_6_per_channel": 1663,
+            "sample_xy": [
+              1163,
+              211
+            ],
+            "sample_rgb": "#B177DE",
+            "sample_max_channel_difference": 0,
+            "pdf_stroke_or_fill_uses": 30
+          },
+          {
+            "role": "绿色点划网格",
+            "revised_vector_color": "#00EF00",
+            "original_region": "all",
+            "original_exact_pixels": 0,
+            "original_pixels_within_6_per_channel": 0,
+            "sample_xy": [
+              773,
+              127
+            ],
+            "sample_rgb": "#06F706",
+            "sample_max_channel_difference": 8,
+            "pdf_stroke_or_fill_uses": 25
+          }
+        ]
+      }
+    }
+  ]
+}

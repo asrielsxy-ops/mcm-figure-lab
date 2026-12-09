@@ -1,0 +1,18 @@
+{
+  "original_crop_pixel_check": true,
+  "data_hash_verified": true,
+  "faithful": {
+    "width_mm": 160,
+    "all_fonts_embedded": true,
+    "raster_images": 0,
+    "visible_black_solid_spines": 4,
+    "all_text_inside_canvas": true
+  },
+  "variant": {
+    "width_mm": 160,
+    "all_fonts_embedded": true,
+    "raster_images": 0,
+    "visible_black_solid_spines": 4,
+    "all_text_inside_canvas": true
+  }
+}

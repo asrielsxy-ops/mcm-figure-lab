@@ -1,0 +1,85 @@
+{
+  "year": "2025",
+  "team": "2524491",
+  "problem": "A",
+  "award": "F",
+  "source_url": "https://raw.githubusercontent.com/hy-0003/2025MCM-A-Finalist/main/2524491.pdf",
+  "school": "Lanzhou University",
+  "sha256": "b7cb6adee120c43d494e7f56543e2695892606745359740d43fc200da6e68573",
+  "pdf_page": 8,
+  "printed_page": 7,
+  "figure": "2",
+  "crop": [
+    72.0,
+    479.09228515625,
+    539.99267578125,
+    671.2119750976562
+  ],
+  "crop_scale": 3,
+  "award_url": "https://www.contest.comap.com/undergraduate/contests/mcm/contests/2025/results/2025_MCM_Problem_A_Results.pdf#page=9",
+  "title": "从石阶磨损推断历史使用方式",
+  "reading": "单次磨损公式用于估计使用频率，落点概率模型对应行走方向与并排行人数。问题 8 同时连接落点概率模型和 Archie 定律；两条理论与磨损模型之间是无箭头关联。",
+  "data_basis": "从图 2 逐条抄录 11 个语义节点和 11 条连接，其中 9 条有方向、2 条为无向理论关联。PDF 第 4–5 页的八问与作者模型说明用于展开题号。原图未给出计算先后关系的两条粗线按关联处理。",
+  "refinement": "保留全部依赖与两条无向理论关联。四级石阶截面把每个模型与其考古问题放在同一级；双来源的问题 8 置于落点与材料两路之间。踏面高度只负责区分方法分组。复现版保留题号、白底蓝绿边框与整体相对位置；底边绑定点汇聚，连接位置与原图略有差异。",
+  "core_edges": [
+    {
+      "from": "archard",
+      "to": "q7",
+      "directed": true
+    },
+    {
+      "from": "archie",
+      "to": "q56",
+      "directed": true
+    },
+    {
+      "from": "archie",
+      "to": "q8",
+      "directed": true
+    },
+    {
+      "from": "foot",
+      "to": "q23",
+      "directed": true
+    },
+    {
+      "from": "foot",
+      "to": "q8",
+      "directed": true
+    },
+    {
+      "from": "single",
+      "to": "q1",
+      "directed": true
+    },
+    {
+      "from": "wear",
+      "to": "archard",
+      "directed": false
+    },
+    {
+      "from": "wear",
+      "to": "archie",
+      "directed": false
+    },
+    {
+      "from": "wear",
+      "to": "foot",
+      "directed": true
+    },
+    {
+      "from": "wear",
+      "to": "q4",
+      "directed": true
+    },
+    {
+      "from": "wear",
+      "to": "single",
+      "directed": true
+    }
+  ],
+  "node_count": 11,
+  "directed_links": 9,
+  "undirected_links": 2,
+  "original_sha256": "d2ff872c7c9d2c8f473f5a350fab4ce2817c92a4cdcbcb68b160d6b4241ddec7"
+}

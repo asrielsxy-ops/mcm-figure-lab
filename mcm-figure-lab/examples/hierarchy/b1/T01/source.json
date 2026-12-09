@@ -1,0 +1,20 @@
+{
+  "year": 2020,
+  "problem": "F",
+  "team": "2013772",
+  "award": "O",
+  "figure": "5",
+  "pdf_page": 7,
+  "source_url": "https://raw.githubusercontent.com/Jackksonns/MCM-ICM-Outstanding-Papers/main/2020/F/2013772.pdf",
+  "official_url": "https://www.contest.comap.org/undergraduate/contests/mcm/contests/2020/results/2020_ICM_Problem_F_Results.pdf#page=2",
+  "award_page": 2,
+  "task_url": "https://www.comap.org/component/zoo/?element=71992483-3d3b-47dc-a146-3c901bdea04f&format=raw&item_id=3351&method=download&task=callelement",
+  "question_zh": "物质文化与非物质文化分别占评分多少？两者包含哪些指标，非物质文化中哪项贡献最大？",
+  "data_basis_zh": "从图 5 左侧读出领域归属，右侧逐项抄录 8 个权重。8 项皆按完整评分计，共 100%。左侧原图按类别示意，圆心角不表示权重。",
+  "figure_type_zh": "分层圆形指标树连接总评分、领域和指标，右侧另列各项权重。",
+  "caption": "Stratified Evaluation Index",
+  "source_pdf_sha256": "1c56e95ba9f7b91bd75dd4791f98056632fd809bcff3c7653a473064264aa99d",
+  "award_pdf_sha256": "0d19d0983e71925dca142df3dc66ea7fa84abc9fd4f2ba502740ad8a1f71a743",
+  "original_crop_sha256": "f6802fda1170c870a60dec20b5f52fa6700cbe776fbe25c6b5284de7ea2c3dd0",
+  "prior_exposure": "第三轮混合盲测 Q05"
+}

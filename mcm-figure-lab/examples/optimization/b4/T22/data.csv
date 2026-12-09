@@ -1,0 +1,7 @@
+sequence,stage,cash_pct_approx,gold_pct_approx,bitcoin_pct_approx
+0,Start with $1000,100.0,0.0,0.0
+1,beginning of first period,21.1,33.0,45.9
+2,end of first period,12.5,21.3,66.2
+3,beginning of second period,1.9,19.3,78.8
+4,end of second period,0.6,7.2,92.2
+5,beginning of third period,0.1,0.7,99.2

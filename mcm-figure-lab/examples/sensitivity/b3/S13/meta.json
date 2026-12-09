@@ -1,0 +1,28 @@
+{
+  "year": "2022",
+  "problem": "F",
+  "team": "2224021",
+  "award": "O",
+  "source_url": "https://reformship.github.io/pages/3competition/4mcm/MCM%20Outstanding/2022/F/2224021.pdf",
+  "sha256": "c757fdd87e8532f8c40464d60c3aa2e1d2ef12b4fbaad9b37e76bc2ecb81717d",
+  "award_evidence_url": "https://www.contest.comap.com/undergraduate/contests/mcm/contests/2022/results/",
+  "figure": "14",
+  "pdf_page": 22,
+  "award_url": "https://www.contest.comap.com/undergraduate/contests/mcm/contests/2022/results/",
+  "crop": [
+    127.55901336669922,
+    414.31378173828125,
+    467.71728515625,
+    637.822021484375
+  ],
+  "crop_scale": 3,
+  "title": "市场份额上限与全球公平指数",
+  "chart": "同框五条参数响应曲线",
+  "question": "在五种市场份额上限假设下，公司数量变化如何影响全球公平指数？峰值的高低和大致位置是否随上限改变？",
+  "reading": "五种情景均先升后降。份额上限从 0.26 提高到 0.34 时，指数峰值约从 0.746 降至 0.725，峰位由约 1,350 家移向 1,550 家附近。",
+  "data_basis": "据 799×525 原生图的坐标刻度和彩色线迹读数。沿每条可见曲线按约 25 家公司取样，指数约 ±0.002，平缓峰位只能读至约百家。原图左端有越过零家刻度的绘图延伸，数据表保留原图坐标，经济解读限于非负横轴。",
+  "refinement": "五种上限同框，保留原来的灰底、彩线与局部纵域。图例中重复的参数符号合并为短表头。",
+  "pdf_sha256": "c757fdd87e8532f8c40464d60c3aa2e1d2ef12b4fbaad9b37e76bc2ecb81717d",
+  "data_sha256": "1ec5cb26e1eade300510dfe2428524f8f28ca6127fc5e7964ac4782f7bc629f7",
+  "source_crop_sha256": "309375273c2bc73699603ae387e01c72fd0acd285114636891cafdf7bfb7fc36"
+}

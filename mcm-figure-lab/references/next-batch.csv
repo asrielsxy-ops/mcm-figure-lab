@@ -1,0 +1,25 @@
+﻿配对,年份,题号,奖项,队号,PDF页,图号,待验证小问,重绘前检查,来源,状态
+01,2023,C,O,2318036,6,2,历史上报量怎样随时间变化,逐日序列或日历视图；核查时间范围、漏报和日期定义,https://reformship.github.io/pages/3competition/4mcm/MCM%20Outstanding/2023/C/2318036.pdf#page=6,已重绘，已按首版反馈修订，待用户复看
+01,2023,C,O,2309397,6,3,历史上报量怎样随时间变化,逐日序列或日历视图；核查时间范围、漏报和日期定义,https://reformship.github.io/pages/3competition/4mcm/MCM%20Outstanding/2023/C/2309397.pdf#page=6,已重绘，已按首版反馈修订，待用户复看
+02,2023,C,O,2310767,8,4,未来上报量的预测有多不确定,区分训练段和外推段，核对区间类型与覆盖水平,https://reformship.github.io/pages/3competition/4mcm/MCM%20Outstanding/2023/C/2310767.pdf#page=8,已重绘并核对，第2组第7张，用户整体认可本组
+02,2023,C,O,2311717,10,5,未来上报量的预测有多不确定,区分训练段和外推段，核对区间类型与覆盖水平,https://reformship.github.io/pages/3competition/4mcm/MCM%20Outstanding/2023/C/2311717.pdf#page=10,已重绘并核对，第2组第8张，用户整体认可本组
+03,2023,C,O,2300348,20,11,哪些单词属性与困难模式参与有关,核实分母与属性定义；留意相关与偏相关的差别,https://reformship.github.io/pages/3competition/4mcm/MCM%20Outstanding/2023/C/2300348.pdf#page=20,已重绘并核对，第3组第13张，字体已修订，用户同意进入最后一组
+03,2023,C,O,2314151,12,5,哪些单词属性与困难模式参与有关,核实分母与属性定义；留意相关与偏相关的差别,https://reformship.github.io/pages/3competition/4mcm/MCM%20Outstanding/2023/C/2314151.pdf#page=12,已重绘并核对，第3组第14张，字体已修订，用户同意进入最后一组
+04,2023,C,O,2301192,16,11,难度聚类应保留几类,查清模型选择指标、候选 K 值及样本,https://reformship.github.io/pages/3competition/4mcm/MCM%20Outstanding/2023/C/2301192.pdf#page=16,已重绘并核对，第4组第19张，忠实版获认可，试作依反馈修订，待复核
+04,2023,C,O,2307946,20,14,难度聚类应保留几类,查清模型选择指标、候选 K 值及样本,https://reformship.github.io/pages/3competition/4mcm/MCM%20Outstanding/2023/C/2307946.pdf#page=20,已重绘并核对，第4组第20张，忠实版获认可，试作依反馈修订，待复核
+05,2022,A,O,2200289,10,4,不同类型骑手的功率曲线有何差异,核对时间单位、相对或绝对功率、骑手类型,https://reformship.github.io/pages/3competition/4mcm/MCM%20Outstanding/2022/A/2200289.pdf#page=10,已重绘，已按首版反馈修订，待用户复看
+05,2022,A,F,2211470,8,3,不同类型骑手的功率曲线有何差异,核对时间单位、相对或绝对功率、骑手类型,https://raw.githubusercontent.com/zhenxuhuang/MCM-ICM-2022/main/%E6%95%B0%E6%A8%A1%E7%BE%8E%E8%B5%9BF%E5%A5%96%E8%AE%BA%E6%96%872211470.pdf#page=8,已重绘，已按首版反馈修订，待用户复看
+06,2022,A,O,2200289,13,6,急弯怎样约束路线和速度,辨别示意图与实测轨迹；核查转向与尺度,https://reformship.github.io/pages/3competition/4mcm/MCM%20Outstanding/2022/A/2200289.pdf#page=13,已重绘并核对，第2组第9张，用户整体认可本组
+06,2022,A,F,2209383,12,8,急弯怎样约束路线和速度,辨别示意图与实测轨迹；核查转向与尺度,https://raw.githubusercontent.com/HaoyuWang2001/2022-MCM-A-Finalist/main/2209383_Paper.pdf#page=12,已重绘并核对，第2组第10张，用户整体认可本组
+07,2022,A,O,2210307,17,13,功率、速度与海拔如何沿赛程共同变化,查清横轴是距离还是时间，核对坐标轴和路线,https://reformship.github.io/pages/3competition/4mcm/MCM%20Outstanding/2022/A/2210307.pdf#page=17,已重绘并核对，第3组第15张，字体已修订，用户同意进入最后一组
+07,2022,A,O,2216547,19,15,功率、速度与海拔如何沿赛程共同变化,查清横轴是距离还是时间，核对坐标轴和路线,https://reformship.github.io/pages/3competition/4mcm/MCM%20Outstanding/2022/A/2216547.pdf#page=19,已重绘并核对，第3组第16张，用户认可本组绘图
+08,2022,A,O,2207343,18,18,风速变化对比赛结果有多大影响,核实输出指标、路线、其他条件和扰动单位,https://reformship.github.io/pages/3competition/4mcm/MCM%20Outstanding/2022/A/2207343.pdf#page=18,已重绘并核对，第4组第21张，忠实版获认可，试作依反馈修订，待复核
+08,2022,A,F,2211470,18,15,风速变化对比赛结果有多大影响,核实输出指标、路线、其他条件和扰动单位,https://raw.githubusercontent.com/zhenxuhuang/MCM-ICM-2022/main/%E6%95%B0%E6%A8%A1%E7%BE%8E%E8%B5%9BF%E5%A5%96%E8%AE%BA%E6%96%872211470.pdf#page=18,已重绘并核对，第4组第22张，忠实版获认可，试作依反馈修订，待复核
+09,2022,B,O,2211922,8,5,两座水坝在系统中怎样连接,辨别水流、电力和调度的方向,https://reformship.github.io/pages/3competition/4mcm/MCM%20Outstanding/2022/B/2211922.pdf#page=8,已重绘并核对，第3组第17张，用户认可本组绘图
+09,2022,B,O,2200084,7,5,两座水坝在系统中怎样连接,辨别水流、电力和调度的方向,https://reformship.github.io/pages/3competition/4mcm/MCM%20Outstanding/2022/B/2200084.pdf#page=7,已重绘并核对，第3组第18张，用户认可本组绘图
+10,2022,B,O,2207864,5,2,五州用水需求如何比较,核实单位、时段、总量和占比的分母,https://reformship.github.io/pages/3competition/4mcm/MCM%20Outstanding/2022/B/2207864.pdf#page=5,已重绘，首版获用户肯定并沿用
+10,2022,B,O,2200084,11,7,五州用水需求如何比较,核实单位、时段、总量和占比的分母,https://reformship.github.io/pages/3competition/4mcm/MCM%20Outstanding/2022/B/2200084.pdf#page=11,已重绘，已按首版反馈修订，待用户复看
+11,2022,B,O,2207864,9,9,水库水位怎样变化,核对湖泊、基准高程、时间窗与模型情景,https://reformship.github.io/pages/3competition/4mcm/MCM%20Outstanding/2022/B/2207864.pdf#page=9,已重绘并核对，第2组第11张，用户整体认可本组
+11,2022,B,O,2213970,11,5,水库水位怎样变化,核对湖泊、基准高程、时间窗与模型情景,https://reformship.github.io/pages/3competition/4mcm/MCM%20Outstanding/2022/B/2213970.pdf#page=11,已重绘并核对，第2组第12张，用户整体认可本组
+12,2022,B,O,2202748,22,8,需求变化如何影响资源分配,核对自变量、供给假设及分配输出；判断是否适合同图比较,https://reformship.github.io/pages/3competition/4mcm/MCM%20Outstanding/2022/B/2202748.pdf#page=22,已重绘并核对，第4组第23张，忠实版获认可，依指定采用忠实柱图
+12,2022,B,O,2213970,18,10,需求变化如何影响资源分配,核对自变量、供给假设及分配输出；判断是否适合同图比较,https://reformship.github.io/pages/3competition/4mcm/MCM%20Outstanding/2022/B/2213970.pdf#page=18,已重绘并核对，第4组第24张，忠实版获认可，试作依反馈修订，待复核

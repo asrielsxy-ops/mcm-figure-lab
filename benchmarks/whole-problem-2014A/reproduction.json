@@ -1,0 +1,67 @@
+{
+  "platform": "Windows",
+  "python": "3.14.0",
+  "packages": {
+    "numpy": "2.5.5",
+    "pandas": "3.0.5",
+    "scipy": "1.18.1",
+    "matplotlib": "3.11.1",
+    "PyMuPDF": "1.28.2",
+    "pillow": "13.0.0"
+  },
+  "input_simulation_counter_rows": 384,
+  "input_sha256": "1b2916df9042f89d086222f2321cc8f804c1c8410e2330ea748b14ba83a4f8c6",
+  "figures": [
+    {
+      "figure": "F01",
+      "plotted_rows": 12,
+      "plotted_csv_sha256": "1f5af13cf657dc366b4e19a4165e768e94326c45d2f9105375c63ddf3a982576",
+      "max_abs_error_published_csv": 0.0,
+      "caption_sha256": "d1b037cd9abe81c12888d48cc084a6017f680a456048ed975cf802455119e50b",
+      "png_size_px": [
+        1673,
+        762
+      ],
+      "different_png_pixels": 0,
+      "max_rgba_channel_error": 0,
+      "pdf_words_with_positions": 31,
+      "pdf_paths": 97,
+      "identical_pdf_geometry_and_text": true,
+      "identical_pdf_render_at_144_dpi": true
+    },
+    {
+      "figure": "F02",
+      "plotted_rows": 36,
+      "plotted_csv_sha256": "e9370f37a6179301616ba9751100e726e8d217b6bd40ce8400d20ee461b7ac1c",
+      "max_abs_error_published_csv": 0.0,
+      "caption_sha256": "c3338aec00d4c71a3c2aa53d7b235996db9b9201f255971578465cafdefbc7e9",
+      "png_size_px": [
+        1673,
+        1080
+      ],
+      "different_png_pixels": 0,
+      "max_rgba_channel_error": 0,
+      "pdf_words_with_positions": 63,
+      "pdf_paths": 253,
+      "identical_pdf_geometry_and_text": true,
+      "identical_pdf_render_at_144_dpi": true
+    },
+    {
+      "figure": "F03",
+      "plotted_rows": 24,
+      "plotted_csv_sha256": "5bad0ec69032d589931c9d94f6f09163ee9afce80ae1676c9f39bc126c4a9fc8",
+      "max_abs_error_published_csv": 0.0,
+      "caption_sha256": "a646f2189f43f3f7afac617f7ca2f2ef9e90db0d8b10be909a7afa533af99c2f",
+      "png_size_px": [
+        1673,
+        962
+      ],
+      "different_png_pixels": 0,
+      "max_rgba_channel_error": 0,
+      "pdf_words_with_positions": 41,
+      "pdf_paths": 143,
+      "identical_pdf_geometry_and_text": true,
+      "identical_pdf_render_at_144_dpi": true
+    }
+  ]
+}

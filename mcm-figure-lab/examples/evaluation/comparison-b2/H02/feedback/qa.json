@@ -1,0 +1,123 @@
+{
+  "source": "2025 E，2515324 队（F 奖），PDF 第 23 页，图 14，原嵌入图像 xref 74。",
+  "data_basis": "9 个整数均为图面估读。单柱约 ±1 个产量单位，两根柱之差约 ±2。",
+  "paper_original_title": "忠实版保留原稿已有的英文标题。",
+  "native_comparison_dimensions_px": [
+    989,
+    590
+  ],
+  "pdf_width_mm": 160.0,
+  "png_source_sha256": "47c769c0b4eed1200cbdb04f4a314678758e8cdabccce0dd6c18464d19956ee7",
+  "input_csv_sha256": "614cafb96d419f80bcfafbe94555ddbe6355011972c0445e0ec264a0fc049b39",
+  "bars_checked": [
+    {
+      "scenario": "Both",
+      "coefficients": [
+        "0.005",
+        "0.002"
+      ],
+      "approx_yield": 297,
+      "fill": "#33AE7D",
+      "source_top_px": 57,
+      "redraw_top_px": 57
+    },
+    {
+      "scenario": "Both",
+      "coefficients": [
+        "0.003",
+        "0.003"
+      ],
+      "approx_yield": 298,
+      "fill": "#C3D788",
+      "source_top_px": 56,
+      "redraw_top_px": 55
+    },
+    {
+      "scenario": "Both",
+      "coefficients": [
+        "0.002",
+        "0.005"
+      ],
+      "approx_yield": 297,
+      "fill": "#F7E89B",
+      "source_top_px": 57,
+      "redraw_top_px": 57
+    },
+    {
+      "scenario": "Insecticides only",
+      "coefficients": [
+        "0.005",
+        "0.002"
+      ],
+      "approx_yield": 160,
+      "fill": "#33AE7D",
+      "source_top_px": 279,
+      "redraw_top_px": 278
+    },
+    {
+      "scenario": "Insecticides only",
+      "coefficients": [
+        "0.003",
+        "0.003"
+      ],
+      "approx_yield": 199,
+      "fill": "#C3D788",
+      "source_top_px": 216,
+      "redraw_top_px": 216
+    },
+    {
+      "scenario": "Insecticides only",
+      "coefficients": [
+        "0.002",
+        "0.005"
+      ],
+      "approx_yield": 218,
+      "fill": "#F7E89B",
+      "source_top_px": 184,
+      "redraw_top_px": 185
+    },
+    {
+      "scenario": "Neither",
+      "coefficients": [
+        "0.005",
+        "0.002"
+      ],
+      "approx_yield": 262,
+      "fill": "#33AE7D",
+      "source_top_px": 113,
+      "redraw_top_px": 113
+    },
+    {
+      "scenario": "Neither",
+      "coefficients": [
+        "0.003",
+        "0.003"
+      ],
+      "approx_yield": 276,
+      "fill": "#C3D788",
+      "source_top_px": 90,
+      "redraw_top_px": 91
+    },
+    {
+      "scenario": "Neither",
+      "coefficients": [
+        "0.002",
+        "0.005"
+      ],
+      "approx_yield": 285,
+      "fill": "#F7E89B",
+      "source_top_px": 76,
+      "redraw_top_px": 76
+    }
+  ],
+  "max_top_deviation_px": 1,
+  "grid": {
+    "horizontal": 7,
+    "vertical": 3
+  },
+  "verified_closed_frame": true,
+  "legend_overlaps_bars": false,
+  "raster_images_in_pdf": 0,
+  "fonts_embedded": true,
+  "typesetting": "DejaVu Sans，数学字母采用同族斜体。"
+}

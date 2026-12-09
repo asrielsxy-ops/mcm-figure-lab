@@ -1,0 +1,24 @@
+{
+  "team": "2209812",
+  "year": "2022",
+  "problem": "A",
+  "award": "O",
+  "source_url": "https://reformship.github.io/pages/3competition/4mcm/MCM%20Outstanding/2022/A/2209812.pdf",
+  "award_evidence_url": "https://www.contest.comap.com/undergraduate/contests/mcm/contests/2022/results/",
+  "sha256": "656b8f5ed303aefa9fb266081feec15cfb5999cb8a48566267bc1c8c0e35767c",
+  "figure": 16,
+  "pdf_page": 18,
+  "crop": [
+    162,
+    72,
+    448,
+    285
+  ],
+  "crop_scale": 3,
+  "title": "气温对骑行用时的影响",
+  "reading": "20 °C 对应零效应。15 °C 约 +0.15%，25 °C 约 −0.16%；该论文把缩短用时定义为正。",
+  "data_basis": "在 510 像素宽的校准图上按彩色点中心估读，0.05 个百分点对应约 46 像素。图面可读 11 个整度点；论文还提到半度步长。纵值精度约 ±0.002 个百分点。",
+  "refinement": "沿用彩色采样点与橙红连线，加一条细零线，便于读出正负方向。",
+  "data_sha256": "43c6a2bb81a5283f69592ce9f3161dba4de0ef2a8a9153d7a52b79c0b759a05c",
+  "source_crop_sha256": "eec583bdd0a4d6a8c5c37b34f4b6372fdb5ce1ae267087215080cadd8a0f2826"
+}

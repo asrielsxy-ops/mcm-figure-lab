@@ -1,0 +1,7 @@
+attribute,high_order_partial_r,table8_p,original_cell_rgb_hex
+Number of vowels,-0.319578,4.37009E-11,#b6e1a6
+Number of vowels (non-repetition),-0.271561,2.72256E-08,#c1e3a2
+Number of consonants,0.319578,4.37009E-11,#fbad76
+Number of consonants (non-repetition),0.306104,3.00056E-10,#fbb077
+Word commonness,-0.080926,0.103481297,#ece892
+The sum of the frequencies of letters,-0.133207,0.007197084,#e0e797

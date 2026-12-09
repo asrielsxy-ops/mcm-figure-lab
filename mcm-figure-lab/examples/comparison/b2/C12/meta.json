@@ -1,0 +1,34 @@
+{
+  "team": "2330610",
+  "year": 2023,
+  "problem": "Z",
+  "award": "O",
+  "figure": "5.2",
+  "pdf_page": 10,
+  "printed_page": 10,
+  "source_url": "https://reformship.github.io/pages/3competition/4mcm/MCM%20Outstanding/2023/Z/2330610.pdf#page=10",
+  "paper_index_url": "https://www.comap.org/membership/member-resources/item/the-future-of-the-olympics",
+  "award_url": "https://www.contest.comap.com/undergraduate/contests/mcm/contests/2023/results/",
+  "pdf_sha256": "c934bc8e9a7b62b6878ec0c4b40b76b5a03356589662b814da692e43dd8d3f91",
+  "xref": 127,
+  "crop": [
+    111.1500015258789,
+    92.39997863769531,
+    484.1499938964844,
+    312.3499755859375
+  ],
+  "native_source_size": [
+    1141,
+    671
+  ],
+  "question": "比较九项指标 AHP 权重调整前后的变化，哪项增加最多，哪项减少最多？",
+  "reading": "总投入从 0.258 升至 0.318（+0.060），旅游人数变化从 0.157 降至 0.103（−0.054）。",
+  "data_basis": "逐一抄录原图印刷的 18 个数值及其系列对应关系，保留原稿显示精度；没有根据柱高补值，也未重做模型。 原稿末项标签将 inthe 连写，两版绘图按原字面保留；数据表将其空格正规化。",
+  "accuracy": "18/18 个印刷数值可直接核对。",
+  "source_features": "九组双柱，MATLAB 蓝与橙，细黑柱边，四边闭合、四边向内的刻度，无背景网格；图例右上，18 个原印刷数值位于柱顶，长类别名倾斜。",
+  "refinement": "仅省略原图内部标题，论文题注已能说明内容。保留两种系列色、18 个标签、图例、排序与坐标框。",
+  "change": "仅省略原图内部标题，论文题注已能说明内容。保留两种系列色、18 个标签、图例、排序与坐标框。",
+  "fidelity": "九组双柱，MATLAB 蓝与橙，细黑柱边，四边闭合、四边向内的刻度，无背景网格；图例右上，18 个原印刷数值位于柱顶，长类别名倾斜。",
+  "original_sha256": "3d549ada3d027bbbf1f4faad8da369ef4211c2e61f4e5e515b7571d0c3b19a27",
+  "data_sha256": "dab2000a1931a755ed48599ea6ba5f5915df3419b798b3d5aae23b91c0fef6e1"
+}

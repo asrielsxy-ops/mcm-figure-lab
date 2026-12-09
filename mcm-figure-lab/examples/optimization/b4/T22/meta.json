@@ -1,0 +1,29 @@
+{
+  "team": "2200401",
+  "year": 2022,
+  "problem": "C",
+  "award": "O",
+  "figure": "10",
+  "pdf_page": 17,
+  "printed_page": 16,
+  "crop": [
+    119.10499572753906,
+    469.2942199707031,
+    507.90838623046875,
+    705.801025390625
+  ],
+  "crop_scale": 3,
+  "source_xref": 53,
+  "pdf_sha256": "ab41bc1838216fb199d3ceebf0cd975bf3d159e8364f78b671a03d384f99992d",
+  "source_url": "https://reformship.github.io/pages/3competition/4mcm/MCM%20Outstanding/2022/C/2200401.pdf#page=17",
+  "award_url": "https://www.contest.comap.com/undergraduate/contests/mcm/contests/2022/results/",
+  "data_sha256": "b830f91167122373953944a141b1deb2e089259bd77189183894800d460b3b09",
+  "original_sha256": "d377ba55262c98dc1b688c116e137e00dd36cc2c1da71df00b8c4ae276088e30",
+  "chart_type": "六个决策时点的百分比堆叠条形图",
+  "evidence": "digitized",
+  "question": "六次配置如何从现金转向比特币？哪个时点首次超过四分之三，第三期开头的集中度有多高？",
+  "encoding": "横条全长为总资产；三段从左到右是现金、黄金、比特币，配色在各阶段恒定。忠实版保留原稿的逆序阅读、斜面与原有字样。",
+  "data_basis": "在原图的 5,305 像素宽内嵌画稿上取六条正面色带，以现金、黄金、比特币的颜色判定分界，按条宽换算至 0.1 个百分点。极窄色段受色块边缘的像素混色影响。原图把 Bitcoin 写作 Gitcoin，正文及图 10 图注均指 Bitcoin。",
+  "reading": "开始时全为现金。比特币在第一期末约占 66.2%，第二期初约为 78.8%，首次越过 75%；第三期初约为 99.2%。",
+  "refinement": "同一基线上绘六根横向浅立体百分比堆叠柱，去掉黑框。各段正面宽度对应份额，端面沿用末段资产色，两处读数沿用上一版。"
+}

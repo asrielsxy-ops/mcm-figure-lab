@@ -1,0 +1,29 @@
+{
+  "team": "2220714",
+  "year": 2022,
+  "problem": "E",
+  "award": "O",
+  "figure": "6.3",
+  "pdf_page": 18,
+  "crop": [
+    116.9000015258789,
+    547.9439697265625,
+    478.04998779296875,
+    750.0439453125
+  ],
+  "crop_scale": 3,
+  "pdf_sha256": "013b96e5133c307c2af9eed462ee22d89ce207d7a10d04a9c32ede87f297f808",
+  "original_sha256": "3959466d4a6c918f68c274ae09d70796e41f12171b9a413f9a5367e48139ebf4",
+  "source_xref": 149,
+  "source_url": "https://reformship.github.io/pages/3competition/4mcm/MCM%20Outstanding/2022/E/2220714.pdf#page=18",
+  "award_url": "https://www.contest.comap.com/undergraduate/contests/mcm/contests/2022/results/",
+  "question": "同一组轮伐年限和采伐比例可用于两种用途的森林。比较各候选组合的综合得分，分别找出两种用途的最高分方案，并判断测得的最优轮伐年限、采伐比例是否相同。",
+  "printed_page": 18,
+  "chart_type": "并列的离散决策得分矩阵",
+  "evidence": "paper-reported",
+  "encoding": "行对应采伐比例，列对应轮伐年限，各森林用途分别绘制完整 6×4 候选集合。",
+  "reading": "观赏林的最高分为 74.85（40%、20 年），经济林为 77.42（60%、20 年）。两者最优轮伐期均为 20 年，经济林对应的采伐比例高 20 个百分点。",
+  "data_basis": "从图 6.3a、6.3b 逐格转录 48 个印刷分数，保留显示精度。只比较两幅各自给出的 24 个离散候选；同页上方图 6.2 属于另一评价情境。",
+  "refinement": "两类森林共用一个 0–80 分色标，放在最右端。保留两个最佳方案的细框。",
+  "data_sha256": "d73ba46eccf7dde4b03df91008a0eabca6821d609e8fa2740ac542c74687a2f9"
+}

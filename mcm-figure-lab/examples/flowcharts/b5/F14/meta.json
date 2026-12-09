@@ -1,0 +1,36 @@
+{
+  "year": "2022",
+  "team": "2216618",
+  "problem": "E",
+  "award": "O",
+  "school": "Tsinghua University",
+  "source_url": "https://reformship.github.io/pages/3competition/4mcm/MCM%20Outstanding/2022/E/2216618.pdf",
+  "sha256": "e8de5391927a6605ea161a8bc928a58f114476448c7a5d543e484ad79d2021f1",
+  "award_url": "https://www.contest.comap.com/undergraduate/contests/mcm/contests/2022/results/",
+  "pdf_page": 8,
+  "printed_page": 8,
+  "figure": "3",
+  "crop": [
+    86.4000015258789,
+    416.3628845214844,
+    511.5933837890625,
+    526.0830688476562
+  ],
+  "crop_scale": 3,
+  "original_sha256": "1213211011d1e2c9db265f6efdced27867bc26392851138ae7ede070fdfa491a",
+  "title": "木制品回收与新料补充",
+  "title_en": "Wood products in a recovery loop",
+  "reading": "追踪一份木料：采伐进入生产；经过使用寿命后，回收部分回到生产，其余部分离开循环。",
+  "theme_evidence": "原图画出树木和原木、木板、纸张、废料。回收箭头从报废前的产品池回到新一轮生产，终点处两层产品图形分别代表回收与原生碳。",
+  "data_basis": "图3、PDF第8页式(7)至(9)。x为示意使用年限，α为图中回收率；正文按产品类别写作αᵢ。没有采用假设估计的实测数量。",
+  "refinement": "保留回收回路，将回收线与一次性进出流分色，终点直接画出离开循环的废料，分组内部以简短阶段名统领实物。",
+  "description_en": "A harvested tree supplies primary material for a product class. After its service life the product stream splits into recovered material that returns to production and unrecovered wood waste.",
+  "faithful_departures": "木材、树与纸张由原生形状简化；回收曲线由分段绑定的连接线构成。原图双边空心箭头改用单笔实线。",
+  "verified_award": {
+    "team": "2216618",
+    "designation": "Outstanding Winner",
+    "official_pdf": "https://www.contest.comap.com/undergraduate/contests/mcm/contests/2022/results/2022_ICM%20Problem_E_Results.pdf#page=2",
+    "pdf_page": 2,
+    "pdf_sha256": "67ceef789afd76ca4dee20a9f9328cc184e89867cf300f30fbf1288272758a2f"
+  }
+}

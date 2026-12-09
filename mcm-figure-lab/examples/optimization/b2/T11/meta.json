@@ -1,0 +1,51 @@
+{
+  "team": "2216547",
+  "year": 2022,
+  "problem": "A",
+  "award": "O",
+  "figure": "19",
+  "pdf_page": 21,
+  "printed_page": 20,
+  "source_url": "https://reformship.github.io/pages/3competition/4mcm/MCM%20Outstanding/2022/A/2216547.pdf#page=21",
+  "award_url": "https://www.contest.comap.com/undergraduate/contests/mcm/contests/2022/results/",
+  "crop": [
+    126.06499481201172,
+    573.8847045898438,
+    466.2322692871094,
+    636.0040283203125
+  ],
+  "crop_scale": 4,
+  "pdf_sha256": "eb7ec0147ca12e4f3e719608fcd5f4aac7e2fd01e09942943769e790a509f143",
+  "data_sha256": "d4b68edca23af05f35eaff89595e99a736160b09d417ef3ade71e4e9e528f8f7",
+  "original_sha256": "9e370b8c01bcb2fc0e7e986d77e675144ede964bc33a5860e8c6a5a152dae040",
+  "native_xref": 89,
+  "question": "同一路线上，团队采用模拟选出的轮换领骑策略，个人按个人策略骑行。两组功率沿同一显示路线取点，原稿未给公里刻度。比较两种策略前段低谷出现的位置、对应功率，以及路程中点哪种策略的功率较高。原文报告团队与个人完赛时间分别为 22 分 36 秒、24 分 25 秒。",
+  "chart_type": "相同路线的团体与个人功率轨迹",
+  "reading": "前段低谷分别在显示路程约 10%（团队）和 13%（个人），均约 75 W。中点个人约 260 W，高于团队的约 190 W。原文的团队完赛用时短 1 分 49 秒。",
+  "data_basis": "图 19 的两条彩线分别按各自纵轴取色读数。沿第一到最后一个着色位置等距取 401 处，横轴只表示图中轨迹的相对位置。完赛时间取该图下方正文。",
+  "accuracy": "每个纵向像素分别约 2.9 W、3.8 W，图线中心受抗锯齿和采样位置影响；功率结论取约数。没有公里刻度。",
+  "refinement": "把同一路线、同一单位的两组功率叠入共同坐标框，保留红绿系列色并用实线和虚线帮助辨认。",
+  "calibration": {
+    "x_native": [
+      94,
+      1191
+    ],
+    "team_ticks_native_y": [
+      48.5,
+      118.2
+    ],
+    "team_tick_values_w": [
+      300,
+      100
+    ],
+    "individual_ticks_native_y": [
+      165.5,
+      218.5
+    ],
+    "individual_tick_values_w": [
+      400,
+      200
+    ],
+    "horizontal_definition": "linear normalized fraction of displayed path, not calibrated distance"
+  }
+}

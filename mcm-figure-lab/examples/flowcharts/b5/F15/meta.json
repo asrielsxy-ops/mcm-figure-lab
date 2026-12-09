@@ -1,0 +1,36 @@
+{
+  "year": "2023",
+  "team": "2330610",
+  "problem": "Z",
+  "award": "O",
+  "school": "University of Science and Technology of China",
+  "source_url": "https://reformship.github.io/pages/3competition/4mcm/MCM%20Outstanding/2023/Z/2330610.pdf",
+  "sha256": "c934bc8e9a7b62b6878ec0c4b40b76b5a03356589662b814da692e43dd8d3f91",
+  "award_url": "https://www.contest.comap.com/undergraduate/contests/mcm/contests/2023/results/",
+  "pdf_page": 6,
+  "printed_page": 6,
+  "figure": "4.1",
+  "crop": [
+    92.1500015258789,
+    431.0,
+    502.9499816894531,
+    617.1900024414062
+  ],
+  "crop_scale": 3,
+  "original_sha256": "6f2fa54703ec0518d1e5f1727c881e7159a4c74e87c0611c39e62401c497c2e2",
+  "title": "奥运项目的四年轮转",
+  "title_en": "A four-year Olympic programme rotation",
+  "reading": "沿顺时针环走过夏、秋、冬与空档年，再回到下一轮夏季。夏季保留田径、三项球类与水上项目；其余原夏季项目分给秋季，冬季项目维持原计划。",
+  "theme_evidence": "原图在四段年轮旁画出划艇、射箭与冬季运动等项目。图标把哪些比赛保留、哪些转到新设的秋季运动会落实到对应年份。",
+  "data_basis": "PDF第6–7页与图4.1。这里描述论文提出的奥运周期设想。图下注脚3将原图的标志来源标为奥运网站。本组以独立的原生几何运动人物重绘，不复用标志。",
+  "refinement": "四段轮换铺成可横向读的年表；运动项目就地分组，第4年保留空日历与折返回到首年的线。",
+  "description_en": "A proposed calendar splits the current Summer programme between two editions, retains Winter events in year three and leaves the fourth year open. The sports pictograms identify each assignment.",
+  "faithful_departures": "保留四色年轮、中央地球与三组运动项目。项目图标重画，轮内文字在圆环上横排便于阅读，右下标签沿用原意简写。",
+  "verified_award": {
+    "team": "2330610",
+    "designation": "Outstanding Winner",
+    "official_pdf": "https://www.contest.comap.com/undergraduate/contests/mcm/contests/2023/results/2023_ICM_Problem_Z_Results.pdf#page=2",
+    "pdf_page": 2,
+    "pdf_sha256": "a7aa015ea1743349bd429f1a999ec675fb37e7aca3903b6116c51c4708ce3ef9"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "team": "2211922",
+  "year": 2022,
+  "problem": "B",
+  "award": "O",
+  "figure": "10",
+  "pdf_page": 15,
+  "printed_page": 14,
+  "crop": [
+    145,
+    143,
+    487,
+    308
+  ],
+  "crop_scale": 3,
+  "source_url": "https://reformship.github.io/pages/3competition/4mcm/MCM%20Outstanding/2022/B/2211922.pdf#page=15",
+  "award_url": "https://www.contest.comap.com/undergraduate/contests/mcm/contests/2022/results/",
+  "pdf_sha256": "3464d7e09fc66abc338aee22127d8662a813040a11a52ad70c8abe9f34342915",
+  "original_sha256": "cbcdc1b93c49bf64e9ca95975cc9ae3772813eddc663048ce1341caeac5b332a",
+  "data_sha256": "b4fa941ba682155647a23cfc50f7e5b3b0454f48dc3c82c8b5dd5eb7d06cda82",
+  "question": "五个州按优化方案获得发电用水和一般用水。已有各州按用途分配的水量，均使用同一数量单位。请使读者可以逐州对照两种用途，找出用水规模最大的州，以及一般用水超过发电用水最多的州。",
+  "chart_type": "最优供水方案的分州分组柱",
+  "evidence": "paper-reported",
+  "encoding": "州别为横轴，两种用途并列共用零线，纵轴为百万立方米。图上沿用原稿彩蓝和珊瑚两种用途色。",
+  "reading": "加州的两项总和最高，约 1.736 亿立方米。新墨西哥州一般用水超过发电用水约 1,518 万立方米，为五州最大差额。",
+  "data_basis": "核对图 10 与附录 9.3.2（PDF 第 23 页）的十个整数。图轴只写 million；结合模型水量的立方米单位，将表值除以一百万作图。",
+  "refinement": "保留五州顺序和并列柱，在新墨西哥州的一对柱旁用短括号标明差额；轴标写明单位，省去原图的通用标题。",
+  "numeric_qa": {
+    "max_total_m3": 173581427,
+    "largest_general_minus_power_m3": 15180087
+  }
+}

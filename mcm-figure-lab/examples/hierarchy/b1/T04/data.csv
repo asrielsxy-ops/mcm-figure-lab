@@ -1,0 +1,12 @@
+service_family,reported_family_weight,indicator,reported_indicator_weight
+Provisioning services,0.2591,Food production,0.0705
+Provisioning services,0.2591,Raw material production,0.1038
+Provisioning services,0.2591,Water supply,0.1063
+Regulating services,0.2647,Gas regulation,0.1157
+Regulating services,0.2647,Solid regulation,0.0743
+Regulating services,0.2647,Water regulation,0.1089
+Biotope services,0.1900,Soil conservation,0.1189
+Biotope services,0.1900,Pest control,0.0348
+Biotope services,0.1900,Biodiversity protection,0.0438
+Cultural services,0.2862,Recreation and tourism,0.1293
+Cultural services,0.2862,Performance and art,0.0937

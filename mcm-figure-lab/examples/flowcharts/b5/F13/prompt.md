@@ -1,0 +1,1 @@
+Show three sea lamprey cohorts on a shared Year 0–7 calendar. Distinguish larvae, juveniles and adults, and trace both migrations between freshwater and the ocean. The cohorts start in years 0, 1 and 2.

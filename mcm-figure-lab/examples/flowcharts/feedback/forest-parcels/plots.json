@@ -1,0 +1,65 @@
+{
+  "source": "Team 2223495, Fig. 4 (Whole process forest wood), PDF p. 8",
+  "key": {
+    "A": "Juvenile",
+    "B": "Middle-aged",
+    "C": "Near-mature",
+    "D": "Mature",
+    ".": "Cleared"
+  },
+  "grid_size": [
+    6,
+    6
+  ],
+  "before": [
+    "ADABAA",
+    "ACBADB",
+    "BADCBA",
+    "ADCDCB",
+    "BCBCBA",
+    "AABAAB"
+  ],
+  "after": [
+    "A.ABAA",
+    "ACBA.B",
+    "BA.CBA",
+    "A.C.CB",
+    "BCB.BA",
+    "AABAAB"
+  ],
+  "recovery": [
+    "BABCBB",
+    "BDCBAC",
+    "CBADCB",
+    "BADADC",
+    "CDCACB",
+    "BBCBBC"
+  ],
+  "harvested_sites_one_based": [
+    [
+      1,
+      2
+    ],
+    [
+      2,
+      5
+    ],
+    [
+      3,
+      3
+    ],
+    [
+      4,
+      2
+    ],
+    [
+      4,
+      4
+    ],
+    [
+      5,
+      4
+    ]
+  ],
+  "note": "Each entry represents one schematic parcel. Indices retain the same origin, cell size and orientation across stages."
+}

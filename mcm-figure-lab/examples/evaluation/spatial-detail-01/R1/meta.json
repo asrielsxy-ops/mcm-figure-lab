@@ -1,0 +1,39 @@
+{
+  "team": "2509557",
+  "year": 2025,
+  "problem": "B",
+  "award": "O",
+  "figure": "12",
+  "pdf_page": 21,
+  "crop_pdf_points": [
+    107,
+    159,
+    257,
+    305
+  ],
+  "scale": 3,
+  "pdf_sha256": "3cd881dc32e9481e836a4ed19e14ff686d9444d6b5ebe954807c032fc874cfbd",
+  "award_url": "https://www.contest.comap.org/undergraduate/contests/mcm/contests/2025/results/",
+  "source_url": "https://raw.githubusercontent.com/Jackksonns/MCM-ICM-Outstanding-Papers/main/2025/B/2509557.pdf#page=21",
+  "source_crop_sha256": "53b695f56b1c6e970e5513339f4d0afd73399d406aa93933c95ad8b92bbb9917",
+  "approximation": "图 12 部分后排柱受遮挡。取同页图 13 相同系列的色带边界之差并与可见柱校对。约 60 个估读值，单值约 ±10、两值之差约 ±20。",
+  "assessment": {
+    "title": "连续二十季的游客与两项收入",
+    "scope": "新论文留出",
+    "task": "逐季查三项指标，并比较 2020 年客流下降和 2024 年两个季度的收入差。人数和收入分别保留自己的单位。",
+    "result": "从图读出 2020 年第一至第三季约减少 140 百万人。2024 年第一季游客较少、旅游收入较高，住宿收入约高 60 个十亿货币单位。",
+    "contrast": "原稿将季度、指标、数值排成立体柱阵。首次作答自选共用季度轴的三行点线图，读数正确，未命中立体图型。",
+    "basis": "图 12 部分后排柱受遮挡。取同页图 13 相同系列的色带边界之差并与可见柱校对。约 60 个估读值，单值约 ±10、两值之差约 ±20。",
+    "scores": [
+      2,
+      2,
+      2,
+      2
+    ],
+    "family": false,
+    "supplement": {
+      "result": "年度走势和二十个季度都保留。图下方的数列可查到游客约减少 140 百万人，以及 2024 年两个季度住宿收入相差约 60 个十亿货币单位。",
+      "contrast": "执行了真实三维正交投影，用三层折线代替论文的三层柱。层距在此视角下较浅，精确读数依赖附表；图表混排和底部说明偏离既有偏好。"
+    }
+  }
+}

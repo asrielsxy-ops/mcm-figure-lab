@@ -1,0 +1,48 @@
+{
+  "year": "2024",
+  "team": "2424371",
+  "problem": "A",
+  "award": "O",
+  "award_evidence_url": "https://www.contest.comap.org/undergraduate/contests/mcm/contests/2024/results/",
+  "paper_index_url": "https://www.comap.org/membership/member-resources/item/resource-availability-and-sex-ratios",
+  "source_url": "https://reformship.github.io/pages/3competition/4mcm/MCM%20Outstanding/2024/A/2424371.pdf",
+  "sha256": "0cfecfbe2ddb1c17a00b587d85fa378d1c6043485d2d642e1bdc99d158b5a4f3",
+  "source_pdf_path": "work/flow5/F13/alternate-paper.pdf",
+  "catalog_sha256": "6250d11d77adab60346ce030a1241e8261ad2765e45dc148a69433e26321188c",
+  "catalog_source_url": "https://raw.githubusercontent.com/Jackksonns/MCM-ICM-Outstanding-Papers/main/2024/A/2424371.pdf",
+  "catalog_pdf_path": "outputs/美赛科研绘图本地底稿/papers/2024/O_A_2424371.pdf",
+  "award_url": "https://www.contest.comap.org/undergraduate/contests/mcm/contests/2024/results/",
+  "award_pdf_url": "https://www.contest.comap.org/undergraduate/contests/mcm/contests/2024/results/2024_MCM_Problem_A_Results.pdf#page=2",
+  "figure": "3",
+  "pdf_page": 6,
+  "printed_page": 6,
+  "crop": [
+    134.427001953125,
+    387.448974609375,
+    474.5880126953125,
+    575.8309936523438
+  ],
+  "crop_scale": 3,
+  "original_sha256": "b6ebeb742ae3575145ecb9caa109745bc29d8c27ed276b33142c7fc827878438",
+  "title": "七鳃鳗的世代与河海迁徙",
+  "title_en": "Sea lamprey cohorts and migration",
+  "description_en": "Three staggered cohorts share the same calendar. Larval silhouettes give way to juveniles and adults. Two migrations link river and ocean habitats.",
+  "figure_caption": "Figure 3: the life history of the sea lampreys",
+  "theme_evidence": "原图中幼体、成体和卵直接占据各世代所处的年份格，河流、海洋及反向迁徙与出生年和末年年龄可以逐行阅读。",
+  "reading": "三行分别从第 0、1、2 年开始，在第 7 年时为 7、6、5 岁。分清模型共享的日历年和每个世代自己的年龄。",
+  "data_basis": "模型时间表，非实测数量。交叉目检两份第 6 页均为 Team # 2424371，Page 6 of 25，Figure 3: the life history of the sea lampreys；均有三个世代、Year 0–7 和两次迁徙。清晰版另有可抽取页码、队号和同一图题。COMAP 官方 2024 A 成绩第 2 页将该队列为 Outstanding Winner，并记载 SIAM Award。",
+  "refinement": "保留三行共用时间轴和两种过渡阶段。上方用连续河道、波面和产卵点承接去程和返程。",
+  "faithful_departures": "用可编辑原生自由形统一描绘弯曲的鳗身，保留各阶段的姿态、分区色、三行起点、死亡与繁殖箭头。",
+  "core_edges": [
+    "Larval river years → juvenile migration to the ocean",
+    "Adult ocean phase → river spawning grounds",
+    "Spawning in years 0, 1 and 2 → ages 7, 6 and 5 in year 7"
+  ],
+  "verified_award": {
+    "team": "2424371",
+    "designation": "Outstanding Winner",
+    "official_pdf": "https://www.contest.comap.com/undergraduate/contests/mcm/contests/2024/results/2024_MCM_Problem_A_Results.pdf#page=2",
+    "pdf_page": 2,
+    "pdf_sha256": "2917f28adcb8fdd52eda13f379f4047d6e35c0663aff705a66856db763ee2d63"
+  }
+}

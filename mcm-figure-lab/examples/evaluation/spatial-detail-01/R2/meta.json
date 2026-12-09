@@ -1,0 +1,39 @@
+{
+  "team": "2618526",
+  "year": 2026,
+  "problem": "A",
+  "award": "O",
+  "figure": "9",
+  "pdf_page": 18,
+  "crop_pdf_points": [
+    98,
+    68,
+    525,
+    416
+  ],
+  "scale": 3,
+  "pdf_sha256": "a15b1805cf54dffce3131eec5e9db0378ea1c9d5afa069101dabe9273fd451f7",
+  "award_url": "https://www.contest.comap.com/undergraduate/contests/mcm/contests/2026/results/2026_MCM_Problem_A_Results.pdf#page=2",
+  "source_url": "https://raw.githubusercontent.com/zenith8366/MCM-ICM-A/main/2026%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96/2618526_%E6%81%A2%E5%A4%8D%E6%9D%83%E9%99%90.pdf#page=18",
+  "source_crop_sha256": "fdcebf0a13de99513526b9e0f957055a10d05aa1549caac68acc0f10abd92e6c",
+  "approximation": "仅从原图可标定的轻负载带估读 4 档功率 × 10 个温度，共 40 点，单点误差约 ±10 分钟。原图中高功率下的失效边界超出本题数据范围。",
+  "assessment": {
+    "title": "温度和轻负载功率怎样共同影响电池续航",
+    "scope": "整道赛题留出",
+    "task": "比较两个等长升温区间的续航增益，并在同一温度比较加大负载造成的损失。",
+    "result": "1.00 W 下两次升温约增加 30 和 10 分钟。10 °C 时升至 1.84 W 约损失 225 分钟。暖区的小增量与估读误差同量级。",
+    "contrast": "原图以温度和功率为底面、续航为高度。盲画自选四条按功率区分的共轴折线；能直接比较采样点，两条底轴形成的响应面没有在首次作答中体现。",
+    "basis": "仅从原图可标定的轻负载带估读 4 档功率 × 10 个温度，共 40 点，单点误差约 ±10 分钟。原图中高功率下的失效边界超出本题数据范围。",
+    "scores": [
+      2,
+      2,
+      2,
+      2
+    ],
+    "family": false,
+    "supplement": {
+      "result": "四个锚点约为 475、505、515 和 280 分钟。图中两条截线支持核对三处差值；暖区的 10 分钟增益只宜看量级。",
+      "contrast": "在 4 × 10 采样网格上作三维曲面。橙线突出 1.00 W 的升温响应，蓝线突出 10 °C 的负载响应。测验只覆盖原稿中可可靠读出的轻负载部分。"
+    }
+  }
+}

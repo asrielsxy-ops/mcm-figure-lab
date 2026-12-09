@@ -1,0 +1,30 @@
+{
+  "title": "两种温度下的续航敏感性与效应离散度",
+  "team": "2608797",
+  "year": 2026,
+  "problem": "A",
+  "award": "O",
+  "figure": 8,
+  "pdf_page": 17,
+  "printed_page": 16,
+  "crop": [
+    95.4010009765625,
+    101.07911682128906,
+    516.60009765625,
+    338.5899963378906
+  ],
+  "crop_scale": 3,
+  "scope": "整篇新论文留出，赛题此前已用",
+  "holdout_level": "paper",
+  "source_url": "https://raw.githubusercontent.com/Hotpot83/MCM-2025-2026/0c8106d3c5b84b833b249678cfda2f507a9bc2f0/A%20-%20Modeling%20Smartphone%20Battery%20Drain/2608797.pdf#page=17",
+  "award_url": "https://www.contest.comap.org/undergraduate/contests/mcm/contests/2026/results/index.html",
+  "pdf_sha256": "93fb96d09ec482ce4b26d61f7f5626879085ae19d68f3505c16125bd6edc341d",
+  "data_sha256": "e2e2ca1b50487c2a22b6a1c471b880a3bf918eca042761c46a1d8e44e69b8ea8",
+  "original_sha256": "53169a9c088922497be4506e63fd763397ba36a5f955498d519a175363c47a5b",
+  "reading": "DC-DC 效率的低温 μ* 最大（1.35）。欧姆活化能从常温 0.05 升至低温 1.02，增量 0.97 为最大，其低温 σ 亦最高（0.48）。",
+  "data_basis": "抄录同篇表 3（PDF 第 16 页）的全部 5×3 个印刷值。图 8 低温 μ* 的最后两根柱约为 0.42、0.25，而表中为 0.58、0.42；本题据表，σ 五个读数与柱高一致。",
+  "question": "两种温度下的续航敏感性与效应离散度",
+  "chart_type": "两个并列面板：雷达图对照两温度的 μ*，并列柱对照低温 μ* 与 σ。",
+  "evidence": "transcribed-table-discrepancy-documented",
+  "reviewed_revision": "采用五轴圆形雷达叠加两温度的平均绝对基本效应。右栏同序分组柱显示低温均值与离散度，取数口径为论文表 3。"
+}

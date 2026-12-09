@@ -1,0 +1,14 @@
+{
+  "year": 2021,
+  "problem": "E",
+  "team": "2119893",
+  "award": "O",
+  "figure": "7–8",
+  "pdf_page": 16,
+  "source_url": "https://reformship.github.io/pages/3competition/4mcm/MCM%20Outstanding/2021/E/2119893.pdf",
+  "official_url": "https://www.contest.comap.com/undergraduate/contests/mcm/contests/2021/results/2021_ICM%20Problem_E_Results.pdf#page=2",
+  "data_basis_zh": "PDF 第 15 页表 3 共 20 个印刷分项数值，保留原有三位小数。第 16 页图 7–8 分别为希腊、肯尼亚，展示相同五个分项。原文 §3.1.2 统一无量纲与方向，高者表示该分项的模型表现较好。分项不构成百分比；表末综合值 V 有其模型权重，未混入分项。正文将前页表误称表 2；此处按表上印刷编号表 3。",
+  "status": "reviewed_revision_after_unblinding",
+  "source_table_sha256": "4b6ba735096261f876db001f8f49d2fd4788bfb1b4a5aac2def75150c265345c",
+  "revision_zh": "两国共用 0–1 量表。按论文表 3 作图，肯尼亚 Society 从 0.521 升至 0.720。原图 8 的优化值标为 0.472。"
+}

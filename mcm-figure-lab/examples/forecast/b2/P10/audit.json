@@ -1,0 +1,50 @@
+{
+  "series_count": 4,
+  "annual_positions_per_series": 41,
+  "approx_kg_at_year_55_total": {
+    "normal": 416.477938,
+    "severe": 500.239498
+  },
+  "years_severe_exceeds_normal_by_metric": {
+    "total": [
+      55
+    ],
+    "individual": [
+      41
+    ]
+  },
+  "fonts": [
+    "Times New Roman Bold",
+    "Times New Roman Regular"
+  ],
+  "selectable_labels": 42,
+  "vector_paths": [
+    244,
+    246
+  ],
+  "innovation_bbox_in_3x_crop_px": [
+    498,
+    144,
+    516,
+    461
+  ],
+  "two_way_99pct_series_colour_distance_px_at_3x": {
+    "normal_total": [
+      0.0,
+      0.0
+    ],
+    "severe_total": [
+      0.0,
+      0.0
+    ],
+    "normal_individual": [
+      0.0,
+      0.0
+    ],
+    "severe_individual": [
+      0.0,
+      0.0
+    ]
+  },
+  "grey_text_font_match": "Source TimesNewRomanPSMT / TimesNewRomanPS-BoldMT; plot uses Times New Roman where installed, with serif fallbacks."
+}

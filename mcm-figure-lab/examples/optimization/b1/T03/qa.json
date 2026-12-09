@@ -1,0 +1,17 @@
+{
+  "faithful.pdf": {
+    "vector_marks": 37,
+    "raster": 0,
+    "all_fonts_embedded": true,
+    "curve_data_rows": 244
+  },
+  "variant.pdf": {
+    "vector_marks": 37,
+    "raster": 0,
+    "all_fonts_embedded": true,
+    "curve_data_rows": 244
+  },
+  "native_curve_y_median_error_px": 0.5,
+  "native_curve_y_p95_error_px": 1.5,
+  "native_curve_y_max_error_px": 13.0
+}

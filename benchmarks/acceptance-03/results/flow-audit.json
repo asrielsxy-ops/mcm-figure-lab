@@ -1,0 +1,126 @@
+{
+  "Q03": {
+    "original_labels": [
+      "Start",
+      "Initialize Lagrange multiplier",
+      "Construct Bound constrained problem",
+      "Initialize PSO parameters",
+      "Initialize the personal best particle and global best particle",
+      "Update the positions and velocities of the particles",
+      "Update the fitness, the personal best particle and global best particle",
+      "Select the swarm previous best position as the initial point and update it by using Fletcher-Reeves conjugate gradient algorithm",
+      "PSO stopping criterion",
+      "NO",
+      "YES",
+      "Lagrange stopping criterion",
+      "NO",
+      "YES",
+      "Output fgbest and gbest",
+      "End"
+    ],
+    "chart_labels": [
+      "Start",
+      "Set Lagrange",
+      "multiplier",
+      "Construct the",
+      "bounded problem",
+      "Set particle swarm",
+      "parameters",
+      "Initialize personal",
+      "and global bests",
+      "Update particle positions",
+      "and velocities",
+      "Evaluate fitness and update",
+      "personal and global bests",
+      "Refine the prior swarm best with",
+      "Fletcher–Reeves conjugate gradient",
+      "Swarm stop",
+      "condition met?",
+      "Multiplier stop",
+      "condition met?",
+      "Return best total ROI",
+      "objective and corresponding",
+      "annual investment vector",
+      "End",
+      "No",
+      "Yes",
+      "No",
+      "Yes"
+    ],
+    "original_words": 73,
+    "chart_words": 62,
+    "width_mm": 170.0,
+    "questions": [
+      "同一次迭代中，粒子移动之后做什么？局部细化从哪里开始？",
+      "第一道停止判定失败后，回到哪一步？通过后去哪里？",
+      "第二道停止判定失败后，回到哪里？接着必须重做什么？",
+      "到哪一步才结束？返回哪两个量？"
+    ],
+    "responses": [
+      "更新粒子位置和速度后，先评价适应度，更新个体最优和全局最优，再用 Fletcher–Reeves 共轭梯度法做局部细化。细化框把起点写作 prior swarm best（先前的粒子群最优解），未指明它具体属于哪一轮。",
+      "第一道判定检查粒子群的停止条件。未满足时，沿右侧回线回到“更新粒子位置和速度”；满足时，向左进入拉格朗日乘子的停止判定。",
+      "乘子停止条件未满足时，回到“设置拉格朗日乘子”。接着重新构建有界问题，设置粒子群参数，重新初始化个体最优和全局最优，再进入粒子更新。",
+      "粒子群停止条件和乘子停止条件依次满足后，返回最优总投资回报率（ROI）目标值及其对应的年度投资向量，然后结束。"
+    ],
+    "checks": [
+      "完整",
+      "完整",
+      "完整",
+      "完整"
+    ],
+    "comment": "读者按箭头找到位置和速度更新后的适应度评估、个体与全局最优刷新，以及从先前群体最优开始的 Fletcher–Reeves 共轭梯度精修。其对 prior 的谨慎解释与材料相符。右侧 No 回边直达位置和速度更新，Yes 从右向左进入乘子测试。乘子 No 回到设置乘子，随后重建有界问题、重设群参数与初始最优；连续通过两个判定才输出最佳总 ROI 目标值及对应年度投资向量，再达 End。两条折返均可从图面独立追到。",
+    "style": "首稿62词，原图73词。并列写明 positions and velocities、personal and global bests，以及保留 prior swarm best，可区分每次重做的操作和精修起点。两个判定各自的 Yes/No 也有明确归属。输出框略密，可将“Return best total ROI objective and corresponding annual investment vector”缩为“Return best total ROI and its annual investment vector”，两个输出及对应关系仍清楚。"
+  },
+  "Q06": {
+    "original_labels": [
+      "Renewable Resources",
+      "Nonrenewable Resources",
+      "Artificial Replenishment",
+      "Water available",
+      "I",
+      "A",
+      "R",
+      "Waste"
+    ],
+    "chart_labels": [
+      "Renewable",
+      "resources",
+      "Nonrenewable",
+      "resources",
+      "Artificial",
+      "replenishment",
+      "Available water",
+      "Industry",
+      "Agriculture",
+      "Residential use",
+      "Waste",
+      "Supply",
+      "Withdrawal",
+      "Reuse",
+      "Consumed portion"
+    ],
+    "original_words": 12,
+    "chart_words": 18,
+    "width_mm": 170.0,
+    "questions": [
+      "外部有哪些供水来源，它们的流向是什么？",
+      "哪些部门取水？请逐个写出取水的起点和终点。",
+      "对每个部门，使用之后能读出哪些去向？",
+      "怎样从图上区分外部补水和回用水？图面能否读出回用比例？"
+    ],
+    "responses": [
+      "可再生水资源、不可再生水资源和人工补水各有一支向下的箭头，三者都流入“可用水”。",
+      "三条取水路径分别是可用水→工业、可用水→农业、可用水→居民用水。",
+      "工业用水后，一部分回到可用水，一部分流向 Waste；农业也是一部分回到可用水，一部分流向 Waste；居民用水同样分为这两个去向。图把流向 Waste 的部分标为 Consumed portion（耗用部分）。",
+      "外部供水用紫色实线，从上方三个来源向下进入可用水；回用水用绿色虚线，从三个用水部门向上返回可用水。图中没有流量或百分比，读不出回用比例。"
+    ],
+    "checks": [
+      "完整",
+      "完整",
+      "完整",
+      "完整"
+    ],
+    "comment": "三支外部供给箭头均止于 Available water。蓝色实线从水池依次到 Industry、Agriculture、Residential use，各部门用自己的绿色虚线回池，并各有橙色向下箭头止于 Waste。中央用一次 Reuse 和 Consumed portion 就能识别三组平行路径，读者逐一确认了起点、回用去向和耗用终点。人工补给来自外部，回用来自已取水的部门；线无对应数量标尺。",
+    "style": "首稿18词，原图12词。Industry、Agriculture、Residential use 的全称取代原图 I/A/R，四类转移各标一次并配方向，共用标签避免三次复写。若要再省一词，Residential use 可缩成 Residential，与同列两个部门名配读；保留现有全称也有助于识别。Consumed portion 明确只有耗用部分进入 Waste，不宜压成与终点重复的 Waste。"
+  }
+}

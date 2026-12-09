@@ -1,0 +1,806 @@
+{
+  "canvas": {
+    "width": 1100,
+    "height": 660
+  },
+  "nodes": [
+    {
+      "id": "Rank name",
+      "label": "Rank",
+      "x": 60,
+      "y": 147,
+      "w": 285,
+      "h": 43,
+      "kind": "text",
+      "font_size": 31,
+      "font_family": "Georgia",
+      "bold": true,
+      "text_color": "#332C29"
+    },
+    {
+      "id": "Percentage name",
+      "label": "Percentage",
+      "x": 406,
+      "y": 147,
+      "w": 285,
+      "h": 43,
+      "kind": "text",
+      "font_size": 31,
+      "font_family": "Georgia",
+      "bold": true,
+      "text_color": "#332C29"
+    },
+    {
+      "id": "Judges’ Save name",
+      "label": "Judges’ Save",
+      "x": 752,
+      "y": 147,
+      "w": 285,
+      "h": 43,
+      "kind": "text",
+      "font_size": 31,
+      "font_family": "Georgia",
+      "bold": true,
+      "text_color": "#332C29"
+    },
+    {
+      "id": "Rank input",
+      "label": "Judge rank + fan rank",
+      "x": 60,
+      "y": 220,
+      "w": 285,
+      "h": 38,
+      "kind": "text",
+      "font_size": 21,
+      "font_family": "Arial",
+      "bold": true,
+      "text_color": "#332C29"
+    },
+    {
+      "id": "Sum",
+      "label": "rⱼ(i) + rꜰ(i)",
+      "x": 86,
+      "y": 276,
+      "w": 233,
+      "h": 57,
+      "kind": "round",
+      "font_size": 28,
+      "font_family": "Cambria",
+      "bold": false,
+      "text_color": "#332C29",
+      "fill": "#FFF9E6",
+      "border": "#CA9D38"
+    },
+    {
+      "id": "Worst rank",
+      "label": "Eliminate the worst\ncombined rank",
+      "x": 58,
+      "y": 383,
+      "w": 288,
+      "h": 71,
+      "kind": "text",
+      "font_size": 23,
+      "font_family": "Arial",
+      "bold": true,
+      "text_color": "#332C29"
+    },
+    {
+      "id": "Percent input",
+      "label": "Judge share + fan share",
+      "x": 400,
+      "y": 220,
+      "w": 298,
+      "h": 38,
+      "kind": "text",
+      "font_size": 21,
+      "font_family": "Arial",
+      "bold": true,
+      "text_color": "#332C29"
+    },
+    {
+      "id": "Percentage score",
+      "label": "½ (Jᵢ / ΣJ) + ½ Fᵢ",
+      "x": 421,
+      "y": 276,
+      "w": 258,
+      "h": 57,
+      "kind": "round",
+      "font_size": 25,
+      "font_family": "Cambria",
+      "bold": false,
+      "text_color": "#332C29",
+      "fill": "#FFF2EF",
+      "border": "#CE8370"
+    },
+    {
+      "id": "Lowest share",
+      "label": "Eliminate the lowest\ncombined share",
+      "x": 404,
+      "y": 383,
+      "w": 287,
+      "h": 71,
+      "kind": "text",
+      "font_size": 23,
+      "font_family": "Arial",
+      "bold": true,
+      "text_color": "#332C29"
+    },
+    {
+      "id": "Save qualifier",
+      "label": "Simulator rule",
+      "x": 799,
+      "y": 189,
+      "w": 191,
+      "h": 24,
+      "kind": "text",
+      "font_size": 17,
+      "font_family": "Arial",
+      "bold": true,
+      "text_color": "#397159"
+    },
+    {
+      "id": "Bottom two",
+      "label": "Bottom two by\ncombined share",
+      "x": 752,
+      "y": 263,
+      "w": 177,
+      "h": 77,
+      "kind": "round",
+      "font_size": 19,
+      "font_family": "Arial",
+      "bold": true,
+      "text_color": "#332C29",
+      "fill": "#F3F9F2",
+      "border": "#719E86"
+    },
+    {
+      "id": "Judges total",
+      "label": "Lower judges’ total\nis eliminated",
+      "x": 750,
+      "y": 383,
+      "w": 283,
+      "h": 71,
+      "kind": "text",
+      "font_size": 22,
+      "font_family": "Arial",
+      "bold": true,
+      "text_color": "#332C29"
+    }
+  ],
+  "edges": [
+    {
+      "from": "Sum",
+      "to": "Worst rank",
+      "from_side": "bottom",
+      "to_side": "top",
+      "route": "straight",
+      "color": "#AE7B22",
+      "width": 2.8,
+      "arrow": true
+    },
+    {
+      "from": "Percentage score",
+      "to": "Lowest share",
+      "from_side": "bottom",
+      "to_side": "top",
+      "route": "straight",
+      "color": "#BB6655",
+      "width": 2.8,
+      "arrow": true
+    },
+    {
+      "from": "Percentage score",
+      "to": "Bottom two",
+      "from_side": "right",
+      "to_side": "left",
+      "route": "straight",
+      "color": "#5A7767",
+      "width": 2.4,
+      "arrow": true
+    },
+    {
+      "from": "Bottom two",
+      "to": "Judges total",
+      "from_side": "bottom",
+      "to_side": "top",
+      "route": "straight",
+      "color": "#438268",
+      "width": 2.8,
+      "arrow": true
+    }
+  ],
+  "frames": [
+    {
+      "name": "Rank panel",
+      "kind": "round",
+      "x": 40,
+      "y": 120,
+      "w": 325,
+      "h": 385,
+      "fill": "#FFF1CC",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Rank colored rule",
+      "kind": "rect",
+      "x": 49,
+      "y": 125,
+      "w": 307,
+      "h": 5,
+      "fill": "#D49A29",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Percentage panel",
+      "kind": "round",
+      "x": 386,
+      "y": 120,
+      "w": 325,
+      "h": 385,
+      "fill": "#FDE4DF",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Percentage colored rule",
+      "kind": "rect",
+      "x": 395,
+      "y": 125,
+      "w": 307,
+      "h": 5,
+      "fill": "#CA6D58",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Judges’ Save panel",
+      "kind": "round",
+      "x": 732,
+      "y": 120,
+      "w": 325,
+      "h": 385,
+      "fill": "#E2F1E7",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Judges’ Save colored rule",
+      "kind": "rect",
+      "x": 741,
+      "y": 125,
+      "w": 307,
+      "h": 5,
+      "fill": "#438268",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Judge desk0 coat",
+      "kind": "round",
+      "x": 947.51,
+      "y": 288.1,
+      "w": 27.3,
+      "h": 26.39,
+      "fill": "#3E6271",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Judge desk0 shirt",
+      "kind": "polygon",
+      "x": 953.88,
+      "y": 289.92,
+      "w": 14.559999999999945,
+      "h": 13.649999999999977,
+      "fill": "#F7F4E8",
+      "border": false,
+      "line_width": 1,
+      "dash": false,
+      "points": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0
+        ],
+        [
+          0.5,
+          1.0
+        ]
+      ]
+    },
+    {
+      "name": "Judge desk0 tie",
+      "kind": "polygon",
+      "x": 958.43,
+      "y": 292.65,
+      "w": 5.460000000000036,
+      "h": 10.010000000000048,
+      "fill": "#A04C36",
+      "border": false,
+      "line_width": 1,
+      "dash": false,
+      "points": [
+        [
+          0.5,
+          0.0
+        ],
+        [
+          1.0,
+          0.545455
+        ],
+        [
+          0.5,
+          1.0
+        ],
+        [
+          0.0,
+          0.545455
+        ]
+      ]
+    },
+    {
+      "name": "Judge desk0 head",
+      "kind": "ellipse",
+      "x": 952.06,
+      "y": 268.99,
+      "w": 18.2,
+      "h": 20.93,
+      "fill": "#E0A679",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Judge desk0 hair",
+      "kind": "polygon",
+      "x": 951.15,
+      "y": 266.26,
+      "w": 20.019999999999982,
+      "h": 14.560000000000002,
+      "fill": "#603F35",
+      "border": false,
+      "line_width": 1,
+      "dash": false,
+      "points": [
+        [
+          0.0,
+          0.8125
+        ],
+        [
+          0.045455,
+          0.3125
+        ],
+        [
+          0.272727,
+          0.0625
+        ],
+        [
+          0.636364,
+          0.0
+        ],
+        [
+          1.0,
+          0.375
+        ],
+        [
+          0.909091,
+          1.0
+        ],
+        [
+          0.681818,
+          0.625
+        ],
+        [
+          0.454545,
+          0.625
+        ],
+        [
+          0.227273,
+          0.4375
+        ]
+      ]
+    },
+    {
+      "name": "Judge desk0 paddle stem",
+      "kind": "polygon",
+      "x": 944.0065,
+      "y": 287.19,
+      "w": 1.5470000000000255,
+      "h": 13.649999999999977,
+      "fill": "#6B6150",
+      "border": false,
+      "line_width": 1,
+      "dash": false,
+      "points": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "name": "Judge desk0 paddle",
+      "kind": "ellipse",
+      "x": 937.5,
+      "y": 274.45,
+      "w": 14.56,
+      "h": 14.56,
+      "fill": "#DC5B46",
+      "border": "#827055",
+      "line_width": 0.546,
+      "dash": false
+    },
+    {
+      "name": "Judge desk0 glyph a",
+      "kind": "polygon",
+      "x": 940.7866559750045,
+      "y": 281.1999839625068,
+      "w": 3.436688049991062,
+      "h": 2.8800320749864454,
+      "fill": "#FFFFFF",
+      "border": false,
+      "line_width": 1,
+      "dash": false,
+      "points": [
+        [
+          0.0,
+          0.368063
+        ],
+        [
+          0.794369,
+          1.0
+        ],
+        [
+          1.0,
+          0.631937
+        ],
+        [
+          0.205631,
+          0.0
+        ]
+      ]
+    },
+    {
+      "name": "Judge desk0 glyph b",
+      "kind": "polygon",
+      "x": 943.4195729803841,
+      "y": 278.5495729803842,
+      "w": 5.450854039231672,
+      "h": 5.450854039231615,
+      "fill": "#FFFFFF",
+      "border": false,
+      "line_width": 1,
+      "dash": false,
+      "points": [
+        [
+          0.165268,
+          1.0
+        ],
+        [
+          1.0,
+          0.165268
+        ],
+        [
+          0.834732,
+          0.0
+        ],
+        [
+          0.0,
+          0.834732
+        ]
+      ]
+    },
+    {
+      "name": "Judge desk0 cross",
+      "kind": "polygon",
+      "x": 940.7205325647877,
+      "y": 278.5206086454717,
+      "w": 8.118934870424482,
+      "h": 7.328782709056554,
+      "fill": "#FFFFFF",
+      "border": false,
+      "line_width": 1,
+      "dash": false,
+      "points": [
+        [
+          0.0,
+          0.130824
+        ],
+        [
+          0.896669,
+          1.0
+        ],
+        [
+          1.0,
+          0.869176
+        ],
+        [
+          0.103331,
+          0.0
+        ]
+      ]
+    },
+    {
+      "name": "Judge desk1 coat",
+      "kind": "round",
+      "x": 991.19,
+      "y": 288.1,
+      "w": 27.3,
+      "h": 26.39,
+      "fill": "#354B67",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Judge desk1 shirt",
+      "kind": "polygon",
+      "x": 997.5600000000001,
+      "y": 289.92,
+      "w": 14.559999999999945,
+      "h": 13.649999999999977,
+      "fill": "#F7F4E8",
+      "border": false,
+      "line_width": 1,
+      "dash": false,
+      "points": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0
+        ],
+        [
+          0.5,
+          1.0
+        ]
+      ]
+    },
+    {
+      "name": "Judge desk1 tie",
+      "kind": "polygon",
+      "x": 1002.11,
+      "y": 292.65,
+      "w": 5.460000000000036,
+      "h": 10.010000000000048,
+      "fill": "#A04C36",
+      "border": false,
+      "line_width": 1,
+      "dash": false,
+      "points": [
+        [
+          0.5,
+          0.0
+        ],
+        [
+          1.0,
+          0.545455
+        ],
+        [
+          0.5,
+          1.0
+        ],
+        [
+          0.0,
+          0.545455
+        ]
+      ]
+    },
+    {
+      "name": "Judge desk1 head",
+      "kind": "ellipse",
+      "x": 995.74,
+      "y": 268.99,
+      "w": 18.2,
+      "h": 20.93,
+      "fill": "#E0A679",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Judge desk1 hair",
+      "kind": "polygon",
+      "x": 994.83,
+      "y": 266.26,
+      "w": 20.019999999999982,
+      "h": 14.560000000000002,
+      "fill": "#674032",
+      "border": false,
+      "line_width": 1,
+      "dash": false,
+      "points": [
+        [
+          0.0,
+          0.8125
+        ],
+        [
+          0.045455,
+          0.3125
+        ],
+        [
+          0.272727,
+          0.0625
+        ],
+        [
+          0.636364,
+          0.0
+        ],
+        [
+          1.0,
+          0.375
+        ],
+        [
+          0.909091,
+          1.0
+        ],
+        [
+          0.681818,
+          0.625
+        ],
+        [
+          0.454545,
+          0.625
+        ],
+        [
+          0.227273,
+          0.4375
+        ]
+      ]
+    },
+    {
+      "name": "Judge desk1 paddle stem",
+      "kind": "polygon",
+      "x": 1020.4465,
+      "y": 287.19,
+      "w": 1.5470000000000255,
+      "h": 13.649999999999977,
+      "fill": "#6B6150",
+      "border": false,
+      "line_width": 1,
+      "dash": false,
+      "points": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "name": "Judge desk1 paddle",
+      "kind": "ellipse",
+      "x": 1013.94,
+      "y": 274.45,
+      "w": 14.56,
+      "h": 14.56,
+      "fill": "#55A46B",
+      "border": "#827055",
+      "line_width": 0.546,
+      "dash": false
+    },
+    {
+      "name": "Judge desk1 glyph a",
+      "kind": "polygon",
+      "x": 1017.1295729803842,
+      "y": 281.27957298038416,
+      "w": 3.6308540392317354,
+      "h": 3.6308540392316786,
+      "fill": "#FFFFFF",
+      "border": false,
+      "line_width": 1,
+      "dash": false,
+      "points": [
+        [
+          0.0,
+          0.248111
+        ],
+        [
+          0.751889,
+          1.0
+        ],
+        [
+          1.0,
+          0.751889
+        ],
+        [
+          0.248111,
+          0.0
+        ]
+      ]
+    },
+    {
+      "name": "Judge desk1 glyph b",
+      "kind": "polygon",
+      "x": 1019.8206430448965,
+      "y": 278.5922025374137,
+      "w": 5.528713910207216,
+      "h": 6.275594925172584,
+      "fill": "#FFFFFF",
+      "border": false,
+      "line_width": 1,
+      "dash": false,
+      "points": [
+        [
+          0.177024,
+          1.0
+        ],
+        [
+          1.0,
+          0.129963
+        ],
+        [
+          0.822976,
+          0.0
+        ],
+        [
+          0.0,
+          0.870037
+        ]
+      ]
+    },
+    {
+      "name": "Judge desk desk",
+      "kind": "rect",
+      "x": 938.41,
+      "y": 307.21,
+      "w": 89.18,
+      "h": 9.1,
+      "fill": "#B78653",
+      "border": "#694E35",
+      "line_width": 0.91,
+      "dash": false
+    },
+    {
+      "name": "Judge desk rail",
+      "kind": "rect",
+      "x": 935.68,
+      "y": 313.58,
+      "w": 94.64,
+      "h": 3.64,
+      "fill": "#805C3D",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    }
+  ],
+  "font_family": "Arial",
+  "source_note": "Counterfactual simulations keep the weekly cast, judges' scores and inferred fan shares fixed across mechanisms. With rank 1 = best, largest summed rank gives the worst combined standing. Figure 4 prints arg min for this term, whereas page 12 states rank 1 = best. Judges’ Save is the authors' model: among the lowest two by percentage score, the smaller raw judges' total is eliminated. No data about actual judge decisions are implied."
+}

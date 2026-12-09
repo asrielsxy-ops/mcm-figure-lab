@@ -1,0 +1,13 @@
+feature,group,x_pdf_pt,end_y_pdf_pt,coefficient_approx,origin
+F,Familiarity,187.6339,215.2365,-0.14,digitized_vector_bar
+LFsum,Association,211.7090,236.7097,-0.23,digitized_vector_bar
+ND2,Confusion,235.7820,171.1008,0.05,digitized_vector_bar
+LF2,Association,259.8557,227.1666,-0.19,digitized_vector_bar
+LF4,Association,283.9301,184.7018,-0.01,digitized_vector_bar
+ND1,Confusion,308.0038,165.3755,0.07,digitized_vector_bar
+LF3,Association,332.0789,224.7796,-0.18,digitized_vector_bar
+LF1,Association,356.1519,229.5508,-0.20,digitized_vector_bar
+LF5,Association,380.2256,175.3967,0.03,digitized_vector_bar
+Nc,Composition,404.3000,103.1105,0.33,digitized_vector_bar
+NFI2,Association,428.3737,241.4809,-0.25,digitized_vector_bar
+Nv,Composition,452.4488,185.8939,-0.02,digitized_vector_bar

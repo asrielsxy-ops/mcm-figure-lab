@@ -1,0 +1,40 @@
+{
+  "faithful": {
+    "sha256": "04800906d854662870979ce1cbcc3e8204965202d4737a5783291b89669edee4",
+    "clean_rebuild_144_dpi_exact": true,
+    "page_pt": [
+      532.7999877929688,
+      289.9200134277344
+    ],
+    "embedded_fonts": [
+      "DengXian"
+    ],
+    "vector_paths": 33,
+    "native_text_spans": 18,
+    "outside_or_overlapping_text_spans": 0,
+    "source_color_pixels_rendered_rgb_tolerance_1": {
+      "(68, 114, 196)": 15069,
+      "(237, 125, 49)": 12851,
+      "(165, 165, 165)": 10422
+    }
+  },
+  "variant": {
+    "sha256": "dfcbacb09ce871b834c705f7adbd18f2e55337d4ae420a0303ac55b3c8540f49",
+    "clean_rebuild_144_dpi_exact": true,
+    "page_pt": [
+      532.7999877929688,
+      289.9200134277344
+    ],
+    "embedded_fonts": [
+      "DengXian"
+    ],
+    "vector_paths": 33,
+    "native_text_spans": 18,
+    "outside_or_overlapping_text_spans": 0,
+    "source_color_pixels_rendered_rgb_tolerance_1": {
+      "(68, 114, 196)": 21913,
+      "(237, 125, 49)": 19552,
+      "(165, 165, 165)": 15773
+    }
+  }
+}

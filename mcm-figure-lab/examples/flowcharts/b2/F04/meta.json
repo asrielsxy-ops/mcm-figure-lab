@@ -1,0 +1,31 @@
+{
+  "team": "2208928",
+  "year": "2022",
+  "problem": "D",
+  "award": "O",
+  "source_url": "https://reformship.github.io/pages/3competition/4mcm/MCM%20Outstanding/2022/D/2208928.pdf",
+  "award_evidence_url": "https://www.contest.comap.com/undergraduate/contests/mcm/contests/2022/results/",
+  "sha256": "6cc3cdf4b87a6a24ca9a1a6b216496aadec133f322a3b2bc4ea4988472836c57",
+  "award_url": "https://www.contest.comap.com/undergraduate/contests/mcm/contests/2022/results/",
+  "pdf_sha256": "6cc3cdf4b87a6a24ca9a1a6b216496aadec133f322a3b2bc4ea4988472836c57",
+  "figure": "4",
+  "pdf_page": 13,
+  "crop": [
+    124,
+    522,
+    507,
+    673
+  ],
+  "crop_scale": 3,
+  "title": "数据分析人才的招聘与复评",
+  "reading": "员工评估发现人才短缺后估算缺口，再按用人时限选择合同或直接招聘。两条路径汇合后重新估算缺口；未达到最优时返回员工评估。",
+  "data_basis": "图 4 标明两个判定节点及两条有标签的出口。PDF 第 13 页 §5.2.1 说明短期紧急需求适用合同，长期需求考虑直接招聘，完成后复评。图中两条未展开的终止情形保持隐含。",
+  "refinement": "把原图的合同与直接招聘两条路径分别放入短期和长期岗位卡，并用共同的返回线表示两类招聘完成后均需重新评估。采用原图的蓝色作为评估色，加浅琥珀色标识两种用人行动。",
+  "core_edges": [
+    "Assess employees → shortage? → size the gap (Yes)",
+    "Size the gap → contract or direct hire → recalculate the gap",
+    "Recalculate → optimal? → employee evaluation (No)"
+  ],
+  "faithful_departures": "保留原图的蓝色矩形、双菱形、下行招聘与上方反馈，以及 Yes/No 所指分支。额外原生连接点仅用来复现两条边的共用回线；文本使用英文句式大小写。",
+  "original_sha256": "f87ddb39cad9f62d8f2ef24fce7bb014736e513e6c0bee2110985f71b4285e1b"
+}

@@ -1,0 +1,233 @@
+{
+  "canvas": {
+    "width": 1100,
+    "height": 660
+  },
+  "font_family": "Calibri",
+  "frames": [
+    {
+      "name": "Food-web compartment",
+      "x": 61,
+      "y": 49,
+      "w": 978,
+      "h": 231,
+      "fill": "#F2F7E7",
+      "border": false,
+      "dash": false
+    },
+    {
+      "name": "Soil compartment",
+      "x": 61,
+      "y": 280,
+      "w": 978,
+      "h": 320,
+      "fill": "#F7F1E5",
+      "border": false,
+      "dash": false
+    },
+    {
+      "name": "Soil surface",
+      "x": 61,
+      "y": 278,
+      "w": 978,
+      "h": 4,
+      "fill": "#95A167",
+      "border": false,
+      "dash": false
+    }
+  ],
+  "nodes": [
+    {
+      "id": "organic",
+      "label": "Organic nitrogen",
+      "x": 88,
+      "y": 377,
+      "w": 235,
+      "h": 78,
+      "kind": "round",
+      "fill": "#C9EB9B",
+      "border": "#7C9D58",
+      "line_width": 1.8,
+      "bold": true,
+      "font_size": 25,
+      "text_color": "#24332E"
+    },
+    {
+      "id": "inorganic",
+      "label": "Inorganic nitrogen",
+      "x": 783,
+      "y": 377,
+      "w": 230,
+      "h": 78,
+      "kind": "round",
+      "fill": "#FFDB93",
+      "border": "#C39245",
+      "line_width": 1.8,
+      "bold": true,
+      "font_size": 25,
+      "text_color": "#24332E"
+    },
+    {
+      "id": "decomposer",
+      "label": "Decomposers",
+      "x": 444,
+      "y": 366,
+      "w": 215,
+      "h": 100,
+      "kind": "ellipse",
+      "fill": "#BDE9DA",
+      "border": "#669E90",
+      "line_width": 1.8,
+      "bold": true,
+      "font_size": 25,
+      "text_color": "#24332E"
+    },
+    {
+      "id": "food",
+      "label": "Food chain",
+      "x": 425,
+      "y": 89,
+      "w": 252,
+      "h": 91,
+      "kind": "ellipse",
+      "fill": "#E4E4FA",
+      "border": "#77749D",
+      "line_width": 1.8,
+      "bold": true,
+      "font_size": 25,
+      "text_color": "#24332E"
+    },
+    {
+      "id": "surface-role",
+      "label": "Food web",
+      "x": 78,
+      "y": 61,
+      "w": 121,
+      "h": 34,
+      "kind": "text",
+      "text_color": "#386B45",
+      "font_size": 21,
+      "bold": true
+    },
+    {
+      "id": "soil-role",
+      "label": "Soil",
+      "x": 79,
+      "y": 289,
+      "w": 63,
+      "h": 35,
+      "kind": "text",
+      "text_color": "#59402F",
+      "font_size": 21,
+      "bold": true
+    },
+    {
+      "id": "return-label",
+      "label": "Mortality and\nfeeding losses",
+      "x": 190,
+      "y": 147,
+      "w": 184,
+      "h": 61,
+      "kind": "text",
+      "text_color": "#386B45",
+      "font_size": 20,
+      "bold": false
+    },
+    {
+      "id": "uptake-label",
+      "label": "Producer\nuptake",
+      "x": 695,
+      "y": 149,
+      "w": 163,
+      "h": 63,
+      "kind": "text",
+      "text_color": "#386B45",
+      "font_size": 20,
+      "bold": false
+    },
+    {
+      "id": "breakdown-label",
+      "label": "Organic matter\nbreakdown",
+      "x": 295,
+      "y": 323,
+      "w": 171,
+      "h": 59,
+      "kind": "text",
+      "text_color": "#59402F",
+      "font_size": 18,
+      "bold": false
+    },
+    {
+      "id": "mineralization-label",
+      "label": "Mineralization",
+      "x": 647,
+      "y": 338,
+      "w": 150,
+      "h": 49,
+      "kind": "text",
+      "text_color": "#59402F",
+      "font_size": 18,
+      "bold": false
+    },
+    {
+      "id": "deaths-label",
+      "label": "Decomposer mortality",
+      "x": 230,
+      "y": 468,
+      "w": 282,
+      "h": 53,
+      "kind": "text",
+      "text_color": "#A75E1F",
+      "font_size": 20,
+      "bold": false
+    }
+  ],
+  "edges": [
+    {
+      "from": "organic",
+      "to": "decomposer",
+      "from_side": "right",
+      "to_side": "left",
+      "route": "straight",
+      "color": "#59402F",
+      "width": 3.8
+    },
+    {
+      "from": "decomposer",
+      "to": "inorganic",
+      "from_side": "right",
+      "to_side": "left",
+      "route": "straight",
+      "color": "#59402F",
+      "width": 3.8
+    },
+    {
+      "from": "decomposer",
+      "to": "organic",
+      "from_side": "bottom",
+      "to_side": "bottom",
+      "route": "curved",
+      "color": "#A75E1F",
+      "width": 3.2
+    },
+    {
+      "from": "inorganic",
+      "to": "food",
+      "from_side": "top",
+      "to_side": "right",
+      "route": "straight",
+      "color": "#386B45",
+      "width": 3.9
+    },
+    {
+      "from": "food",
+      "to": "organic",
+      "from_side": "left",
+      "to_side": "top",
+      "route": "straight",
+      "color": "#386B45",
+      "width": 3.9
+    }
+  ],
+  "source_note": "The horizon separates food-web biomass from transfers among organic nitrogen, decomposers, and inorganic nitrogen in soil. Soil nitrogen is available for producer uptake. Team 2515324, sections 4.1–4.2."
+}

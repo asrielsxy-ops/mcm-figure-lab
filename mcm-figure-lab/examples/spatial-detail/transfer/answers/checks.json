@@ -1,0 +1,134 @@
+{
+  "frozen_choices_sha256": "6982e90ed861726eae0a2b3fcb464a428495ce3faee9e4cefb1eb4acb9049f5c",
+  "figures": {
+    "A": {
+      "paper_mm": [
+        160.0,
+        77.0
+      ],
+      "raster_images": 0,
+      "vector_paths": 39,
+      "embedded_fonts": [
+        "GHULOX+DejaVuSans"
+      ],
+      "text_outside_paper": []
+    },
+    "B": {
+      "paper_mm": [
+        160.0,
+        86.0
+      ],
+      "raster_images": 0,
+      "vector_paths": 202,
+      "embedded_fonts": [
+        "FQOFQB+DejaVuSans",
+        "GXDUII+DejaVuSans"
+      ],
+      "text_outside_paper": [],
+      "mesh_quad_paths_in_pdf": 55
+    },
+    "C": {
+      "paper_mm": [
+        160.0,
+        89.0
+      ],
+      "raster_images": 0,
+      "vector_paths": 78,
+      "embedded_fonts": [
+        "FIGWNJ+DejaVuSans"
+      ],
+      "text_outside_paper": []
+    }
+  },
+  "A_budget_results": {
+    "55": {
+      "feasible": [
+        "A",
+        "B"
+      ],
+      "plan": "B",
+      "surplus": 54.0
+    },
+    "80": {
+      "feasible": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "plan": "D",
+      "surplus": 78.0
+    }
+  },
+  "B_grid": {
+    "shape": [
+      9,
+      9
+    ],
+    "missing_nodes": [
+      [
+        -1.5,
+        0.5
+      ],
+      [
+        -1.5,
+        1.0
+      ],
+      [
+        -1.0,
+        0.5
+      ],
+      [
+        -1.0,
+        1.0
+      ]
+    ],
+    "possible_faces": 64,
+    "rendered_faces": 55,
+    "missing_nodes_used_by_faces": [],
+    "observed_peak": [
+      1.0,
+      0.5,
+      12.0
+    ]
+  },
+  "C_zoom_samples": [
+    {
+      "minute": 54.0,
+      "A_percent": 80.41,
+      "B_percent": 80.2
+    },
+    {
+      "minute": 56.0,
+      "A_percent": 80.51,
+      "B_percent": 80.42
+    },
+    {
+      "minute": 58.0,
+      "A_percent": 80.55,
+      "B_percent": 80.62
+    },
+    {
+      "minute": 60.0,
+      "A_percent": 80.6,
+      "B_percent": 80.79
+    },
+    {
+      "minute": 62.0,
+      "A_percent": 80.68,
+      "B_percent": 80.94
+    }
+  ],
+  "C_adjacent_reversal": [
+    [
+      56,
+      58
+    ]
+  ],
+  "visual_inspection": {
+    "render_dpi": 150,
+    "A": "Twelve bars in four rows; the two budget tags lie clear of the bars and are next to the selected surpluses.",
+    "B": "Oblique surface shows the opening on the left. Four missing positions are individually visible in the small plan view. Both peak markers and all three axis titles are legible. Axis tick padding and lower margin were adjusted after a first render.",
+    "C": "Main trajectories occupy the area above the detail window. Two connecting lines lead to its upper corners. Orange circles are above blue squares at 56 and below them at 58. Legend has a white background."
+  }
+}

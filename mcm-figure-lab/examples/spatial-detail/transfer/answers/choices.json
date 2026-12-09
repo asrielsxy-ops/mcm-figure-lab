@@ -1,0 +1,22 @@
+{
+  "stage": "independent decisions recorded before figure construction",
+  "language": "English axis and legend text for an MCM paper",
+  "A": {
+    "question": "Compare all three annual amounts for every plan, then apply each spending cap and maximize surplus among feasible plans.",
+    "selection": "Four plan rows, each with three adjacent horizontal bars on the same zero-based amount axis. Use a distinct color for investment, income and surplus. Place a short budget tag by the winning surplus bar for each cap.",
+    "alternative": "An investment–surplus scatter plot would be preferable for studying that tradeoff alone, but would omit the income comparison. The three monetary columns are not additive components of a total.",
+    "reading": "At 55, A and B qualify and B has surplus 54. At 80 all plans qualify and D has surplus 78. The axis unit is 10,000 yuan."
+  },
+  "B": {
+    "question": "Locate the highest measured response on the two-control grid and distinguish the unsampled positions on its left.",
+    "selection": "Orthographic 3-D gridded surface with response height and ordered colors. Draw a quadrilateral only when its four corner responses exist. Indicate the sample peak. Use a small equal-scale plan view of measurement locations to distinguish the four missing samples from the larger opening formed by omitting adjacent cells.",
+    "alternative": "A plan-view heat map alone permits easier coordinate lookup, but the question explicitly requests the surface. If the mesh were irregular and supplied no adjacency, a 3-D point cloud would avoid invented connections.",
+    "reading": "The measured peak is 12 at (1, 0.5). Four measurements are missing, at x = -1.5 or -1.0 and y = 0.5 or 1.0. The more extensive missing faces around those four nodes have no estimated values."
+  },
+  "C": {
+    "question": "See the 0–80 minute trajectories, then identify the neighboring sample times bracketing the order reversal in minutes 54–62.",
+    "selection": "Overlay the two same-unit trajectories in one frame. Use its blank lower-right region for a magnified window of the original percentages, with the matched source rectangle, connecting lines and discrete sample markers in the detail. Preserve color and line style across scales.",
+    "alternative": "An external side-by-side zoom would work if the inset covered observations. A difference curve would simplify the sign change but would no longer directly report each strategy's recovery percentage in that window.",
+    "reading": "At 56 min A is 80.51% versus B at 80.42%. At 58 min A is 80.55% versus B at 80.62%. These samples bracket the reversal; the table does not give its exact time."
+  }
+}

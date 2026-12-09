@@ -1,0 +1,52 @@
+{
+  "redraw": {
+    "paths": 17,
+    "text_spans": 30,
+    "embedded_fonts": [
+      "Cambria Math Regular",
+      "Calibri Regular",
+      "Times New Roman Regular"
+    ],
+    "raster_objects": 0
+  },
+  "variant": {
+    "paths": 18,
+    "text_spans": 30,
+    "embedded_fonts": [
+      "Cambria Math Regular",
+      "Calibri Regular",
+      "Times New Roman Regular"
+    ],
+    "raster_objects": 0
+  },
+  "trial_change_bbox_px": [
+    314,
+    204,
+    330,
+    219
+  ],
+  "rendered_size_px": [
+    1293,
+    852
+  ],
+  "source_and_redraw_99pct_ink_distance_px": {
+    "demand": [
+      0.0,
+      0.0
+    ],
+    "supply": [
+      1.0,
+      1.0
+    ],
+    "supplement": [
+      1.0,
+      1.0
+    ]
+  },
+  "ink_distance_method": {
+    "image_origin": "top left",
+    "pixel_region_half_open": "x 146:1224, y 104:650",
+    "mask": "Maximum absolute RGB-channel difference to the series color <24",
+    "distance": "Euclidean nearest foreground-pixel centre in the other image; ordered [source to redraw, redraw to source]."
+  }
+}

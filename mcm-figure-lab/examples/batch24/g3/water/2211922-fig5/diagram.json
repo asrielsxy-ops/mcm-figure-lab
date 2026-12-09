@@ -1,0 +1,196 @@
+{
+  "width": 1278,
+  "height": 381,
+  "nodes": [
+    {
+      "id": "glen",
+      "text": "The Glen Canyon Dam",
+      "box": [
+        154.99,
+        74.89,
+        456.807,
+        82.114
+      ],
+      "fill": "FFFFFF",
+      "stroke": "5B9BD5",
+      "font": "Calibri",
+      "size": 37.15,
+      "bold": true,
+      "radius": 13.685,
+      "lw": 1.993,
+      "ink": "5B9BD5",
+      "linegap": null
+    },
+    {
+      "id": "hoover",
+      "text": "The Hoover Dam",
+      "box": [
+        712.565,
+        74.89,
+        365.446,
+        82.114
+      ],
+      "fill": "FFFFFF",
+      "stroke": "5B9BD5",
+      "font": "Calibri",
+      "size": 37.15,
+      "bold": true,
+      "radius": 13.685,
+      "lw": 1.993,
+      "ink": "5B9BD5",
+      "linegap": null
+    },
+    {
+      "id": "use",
+      "text": "General Use",
+      "box": [
+        220.043,
+        209.779,
+        326.541,
+        82.114
+      ],
+      "fill": "FFFFFF",
+      "stroke": "FF7575",
+      "font": "Calibri",
+      "size": 37.15,
+      "bold": true,
+      "radius": 13.685,
+      "lw": 1.993,
+      "ink": "FF7575",
+      "linegap": null
+    },
+    {
+      "id": "power",
+      "text": "Power Generation",
+      "box": [
+        732.018,
+        209.779,
+        326.541,
+        82.114
+      ],
+      "fill": "FFFFFF",
+      "stroke": "FFC000",
+      "font": "Calibri",
+      "size": 37.15,
+      "bold": true,
+      "radius": 13.685,
+      "lw": 1.993,
+      "ink": "FFC000",
+      "linegap": null
+    }
+  ],
+  "edges": [
+    {
+      "source": [
+        "glen",
+        "right"
+      ],
+      "target": [
+        "hoover",
+        "left"
+      ],
+      "start": [
+        611.797,
+        115.947
+      ],
+      "end": [
+        712.565,
+        115.947
+      ],
+      "color": "5B9BD5",
+      "shaft": 5.979,
+      "head_length": 17.94,
+      "head_width": 17.94
+    },
+    {
+      "source": [
+        "glen",
+        "bottom"
+      ],
+      "target": [
+        "use",
+        "top"
+      ],
+      "start": [
+        383.3935,
+        157.00400000000002
+      ],
+      "end": [
+        383.3135,
+        209.779
+      ],
+      "color": "FF7575",
+      "shaft": 5.979,
+      "head_length": 17.94,
+      "head_width": 17.94
+    },
+    {
+      "source": [
+        "hoover",
+        "bottom"
+      ],
+      "target": [
+        "use",
+        "top"
+      ],
+      "start": [
+        895.288,
+        157.00400000000002
+      ],
+      "end": [
+        383.3135,
+        209.779
+      ],
+      "color": "FF7575",
+      "shaft": 5.979,
+      "head_length": 17.94,
+      "head_width": 17.94
+    },
+    {
+      "source": [
+        "glen",
+        "bottom"
+      ],
+      "target": [
+        "power",
+        "top"
+      ],
+      "start": [
+        383.3935,
+        157.00400000000002
+      ],
+      "end": [
+        895.2885,
+        209.779
+      ],
+      "color": "FFD966",
+      "shaft": 5.979,
+      "head_length": 17.94,
+      "head_width": 17.94
+    },
+    {
+      "source": [
+        "hoover",
+        "bottom"
+      ],
+      "target": [
+        "power",
+        "top"
+      ],
+      "start": [
+        895.288,
+        157.00400000000002
+      ],
+      "end": [
+        895.2885,
+        209.779
+      ],
+      "color": "FFD966",
+      "shaft": 5.979,
+      "head_length": 17.94,
+      "head_width": 17.94
+    }
+  ],
+  "frames": [],
+  "math": []
+}

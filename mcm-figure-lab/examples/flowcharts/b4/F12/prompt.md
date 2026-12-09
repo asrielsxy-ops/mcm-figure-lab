@@ -1,0 +1,1 @@
+Show one multi-reservoir water-balance calculation as a physical process: identify what enters and leaves each reservoir and how an upstream release supplies the next reservoir. Use a river cross-section with spatially located exchange arrows.

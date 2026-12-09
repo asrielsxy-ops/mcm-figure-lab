@@ -1,0 +1,42 @@
+input,setting,series,value,basis
+Transaction count,5,Retained fraction,0.951466,Eq. 32
+Transaction count,10,Retained fraction,0.905287,Eq. 32
+Transaction count,15,Retained fraction,0.861349,Eq. 32
+Transaction count,20,Retained fraction,0.819544,Eq. 32
+Transaction count,25,Retained fraction,0.779768,Eq. 32
+Transaction count,30,Retained fraction,0.741923,Eq. 32
+Transaction count,40,Retained fraction,0.671653,Eq. 32
+Transaction count,50,Retained fraction,0.608039,Eq. 32
+Transaction count,60,Retained fraction,0.55045,Eq. 32
+Transaction count,80,Retained fraction,0.451118,Eq. 32
+Transaction count,100,Retained fraction,0.369711,Eq. 32
+Transaction count,150,Retained fraction,0.224799,Eq. 32
+Transaction count,200,Retained fraction,0.136686,Eq. 32
+Transaction count,300,Retained fraction,0.050534,Eq. 32
+Transaction count,400,Retained fraction,0.018683,Eq. 32
+Transaction count,500,Retained fraction,0.006907,Eq. 32
+Brokerage,0.005,Fitted return,95500,digitized
+Brokerage,0.01,Fitted return,82500,digitized
+Brokerage,0.02,Fitted return,62000,digitized
+Brokerage,0.03,Fitted return,47000,digitized
+Brokerage,0.04,Fitted return,37500,digitized
+Brokerage,0.05,Fitted return,27500,digitized
+Brokerage,0.06,Fitted return,22500,digitized
+Brokerage,0.08,Fitted return,12500,digitized
+Brokerage,0.1,Fitted return,7500,digitized
+Brokerage,0.12,Fitted return,6500,digitized
+Brokerage,0.15,Fitted return,4500,digitized
+Brokerage,0,Model return,107000,digitized
+Brokerage,0.005,Model return,93000,digitized
+Brokerage,0.01,Model return,80000,digitized
+Brokerage,0.02,Model return,59000,digitized
+Brokerage,0.03,Model return,44000,digitized
+Brokerage,0.04,Model return,34500,digitized
+Brokerage,0.05,Model return,25000,digitized
+Brokerage,0.06,Model return,20500,digitized
+Brokerage,0.08,Model return,11000,digitized
+Brokerage,0.1,Model return,6500,digitized
+Brokerage,0.12,Model return,5000,digitized
+Brokerage,0.15,Model return,3500,digitized
+Brokerage,0.18,Model return,1500,digitized
+Brokerage,0.2,Model return,500,digitized

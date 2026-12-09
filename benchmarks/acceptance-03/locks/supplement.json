@@ -1,0 +1,48 @@
+{
+  "utc": "2026-12-09T04:56:18.593710+00:00",
+  "choices": "8556fe2936673c22fa278e037cfd9ee32309f6ddb0fe69ff96417e048d0ecc25",
+  "drawings": {
+    "Q01": {
+      "caption.md": "a0341a5ddef2caaf0c15fcd723929e0b5ffc8d6508983791758862c99ffdfe24",
+      "chart.pdf": "ffc73774217ac3558ece8de4f62b54f6397c2cc8de9d72e3e16e50bd7bb77868",
+      "chart.png": "93d30ddec37bf17e6cb7cff3b4d798e3543176cfd6412794aa44d58a3c380273",
+      "draw.py": "ebf58b1f4239eea713b8c94e47a2cc1521768a387f47e62594139dc08f8f7034",
+      "plotted.csv": "06ea0abad081b01398807f7a915aa5e1d16e0272eea449283ee037a905df4d1a"
+    },
+    "Q02": {
+      "caption.md": "b24ace08c65ee3c0a2264963bc10a16ca03e967c0c6558e1825ab4b3c0269268",
+      "chart.pdf": "58dfd2c9976621ff8591b8ddfc25366ba0a993384bbbb16dbf46ed8bea01775d",
+      "chart.png": "ac8058d814cc105a0c795416f46724e763e254b993c9a70e54c41e3dbeaad1ab",
+      "draw.py": "d92eb9b4972b1bcbe7af0e7ed0b5d8fcfe5364496f461f516d0e97f4c9ce93f1",
+      "plotted.csv": "98aff4e36169e4e27f3b230fce49230930a47911e90645e004238b378fd8a4e0"
+    },
+    "Q04": {
+      "caption.md": "8cb3034db37630d12ee2e6a898badb7f68bfcc4e02ce84e80c654b30d71ec936",
+      "chart.pdf": "0d299880bbae90c38d66a5458300503fdab2eecb48b4005c245a0b421868032f",
+      "chart.png": "33474c1057692d0393b9138229efabc27e28b019fac7abe1a8914f4f4a97bbf3",
+      "draw.py": "77f6dd6902cf5c55094ef1d25af91544001a50c2b4d7e0d6890bca3f615bc1a2",
+      "plotted.csv": "078be0f47264c09ac600efb5279daf2678ac09423fb3d7a8ff37ca8558adf982"
+    },
+    "Q05": {
+      "caption.md": "9f376d5525fab0219eaa91b9a836039e1d5d74883fdb3d48a61f9c9a7048acca",
+      "chart.pdf": "f4c234de5778a4863ded5035d861de768364617a6bdaa88792fa3121e748b8aa",
+      "chart.png": "f35e68adae6764846fbc707869ef5128aa106fdb4ebaa46f68bb732a758f66ec",
+      "draw.py": "9006c431bd448f34402b6f9c6f6e90312f80a0a9e6ae4c02857637153cf421d6",
+      "plotted.csv": "07d31819fc3bbe015023a55dc16477b24496ac593430bc28b35992712b7654be"
+    },
+    "Q07": {
+      "caption.md": "c4225a38a90bfb0842f4fa33c12a4e54bd28891c75e3bcc1c07599202bff8e21",
+      "chart.pdf": "53cf9bbfe6d65db4bf363682c3a945a3717fc072ff1eaa7ceda13939a2d614bf",
+      "chart.png": "0538025a675cda20c405196af7de3a1a80e9b3241132f2759ba04367359acbb6",
+      "draw.py": "3fa265e21332bedbe678477441b89bc5ef3822ee0d9c16b60dafec6e99a483f5",
+      "plotted.csv": "513ee965a26787583574aaeebb551182715df61ebe159167b52202abc509b386"
+    },
+    "Q08": {
+      "caption.md": "692a7d3a28c474c7e1decc1ef4b4409c7141aa5c784037e0bfcb64c37f3639eb",
+      "chart.pdf": "6721bc1c7bf17ac7ce9c47e81cfea9624ed57f53718b2c4f3f063c76f84a6bb2",
+      "chart.png": "88c9945d6398c6fd362bf0bedc44e06eca7217c00a5135f0f3ab7f5dc6a6d931",
+      "draw.py": "915b02f53ebffc9f880ed1f9dd5e031b60d40bbceaad81ee0c95739b55837833",
+      "plotted.csv": "d18b2722492b0f75d5b596c4cdedc7fb852a69e119e7ec47c32ff5d82fbb2a39"
+    }
+  }
+}

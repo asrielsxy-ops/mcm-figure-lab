@@ -1,0 +1,8 @@
+{
+  "case": "R3",
+  "question": "How do five populations evolve over years 1–150 under variable and fixed lamprey sex ratios? In years 72–95, when and to what approximate level does each lamprey trajectory fall, how do larval competitors change, and how many years does recovery take under each setting?",
+  "primary": "Paired time-series small multiples: one aligned long-term panel per population with both regimes on each axis. Bracket the 72–95 interval on the two relevant overview plots. External detail panels use the same observations and colors for lamprey and larval competitors on expanded time axes. Mark each regime's sampled lamprey minimum, labeled with year and population to two decimals. Compare the separately supplied recovery durations with two directly labeled horizontal bars sharing a zero baseline.",
+  "encoding": "Years on x and population in model units on y. Give each species a labeled y scale, shared by the two settings, with gaps wherever a reading is missing. Use blue solid for variable and vermilion dashed for fixed throughout. Match regime colors on the recovery chart.",
+  "alternative": "Two rows separated by sex-ratio setting, each with a full five-species time-series plot and a matched external disturbance window.",
+  "switch_condition": "Choose regime rows and five species colors if the reading task changes to comparing all five population levels within a given setting, or if the available page height cannot accommodate five legible overview panels. Here the main cross-regime comparisons and the overlap among other species favor species-specific paired lines."
+}

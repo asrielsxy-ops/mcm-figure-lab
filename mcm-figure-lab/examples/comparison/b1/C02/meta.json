@@ -1,0 +1,94 @@
+{
+  "id": "C02",
+  "team": "2314151",
+  "year": 2023,
+  "problem": "C",
+  "award": "O",
+  "figure": 10,
+  "pdf_page": 16,
+  "printed_page": 15,
+  "source_url": "https://reformship.github.io/pages/3competition/4mcm/MCM%20Outstanding/2023/C/2314151.pdf#page=16",
+  "award_url": "https://www.contest.comap.com/undergraduate/contests/mcm/contests/2023/results/",
+  "pdf_sha256": "7cb2b91b831ac5839b6cd9b7a2da56687ed5bf8d650edfba90a356a2d1054fa0",
+  "crop": [
+    316.7929992675781,
+    376.71917724609375,
+    559.79248046875,
+    491.19000244140625
+  ],
+  "source_image_xref": 58,
+  "native_pixels": [
+    968,
+    456
+  ],
+  "original_sha256": "4514862c4f9829749d3b3e7e38062f2006c2a953d09c767ee68dabf2f44da7f4",
+  "data_sha256": "6dfb855e1aa63d3f9be4dae5be7a04109f70a605dbeeceb95a2da39ab63a8b46",
+  "shared_data": "C01 / C02 逐字节同一 CSV，同一次 Lasso 模型置换重要性分析；Num_1、Num_2、Num_3 按原图图例对应运行编号。",
+  "question": "哪两个特征的汇总得分最高，各自的 ± 数值是多少？",
+  "reading": "去重辅音为 4.226 ± 0.502，去重元音为 3.993 ± 1.211。两者主数值相差 0.233；论文未定义 ± 的统计口径。",
+  "change": "保留三档绿色行底及原排序；汇总权重与 ± 数值分列对齐，特征先读，两项最高权重用粗体辨认。",
+  "data_basis": "权重和 ± 数值逐行抄自论文图 10，保留全部三位小数。三轮原始值仅有图 9 可估读，图 10 的 ± 数值按出版值照录。",
+  "measurement": {
+    "image": "paper Fig. 9",
+    "tick_values": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "tick_centers_px": [
+      427.5,
+      536.5,
+      644.5,
+      753.5,
+      861.5,
+      970.5,
+      1079.5
+    ],
+    "x_origin_px": 427.5357142857145,
+    "px_per_score": 108.60714285714285,
+    "rightmost_fill_pixel_by_data_row_and_run": [
+      [
+        584,
+        580,
+        526
+      ],
+      [
+        511,
+        500,
+        492
+      ],
+      [
+        879,
+        948,
+        832
+      ],
+      [
+        509,
+        536,
+        529
+      ],
+      [
+        997,
+        850,
+        735
+      ],
+      [
+        560,
+        499,
+        499
+      ],
+      [
+        518,
+        469,
+        463
+      ]
+    ],
+    "score_conversion": "(rightmost_fill_pixel + 0.5 - x_origin_px) / px_per_score",
+    "figure_10_uncertainty": "Printed ±; statistic not defined in section 5.4."
+  },
+  "typeface": "Times New Roman, visual match; STIXGeneral fallback"
+}

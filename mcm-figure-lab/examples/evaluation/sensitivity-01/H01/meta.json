@@ -1,0 +1,31 @@
+{
+  "title": "教育增强程度与就业需求的边际响应",
+  "year": 2026,
+  "team": "2631666",
+  "problem": "F",
+  "award": "O",
+  "figure": 7,
+  "pdf_page": 18,
+  "printed_page": 18,
+  "crop": [
+    142.20199584960938,
+    183.8089599609375,
+    469.8065490722656,
+    464.0870056152344
+  ],
+  "crop_scale": 3,
+  "scope": "整道未用赛题留出",
+  "holdout_level": "whole-problem",
+  "source_url": "https://raw.githubusercontent.com/Hotpot83/MCM-2025-2026/0c8106d3c5b84b833b249678cfda2f507a9bc2f0/F%20-%20To%20Gen-AI%2C%20or%20Not%20To%20Gen-AI%20%28or%20how%20to%20Gen-AI%29%EF%BC%9F%20That%20is%20the%20Question%EF%BC%81/2631666.pdf#page=18",
+  "award_url": "https://www.contest.comap.org/undergraduate/contests/mcm/contests/2026/results/index.html",
+  "pdf_sha256": "454288e974d9197824d86b96cc58dfe7dd56d358ffed9f2e31ea2fb31f5c7943",
+  "data_sha256": "3171ee35e3e5818de9ad07e529f58c7b1ea5afd3bcfe25d02001d4f4b0ce52c5",
+  "original_sha256": "6efcaca53482cc3c8638f3f4cf1b79cadd7f88192924ac52042b52a7f90151a7",
+  "data_basis": "按原稿嵌图 1246 × 1066 像素中的 9 组横纵轴刻度分别做线性校准，识别十个绿色圆点的中心读数。三个小数为估读位数，系数误差约 0.002，就业量误差约 0.003 百万人。",
+  "reading": "β 从约 0.10 增至 0.90 时，2036 年就业需求由约 2.204 增至 3.018 百万人。最初约 0.09 的增量带来约 0.326 百万人，最后约 0.09 只带来约 0.007 百万人，响应持续上升、边际增量递减。",
+  "question": "教育增强程度与就业需求的边际响应",
+  "chart_type": "带十个测点的一元响应曲线，观察同等幅度的参数增量是否产生相同的就业增量。",
+  "evidence": "digitized-raster",
+  "source_xref": 44,
+  "reviewed_revision": "保留十个测点、连线、坐标名称和单位；区间增量放在对照册图外说明。"
+}

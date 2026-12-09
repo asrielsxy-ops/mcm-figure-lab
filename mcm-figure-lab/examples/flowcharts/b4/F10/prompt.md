@@ -1,0 +1,1 @@
+A drought-response model uses an ideal binary root network to estimate total plant root length. Show how a single root repeatedly divides, where one connection length is measured and how a three-order example is counted. Choose a branching root diagram so that the reader can trace each parent and its two children directly on the plant.

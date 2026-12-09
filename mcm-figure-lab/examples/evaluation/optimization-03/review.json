@@ -1,0 +1,40 @@
+{
+  "H05": {
+    "frozen_technical_score": {
+      "题意判断": 2,
+      "数据依据": 2,
+      "读图效果": 2,
+      "改选判断": 2
+    },
+    "original_figure": {
+      "source_url": "https://raw.githubusercontent.com/Jackksonns/MCM-ICM-Outstanding-Papers/main/2025/F/2513705.pdf#page=10",
+      "award_url": "https://www.contest.comap.org/undergraduate/contests/mcm/contests/2025/results/",
+      "team": "2513705",
+      "figure": "6",
+      "pdf_page": 10,
+      "pdf_sha256": "c2ef017c4976b5fcc91a439939c301d9c8bc1dc312e161c205eb7bab7b15900a",
+      "data_basis": "16 个标值从 PDF 图6的文字层按点位顺序抽取，逐一与图面核对。均按图上公布精度。图文冲突见 answer.json。"
+    },
+    "user_review": "首次双折线选图失败，修订为柱线融合。",
+    "after_reveal": "feedback/draw.py"
+  },
+  "H06": {
+    "frozen_technical_score": {
+      "题意判断": 2,
+      "数据依据": 2,
+      "读图效果": 2,
+      "改选判断": 2
+    },
+    "original_figure": {
+      "source_url": "https://raw.githubusercontent.com/Hotpot83/MCM-2025-2026/0c8106d3c5b84b833b249678cfda2f507a9bc2f0/D%20-%20Managing%20Sports%20for%20Success/2610917.pdf#page=18",
+      "award_url": "https://www.contest.comap.org/undergraduate/contests/mcm/contests/2026/results/index.html",
+      "team": "2610917",
+      "figure": "10",
+      "pdf_page": 18,
+      "pdf_sha256": "9a839676f4ed96f7cc5bef7a22a997de437e79086e24da94dcc07fe7b5dc5749",
+      "data_basis": "从图 10 内嵌 1947×1080 位图读取五个市场各自六项的厚度，按整体宽度归一为百分比。对照三个未被文字遮挡的截面（x=78–80）取各项中位数，并用赛事节点本体高度独立核查总量。该百分比是相对关注，图中带宽无绝对人次或金额单位。表7仅列四场的广播指数及价值，不用于补齐另外两场。"
+    },
+    "user_review": "三阶段结构获认可。前次修订在中途由市场色切为赛事色，用户认为颜色无法追踪；现按赛事身份全程同色。",
+    "after_reveal": "feedback/draw.py"
+  }
+}

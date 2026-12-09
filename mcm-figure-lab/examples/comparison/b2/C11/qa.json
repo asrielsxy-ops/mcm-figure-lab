@@ -1,0 +1,43 @@
+{
+  "calibration": "pixel errors evaluated after scaling the faithful vector to the stitched source crop size",
+  "rows": 36,
+  "visible_value_count": 57,
+  "unresolved_count": 15,
+  "largest_city_gap": [
+    "Road types",
+    0.372
+  ],
+  "average": {
+    "source_pixels": 10441,
+    "faithful_pixels": 10467,
+    "src_to_draw_median_p90_p95_px": [
+      0.0,
+      1.0,
+      1.0
+    ],
+    "draw_to_src_median_p90_p95_px": [
+      0.0,
+      1.0,
+      1.0
+    ]
+  },
+  "expected_through_average": {
+    "source_pixels": 6410,
+    "faithful_pixels": 6516,
+    "src_to_draw_median_p90_p95_px": [
+      0.0,
+      1.0,
+      1.0
+    ],
+    "draw_to_src_median_p90_p95_px": [
+      0.0,
+      1.0,
+      1.0
+    ]
+  },
+  "embedded_searchable_text": "four region labels present in faithful and variant PDFs",
+  "source_raster_size": [
+    1323,
+    1020
+  ]
+}

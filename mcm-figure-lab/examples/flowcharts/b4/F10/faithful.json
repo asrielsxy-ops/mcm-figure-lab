@@ -1,0 +1,473 @@
+{
+  "canvas": {
+    "width": 1100,
+    "height": 660
+  },
+  "font_family": "Arial Black",
+  "font_size": 23,
+  "nodes": [
+    {
+      "id": "order guide 0 start",
+      "kind": "text",
+      "label": "",
+      "x": 131.46999999999997,
+      "y": 137.605,
+      "w": 1.1,
+      "h": 1.1,
+      "font_size": 4,
+      "text_color": "#141818",
+      "bold": false
+    },
+    {
+      "id": "order guide 0 end",
+      "kind": "text",
+      "label": "",
+      "x": 794.44,
+      "y": 137.605,
+      "w": 1.1,
+      "h": 1.1,
+      "font_size": 4,
+      "text_color": "#141818",
+      "bold": false
+    },
+    {
+      "id": "order guide 1 start",
+      "kind": "text",
+      "label": "",
+      "x": 131.46999999999997,
+      "y": 283.135,
+      "w": 1.1,
+      "h": 1.1,
+      "font_size": 4,
+      "text_color": "#141818",
+      "bold": false
+    },
+    {
+      "id": "order guide 1 end",
+      "kind": "text",
+      "label": "",
+      "x": 794.44,
+      "y": 283.135,
+      "w": 1.1,
+      "h": 1.1,
+      "font_size": 4,
+      "text_color": "#141818",
+      "bold": false
+    },
+    {
+      "id": "order guide 2 start",
+      "kind": "text",
+      "label": "",
+      "x": 131.46999999999997,
+      "y": 396.325,
+      "w": 1.1,
+      "h": 1.1,
+      "font_size": 4,
+      "text_color": "#141818",
+      "bold": false
+    },
+    {
+      "id": "order guide 2 end",
+      "kind": "text",
+      "label": "",
+      "x": 794.44,
+      "y": 396.325,
+      "w": 1.1,
+      "h": 1.1,
+      "font_size": 4,
+      "text_color": "#141818",
+      "bold": false
+    },
+    {
+      "id": "order guide 3 start",
+      "kind": "text",
+      "label": "",
+      "x": 131.46999999999997,
+      "y": 518.7550000000001,
+      "w": 1.1,
+      "h": 1.1,
+      "font_size": 4,
+      "text_color": "#141818",
+      "bold": false
+    },
+    {
+      "id": "order guide 3 end",
+      "kind": "text",
+      "label": "",
+      "x": 794.44,
+      "y": 518.7550000000001,
+      "w": 1.1,
+      "h": 1.1,
+      "font_size": 4,
+      "text_color": "#141818",
+      "bold": false
+    },
+    {
+      "id": "origin",
+      "kind": "text",
+      "label": "",
+      "x": 454.87,
+      "y": 137.605,
+      "w": 1.1,
+      "h": 1.1,
+      "font_size": 4,
+      "text_color": "#141818",
+      "bold": false
+    },
+    {
+      "id": "first fork",
+      "kind": "text",
+      "label": "",
+      "x": 454.87,
+      "y": 283.135,
+      "w": 1.1,
+      "h": 1.1,
+      "font_size": 4,
+      "text_color": "#141818",
+      "bold": false
+    },
+    {
+      "id": "left fork",
+      "kind": "text",
+      "label": "",
+      "x": 319.735,
+      "y": 396.325,
+      "w": 1.1,
+      "h": 1.1,
+      "font_size": 4,
+      "text_color": "#141818",
+      "bold": false
+    },
+    {
+      "id": "right fork",
+      "kind": "text",
+      "label": "",
+      "x": 602.71,
+      "y": 396.325,
+      "w": 1.1,
+      "h": 1.1,
+      "font_size": 4,
+      "text_color": "#141818",
+      "bold": false
+    },
+    {
+      "id": "outer left tip",
+      "kind": "text",
+      "label": "",
+      "x": 238.885,
+      "y": 518.7550000000001,
+      "w": 1.1,
+      "h": 1.1,
+      "font_size": 4,
+      "text_color": "#141818",
+      "bold": false
+    },
+    {
+      "id": "inner left tip",
+      "kind": "text",
+      "label": "",
+      "x": 413.29,
+      "y": 518.7550000000001,
+      "w": 1.1,
+      "h": 1.1,
+      "font_size": 4,
+      "text_color": "#141818",
+      "bold": false
+    },
+    {
+      "id": "inner right tip",
+      "kind": "text",
+      "label": "",
+      "x": 518.395,
+      "y": 518.7550000000001,
+      "w": 1.1,
+      "h": 1.1,
+      "font_size": 4,
+      "text_color": "#141818",
+      "bold": false
+    },
+    {
+      "id": "outer right tip",
+      "kind": "text",
+      "label": "",
+      "x": 696.2650000000001,
+      "y": 518.7550000000001,
+      "w": 1.1,
+      "h": 1.1,
+      "font_size": 4,
+      "text_color": "#141818",
+      "bold": false
+    },
+    {
+      "id": "extension 0 start",
+      "kind": "text",
+      "label": "",
+      "x": 454.87,
+      "y": 283.135,
+      "w": 1.1,
+      "h": 1.1,
+      "font_size": 4,
+      "text_color": "#141818",
+      "bold": false
+    },
+    {
+      "id": "extension 0 end",
+      "kind": "text",
+      "label": "",
+      "x": 521.1322447961436,
+      "y": 196.58839455197585,
+      "w": 1.1,
+      "h": 1.1,
+      "font_size": 4,
+      "text_color": "#141818",
+      "bold": false
+    },
+    {
+      "id": "extension 1 start",
+      "kind": "text",
+      "label": "",
+      "x": 602.71,
+      "y": 396.325,
+      "w": 1.1,
+      "h": 1.1,
+      "font_size": 4,
+      "text_color": "#141818",
+      "bold": false
+    },
+    {
+      "id": "extension 1 end",
+      "kind": "text",
+      "label": "",
+      "x": 668.9722447961435,
+      "y": 309.77839455197585,
+      "w": 1.1,
+      "h": 1.1,
+      "font_size": 4,
+      "text_color": "#141818",
+      "bold": false
+    },
+    {
+      "id": "dimension midpoint",
+      "kind": "text",
+      "label": "",
+      "x": 577.422840217353,
+      "y": 276.2095556344777,
+      "w": 1.1,
+      "h": 1.1,
+      "font_size": 4,
+      "text_color": "#141818",
+      "bold": false
+    },
+    {
+      "id": "dimension end 0",
+      "kind": "text",
+      "label": "",
+      "x": 503.502840217353,
+      "y": 219.6145556344777,
+      "w": 1.1,
+      "h": 1.1,
+      "font_size": 4,
+      "text_color": "#141818",
+      "bold": false
+    },
+    {
+      "id": "dimension end 1",
+      "kind": "text",
+      "label": "",
+      "x": 651.342840217353,
+      "y": 332.8045556344777,
+      "w": 1.1,
+      "h": 1.1,
+      "font_size": 4,
+      "text_color": "#141818",
+      "bold": false
+    },
+    {
+      "id": "source order 1",
+      "kind": "text",
+      "label": "root1",
+      "x": 35.0,
+      "y": 192.44,
+      "w": 136,
+      "h": 49,
+      "font_size": 38,
+      "text_color": "#080909",
+      "bold": true
+    },
+    {
+      "id": "source order 2",
+      "kind": "text",
+      "label": "root2",
+      "x": 35.0,
+      "y": 314.87,
+      "w": 136,
+      "h": 49,
+      "font_size": 38,
+      "text_color": "#080909",
+      "bold": true
+    },
+    {
+      "id": "source order 3",
+      "kind": "text",
+      "label": "root3",
+      "x": 35.0,
+      "y": 432.68,
+      "w": 136,
+      "h": 49,
+      "font_size": 38,
+      "text_color": "#080909",
+      "bold": true
+    },
+    {
+      "id": "source dimension label",
+      "kind": "text",
+      "label": "root connection length",
+      "x": 565.145,
+      "y": 206.3,
+      "w": 493,
+      "h": 56,
+      "font_size": 38,
+      "text_color": "#F11911",
+      "bold": true
+    }
+  ],
+  "edges": [
+    {
+      "from": "order guide 0 start",
+      "to": "order guide 0 end",
+      "route": "straight",
+      "color": "#617AA7",
+      "width": 1.3,
+      "arrow": false,
+      "dash": true
+    },
+    {
+      "from": "order guide 1 start",
+      "to": "order guide 1 end",
+      "route": "straight",
+      "color": "#617AA7",
+      "width": 1.3,
+      "arrow": false,
+      "dash": true
+    },
+    {
+      "from": "order guide 2 start",
+      "to": "order guide 2 end",
+      "route": "straight",
+      "color": "#617AA7",
+      "width": 1.3,
+      "arrow": false,
+      "dash": true
+    },
+    {
+      "from": "order guide 3 start",
+      "to": "order guide 3 end",
+      "route": "straight",
+      "color": "#617AA7",
+      "width": 1.3,
+      "arrow": false,
+      "dash": true
+    },
+    {
+      "from": "origin",
+      "to": "first fork",
+      "route": "straight",
+      "color": "#816127",
+      "width": 3.5,
+      "arrow": false,
+      "dash": false
+    },
+    {
+      "from": "first fork",
+      "to": "left fork",
+      "route": "straight",
+      "color": "#816127",
+      "width": 3.1,
+      "arrow": false,
+      "dash": false
+    },
+    {
+      "from": "first fork",
+      "to": "right fork",
+      "route": "straight",
+      "color": "#816127",
+      "width": 3.1,
+      "arrow": false,
+      "dash": false
+    },
+    {
+      "from": "left fork",
+      "to": "outer left tip",
+      "route": "straight",
+      "color": "#816127",
+      "width": 2.9,
+      "arrow": false,
+      "dash": false
+    },
+    {
+      "from": "left fork",
+      "to": "inner left tip",
+      "route": "straight",
+      "color": "#816127",
+      "width": 2.9,
+      "arrow": false,
+      "dash": false
+    },
+    {
+      "from": "right fork",
+      "to": "inner right tip",
+      "route": "straight",
+      "color": "#816127",
+      "width": 2.9,
+      "arrow": false,
+      "dash": false
+    },
+    {
+      "from": "right fork",
+      "to": "outer right tip",
+      "route": "straight",
+      "color": "#816127",
+      "width": 2.9,
+      "arrow": false,
+      "dash": false
+    },
+    {
+      "from": "extension 0 start",
+      "to": "extension 0 end",
+      "route": "straight",
+      "color": "#ED9451",
+      "width": 1.65,
+      "arrow": false,
+      "dash": true
+    },
+    {
+      "from": "extension 1 start",
+      "to": "extension 1 end",
+      "route": "straight",
+      "color": "#ED9451",
+      "width": 1.65,
+      "arrow": false,
+      "dash": true
+    },
+    {
+      "from": "dimension midpoint",
+      "to": "dimension end 0",
+      "route": "straight",
+      "color": "#FA1712",
+      "width": 2.0,
+      "arrow": true,
+      "dash": false
+    },
+    {
+      "from": "dimension midpoint",
+      "to": "dimension end 1",
+      "route": "straight",
+      "color": "#FA1712",
+      "width": 2.0,
+      "arrow": true,
+      "dash": false
+    }
+  ],
+  "frames": [],
+  "source_note": "2023 A, Team 2303950, Figure 6, PDF page 13. The paper defines mean root connection length in Eq. (27) on page 14. The diagram is schematic."
+}

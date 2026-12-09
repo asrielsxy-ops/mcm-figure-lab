@@ -1,0 +1,36 @@
+{
+  "team": "2307381",
+  "year": "2023",
+  "problem": "B",
+  "award": "F",
+  "figure": "6",
+  "pdf_page": 12,
+  "crop": [
+    88,
+    151.5,
+    494.5,
+    313.5
+  ],
+  "crop_scale": 3,
+  "source_url": "https://raw.githubusercontent.com/QiLong25/MCM2023-Problem-B-Finalist/main/2307381.pdf#page=12",
+  "award_url": "https://www.contest.comap.com/undergraduate/contests/mcm/contests/2023/results/2023_MCM_Problem_B_Results.pdf#page=3",
+  "pdf_sha256": "d47cda21e6895d07044c49bde1b887841323cdfd31225efa018f14fbd216723e",
+  "title": "纳罗克县 · 右侧分区放大",
+  "technique": "原作先给出定位及县域图，再将同形研究分区在右侧放大并标值。新版用两根细引线显式对应右窗，原稿没有引线。",
+  "evidence": "描录县域可见轮廓、五个色带及右窗分区线，转录九个区域的原图标值。位置采用县域图像坐标。未公开 GIS 数据，边界仅为图面近似。",
+  "reading": "缩略县域图可定位研究区；右窗显示西北部两个区域均约1800 mm，东侧有约1050 mm的分区。",
+  "reproduction_scope": "局部内容的图面描录及版式迁移，非整图地理复现。保留县域、分区和九个估值；舍去国家定位图，色带由位图分色后简化，仅适用于本例的视觉定位。",
+  "source_crop_note": "图6完整插画区域。原始县域图 xref 82，右侧放大图 xref 83。用两图八处对应的边界角点与折点拟合局部仿射映射，报告拟合残差。新增灰色引线只用于分区对应。",
+  "labels_unit": "mm/year",
+  "original_sha256": "2ec8d5692cdc97bb9b9817b525f10e6f44be4e5343203181062c2db1cd9f9278",
+  "previous_ledger_match": false,
+  "data_sha256": "74cc717b39f22cfb369ffaeee85edd8b5c4b3b4ca6928d65831a8467ab216233",
+  "qa": {
+    "source_crop_pixel_match": true,
+    "pdf_width_mm": 160,
+    "pdf_images": 0,
+    "embedded_fonts": true,
+    "visible_frames": "opaque solid black",
+    "vector_pdf_sha256": "ac31d6f8a9ddd95cfe239591dc4d318a6e475fa8c43cbc6453d64cfaeab018f3"
+  }
+}

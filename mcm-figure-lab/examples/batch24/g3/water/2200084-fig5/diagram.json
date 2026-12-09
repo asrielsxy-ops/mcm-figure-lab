@@ -1,0 +1,393 @@
+{
+  "width": 643,
+  "height": 345,
+  "nodes": [
+    {
+      "id": "powell",
+      "text": "Lake Powell",
+      "box": [
+        88,
+        76,
+        182,
+        63
+      ],
+      "fill": "A1B8E1",
+      "stroke": null,
+      "font": "Arial",
+      "size": 24,
+      "bold": false,
+      "radius": 0,
+      "lw": 0,
+      "ink": "FFFFFF",
+      "linegap": null
+    },
+    {
+      "id": "glen",
+      "text": "The  Glen\nCanyon Dam",
+      "box": [
+        88,
+        139,
+        182,
+        64
+      ],
+      "fill": "7F7F7F",
+      "stroke": null,
+      "font": "Arial",
+      "size": 24,
+      "bold": false,
+      "radius": 0,
+      "lw": 0,
+      "ink": "FFFFFF",
+      "linegap": 29
+    },
+    {
+      "id": "mead",
+      "text": "Lake Mead",
+      "box": [
+        356,
+        134,
+        182,
+        64
+      ],
+      "fill": "A1B8E1",
+      "stroke": null,
+      "font": "Arial",
+      "size": 24,
+      "bold": false,
+      "radius": 0,
+      "lw": 0,
+      "ink": "FFFFFF",
+      "linegap": null
+    },
+    {
+      "id": "hoover",
+      "text": "Hoover Dam",
+      "box": [
+        356,
+        198,
+        182,
+        64
+      ],
+      "fill": "7F7F7F",
+      "stroke": null,
+      "font": "Arial",
+      "size": 24,
+      "bold": false,
+      "radius": 0,
+      "lw": 0,
+      "ink": "FFFFFF",
+      "linegap": null
+    }
+  ],
+  "edges": [
+    {
+      "source": null,
+      "target": [
+        "powell",
+        "left"
+      ],
+      "start": [
+        33,
+        112
+      ],
+      "end": [
+        89,
+        112
+      ],
+      "color": "6600FF",
+      "shaft": 18,
+      "head_length": 18,
+      "head_width": 37
+    },
+    {
+      "source": [
+        "glen",
+        "right"
+      ],
+      "target": [
+        "mead",
+        "left"
+      ],
+      "start": [
+        272,
+        172
+      ],
+      "end": [
+        357,
+        172
+      ],
+      "color": "B1D1BE",
+      "shaft": 21,
+      "head_length": 33,
+      "head_width": 42
+    },
+    {
+      "source": [
+        "hoover",
+        "right"
+      ],
+      "target": null,
+      "start": [
+        539,
+        230
+      ],
+      "end": [
+        596,
+        230
+      ],
+      "color": "B1D1BE",
+      "shaft": 18,
+      "head_length": 27,
+      "head_width": 37
+    },
+    {
+      "source": [
+        "glen",
+        "bottom"
+      ],
+      "target": null,
+      "start": [
+        178,
+        205
+      ],
+      "end": [
+        178,
+        260
+      ],
+      "color": "6600FF",
+      "shaft": 18,
+      "head_length": 18,
+      "head_width": 36
+    },
+    {
+      "source": [
+        "hoover",
+        "bottom"
+      ],
+      "target": null,
+      "start": [
+        449,
+        264
+      ],
+      "end": [
+        449,
+        319
+      ],
+      "color": "6600FF",
+      "shaft": 18,
+      "head_length": 18,
+      "head_width": 36
+    }
+  ],
+  "frames": [
+    {
+      "box": [
+        53,
+        9,
+        231,
+        267
+      ],
+      "color": "A6A6A6",
+      "width": 4,
+      "dash_phases": [
+        0,
+        -7,
+        -4,
+        -11
+      ]
+    },
+    {
+      "box": [
+        337,
+        70,
+        223,
+        266
+      ],
+      "color": "3B3838",
+      "width": 4,
+      "dash_phases": [
+        0,
+        -24,
+        -22,
+        -3
+      ]
+    }
+  ],
+  "math": [
+    {
+      "label": "Powell storage",
+      "pieces": [
+        {
+          "text": "V",
+          "x": 158,
+          "y": 58,
+          "size": 24,
+          "italic": true
+        },
+        {
+          "text": "1",
+          "x": 169,
+          "y": 65,
+          "size": 18,
+          "italic": true
+        },
+        {
+          "text": "(t)",
+          "x": 176,
+          "y": 46,
+          "size": 18,
+          "italic": true
+        }
+      ]
+    },
+    {
+      "label": "Mead storage",
+      "pieces": [
+        {
+          "text": "V",
+          "x": 429,
+          "y": 118,
+          "size": 24,
+          "italic": true
+        },
+        {
+          "text": "2",
+          "x": 440,
+          "y": 125,
+          "size": 18,
+          "italic": true
+        },
+        {
+          "text": "(t)",
+          "x": 447,
+          "y": 106,
+          "size": 18,
+          "italic": true
+        }
+      ]
+    },
+    {
+      "label": "Upstream inflow",
+      "pieces": [
+        {
+          "text": "v",
+          "x": 5,
+          "y": 115,
+          "size": 24,
+          "italic": true
+        },
+        {
+          "text": "f",
+          "x": 16,
+          "y": 121,
+          "size": 18,
+          "italic": true
+        }
+      ]
+    },
+    {
+      "label": "Hydropower water from Glen Canyon",
+      "pieces": [
+        {
+          "text": "u",
+          "x": 288,
+          "y": 147,
+          "size": 24,
+          "italic": true
+        },
+        {
+          "text": "1,j",
+          "x": 302,
+          "y": 154,
+          "size": 18,
+          "italic": true
+        },
+        {
+          "text": "(t)",
+          "x": 303,
+          "y": 135,
+          "size": 18,
+          "italic": true
+        }
+      ]
+    },
+    {
+      "label": "Hydropower water from Hoover",
+      "pieces": [
+        {
+          "text": "u",
+          "x": 599,
+          "y": 235,
+          "size": 24,
+          "italic": true
+        },
+        {
+          "text": "2,j",
+          "x": 614,
+          "y": 242,
+          "size": 18,
+          "italic": true
+        },
+        {
+          "text": "(t)",
+          "x": 615,
+          "y": 223,
+          "size": 18,
+          "italic": true
+        }
+      ]
+    },
+    {
+      "label": "Glen Canyon general water",
+      "pieces": [
+        {
+          "text": "v",
+          "x": 114,
+          "y": 245,
+          "size": 24,
+          "italic": true
+        },
+        {
+          "text": "1,j",
+          "x": 127,
+          "y": 252,
+          "size": 18,
+          "italic": true
+        },
+        {
+          "text": "(t)",
+          "x": 129,
+          "y": 232,
+          "size": 18,
+          "italic": true
+        }
+      ]
+    },
+    {
+      "label": "Hoover general water",
+      "pieces": [
+        {
+          "text": "v",
+          "x": 385,
+          "y": 301,
+          "size": 24,
+          "italic": true
+        },
+        {
+          "text": "2,j",
+          "x": 398,
+          "y": 308,
+          "size": 18,
+          "italic": true
+        },
+        {
+          "text": "(t)",
+          "x": 400,
+          "y": 286,
+          "size": 18,
+          "italic": true
+        }
+      ]
+    }
+  ]
+}

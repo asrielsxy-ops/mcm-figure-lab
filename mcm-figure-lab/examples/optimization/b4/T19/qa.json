@@ -1,0 +1,46 @@
+{
+  "control_pixel_tops": [
+    730,
+    141,
+    674,
+    809,
+    617
+  ],
+  "control_flow_approx": [
+    53,
+    257,
+    72,
+    25,
+    92
+  ],
+  "maximum_full_auction_ratio": 1.3833,
+  "states_above_one": [
+    "Wyoming",
+    "New Mexico",
+    "Colorado"
+  ],
+  "faithful": {
+    "width_mm": 160.0,
+    "vector_paths": 60,
+    "embedded_fonts": [
+      "CLHAKV+Calibri",
+      "CAALBW+Calibri-Bold",
+      "GLEDNQ+Calibri-Bold"
+    ],
+    "all_text_inside": true,
+    "bitmap_images": 0,
+    "replay_identical_pixels_at_129dpi": true
+  },
+  "variant": {
+    "width_mm": 160.0,
+    "vector_paths": 74,
+    "embedded_fonts": [
+      "BYEWOY+Calibri",
+      "DPWEDJ+Calibri",
+      "GQTTAE+Calibri-Bold"
+    ],
+    "all_text_inside": true,
+    "bitmap_images": 0,
+    "replay_identical_pixels_at_129dpi": true
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "records": 41,
+  "data_sha256": "016cfc6404b14cbbce573d6321251d00e79d2c9201e6c8daa8b7b626245d1de2",
+  "source_check": "左图按正文式 (32) 的负指数重算；原图框内印成了正指数，与曲线方向相反。右图按两个独立色迹读数至 500，误差约 ±1,000 个图示单位。拟合线遮挡处不单独估值。",
+  "variant": {
+    "width_mm": 160.0,
+    "height_mm": 70,
+    "vector_paths": 61,
+    "raster_images": 0,
+    "all_fonts_embedded": true,
+    "all_words_inside": true,
+    "verified_source_data_sha256": "016cfc6404b14cbbce573d6321251d00e79d2c9201e6c8daa8b7b626245d1de2",
+    "replay_identical_at_144dpi": true
+  }
+}

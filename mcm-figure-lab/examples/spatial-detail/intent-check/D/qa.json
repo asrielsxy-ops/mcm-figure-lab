@@ -1,0 +1,33 @@
+{
+  "chart_width_mm": 160.0,
+  "original_prompt_sha256": "4335e73f1314b23f9045374f193d1e473b70ae3786d8225b167db644455bd539",
+  "input_sha256": "12258d898fe788f247e65ab9aa06c3204338e95984451a8c8875b4ac047b0ba6",
+  "choice_sha256": "b21ab34037f57a9c30fd381b784277476a08adc4a6d76d5b7fb32b67ee2ddc95",
+  "chart_sha256": "4c92728e4923065bb26b7de93b8c1bbfe6cefc513a84b7ad4558de1af8fb8c7b",
+  "winners": {
+    "25": {
+      "candidate": "West",
+      "net": 23
+    },
+    "40": {
+      "candidate": "South",
+      "net": 36
+    }
+  },
+  "printed_receipts_by_candidate": {
+    "East": 32,
+    "West": 48,
+    "South": 74,
+    "North": 67,
+    "Central": 91
+  },
+  "series_bar_counts": {
+    "267AB2": 5,
+    "F19A26": 5,
+    "269A71": 5
+  },
+  "embedded_fonts": true,
+  "embedded_images": 0,
+  "all_text_within_page": true,
+  "mode": "self-authored transfer check"
+}

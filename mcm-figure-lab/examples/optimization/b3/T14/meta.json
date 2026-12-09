@@ -1,0 +1,43 @@
+{
+  "team": "2223269",
+  "year": 2022,
+  "problem": "E",
+  "award": "O",
+  "figure": "9",
+  "pdf_page": 21,
+  "printed_page": 19,
+  "crop": [
+    137,
+    157,
+    497,
+    370
+  ],
+  "crop_scale": 3,
+  "source_url": "https://reformship.github.io/pages/3competition/4mcm/MCM%20Outstanding/2022/E/2223269.pdf#page=21",
+  "award_url": "https://www.contest.comap.com/undergraduate/contests/mcm/contests/2022/results/",
+  "pdf_sha256": "352141046fa9517f1602931c811bbf17bbefb93b337149ce9e56be0e771d127e",
+  "original_sha256": "0323f56adce9adba38a7a5938cb77d1a2f55068ae6e8371cd58e8fbbded29a86",
+  "data_sha256": "c5a822a447d2ff81bfb5dfb34d7bfe7ffb6bcc894575cb2e218013c6d08652ae",
+  "question": "一套百年森林经营方案分五个连续二十年阶段。已知各阶段的固碳、水源涵养、土壤保持三项增量（吨），以及木材产量（立方米）。请让读者判断哪一时期三项生态指标同时最高、该期的木材产量处在什么位置，并可读出其他各期的指标走势。",
+  "chart_type": "森林经营的分期多目标产出",
+  "evidence": "paper-reported",
+  "encoding": "五个时期内三项生态增量用并列柱，吨数读左轴；木材产量折线读右轴的立方米。",
+  "reading": "2081–2100 年三项生态增量均为最高，固碳约 17.65 万吨、水源涵养约 10.32 万吨、土壤保持约 0.79 万吨；同期木材产量约 2.06 万立方米，为五期最低。",
+  "data_basis": "20 个值逐项转录自表 10（PDF 第 20–21 页），各列和与表中总量吻合。原图第一期误印为 2010–2040，表 10 给出 2021–2040。定稿照录原图标识，数值采用表 10。",
+  "refinement": "按用户复核，以忠实版作为定稿。柱线布局、配色、坐标轴范围和原有图例沿用论文图 9。",
+  "numeric_qa": {
+    "stage4": [
+      176461.02,
+      103198.38,
+      7855.02,
+      20645.78
+    ],
+    "column_totals": [
+      289050.32,
+      173476.02,
+      9511.92,
+      1677707.14
+    ]
+  },
+  "review_status": "根据本轮用户反馈定稿，待复核"
+}

@@ -1,0 +1,132 @@
+{
+  "trial_slots": 200,
+  "statuses": {
+    "digitized": 178,
+    "printed": 8,
+    "touches_local_lower_frame": 6,
+    "obscured": 8
+  },
+  "panels": {
+    "10": {
+      "source_xref": 111,
+      "source_window_usd": [
+        31000,
+        36000
+      ],
+      "reference_usd": 32975.8,
+      "printed_response_values": {
+        "6": 31456.9,
+        "31": 35922.5
+      },
+      "statuses": {
+        "digitized": 48,
+        "printed": 2
+      },
+      "usd_per_native_y_pixel": 16.56,
+      "independent_native_ink_check": {
+        "unobscured_vertices_checked": 38,
+        "maximum_pixel_distance_to_ink": 2.0,
+        "median_pixel_distance_to_ink": 0.0
+      }
+    },
+    "20": {
+      "source_xref": 112,
+      "source_window_usd": [
+        24000,
+        36000
+      ],
+      "reference_usd": 31625.9,
+      "printed_response_values": {
+        "26": 24011.5,
+        "10": 35922.7
+      },
+      "statuses": {
+        "digitized": 39,
+        "touches_local_lower_frame": 6,
+        "printed": 2,
+        "obscured": 3
+      },
+      "usd_per_native_y_pixel": 40.58,
+      "independent_native_ink_check": {
+        "unobscured_vertices_checked": 39,
+        "maximum_pixel_distance_to_ink": 1.41,
+        "median_pixel_distance_to_ink": 0.0
+      }
+    },
+    "50": {
+      "source_xref": 113,
+      "source_window_usd": [
+        5000,
+        40000
+      ],
+      "reference_usd": 26575.5,
+      "printed_response_values": {
+        "22": 8619.33,
+        "20": 35924.0
+      },
+      "statuses": {
+        "digitized": 44,
+        "printed": 2,
+        "obscured": 4
+      },
+      "usd_per_native_y_pixel": 119.33,
+      "independent_native_ink_check": {
+        "unobscured_vertices_checked": 44,
+        "maximum_pixel_distance_to_ink": 3.16,
+        "median_pixel_distance_to_ink": 0.0
+      }
+    },
+    "100": {
+      "source_xref": 114,
+      "source_window_usd": [
+        5000,
+        40000
+      ],
+      "reference_usd": 22983.8,
+      "printed_response_values": {
+        "29": 6309.03,
+        "7": 35922.2
+      },
+      "statuses": {
+        "digitized": 47,
+        "printed": 2,
+        "obscured": 1
+      },
+      "usd_per_native_y_pixel": 119.82,
+      "independent_native_ink_check": {
+        "unobscured_vertices_checked": 47,
+        "maximum_pixel_distance_to_ink": 1.0,
+        "median_pixel_distance_to_ink": 0.0
+      }
+    }
+  },
+  "pdf_checks": {
+    "faithful": {
+      "width_mm": 160.0,
+      "vector_paths": 299,
+      "raster_images": 0,
+      "embedded_fonts": [
+        "FBNJGR+ArialMT",
+        "CWCFNL+ArialMT",
+        "DTKZCW+Arial-BoldMT"
+      ],
+      "words_within_page": true,
+      "isolated_rerender_pixels_equal_144dpi": true,
+      "isolated_pdf_bytes_identical": true
+    },
+    "variant": {
+      "width_mm": 160.0,
+      "height_mm": 132,
+      "vector_paths": 299,
+      "raster_images": 0,
+      "all_fonts_embedded": true,
+      "all_words_inside": true,
+      "verified_source_data_sha256": "37ab52a4aff65cf41db1b53a2fdf123fe12415b87f6359362d3f7f88fc02c8f5",
+      "replay_identical_at_144dpi": true
+    }
+  },
+  "crop_matches_pdf": true,
+  "source_pdf_verified": true,
+  "range_context": "原图所有窗口均截断零点，10%/20%/50%/100% 下限依次为 31000/24000/5000/5000 美元。",
+  "source_shape_registration": "核对逐试次原生像素叠加，窗口边缘与提示框遮挡另列；墨迹距离只检查几何对齐，不代表金额误差。"
+}

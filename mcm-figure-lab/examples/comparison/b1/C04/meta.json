@@ -1,0 +1,31 @@
+{
+  "team": "2209466",
+  "year": 2022,
+  "problem": "A",
+  "award": "O",
+  "figure": 13,
+  "pdf_page": 18,
+  "printed_page": 18,
+  "source_url": "https://reformship.github.io/pages/3competition/4mcm/MCM%20Outstanding/2022/A/2209466.pdf#page=18",
+  "award_url": "https://www.contest.comap.com/undergraduate/contests/mcm/contests/2022/results/",
+  "pdf_sha256": "efb850d7ffa46bd01c14578cfcf74cfb3823badb2e6d3a1b61fd219b355a16ec",
+  "crop": [
+    161.85,
+    72.0,
+    433.45,
+    243.73
+  ],
+  "xref": 195,
+  "native_source_size": [
+    834,
+    527
+  ],
+  "original_sha256": "0ade20b918149bdee52d0381677ab71bcd54dc48c15dd7e6e8e631ebd8422212",
+  "question": "女子 UCI 赛道八个风向下完赛耗时怎样变化？最外圈哪两个风向相差最大？",
+  "reading": "最外圈正北 3171 s、东南 2197 s，相差 974 s；单独记录的无风基准是 2586 s。",
+  "change": "保留风向方位、各格蓝色和 25 个原数；突出最外圈两端值，缩短图例并澄清三档风速的证据边界。",
+  "data_basis": "逐项照录风向八分区 × 三圈的 24 个印刷数和无风中心 2586 s。原图右侧把内、中、外圈都写成 1 m/s。正文仅确认三档为 1、2、3 m/s，无法据此唯一确定各圈与风速的对应。",
+  "source_inconsistency": "忠实版保留重复 1m/s 的原图图例；改进版将 1、2、3 m/s 作为三个档位集合，不指定每圈顺序。图12与图13各自公布的女子 UCI 数值不同，按图保存。",
+  "fidelity": "独立绘制圆心、24 块环扇、各个标签和说明。填色取自原 JPEG 每个扇区内部最常见的 RGB，避开白线和黑字。",
+  "data_sha256": "591f4f05bc05a1b5cc60478d32aa1ed8cec552da73d81b326b101a251e05af9d"
+}

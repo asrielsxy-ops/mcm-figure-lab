@@ -1,0 +1,75 @@
+{
+  "printed": {
+    "source_kind": "printed_label",
+    "paper": "2314817",
+    "page": 11,
+    "figure": 8,
+    "percentages": [
+      32,
+      33,
+      35
+    ],
+    "order": [
+      "Economy",
+      "Society",
+      "Ecology"
+    ],
+    "precision": "whole percentage points; the pie top and legend colours differ, so identification is verified against the values named in the paragraph above the chart."
+  },
+  "reported_in_prose": {
+    "source_kind": "author_reported",
+    "values": [
+      "0.3214",
+      "0.3316",
+      "0.3469"
+    ],
+    "unit": "dimensionless weight",
+    "sum": "0.9999"
+  },
+  "matrix": {
+    "source_kind": "recomputed_from_reported_matrix",
+    "source": "The 3-by-3 pairwise matrix M0 above Figure 8 on PDF p.11.",
+    "integer_basis": [
+      63,
+      65,
+      68
+    ],
+    "matrix": [
+      [
+        "1",
+        "63/65",
+        "63/68"
+      ],
+      [
+        "65/63",
+        "1",
+        "65/68"
+      ],
+      [
+        "68/63",
+        "68/65",
+        "1"
+      ]
+    ],
+    "formula": "For M[i,j]=a[i]/a[j], M a = 3 a. Normalize eigenvector a=(63,65,68) by its sum 196 to obtain the three weights.",
+    "normalized_fractions": [
+      "63/196",
+      "65/196",
+      "68/196"
+    ],
+    "percentages_rounded_2dp": [
+      "32.14",
+      "33.16",
+      "34.69"
+    ],
+    "rounding": "nearest hundredth percentage point, per item. Label sum 99.99; the unrounded weights sum to 1."
+  },
+  "context": {
+    "search_index_strings": [
+      "63.41",
+      "65.46",
+      "68.47"
+    ],
+    "note": "The 63.41, 65.46 and 68.47 search indices are distinct inputs. The authors use 63, 65 and 68 in M0. Reproduce the displayed matrix for the stated model."
+  }
+}

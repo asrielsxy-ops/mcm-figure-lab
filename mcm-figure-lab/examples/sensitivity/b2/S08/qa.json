@@ -1,0 +1,5 @@
+{
+  "records": 30,
+  "data_sha256": "4ddfb19c3559d4c3f7c0c13b837e84cb2b3c5d942282c1bc9ec3d661022a1a4d",
+  "source_check": "从三条系列在 p=1–10 的 30 个圆点中心读数，用纵轴 0–4% 校准，估读约 ±0.03 个百分点。p 是 ARIMA 的整数阶数。"
+}

@@ -1,0 +1,1 @@
+How does bud-break day vary across the temperatures shown with and without artificial nighttime light? Estimate the separation near the plotted temperature 61. The source does not state the temperature unit.

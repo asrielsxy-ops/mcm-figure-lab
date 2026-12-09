@@ -1,0 +1,63 @@
+{
+  "team": "2200084",
+  "year": 2022,
+  "problem": "B",
+  "award": "O",
+  "figure": 8,
+  "pdf_page": 11,
+  "printed_page": 10,
+  "pdf_sha256": "dde86de602b3838a62ce83afaa63efd86a73ca80e5c9330b5597feca8cbca4c6",
+  "source_url": "https://reformship.github.io/pages/3competition/4mcm/MCM%20Outstanding/2022/B/2200084.pdf#page=11",
+  "award_url": "https://www.contest.comap.com/undergraduate/contests/mcm/contests/2022/results/",
+  "crop": [
+    319.25,
+    547.4218139648438,
+    506.33734130859375,
+    673.0009765625
+  ],
+  "xref": 182,
+  "native_size": [
+    1168,
+    784
+  ],
+  "original_sha256": "db322fa36c7078412ee35bbb7c13f9eb678cbf84b59e3c4ced61d4914b93a307",
+  "question": "五个州如何分担水电用量？各州内部的住宅、农业和工业又如何分配？",
+  "reading": "按内层角度估读，加州约占五州水电用量的 80.7%。在加州内部，工业 61.3%、住宅 37.5%、农业 1.2%。",
+  "change": "保留父子扇区的角宽和配色；按州集中列数，州名旁标出的约数为其全局份额，各部门百分数沿用原稿州内口径。",
+  "data_basis": "五个州在五州总水电用量中的份额由图8内层角度估读。各州内部住宅、农业、工业三个份额逐项转录原图，均合计 100%。外层子扇区角度按所在州的角宽乘该州内的印刷份额构造。",
+  "chart": "五州与三个用电部门的层次环形图",
+  "source_font": "原 JPEG 的无衬线字形以 Calibri 外观匹配，忠实版保留原印字 Residental，改进版使用 Residential。",
+  "denominator": "内层为该州占五州水电用量的比重，外层印刷数为部门占该州水电用量的比重；计算绝对角宽时将两级份额相乘。",
+  "calibration": "源图 1168×784 像素。以 (513.5,394) 为圆心，在半径90–190像素采样识别内层色边，角度由东向顺时针计算。按每个边界约0.5度作保守读图分辨率，单州百分比可能相差约0.3个百分点。新墨西哥对应的外层农业扇区不足0.03度，在原图上宽约0.1像素，色样会受邻块混合影响；该子扇区的角宽由印刷数计算。原图个别边缘带轻微阴影，矢量改画保留可辨扇区颜色。",
+  "id": "D02",
+  "data_sha256": "1fd410dda25c9543fc4e05d1c1bb9cf06f86343c9da6851c0661625f2c96125e",
+  "checks": {
+    "faithful": {
+      "page_pt": [
+        0.0,
+        0.0,
+        576.0,
+        386.630126953125
+      ],
+      "vector_paths": 37,
+      "raster_objects": 0,
+      "all_text_within_page": true,
+      "repeat_pixel_identical_at_dpi": 144,
+      "source_pdf_sha256": "2c2b7bef1676da3aa3bfa3de64089ef76afd8697180008cd22d5c2fd8cc97535"
+    },
+    "variant": {
+      "page_pt": [
+        0.0,
+        0.0,
+        576.0,
+        386.630126953125
+      ],
+      "vector_paths": 26,
+      "raster_objects": 0,
+      "all_text_within_page": true,
+      "repeat_pixel_identical_at_dpi": 144,
+      "source_pdf_sha256": "2ab4024800fdc515aec27ff7fb452916ea448161daaa85fa54ec29a0f0bac494"
+    }
+  },
+  "source_chart_label_values": true
+}

@@ -1,0 +1,20 @@
+{
+  "year": 2023,
+  "problem": "E",
+  "team": "2314817",
+  "award": "O",
+  "figure": "2",
+  "pdf_page": 5,
+  "source_url": "https://reformship.github.io/pages/3competition/4mcm/MCM%20Outstanding/2023/E/2314817.pdf",
+  "official_url": "https://www.contest.comap.org/undergraduate/contests/mcm/contests/2023/results/2023_ICM_Problem_E_Results.pdf#page=2",
+  "award_page": 2,
+  "task_url": "https://www.comap.org/membership/member-resources/item/light-pollution",
+  "question_zh": "光污染的三个子模型分别评估什么？",
+  "data_basis_zh": "原图2的三块英文标签为 Economic、Society、Environment。图上方符号表定义 EC、SC、EN，三项量纲不同，图2没有给权重。忠实版图符为可编辑概括，不参与计算。",
+  "figure_type_zh": "题材图符组成的定性三分图",
+  "caption": "Breakdown of light pollution risk",
+  "source_pdf_sha256": "e1ed8543b82fa763ee79c549d4a3cdb88b53699d821f28906cf909967a603493",
+  "award_pdf_sha256": "796a18fba2c3b0b58044e708b14f03de99ec677325a49814765486e2aa457761",
+  "original_crop_sha256": "24326dca90b5151bef66c837127a80f4dcf40853669262755d2d33c0ca848ee5",
+  "prior_exposure": "本组新增训练图号"
+}

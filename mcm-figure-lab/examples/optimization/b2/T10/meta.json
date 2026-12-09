@@ -1,0 +1,69 @@
+{
+  "team": "2504448",
+  "year": 2025,
+  "problem": "B",
+  "award": "O",
+  "figure": 10,
+  "pdf_page": 15,
+  "printed_page": 15,
+  "source_url": "https://raw.githubusercontent.com/Jackksonns/MCM-ICM-Outstanding-Papers/main/2025/B/2504448.pdf#page=15",
+  "award_url": "https://www.contest.comap.org/undergraduate/contests/mcm/contests/2025/results/",
+  "pdf_sha256": "bf2b6c64e5864bae55705def4fe70e36818877c5009ce0b5410afc277ecc91dc",
+  "crop": [
+    110,
+    287,
+    497,
+    599
+  ],
+  "crop_scale": 2.6666666666666665,
+  "title": "五年优化旅游政策与对应结果",
+  "question": "比较优化旅游政策五个年度的税率、政府收入、游客人数与两项指数。税率和收入何年同时最高？对应的游客人数和居民满意度处在什么水平？",
+  "chart_type": "五年政策及效果的四幅组合图（税率柱与收入折线共用年序）",
+  "reading": "第 3 年税率 5.0%、政府收入 1,660 万美元，同时达到最高；游客 152.2 万人和居民满意度 0.832 同时处于五年最低。",
+  "data_basis": "25 个数值逐项抄录同页表 3。图 10 游客轴印作千人，表 3 和正文均指万人，改进版据此校正单位。",
+  "refinement": "游客单位按表 3 校正为万人，横轴只留实际年份。加粗原蓝、黄绿色相的两条单线并提高饱和度，省去总标题及重复的分面文字。",
+  "interpretation": "政策解下五个模型年度的输出，时间次序并不证明游客变化全由税率引起。",
+  "calibration": {
+    "value_source": "Printed Table 3 on the same page; the discussion below Figure 10 confirms 1.52–1.68 million visitors.",
+    "printed_chart_tourist_unit": "thousands",
+    "table_units": "ten thousands"
+  },
+  "original_sha256": "02ce3cd7eebed84860ca2c525b193389c13c5302a27358aefabc09d08773b50d",
+  "data_sha256": "55747c3c60f1a7e1d8b1babe51fdca161403921f72e737dc2605756bf41f8aa6",
+  "qa": {
+    "faithful": {
+      "width_mm": 160.0,
+      "vector_only": true,
+      "embedded_fonts": [
+        "DEKFKI+DejaVuSans-Bold",
+        "HCONCV+DejaVuSans"
+      ],
+      "inside_page": true,
+      "visible_axes_frame_color": "#000000",
+      "solid": true,
+      "opaque": true,
+      "full_data_panels": 4
+    },
+    "variant": {
+      "width_mm": 160.0,
+      "vector_only": true,
+      "embedded_fonts": [
+        "BJLIVJ+DejaVuSans-Bold",
+        "COYEYH+DejaVuSans"
+      ],
+      "inside_page": true,
+      "visible_axes_frame_color": "#000000",
+      "solid": true,
+      "opaque": true,
+      "full_data_panels": 4
+    },
+    "table3_year_three": [
+      3.0,
+      5.0,
+      16.6,
+      152.2,
+      0.123,
+      0.832
+    ]
+  }
+}

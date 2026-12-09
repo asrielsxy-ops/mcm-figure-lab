@@ -1,0 +1,5 @@
+# 2014 MCM Problem A — The Keep-Right-Except-To-Pass Rule
+
+For a multi-lane freeway in a country with right-side traffic, evaluate a rule that normally assigns vehicles to the rightmost available lane and reserves movement leftward for overtaking. Analyze its performance under both light and heavy traffic. Identify any alternative policy that performs better under the model and explain when it does. Consider relevant influences such as driver speed choices, capacity, and conflicts between mobility and safety. Assess whether the conclusions carry over to countries with left-side traffic after reflection, and which additional assumptions matter. Finally consider how replacing human judgement with intelligent control of all road vehicles or the network affects the findings.
+
+This is a paraphrase of the full research task. The official problem supplies no traffic observations, calibrated driver parameters or road measurements. [COMAP, 2014 competition problems, Problem A](https://www.contest.comap.com/undergraduate/contests/mcm/contests/2014/problems/)

@@ -1,0 +1,32 @@
+{
+  "checked_utc": "2026-12-09T06:01:34.531421+00:00",
+  "records": {
+    "2015 C": {
+      "ledger": 0,
+      "prior_blind_registry": 0,
+      "published_examples": 0,
+      "archive_case_metadata": 0
+    },
+    "2014 B": {
+      "ledger": 0,
+      "prior_blind_registry": 0,
+      "published_examples": 0,
+      "archive_case_metadata": 0
+    },
+    "2015 D": {
+      "ledger": 0,
+      "prior_blind_registry": 0,
+      "published_examples": 0,
+      "archive_case_metadata": 0
+    },
+    "2016 D": {
+      "ledger": 0,
+      "prior_blind_registry": 0,
+      "published_examples": 0,
+      "archive_case_metadata": 0
+    }
+  },
+  "ledger": "e1004febe44b7da48afb66078ecf8682717db2910dfc0ba0c6f9f0afe0d415e0",
+  "registry": "cb9e3aadf23a635d7f78a2f66281fabfdc7609e0ac3e793484d2faed5ae71d24",
+  "scope": "项目已训练、正式测试与存档案例的年份＋题号，不跨队重复。"
+}

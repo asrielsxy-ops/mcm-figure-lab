@@ -1,0 +1,1 @@
+Show how the positions of a letter are distributed across the five slots of a Wordle answer. Distinguish the distribution visible in Figure 19 from an independent tabulation of the contest worksheet under the stated data-cleaning rules.

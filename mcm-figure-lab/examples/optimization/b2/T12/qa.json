@@ -1,0 +1,19 @@
+{
+  "document_and_crop_match": true,
+  "faithful.pdf": {
+    "paper_width_mm": 160,
+    "opaque_black_solid_closed_frames": 1,
+    "vector_marks": 46,
+    "raster_marks": 0,
+    "all_fonts_embedded": true,
+    "pdf_sha256": "ebea97b08f2615b4ed8e6b67d279aa82311e343d09cf9bd624de4c26b66d0ab6"
+  },
+  "variant.pdf": {
+    "paper_width_mm": 160,
+    "opaque_black_solid_closed_frames": 1,
+    "vector_marks": 46,
+    "raster_marks": 0,
+    "all_fonts_embedded": true,
+    "pdf_sha256": "c2d558eb462b343f35ae1859517bc7624d745c77611acaf7d141a5d67dc147c3"
+  }
+}

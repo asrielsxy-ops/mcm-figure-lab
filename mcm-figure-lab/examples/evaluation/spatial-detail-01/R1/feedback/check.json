@@ -1,0 +1,61 @@
+{
+  "id": "R1",
+  "scope": "反馈后的可复跑示例，原题原数据，共三项指标。",
+  "bar3d_count": 60,
+  "unique_period_series_pairs": 60,
+  "all_bar_baselines_zero": true,
+  "all_sixty_heights_equal_input": true,
+  "source_unit_labels": {
+    "tourists": "million",
+    "revenues": "billion in source currency units"
+  },
+  "colors": {
+    "accommodation_revenue_billion": "#50AC39",
+    "overnight_tourists_million": "#E34A69",
+    "tourism_revenue_billion": "#008CA6"
+  },
+  "vector_fills_matching_each_base_color": {
+    "#50AC39": 21,
+    "#E34A69": 21,
+    "#008CA6": 21
+  },
+  "vector_paths": 414,
+  "page_mm": [
+    160.0,
+    98.0
+  ],
+  "embedded_fonts": [
+    "ENFAUC+DejaVuSans"
+  ],
+  "all_text_inside_page": true,
+  "embedded_images": 0,
+  "rerun_rgb_pixel_difference_150dpi": 0,
+  "nonwhite_bbox_150dpi": [
+    60,
+    19,
+    857,
+    547
+  ],
+  "paper_size_px": [
+    945,
+    579
+  ],
+  "key_readings": {
+    "drop_2020_Q1_Q3_million": 140,
+    "lower_visitors_higher_revenue_2024": "Q1",
+    "accommodation_difference_Q1_vs_Q3_billion": 60
+  },
+  "critical_text_labels": [
+    "280",
+    "140",
+    "205",
+    "245",
+    "550",
+    "380",
+    "135",
+    "75"
+  ],
+  "data_sha256": "cc61bca58e05a902459ed97c21d419a526b480583130cf5af2c115c54cfc8710",
+  "pdf_sha256": "4edba2f7d74a8beea428f852a2616524041f15ad09bf118810a21bc4b1586869",
+  "visual_check": "按实际净图渲染确认三色三层、年界与20个季度。前排低柱、中排游客、后排较高收入以保留柱顶。八个直接读数分布在相应柱顶，图例标明系列单位；未额外附表、总标题、图底说明。各层的零高度位于相同三维平面，相同季度在纸面略有纵深位移。"
+}

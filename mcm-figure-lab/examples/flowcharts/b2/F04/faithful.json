@@ -1,0 +1,284 @@
+{
+  "canvas": {
+    "width": 1100,
+    "height": 660
+  },
+  "font_family": "Times New Roman",
+  "font_size": 22,
+  "colors": {
+    "border": "#252525",
+    "text": "#101419",
+    "edge": "#292C2D",
+    "node": "#BCDEF6"
+  },
+  "nodes": [
+    {
+      "id": "evaluate",
+      "label": "Employee\nevaluation",
+      "x": 48,
+      "y": 359,
+      "w": 165,
+      "h": 72,
+      "kind": "rect",
+      "fill": "#BCDEF6",
+      "font_size": 25,
+      "bold": true,
+      "line_width": 2
+    },
+    {
+      "id": "shortage",
+      "label": "Is there a talent\nshortage?",
+      "x": 277,
+      "y": 334,
+      "w": 242,
+      "h": 122,
+      "kind": "diamond",
+      "fill": "#BCDEF6",
+      "font_size": 22,
+      "bold": true,
+      "line_width": 2
+    },
+    {
+      "id": "estimate",
+      "label": "Calculate the\ntalent shortage",
+      "x": 593,
+      "y": 359,
+      "w": 183,
+      "h": 72,
+      "kind": "rect",
+      "fill": "#BCDEF6",
+      "font_size": 25,
+      "bold": true,
+      "line_width": 2
+    },
+    {
+      "id": "contract",
+      "label": "Contract",
+      "x": 842,
+      "y": 283,
+      "w": 170,
+      "h": 67,
+      "kind": "rect",
+      "fill": "#BCDEF6",
+      "font_size": 25,
+      "bold": true,
+      "line_width": 2
+    },
+    {
+      "id": "hire",
+      "label": "Direct hire",
+      "x": 842,
+      "y": 431,
+      "w": 170,
+      "h": 67,
+      "kind": "rect",
+      "fill": "#BCDEF6",
+      "font_size": 25,
+      "bold": true,
+      "line_width": 2
+    },
+    {
+      "id": "recalculate",
+      "label": "Calculate the\ntalent shortage",
+      "x": 593,
+      "y": 158,
+      "w": 183,
+      "h": 72,
+      "kind": "rect",
+      "fill": "#BCDEF6",
+      "font_size": 25,
+      "bold": true,
+      "line_width": 2
+    },
+    {
+      "id": "optimal",
+      "label": "Is it optimal?",
+      "x": 277,
+      "y": 137,
+      "w": 242,
+      "h": 114,
+      "kind": "diamond",
+      "fill": "#BCDEF6",
+      "font_size": 22,
+      "bold": true,
+      "line_width": 2
+    },
+    {
+      "id": "yes",
+      "label": "Yes",
+      "x": 528,
+      "y": 355,
+      "w": 60,
+      "h": 36,
+      "kind": "text",
+      "fill": "#FFFFFF",
+      "font_size": 21,
+      "bold": true
+    },
+    {
+      "id": "no",
+      "label": "No",
+      "x": 136,
+      "y": 195,
+      "w": 57,
+      "h": 34,
+      "kind": "text",
+      "fill": "#FFFFFF",
+      "font_size": 21,
+      "bold": true
+    },
+    {
+      "id": "return-lower",
+      "label": "",
+      "x": 1046,
+      "y": 463.5,
+      "w": 2,
+      "h": 2,
+      "kind": "rect",
+      "fill": "#292C2D",
+      "font_size": 4,
+      "border": "#292C2D",
+      "line_width": 0.1
+    },
+    {
+      "id": "return-upper",
+      "label": "",
+      "x": 1046,
+      "y": 315.5,
+      "w": 2,
+      "h": 2,
+      "kind": "rect",
+      "fill": "#292C2D",
+      "font_size": 4,
+      "border": "#292C2D",
+      "line_width": 0.1
+    },
+    {
+      "id": "return-turn",
+      "label": "",
+      "x": 1046,
+      "y": 193.0,
+      "w": 2,
+      "h": 2,
+      "kind": "rect",
+      "fill": "#292C2D",
+      "font_size": 4,
+      "border": "#292C2D",
+      "line_width": 0.1
+    },
+    {
+      "id": "loop-turn",
+      "label": "",
+      "x": 129.5,
+      "y": 193.0,
+      "w": 2,
+      "h": 2,
+      "kind": "rect",
+      "fill": "#292C2D",
+      "font_size": 4,
+      "border": "#292C2D",
+      "line_width": 0.1
+    }
+  ],
+  "edges": [
+    {
+      "from": "evaluate",
+      "to": "shortage",
+      "from_side": "right",
+      "to_side": "left",
+      "route": "straight"
+    },
+    {
+      "from": "shortage",
+      "to": "estimate",
+      "from_side": "right",
+      "to_side": "left",
+      "route": "straight"
+    },
+    {
+      "from": "estimate",
+      "to": "contract",
+      "from_side": "right",
+      "to_side": "left",
+      "route": "elbow"
+    },
+    {
+      "from": "estimate",
+      "to": "hire",
+      "from_side": "right",
+      "to_side": "left",
+      "route": "elbow"
+    },
+    {
+      "from": "hire",
+      "to": "return-lower",
+      "from_side": "right",
+      "to_side": "left",
+      "route": "straight",
+      "arrow": false,
+      "color": "#292C2D"
+    },
+    {
+      "from": "contract",
+      "to": "return-upper",
+      "from_side": "right",
+      "to_side": "left",
+      "route": "straight",
+      "arrow": false,
+      "color": "#292C2D"
+    },
+    {
+      "from": "return-lower",
+      "to": "return-upper",
+      "from_side": "top",
+      "to_side": "bottom",
+      "route": "straight",
+      "arrow": false,
+      "color": "#292C2D"
+    },
+    {
+      "from": "return-upper",
+      "to": "return-turn",
+      "from_side": "top",
+      "to_side": "bottom",
+      "route": "straight",
+      "arrow": false,
+      "color": "#292C2D"
+    },
+    {
+      "from": "return-turn",
+      "to": "recalculate",
+      "from_side": "left",
+      "to_side": "right",
+      "route": "straight",
+      "color": "#292C2D"
+    },
+    {
+      "from": "recalculate",
+      "to": "optimal",
+      "from_side": "left",
+      "to_side": "right",
+      "route": "straight",
+      "color": "#292C2D"
+    },
+    {
+      "from": "optimal",
+      "to": "loop-turn",
+      "from_side": "left",
+      "to_side": "right",
+      "route": "straight",
+      "arrow": false,
+      "color": "#292C2D"
+    },
+    {
+      "from": "loop-turn",
+      "to": "evaluate",
+      "from_side": "bottom",
+      "to_side": "top",
+      "route": "straight",
+      "color": "#292C2D"
+    }
+  ],
+  "frames": [],
+  "source_note": "2022 D | Team 2208928 | Figure 4 | PDF page 13. https://reformship.github.io/pages/3competition/4mcm/MCM%20Outstanding/2022/D/2208928.pdf#page=13"
+}

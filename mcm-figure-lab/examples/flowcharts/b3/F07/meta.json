@@ -1,0 +1,33 @@
+{
+  "year": "2022",
+  "team": "2209466",
+  "problem": "A",
+  "award": "O",
+  "source_url": "https://reformship.github.io/pages/3competition/4mcm/MCM%20Outstanding/2022/A/2209466.pdf",
+  "award_evidence_url": "https://www.contest.comap.com/undergraduate/contests/mcm/contests/2022/results/",
+  "sha256": "efb850d7ffa46bd01c14578cfcf74cfb3823badb2e6d3a1b61fd219b355a16ec",
+  "award_url": "https://www.contest.comap.com/undergraduate/contests/mcm/contests/2022/results/",
+  "figure": "14",
+  "pdf_page": 20,
+  "crop": [
+    194.07000732421875,
+    639.782958984375,
+    401.22003173828125,
+    749.9829711914062
+  ],
+  "crop_scale": 3,
+  "original_sha256": "1b88e16464a78a641aa0be9593fe6be63d1dda54918a47cdc51f98497d0235b3",
+  "title": "团队计时赛的领骑交接",
+  "title_en": "Rotating the lead in a team time trial",
+  "reading": "骑行方向向右。灰衣领骑者退出队首、减速回到队尾。其余三人的相对顺序不变，红衣骑手接领。",
+  "data_basis": "PDF 第 20 页图 14 用四名骑手举例。正文叙述按退出队列、下一位接领、原领骑者回到队尾的顺序。表 6 的六人阻力系数不属于这张图。",
+  "theme_evidence": "原稿用两排侧面自行车手表示轮换前后；衣服颜色追踪同一个人，行内位置编码领骑和跟骑。顶端回箭头把队首与队尾联系起来。",
+  "refinement": "补上前后两次状态、队尾与队首的短标签。跨行返回箭头直接接到灰衣骑手轮换后的队尾，各人服色沿用原稿。",
+  "faithful_departures": "轮胎、头部和骑手衣服使用独立的 PPT 矢量形状重建；外观细节作简化。两行次序、四种衣色、上方回箭头和中央下箭头均保留。",
+  "core_edges": [
+    "Grey leader at the front → exits → rear",
+    "Red follows grey → becomes leader",
+    "Green, blue and red retain their relative order"
+  ],
+  "prompt_en": "Show how a four-rider time-trial team hands the lead to its next rider. The current leader moves out and rejoins at the rear. Choose paired formation snapshots so each rider can be followed by identity and actual position."
+}

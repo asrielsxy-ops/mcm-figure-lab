@@ -1,0 +1,74 @@
+{
+  "figure": 22,
+  "units": "PDF pt",
+  "clearance_method": "Baseline rasterized at 8 px/pt. Ink has grey value below 180. Distances use new word boxes and old ink-pixel centres, including curves, markers, ticks, frames and text.",
+  "revised_label_clearance": {
+    "≈−0.81%": {
+      "box_pt": [
+        25.8,
+        66.35,
+        52.76,
+        73.93
+      ],
+      "clearance_to_baseline_ink_pt": 5.49
+    },
+    "≈+0.84%": {
+      "box_pt": [
+        247.0,
+        32.05,
+        273.96,
+        39.63
+      ],
+      "clearance_to_baseline_ink_pt": 2.92
+    }
+  },
+  "unchanged_vector_paths": 48,
+  "result_labels_now": 2,
+  "curve_markers": 7,
+  "embedded_fonts": [
+    "Arial Regular",
+    "ArialMT"
+  ],
+  "previous": {
+    "grid_x_pt": [
+      114.85,
+      146.19,
+      177.52,
+      208.86,
+      240.2
+    ],
+    "result_text_boxes_crossed_by_grid": {
+      "−0.81%": [
+        114.85
+      ],
+      "−0.76%": [
+        114.85
+      ],
+      "−0.27%": [
+        146.19
+      ],
+      "+0.13%": [
+        208.86
+      ],
+      "+0.22%": [
+        208.86
+      ],
+      "+0.84%": [
+        240.2
+      ]
+    },
+    "coloured_glyph_pixel_counts_in_grid_strips_at_8px_per_pt": {
+      "−0.81%": 35,
+      "−0.76%": 90,
+      "−0.27%": 89,
+      "+0.13%": 71,
+      "+0.22%": 7,
+      "+0.84%": 65
+    },
+    "gap_header1_to_header2_pt": 6.87,
+    "first_row_gap_wind_change_to_time_value_pt": 16.59,
+    "gap_zero_diamond_to_zero_value_pt": 0.68
+  },
+  "previous_pdf_sha256": "f8114ca3b4859bc4022948159a82f619f8eb97c07ae9b69a7123ad0461ad7128",
+  "finding_zh": "上版七个结果的六组数字均有彩色字形落入竖网格带；0.00%紧靠中央零点菱形。旧版前两列标题的字框仍有间距。修订用两处数值替代七行数值，只保留原有折线及全框。"
+}

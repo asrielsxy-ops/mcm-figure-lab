@@ -1,0 +1,248 @@
+{
+  "source_pdf_page": 20,
+  "printed_page": 19,
+  "source_figure": 11,
+  "verified_source_face": {
+    "roles": [
+      "(a) Word frequency",
+      "(b) Letter frequency"
+    ],
+    "pdf_font": "TeXGyreTermesX-Regular",
+    "paper_pt": 9.9626,
+    "font_file": "TeXGyreTermesX-Regular.otf",
+    "font_file_sha256": "027989ecf7ea89d6e3ef18031b852b1f81d77f75af25c7d1e95d776750ac6617",
+    "result": "分面名来自论文文本层。重绘以同名 CTAN 字体重新排字，按原版基线、标号与正文间距、W-o 字距放置，并作为 CFF/OTF 子集嵌入。"
+  },
+  "raster_roles": {
+    "source_xrefs": [
+      418,
+      419
+    ],
+    "source_size_each": [
+      640,
+      480
+    ],
+    "font": "DejaVu Sans Book",
+    "confidence": "JPEG 无字族元数据。以常规 DejaVu Sans 作轮廓近似。对长标题和旋转的纵轴名，它在本机备选字样中最接近；单个刻度与低分辨率横轴名不足以鉴定唯一字族。",
+    "checked_roles": {
+      "title": "按原图宽与高分别校正，色墨轮廓较旧图更高。",
+      "axis_titles": "字体从 9 pt 调整到 8 pt，核对横纵标签长度。",
+      "ticks": "字体从 8 pt 调整到 7.65 pt，调距并按原左面板样式绘制短负号。"
+    }
+  },
+  "actual_pdf_embedded_faces": [
+    "DejaVuSans (TrueType, plot labels)",
+    "DejaVu Sans Book (TrueType, panel titles)",
+    "TeX Gyre TermesX Regular (CFF/OTF, panel names)"
+  ],
+  "paper_font_fallbacks": [
+    "local TeXGyreTermesX-Regular.otf",
+    "installed TeXGyreTermesX or TeX Gyre Termes",
+    "Times New Roman",
+    "Liberation Serif",
+    "STIXGeneral (Matplotlib)"
+  ],
+  "dependencies": [
+    "Matplotlib",
+    "NumPy",
+    "PyMuPDF",
+    "CTAN TeXGyreTermesX-Regular.otf for exact panel names"
+  ],
+  "method": "将原稿页剪裁 [88,256,521,435] 以 4 倍渲染得到 1732 × 716 像素。将两个单页重绘 PDF 各自按横纵比例渲染到同一尺寸。在指定区域内取 8 位灰度低于 127 的像素，记录其外接框；坐标由左上角起算，右侧与下侧为开区间。 两个标题的原图搜索窗在纵坐标 55 处结束，避开第 56 行的坐标轴线；两个重绘版的窗延至 57，保留首版标题的下伸笔画。",
+  "ink_boxes_px": {
+    "left_panel_title": {
+      "crop_px": [
+        35,
+        9,
+        855,
+        57
+      ],
+      "original": [
+        90,
+        27,
+        844,
+        51
+      ],
+      "previous": [
+        111,
+        37,
+        829,
+        57
+      ],
+      "revised": [
+        90,
+        27,
+        843,
+        51
+      ],
+      "original_crop_px": [
+        35,
+        9,
+        855,
+        55
+      ]
+    },
+    "right_panel_title": {
+      "crop_px": [
+        911,
+        9,
+        1732,
+        57
+      ],
+      "original": [
+        964,
+        27,
+        1726,
+        51
+      ],
+      "previous": [
+        981,
+        37,
+        1705,
+        57
+      ],
+      "revised": [
+        964,
+        27,
+        1724,
+        51
+      ],
+      "original_crop_px": [
+        911,
+        9,
+        1732,
+        55
+      ]
+    },
+    "left_panel_x_axis_title": {
+      "crop_px": [
+        270,
+        597,
+        681,
+        637
+      ],
+      "original": [
+        362,
+        602,
+        570,
+        620
+      ],
+      "previous": [
+        352,
+        601,
+        586,
+        621
+      ],
+      "revised": [
+        363,
+        603,
+        571,
+        621
+      ]
+    },
+    "left_panel_y_axis_title": {
+      "crop_px": [
+        12,
+        155,
+        46,
+        509
+      ],
+      "original": [
+        23,
+        197,
+        42,
+        426
+      ],
+      "previous": [
+        20,
+        183,
+        40,
+        438
+      ],
+      "revised": [
+        23,
+        197,
+        41,
+        424
+      ]
+    },
+    "left_y_tick_0.12": {
+      "crop_px": [
+        39,
+        114,
+        95,
+        144
+      ],
+      "original": [
+        52,
+        124,
+        88,
+        138
+      ],
+      "previous": [
+        52,
+        129,
+        90,
+        142
+      ],
+      "revised": [
+        52,
+        125,
+        88,
+        138
+      ]
+    },
+    "left_panel_name": {
+      "crop_px": [
+        210,
+        652,
+        786,
+        715
+      ],
+      "original": [
+        270,
+        671,
+        584,
+        707
+      ],
+      "previous": [
+        326,
+        671,
+        615,
+        700
+      ],
+      "revised": [
+        270,
+        671,
+        584,
+        707
+      ]
+    },
+    "right_panel_name": {
+      "crop_px": [
+        1010,
+        652,
+        1690,
+        715
+      ],
+      "original": [
+        1144,
+        671,
+        1467,
+        707
+      ],
+      "previous": [
+        1192,
+        671,
+        1495,
+        700
+      ],
+      "revised": [
+        1144,
+        671,
+        1467,
+        707
+      ]
+    }
+  }
+}

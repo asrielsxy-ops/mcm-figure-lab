@@ -1,0 +1,26 @@
+{
+  "original_crop_byte_equal": true,
+  "native_size_px": [
+    1057,
+    647
+  ],
+  "faithful_paths_without_bitmaps": true,
+  "faithful_font_embedded": true,
+  "blue_stroke_bidirectional_95th_percentile_distance_px": 1.0,
+  "blue_stroke_bidirectional_max_distance_px": 2.0,
+  "data_check": {
+    "turn_A_time_window_s": [
+      1970,
+      2001
+    ],
+    "table_5_and_6_powers_w_per_kg": {
+      "Straight": 6.5,
+      "Uphill": 6.4,
+      "D": 3.23,
+      "C": 4.94,
+      "A": 2.94,
+      "Downhill": 5.1
+    },
+    "straight_minus_A_rounded": 3.6
+  }
+}

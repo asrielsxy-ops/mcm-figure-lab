@@ -1,0 +1,23 @@
+{
+  "year": 2021,
+  "problem": "B",
+  "team": "2105363",
+  "award": "O",
+  "figure": "8",
+  "pdf_page": 16,
+  "source_url": "https://reformship.github.io/pages/3competition/4mcm/MCM%20Outstanding/2021/B/2105363.pdf",
+  "official_url": "https://www.contest.comap.org/undergraduate/contests/mcm/contests/2021/results/2021_MCM_Problem_B_Results.pdf#page=2",
+  "award_page": 2,
+  "data_basis_zh": "逐项抄录图 8 七个区间的印刷百分数，合计 95.41%。文字标记 others 0.0539 对应三个已列尾部区间的 5.39%，重复汇总不可再加。原图未列 300–400，剩余 4.59 个百分点归属未知。CSV 保留原始区间文字和百分数，未重新归一。",
+  "original_chart": "按烈度从低到高排列的横向概率条形图，附高烈度已报告小计与总量核对。",
+  "user_assessment": "选型未通过",
+  "original_selection_score_out_of_6": 6,
+  "original_drawing_score_out_of_8": null,
+  "original_illustration": "依锁定方案补画",
+  "revised_chart": "主饼加明细饼",
+  "status": "revision_after_unblinding",
+  "source_data_sha256": "538d8d89a62a38180bde4c99f1eba9fef4f4af56cb9115476aa035de19beb900",
+  "question": "下次极端火灾一旦发生，哪个严重度区间最可能？明确列出的 200 及以上区间获得了多少概率，还有多少未获解释？",
+  "revision": "右侧明细饼展开已报告的 5.39%，标签均为占全部模拟结果的份额。斜线表示归属未明的 4.59%。",
+  "reproduce": "python draw.py data.csv out"
+}

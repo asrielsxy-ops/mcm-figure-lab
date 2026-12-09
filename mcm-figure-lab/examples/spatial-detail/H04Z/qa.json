@@ -1,0 +1,13 @@
+{
+  "paper_width_mm": 160,
+  "fonts_embedded": true,
+  "raster_images": 0,
+  "text_inside_page": true,
+  "pdf_sha256": "c113ceb0d556148c482552811d6cb5bddf0827cf06fdcc08ea2eac0b296e24d2",
+  "input_byte_identical_to_original_blind_input": true,
+  "linked_panels": 2,
+  "detail_source_endpoints_identical": true,
+  "connection": "One elbow arrow joins the bottom-right ROI corner to the left boundary of the detail. Its shaft runs below both data series on the mother graph.",
+  "callout_sha256": "9f74b68770441b1131ded6b7aa8f297e2af25b5dab0a3fe1d79d5a6b8fb1ad92",
+  "callout_geometry": "The tip is anchored to the same bottom-right ROI corner, while the wider end is anchored to the detail panel's left edge. Both panels share the original samples."
+}

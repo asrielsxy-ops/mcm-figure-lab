@@ -1,0 +1,10 @@
+{
+  "role": "worked post-reveal feedback example",
+  "prior_blind_score": "7/8",
+  "paper": "https://raw.githubusercontent.com/JaspinXu/mcm-2024-b-submersible-search/main/paper/paper.pdf",
+  "award": "https://www.contest.comap.com/undergraduate/contests/mcm/contests/2024/results/2024_MCM_Problem_B_Results.pdf#page=3",
+  "figure": "8",
+  "page": 11,
+  "team": "2404311",
+  "feedback": "Draw force vectors on the vehicle and the spatial update in adjacent water cells. Keep the same-cell alternative visible."
+}

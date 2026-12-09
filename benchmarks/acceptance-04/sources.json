@@ -1,0 +1,162 @@
+{
+  "Q01": {
+    "year": 2015,
+    "problem": "C",
+    "team": "37284",
+    "award": "O",
+    "paper": "https://raw.githubusercontent.com/Jackksonns/MCM-ICM-Outstanding-Papers/main/2015/37284.pdf#page=16",
+    "fig": "15",
+    "pdf_page": 16,
+    "award_page": "https://www.contest.comap.com/undergraduate/contests/mcm/contests/2015/results/2015-ICM_Problem-C-Results.pdf#page=2",
+    "paper_sha256": "dee063ba8b6abbf6cf446883ecea8ae5580de86a3b728f9b995d69a8304ea842",
+    "crop_box_pdf_points": [
+      162,
+      439.7,
+      440,
+      606
+    ],
+    "crop_scale": 4,
+    "crop_sha256": "52599243ff8f72e1716f523b3d869b9358c95b2d452a097ad8bd034ee5418398",
+    "official_award_sha256": "e8d48d2b1c78a712ad1ffb8d942cdf1ab0b0e19d20fbcf10ac2cfc5ba3b250f6"
+  },
+  "Q02": {
+    "year": 2014,
+    "problem": "B",
+    "team": "26911",
+    "award": "O",
+    "paper": "https://raw.githubusercontent.com/haiziyao/MCMICM/ffea7fd98c1fbf7d25edcba4dbc834631e9adbf2/2013-2016%E7%BE%8E%E8%B5%9B%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87%E9%9B%86/2014%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E5%8E%9F%E7%89%88%E8%AE%BA%E6%96%87%E9%9B%86/26911.pdf#page=12",
+    "fig": "3",
+    "pdf_page": 12,
+    "award_page": "https://www.contest.comap.com/undergraduate/contests/mcm/contests/2014/results/2014_MCM_Problem_B_Results.pdf#page=2",
+    "paper_sha256": "00c95da03677152abe772a3ac5762d928df4271d7c1644011597080dbe9a9a4f",
+    "crop_box_pdf_points": [
+      98,
+      344,
+      498,
+      502
+    ],
+    "crop_scale": 4,
+    "crop_sha256": "10cf310fe568c51998a49aecf78981e44d043cdd23b116d8d59ebb35bd742405",
+    "official_award_sha256": "2944de6a5c882abcebdbf27058c7deb18ff5042aa5557c641252373351da4aca"
+  },
+  "Q03": {
+    "year": 2015,
+    "problem": "D",
+    "team": "35780",
+    "award": "O",
+    "paper": "https://raw.githubusercontent.com/Jackksonns/MCM-ICM-Outstanding-Papers/main/2015/35780.pdf#page=13",
+    "fig": "5–6",
+    "pdf_page": 13,
+    "award_page": "https://www.contest.comap.com/undergraduate/contests/mcm/contests/2015/results/2015-ICM_Problem-D-Results.pdf#page=2",
+    "paper_sha256": "97fea85bdc35e352917d33636c641faa44548d2f44167c05491cd69b1f61c48c",
+    "crop_box_pdf_points": [
+      90,
+      507,
+      524,
+      670
+    ],
+    "crop_scale": 4,
+    "crop_sha256": "087125c0763b04efe3a5ac38053b8fe68ee59e81eae31439db2bc65324acdb61",
+    "official_award_sha256": "3d95fe4f42b350b0ad28d128322a0035bb6b3beeea5cfcec7d3faf84205be5d3"
+  },
+  "Q04": {
+    "year": 2016,
+    "problem": "D",
+    "team": "54740",
+    "award": "O",
+    "paper": "https://raw.githubusercontent.com/Jackksonns/MCM-ICM-Outstanding-Papers/main/2016/D/54740.pdf#page=4",
+    "fig": "1(b)",
+    "pdf_page": 4,
+    "award_page": "https://www.contest.comap.com/undergraduate/contests/mcm/contests/2016/results/2016-ICM_Problem-D-Results.pdf#page=2",
+    "paper_sha256": "539566f6d1788943952dd5dedb55945157a47763ef129d4c7dcfdbef241bbe71",
+    "crop_box_pdf_points": [
+      233,
+      110,
+      372,
+      199
+    ],
+    "crop_scale": 4,
+    "crop_sha256": "7d8f81d2d18f7deb190302f5d4968107d247722857814b86bc78b0985f74dd12",
+    "official_award_sha256": "db018f35a6d45a55d728e7935c114b8417eebecb51c6bec4cf594e84aa46d341"
+  },
+  "Q05": {
+    "year": 2015,
+    "problem": "C",
+    "team": "37075",
+    "award": "O",
+    "paper": "https://raw.githubusercontent.com/Jackksonns/MCM-ICM-Outstanding-Papers/main/2015/37075.pdf#page=11",
+    "fig": "3",
+    "pdf_page": 11,
+    "award_page": "https://www.contest.comap.com/undergraduate/contests/mcm/contests/2015/results/2015-ICM_Problem-C-Results.pdf#page=2",
+    "paper_sha256": "1d95d60dc7317ae45e99a3e936f25cc0a5a40578ad3757f2f807f0ad2d7d92ca",
+    "crop_box_pdf_points": [
+      173,
+      329,
+      421,
+      488
+    ],
+    "crop_scale": 4,
+    "crop_sha256": "76694e6b11b03ac1698b9447e6cd1febdccc7467b72d93ceb9124df54863e9cf",
+    "official_award_sha256": "e8d48d2b1c78a712ad1ffb8d942cdf1ab0b0e19d20fbcf10ac2cfc5ba3b250f6"
+  },
+  "Q06": {
+    "year": 2014,
+    "problem": "B",
+    "team": "26160",
+    "award": "O",
+    "paper": "https://raw.githubusercontent.com/haiziyao/MCMICM/ffea7fd98c1fbf7d25edcba4dbc834631e9adbf2/2013-2016%E7%BE%8E%E8%B5%9B%E4%BC%98%E7%A7%80%E8%AE%BA%E6%96%87%E9%9B%86/2014%E7%BE%8E%E8%B5%9B%E7%89%B9%E7%AD%89%E5%A5%96%E5%8E%9F%E7%89%88%E8%AE%BA%E6%96%87%E9%9B%86/26160.pdf#page=14",
+    "fig": "3",
+    "pdf_page": 14,
+    "award_page": "https://www.contest.comap.com/undergraduate/contests/mcm/contests/2014/results/2014_MCM_Problem_B_Results.pdf#page=2",
+    "paper_sha256": "510e6a16a3e437ffc1dbe851dc805f66154eaf8c66373c7bb65fdd7cd5c8883b",
+    "crop_box_pdf_points": [
+      89,
+      416,
+      509,
+      609
+    ],
+    "crop_scale": 4,
+    "crop_sha256": "a1ce8c62c0e36113accc6157acec060aefdbcc6df3de6a9b1ba8df263f130016",
+    "official_award_sha256": "2944de6a5c882abcebdbf27058c7deb18ff5042aa5557c641252373351da4aca"
+  },
+  "Q07": {
+    "year": 2015,
+    "problem": "D",
+    "team": "38727",
+    "award": "O",
+    "paper": "https://raw.githubusercontent.com/Jackksonns/MCM-ICM-Outstanding-Papers/main/2015/38727.pdf#page=16",
+    "fig": "3",
+    "pdf_page": 16,
+    "award_page": "https://www.contest.comap.com/undergraduate/contests/mcm/contests/2015/results/2015-ICM_Problem-D-Results.pdf#page=2",
+    "paper_sha256": "eeb1090fe4b2231af023d6bb25b69dc4db8eb570bb4ac2393f5caf426047aed0",
+    "crop_box_pdf_points": [
+      70,
+      70,
+      584,
+      368
+    ],
+    "crop_scale": 4,
+    "crop_sha256": "089fd8a60d1d21eb1edc1972231a0d2095133dd382d1b93fdfda563fab9fb24f",
+    "official_award_sha256": "3d95fe4f42b350b0ad28d128322a0035bb6b3beeea5cfcec7d3faf84205be5d3"
+  },
+  "Q08": {
+    "year": 2016,
+    "problem": "D",
+    "team": "49436",
+    "award": "O",
+    "paper": "https://raw.githubusercontent.com/Jackksonns/MCM-ICM-Outstanding-Papers/main/2016/D/49436.pdf#page=13",
+    "fig": "9",
+    "pdf_page": 13,
+    "award_page": "https://www.contest.comap.com/undergraduate/contests/mcm/contests/2016/results/2016-ICM_Problem-D-Results.pdf#page=2",
+    "paper_sha256": "4c3ef0104772e1c234ab9d9671b7a9bbe402fd2d9f7907201ef0f57c2294156a",
+    "crop_box_pdf_points": [
+      213,
+      472,
+      382,
+      585
+    ],
+    "crop_scale": 4,
+    "crop_sha256": "407a1b5fca98c24f8d045133b2b3a492584d5889978e2ba3b1eb599ea5e1dce9",
+    "official_award_sha256": "db018f35a6d45a55d728e7935c114b8417eebecb51c6bec4cf594e84aa46d341"
+  }
+}

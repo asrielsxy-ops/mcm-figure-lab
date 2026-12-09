@@ -1,0 +1,44 @@
+{
+  "original_image_pixels": [
+    1380,
+    573
+  ],
+  "comparison_grid": "all PDFs rendered at original illustration size for visual QA",
+  "embedded_fonts": [
+    "DejaVuSans",
+    "Times New Roman Regular"
+  ],
+  "source_rgb_sha256": "d1efe82f6ecf8e894387e0c670b796a6e7b224746f92e1f6e75e05decdf884d6",
+  "baseline_to_trial": {
+    "same_page_size": true,
+    "reference_paths": 85,
+    "reference_geometry_missing": 0,
+    "reference_geometry_added": 1,
+    "reference_paths_with_changed_or_removed_paint": 0,
+    "vector_and_text_palette": [
+      "#000000",
+      "#1F77B4",
+      "#CCCCCC",
+      "#FF7F0E",
+      "#FFFFFF"
+    ],
+    "colors_added": [],
+    "colors_removed": [],
+    "labels_added": [
+      "≈−0.33M"
+    ],
+    "labels_removed": []
+  },
+  "bar_top_difference_on_three_times_paper_crop_px": {
+    "bars": 36,
+    "maximum": 1,
+    "median": 0.5
+  },
+  "figure_prices": {
+    "displayed_listings": 18,
+    "displayed_predictions": 18,
+    "max_monohull_case": 5,
+    "listing": 1480000,
+    "prediction_approx": 1151000
+  }
+}

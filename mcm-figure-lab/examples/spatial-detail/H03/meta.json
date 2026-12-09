@@ -1,0 +1,26 @@
+{
+  "team": "2413565",
+  "year": "2024",
+  "award": "O",
+  "problem": "F",
+  "pdf_page": 14,
+  "printed_page": 14,
+  "figure": "7",
+  "crop": [
+    40,
+    80,
+    554,
+    260
+  ],
+  "crop_scale": 3,
+  "source_url": "https://raw.githubusercontent.com/Jackksonns/MCM-ICM-Outstanding-Papers/main/2024/F/2413565.pdf#page=14",
+  "award_url": "https://www.contest.comap.org/undergraduate/contests/mcm/contests/2024/results/",
+  "pdf_sha256": "06bf5d02255124c3485887e45830b25177ff446b84db51e1e7dcc98ae0a60bd7",
+  "question": "合作对象有六个，投资、预期收入、预期利润均为模型估算，单位十亿美元。按预期利润最大化选择一个对象。分别给定投资上限 95 和 100（含等号），哪一个会入选，放宽上限后最优预期利润增加多少？上限为本次比较情景。",
+  "data_basis": "图 7 的六行十八个印刷值逐项转录。单位据前页 LVMH 数值核定。95 和 100 是本次小问设定的投资约束。",
+  "reading": "上限 95 时 Tanzania 的预期利润为 85.71，上限 100 时 Saga Fur 的预期利润为 184.46。所有候选的投入、收入和利润都可同时比较。",
+  "calibration": null,
+  "title": "H03 · 六个候选的三项金额",
+  "technique": "先复现原图的同排行内对比；需要比较绝对金额时，改用同一零点的三根横条，沿用橙、黄、绿。",
+  "evidence": "原图印出的 18 个金额逐项转录；原布局每行按该行三项之和归一。分组版保留金额的绝对单位。预算上限来自小问。"
+}

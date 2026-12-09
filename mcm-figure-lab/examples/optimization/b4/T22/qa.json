@@ -1,0 +1,86 @@
+{
+  "front_faces_y_native": [
+    2580,
+    2180,
+    1780,
+    1400,
+    1000,
+    610
+  ],
+  "front_face_x_native_inclusive": [
+    1180,
+    4976
+  ],
+  "precision_pp": 0.1,
+  "rows": [
+    [
+      0,
+      "Start with $1000",
+      "100.0",
+      "0.0",
+      "0.0"
+    ],
+    [
+      1,
+      "beginning of first period",
+      "21.1",
+      "33.0",
+      "45.9"
+    ],
+    [
+      2,
+      "end of first period",
+      "12.5",
+      "21.3",
+      "66.2"
+    ],
+    [
+      3,
+      "beginning of second period",
+      "1.9",
+      "19.3",
+      "78.8"
+    ],
+    [
+      4,
+      "end of second period",
+      "0.6",
+      "7.2",
+      "92.2"
+    ],
+    [
+      5,
+      "beginning of third period",
+      "0.1",
+      "0.7",
+      "99.2"
+    ]
+  ],
+  "each_row_sums_to_pct": 100,
+  "first_exceeds_75": "beginning of second period",
+  "semantic_palette": {
+    "Cash": "#ED7E30",
+    "Gold": "#FFC100",
+    "Bitcoin": "#70AD46"
+  },
+  "pdf_checks": {
+    "faithful": {
+      "vector_paths": 54,
+      "all_fonts_embedded": true,
+      "width_mm": 160.0,
+      "text_within_page": true,
+      "standalone_rerender_pixels_equal": true,
+      "text_words": 45,
+      "raster_images": 0
+    },
+    "variant": {
+      "width_mm": 160.0,
+      "all_fonts_embedded": true,
+      "text_within_page": true,
+      "vector_paths": 55,
+      "text_words": 34,
+      "raster_images": 0,
+      "feedback": "同一基线上绘六根横向浅立体百分比堆叠柱，去掉黑框。各段正面宽度对应份额，端面沿用末段资产色，两处读数沿用上一版。"
+    }
+  }
+}

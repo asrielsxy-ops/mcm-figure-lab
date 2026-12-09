@@ -1,0 +1,74 @@
+{
+  "redraw": {
+    "paths": 25,
+    "text_spans": 18,
+    "embedded_fonts": [
+      "DejaVuSans"
+    ],
+    "raster_objects": 0
+  },
+  "variant": {
+    "paths": 26,
+    "text_spans": 18,
+    "embedded_fonts": [
+      "DejaVuSans"
+    ],
+    "raster_objects": 0
+  },
+  "trial_change_bbox_px": [
+    548,
+    90,
+    558,
+    100
+  ],
+  "rendered_size_px": [
+    640,
+    480
+  ],
+  "source_and_redraw_99pct_ink_distance_px": {
+    "model": [
+      1.0,
+      1.0
+    ],
+    "average": [
+      1.0,
+      1.0
+    ]
+  },
+  "axis_label_ink_bounds_at_640x480": {
+    "vertical": [
+      [
+        17,
+        53,
+        43,
+        427
+      ],
+      [
+        17,
+        54,
+        40,
+        427
+      ]
+    ],
+    "horizontal": [
+      [
+        260,
+        452,
+        348,
+        471
+      ],
+      [
+        259,
+        452,
+        348,
+        471
+      ]
+    ]
+  },
+  "ink_distance_method": {
+    "image_origin": "top left",
+    "pixel_region_half_open": "x 97:560, y 63:418, omitting x<255 and y<112 (legend)",
+    "mask": "Maximum absolute RGB-channel difference to the series color <24",
+    "distance": "Euclidean nearest foreground-pixel centre in the other image; ordered [source to redraw, redraw to source]."
+  }
+}

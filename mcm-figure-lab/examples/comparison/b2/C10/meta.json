@@ -1,0 +1,33 @@
+{
+  "id": "C10",
+  "year": 2025,
+  "problem": "C",
+  "team": "2510185",
+  "award": "O",
+  "figure": 5,
+  "pdf_page": 9,
+  "printed_page": 9,
+  "source_url": "https://raw.githubusercontent.com/Jackksonns/MCM-ICM-Outstanding-Papers/main/2025/C/2510185.pdf",
+  "award_url": "https://www.contest.comap.org/undergraduate/contests/mcm/contests/2025/results/",
+  "paper_index_url": "https://www.comap.org/membership/member-resources/item/models-for-olympic-medal-tables",
+  "pdf_sha256": "abc4d89dcc1dd8914fe99461c8b395ea4ec94c28c9d48cdf8a49e8ae874662ef",
+  "original_sha256": "8f72e5239d76f1837c61c8e5d2992a89f221d6b8351a3d8b8d4fcdb90d7cedd5",
+  "data_sha256": "7d847fe133c1ddf33e452778b4ca5dd3b4f1b729df43a14d4dcee9d3c4a44590",
+  "crop": [
+    147,
+    69,
+    470,
+    338
+  ],
+  "crop_scale": 3,
+  "paper_title": "Maximizing Medal Performance: Athlete and Event Potential Indices",
+  "question": "奥运奖牌分析中，比较 10 个变量的两两相关关系；分别找出与金牌数和总奖牌数相关程度最高的候选特征，并指出所有变量对中最强的负相关。候选特征为年份 Year、运动员数 N_A、项目数 N_E、运动员表现指标均值 AAPI、参与规模 SP 和东道主优势 HS；奖牌数分别记为 N_G、N_S、N_B 和 Total。",
+  "chart_type": "带系数的下三角相关矩阵热图",
+  "data_basis": "逐格抄录论文图 5 显示的全部 45 个相关系数，保留小数点后两位；名称与图中一致。论文表 3 将参与规模缩写为 PS，图 5 作 SP，本例沿用图中 SP。论文在这一节称相关性分析，未指定系数算法。",
+  "accuracy": "共有 10 个变量，45 个不重复的变量对。CSV 保存印刷系数，精确到论文展示的两位，未获得计算相关系数的原始联合样本。",
+  "source_features": "保留原变量顺序、下三角掩模、格内数值、红白蓝发散色阶、两条绿色虚框、右侧 −1 到 1 的色标、横排及纵排轴标签。每格底色按原图取样。",
+  "refinement": "仅将三个回答题意的原有数字（0.69、0.76、−0.20）加粗并略放大，保持矩阵、底色和图内字数。",
+  "reading": "在六个候选特征中，运动员数 N_A 与金牌数和总奖牌数的相关系数分别最高，为 0.69 与 0.76。全部变量对中最强负相关为 Year 与 AAPI，系数 −0.20。",
+  "source_graphic": "保留原变量顺序、下三角掩模、格内数值、红白蓝发散色阶、两条绿色虚框、右侧 −1 到 1 的色标、横排及纵排轴标签。每格底色按原图取样。",
+  "change": "仅将三个回答题意的原有数字（0.69、0.76、−0.20）加粗并略放大，保持矩阵、底色和图内字数。"
+}

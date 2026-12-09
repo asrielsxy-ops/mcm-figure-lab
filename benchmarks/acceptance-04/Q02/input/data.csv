@@ -1,0 +1,25 @@
+factor,considered_in,relationship
+Team performance,College Coaching Legends,contributes to overall evaluation
+Player performance,College Coaching Legends,contributes to overall evaluation
+Coach personal prestige,College Coaching Legends,contributes to overall evaluation
+Winning percentage,Team performance,assigned to evaluation dimension
+Stability,Team performance,assigned to evaluation dimension
+Significant victories,Team performance,assigned to evaluation dimension
+Player personal honors,Player performance,assigned to evaluation dimension
+Draftee number,Player performance,assigned to evaluation dimension
+Coach personal honor,Coach personal prestige,assigned to evaluation dimension
+Clicking rate,Coach personal prestige,assigned to evaluation dimension
+Decision option 1,Winning percentage,assessed on
+Decision option 1,Stability,assessed on
+Decision option 1,Significant victories,assessed on
+Decision option 1,Player personal honors,assessed on
+Decision option 1,Draftee number,assessed on
+Decision option 1,Coach personal honor,assessed on
+Decision option 1,Clicking rate,assessed on
+Decision option 2,Winning percentage,assessed on
+Decision option 2,Stability,assessed on
+Decision option 2,Significant victories,assessed on
+Decision option 2,Player personal honors,assessed on
+Decision option 2,Draftee number,assessed on
+Decision option 2,Coach personal honor,assessed on
+Decision option 2,Clicking rate,assessed on

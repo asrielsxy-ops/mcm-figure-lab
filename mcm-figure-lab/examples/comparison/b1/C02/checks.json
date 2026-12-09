@@ -1,0 +1,43 @@
+{
+  "faithful": {
+    "sha256": "0ad3440f845078fd23095e3c80d3d0992d7bc15f4eee45a2f473c6cfbe3c67d5",
+    "clean_rebuild_144_dpi_exact": true,
+    "page_pt": [
+      464.6400146484375,
+      218.8800048828125
+    ],
+    "embedded_fonts": [
+      "TimesNewRomanPSMT"
+    ],
+    "vector_paths": 6,
+    "native_text_spans": 16,
+    "outside_or_overlapping_text_spans": 0,
+    "source_color_pixels_rendered_rgb_tolerance_1": {
+      "(231, 230, 230)": 42450,
+      "(169, 208, 142)": 90104,
+      "(198, 224, 180)": 140004,
+      "(226, 239, 218)": 94256
+    }
+  },
+  "variant": {
+    "sha256": "af0a3696b824a743e1f93468ca9a5daf5e728ff19f73b070ce412d6eaa4c31c7",
+    "clean_rebuild_144_dpi_exact": true,
+    "page_pt": [
+      464.6400146484375,
+      218.8800048828125
+    ],
+    "embedded_fonts": [
+      "TimesNewRomanPSMT",
+      "TimesNewRomanPS-BoldMT"
+    ],
+    "vector_paths": 7,
+    "native_text_spans": 24,
+    "outside_or_overlapping_text_spans": 0,
+    "source_color_pixels_rendered_rgb_tolerance_1": {
+      "(231, 230, 230)": 40850,
+      "(169, 208, 142)": 94227,
+      "(198, 224, 180)": 144181,
+      "(226, 239, 218)": 94161
+    }
+  }
+}

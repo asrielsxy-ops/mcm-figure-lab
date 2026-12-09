@@ -1,0 +1,17 @@
+{
+  "version": "v0.1-rc1",
+  "frozen_skill_archive_sha256": "4a7dc0394ee3fed5d511aea3f9060ed462e86cece863e486bf5799d97ee12ce0",
+  "runtime_manifest_sha256": "ef1d62e34738948b73bdc79c6ad41d9f4556f10ead2cdcf0165ba35c0030a252",
+  "runtime_files": 927,
+  "contents_by_extension": {
+    ".csv": 198,
+    ".json": 318,
+    ".jsonl": 1,
+    ".md": 183,
+    ".pptx": 1,
+    ".py": 223,
+    ".txt": 2,
+    "dotfile": 1
+  },
+  "publication_scope": "Skill instructions, source provenance, redraw scripts, chart data and independent native vector example."
+}

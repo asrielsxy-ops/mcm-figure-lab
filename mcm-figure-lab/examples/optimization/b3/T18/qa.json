@@ -1,0 +1,32 @@
+{
+  "n_regions": 9,
+  "percentages": 27,
+  "published_row_sums": [
+    100.0,
+    100.0,
+    100.0,
+    100.0,
+    100.0,
+    99.99,
+    99.99,
+    99.99,
+    100.0
+  ],
+  "agricultural_leader": "TM3",
+  "husbandry_leader": "CSV4",
+  "tourism_leader": "CSV2",
+  "pdf_checks": {
+    "faithful": {
+      "vector_paths": 66,
+      "all_fonts_embedded": true,
+      "width_mm": 160,
+      "text_within_page": true
+    },
+    "variant": {
+      "vector_paths": 49,
+      "all_fonts_embedded": true,
+      "width_mm": 160,
+      "text_within_page": true
+    }
+  }
+}

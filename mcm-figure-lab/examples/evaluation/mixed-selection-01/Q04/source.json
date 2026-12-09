@@ -1,0 +1,14 @@
+{
+  "year": 2021,
+  "problem": "A",
+  "team": "2100454",
+  "award": "O",
+  "figure": "26",
+  "pdf_page": 19,
+  "source_url": "https://reformship.github.io/pages/3competition/4mcm/MCM%20Outstanding/2021/A/2100454.pdf",
+  "official_url": "https://www.contest.comap.com/undergraduate/contests/mcm/contests/2021/results/2021_MCM_Problem_A_Results.pdf#page=2",
+  "data_basis_zh": "图26全部36格的印刷数值逐字转录至小数点后三位。原文图无物理单位，此处沿用论文报告的分解量尺度。0.20和100为本章设定的基准，对应12.707。不是从颜色估读。",
+  "status": "reviewed_revision_after_unblinding",
+  "source_table_sha256": "ed2ce87695bb9c02316f3fdf95defa97bff0ebd6d757c55111471846ef834e38",
+  "revision_zh": "按原图顺序排列六档容量和六档生长比。36 格均标出论文原值，色标与单元共用黄绿色阶。"
+}

@@ -1,0 +1,1 @@
+Compare the benefit trajectories over time for the three utility settings and the indicated operating costs. Record the printed parameter conditions and the available precision of each response trajectory.

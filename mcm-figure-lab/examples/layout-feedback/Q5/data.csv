@@ -1,0 +1,13 @@
+month,season,recorded_water_level_m,seasonal_lower_m,seasonal_upper_m
+1,winter,74.63,74.57,74.73
+2,winter,74.62,74.57,74.73
+3,spring,74.96,74.81,75.09
+4,spring,74.78,74.81,75.09
+5,spring,75.07,74.81,75.09
+6,summer,75.0,74.97,75.16
+7,summer,75.1,74.97,75.16
+8,summer,74.98,74.97,75.16
+9,autumn,74.65,74.57,74.78
+10,autumn,74.61,74.57,74.78
+11,autumn,74.58,74.57,74.78
+12,winter,74.6,74.57,74.73

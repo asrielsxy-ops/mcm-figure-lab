@@ -1,0 +1,21 @@
+state,auction_percent,flow_m3_s,value_ratio
+Arizona,0,53,1
+Arizona,50,57.0149,1.0478
+Arizona,70,55.0809,1.0191
+Arizona,100,51.0264,0.9581
+California,0,257,1
+California,50,227.312,0.9355
+California,70,223.3868,0.9272
+California,100,222.01,0.9242
+Wyoming,0,72,1
+Wyoming,50,77.6765,1.0418
+Wyoming,70,76.8827,1.0342
+Wyoming,100,74.5972,1.0123
+New Mexico,0,25,1
+New Mexico,50,36.3715,1.3498
+New Mexico,70,37.1827,1.377
+New Mexico,100,37.3735,1.3833
+Colorado,0,92,1
+Colorado,50,106.707,1.0872
+Colorado,70,112.0978,1.1206
+Colorado,100,119.9878,1.1684

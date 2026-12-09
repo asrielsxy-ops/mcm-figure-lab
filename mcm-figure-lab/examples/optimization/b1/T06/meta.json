@@ -1,0 +1,60 @@
+{
+  "team": "2524607",
+  "year": 2025,
+  "problem": "B",
+  "award": "F",
+  "figure": 5,
+  "pdf_page": 14,
+  "printed_page": 14,
+  "source_url": "https://raw.githubusercontent.com/Heath000/COMAP-2025-B-Fanalist/main/2524607.pdf#page=14",
+  "award_url": "https://www.contest.comap.com/undergraduate/contests/mcm/contests/2025/results/2025_MCM_Problem_B_Results.pdf#page=11",
+  "pdf_sha256": "e8096c6e020e1c0baf7c2d3a96e0a96a09f8ccebf88814fc948a4ebdebfe598e",
+  "crop": [
+    101.6,
+    357.5,
+    493.7,
+    617.8
+  ],
+  "crop_scale": 3,
+  "title": "选定策略的逐年预算分配",
+  "question": "选定长期政策组合 1011 后，基础设施何年首次占额外支出的一半以上？期末三类支出各占多少？",
+  "reading": "2032 年基础设施首次超过一半，为 50.1%；2044 年基础设施、保护和社区项目分别为 51.2%、24.1%、24.7%。",
+  "data_basis": "逐一转录 2025–2044 年柱内印刷的 60 个百分数。因显示精度有限，四年合计 99.9% 或 100.1%，柱高按组内和归一。",
+  "refinement": "保留三种原色、20 根堆叠柱和全部标值；改进版只加粗首次过半的基础设施份额和期末另两类的既有数值。",
+  "chart_type": "逐年百分比堆叠柱",
+  "original_sha256": "a048af0b98fe81d2722ddeafb6403eecda85e134fda6bf6a8f5afe920087f7c0",
+  "data_sha256": "e114a293767b7b0a0c2f0322e4360774f86642e044d3c1b1cbe653d16fbd40d1",
+  "interpretation": "在论文所比较的 16 种措施组合中，作者选出 1011 作为长期方案，柱图展示采用该组合后的配置。图中的份额本身并非对每个年度预算重新求得的全局最优。",
+  "unit_note": "每根柱的分母是该年度新增支出总额。柱内仍写原作者印刷值，0.1 个百分点的舍入差只在计算色块几何时调整。",
+  "qa": {
+    "faithful": {
+      "page_size_mm": [
+        160.0,
+        106.17
+      ],
+      "drawings": 92,
+      "embedded_fonts": [
+        "FIJWTC+ArialMT"
+      ],
+      "vector_only": true,
+      "stacked_bars": 20,
+      "segments": 60,
+      "percent_labels": 60
+    },
+    "variant": {
+      "page_size_mm": [
+        160.0,
+        106.17
+      ],
+      "drawings": 92,
+      "embedded_fonts": [
+        "FIJWTC+ArialMT",
+        "FXMTIU+Arial-BoldMT"
+      ],
+      "vector_only": true,
+      "stacked_bars": 20,
+      "segments": 60,
+      "percent_labels": 60
+    }
+  }
+}

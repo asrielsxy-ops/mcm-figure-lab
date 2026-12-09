@@ -1,0 +1,20 @@
+{
+  "cells_per_lane": 200,
+  "lanes": 2,
+  "cell_metres": 7.5,
+  "tick_seconds": 1,
+  "warmup_ticks": 180,
+  "observe_ticks": 300,
+  "densities_veh_per_km_lane": [8, 20, 36],
+  "policy": ["keep_home_except_to_pass", "symmetric_passing"],
+  "control": {
+    "human": {"random_brake_probability": 0.18, "eligible_switch_probability": 0.80},
+    "automated": {"random_brake_probability": 0.02, "eligible_switch_probability": 1.00}
+  },
+  "speed_mix": ["uniform", "mixed"],
+  "posted_cells_per_tick": 4,
+  "mixed_fraction_slow": 0.25,
+  "mixed_fraction_fast": 0.25,
+  "driving_side": ["right", "left"],
+  "seeds": [101, 203, 307, 409, 503, 607, 709, 811]
+}

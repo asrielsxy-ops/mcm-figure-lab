@@ -1,0 +1,30 @@
+{
+  "printed_page": 13,
+  "chart_type": "16组政策方案的年度目标轨迹",
+  "evidence": "digitized",
+  "question": "哪项政策组合在早期和末年领先？16 个候选之间的差异如何变化？",
+  "encoding": "每个四位方案用一条同色年度轨迹，十六个方案共享同一标尺。所有端标保留前导零，用引线区分相近终值。",
+  "data_basis": "按 PDF 图 4 的 16 条矢量路径读取每条 20 个年度顶点，用 0.50–0.85 的网格校准。同页表 4 的五个印刷终值与估读相差小于 0.0001。两条领先曲线在 2035 年极近，2036 为矢量年度取点中首次反超，具体年内时刻无法据图确定。",
+  "reading": "按原图年度顶点估读，2025–2035 年最高为 1001，2036 年起为 1011。2044 年两者指数约 0.8433、0.8515。",
+  "refinement": "在一个坐标框内比较 16 个平级候选，用真实年度点表示领先换位，突出两名领跑者。",
+  "source_xref": null,
+  "team": "2524607",
+  "year": 2025,
+  "problem": "B",
+  "award": "F",
+  "figure": "4",
+  "pdf_page": 13,
+  "crop": [
+    104,
+    82,
+    482,
+    339
+  ],
+  "crop_scale": 3,
+  "pdf_sha256": "e8096c6e020e1c0baf7c2d3a96e0a96a09f8ccebf88814fc948a4ebdebfe598e",
+  "original_sha256": "cc3958df60c578e25bd453df0a82b0325317ec4c5360d26c0b25b8d8f6e6194d",
+  "data_sha256": "756b90346f6cb75e812a8fad657085ffb28652b751a525392d870a829d33c8f3",
+  "source_url": "https://raw.githubusercontent.com/Heath000/COMAP-2025-B-Fanalist/main/2524607.pdf#page=13",
+  "award_url": "https://www.contest.comap.com/undergraduate/contests/mcm/contests/2025/results/2025_MCM_Problem_B_Results.pdf#page=11",
+  "review_status": "根据本轮用户反馈定稿，待复核"
+}

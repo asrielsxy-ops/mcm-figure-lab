@@ -1,0 +1,30 @@
+{
+  "title": "两项运输可靠性输入分别影响什么",
+  "year": 2026,
+  "team": "2621057",
+  "problem": "B",
+  "award": "O",
+  "figure": 17,
+  "pdf_page": 22,
+  "printed_page": 21,
+  "crop": [
+    84.36399841308594,
+    421.58331298828125,
+    527.64404296875,
+    591.6629638671875
+  ],
+  "crop_scale": 3,
+  "scope": "新论文留出，赛题此前已用",
+  "holdout_level": "paper",
+  "source_url": "https://raw.githubusercontent.com/Hotpot83/MCM-2025-2026/0c8106d3c5b84b833b249678cfda2f507a9bc2f0/B%20-%20Creating%20a%20Moon%20Colony%20Using%20a%20Space%20Elevator%20System/2621057.pdf#page=22",
+  "award_url": "https://www.contest.comap.com/undergraduate/contests/mcm/contests/2026/results/index.html",
+  "pdf_sha256": "07a52fd9a71e6a54079d56bc0d2d94217d3f2e7036325fec343883f895044a78",
+  "data_sha256": "0af7a40836c480c6ae5e85a625a699870fc159870a47c8de2a0f1f675ff1111a",
+  "original_sha256": "c6671d38e4e03f29b4324bf6053e5f7f9bbd3af09c1f1cfbe5b1eed614559c89",
+  "data_basis": "原图 17 的两个单元格矩阵直接印有 50 个值，每个保留一位小数。按原始 6693 × 2568 嵌图中的行列读入，另核验角点与内部数据，并以正文检查量纲、参数范围和两种独立机制。",
+  "reading": "运载故障概率固定为 0.01，电梯年故障从 0.3 到 1.5 次时，工期由 164.5 增至 170.1 年，成本仅由 49770.9 增至 49773.1 十亿美元。固定电梯故障为 0.3 时，运载故障概率由 0.01 增至 0.05，工期仍为 164.5 年，成本增加 1914.7 十亿美元。两参数都最高为 170.1 年、51689.0 十亿美元。",
+  "question": "两项运输可靠性输入分别影响什么",
+  "chart_type": "共享故障参数轴的两幅并排响应热图，分别以年份与十亿美元为色标，每个试验格内有读数。",
+  "evidence": "transcribed-printed-cell-values",
+  "reviewed_revision": "沿用高对比蓝橙色阶和小号黑字，将输入、响应指标及单位改为英文。"
+}

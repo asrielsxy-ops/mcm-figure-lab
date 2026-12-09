@@ -1,0 +1,1 @@
+Show how a four-rider time-trial team hands the lead to its next rider. The current leader moves out and rejoins at the rear. Choose paired formation snapshots so each rider can be followed by identity and actual position.

@@ -1,0 +1,34 @@
+{
+  "utc": "2026-12-09T05:55:53.068922+00:00",
+  "skill_sha256": "4a7dc0394ee3fed5d511aea3f9060ed462e86cece863e486bf5799d97ee12ce0",
+  "rubric": "27769716f0eace7f61e88dfd3c4a1aaf571c12178a610fe8d29de48b5e280b2a",
+  "items": [
+    "Q01",
+    "Q02",
+    "Q03",
+    "Q04",
+    "Q05",
+    "Q06",
+    "Q07",
+    "Q08"
+  ],
+  "formal": [
+    "Q03",
+    "Q06"
+  ],
+  "formal_reason": "题包发出前定向预留不同类型的阅读任务，分别检验状态反馈、控制归属与接近排名的区分度。锁定八项选择后才向作答端公布正式题号。",
+  "scoring": "八题先锁定图型、理由和数源方案。选图共48分，实际图完成后逐题核查数源精度共48分。两张正式首稿绘图共16分；其余六张在首稿封存后按原先锁定方案补画，补画绘图分只供审阅。",
+  "gates": {
+    "selection_min": 44,
+    "formal_draw_min": 14,
+    "critical": "涉及因素归属、分母、数源和精度的关键判断正确，正式首稿按论文版宽能辨认关键关系。数源精度单列得分，沿用关键题判断标准。"
+  },
+  "stages": [
+    "freeze skill and rubric",
+    "release 4 unseen problems / 8 neutral prompts",
+    "lock ALL choices",
+    "draw and seal 2 formal drafts",
+    "draw and seal 6 supplementary illustrations; original hidden throughout",
+    "reveal, independently grade and report"
+  ]
+}

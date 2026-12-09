@@ -1,0 +1,73 @@
+{
+  "original": {
+    "paper": "2310767",
+    "pdf_page": 22,
+    "figure": 19,
+    "source_kind": "digitized_approximation",
+    "printed_values": "Only the percentage scale (0 to 100) is labelled; no per-segment values are printed.",
+    "calibration": {
+      "native_image_dimensions": [
+        768,
+        428
+      ],
+      "zero_boundary_y": 317,
+      "one_hundred_boundary_y": 23,
+      "range_pixels": 294,
+      "sampling": "For each bar, average its centre three RGB columns. Fit horizontal stripe colour to the five base colours allowing white tints, then choose monotone colour runs. The baseline is the upper edge of the gray horizontal axis.",
+      "conversion": "segment percent = 100 * segment_height_px / 294",
+      "resolution": "1 px = 0.340 percentage points. A one-pixel variation at both boundaries changes an interior segment by up to about 0.68 points. This is a reading-resolution allowance, not a statistical confidence interval."
+    },
+    "trace_file": "trace.csv",
+    "example": "Q has 176,118,0,0,0 px from bottom to top, or about 60%,40%,0%,0%,0%."
+  },
+  "reanalysis": {
+    "source_kind": "recomputed_from_worksheet",
+    "file": "2023_MCM_Problem_C_Data.xlsx",
+    "url": "https://www.comap.org/membership/member-resources/item/predicting-wordle-results",
+    "sha256": "4a97c0f177dd8a9d16563e88e63be61312da712e3c6793fda98009cd2fa401a9",
+    "worksheet": "Sheet1",
+    "worksheet_rows": "3–361",
+    "data": "data.csv; row number, contest number, spelling and seven integer percentages from the contest attachment.",
+    "selection": "Follow the literal two exclusions on paper PDF p.5: exactly five letters and the seven daily percentage columns sum to exactly 100. On these 359 rows this leaves 176 words. The replacement of outlier daily report totals on p.4 does not alter letters or percentage columns.",
+    "orthography": "For a 26-letter alphabet, count the supplied naïve as naive; the extracted word retains its original spelling.",
+    "denominator": "For each letter, number of occurrences across the entire retained sample, not number of words. Repeated letters count at every observed position.",
+    "formula": "100 * count(letter at position) / count(letter at all five positions); a zero count is 0 if the denominator is positive.",
+    "counts": "counts.csv",
+    "Q": {
+      "denominator": 3,
+      "counts": [
+        3,
+        0,
+        0,
+        0,
+        0
+      ],
+      "percent": [
+        100,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "diagnostic": {
+    "five_letter_filter_only": 356,
+    "Q_if_only_five_letter_filter": [
+      3,
+      2,
+      0,
+      0,
+      0
+    ],
+    "Q_raw_percent_if_only_five_letter_filter": [
+      60,
+      40,
+      0,
+      0,
+      0
+    ],
+    "paper_claim": "The sentence on PDF p.21 says q occurs only at the beginning and end. The chart stacks its coloured q segments in first and second positions. Treat the evidence separately.",
+    "scope": "Agreement for Q under the length-only filter does not establish which rows the authors used for all 26 letters. The revised figure is an independent computation, not a claimed recovery of the authors' exact subset."
+  }
+}

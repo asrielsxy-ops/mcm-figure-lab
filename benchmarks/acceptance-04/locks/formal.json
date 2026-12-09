@@ -1,0 +1,21 @@
+{
+  "utc": "2026-12-09T06:20:28.378942+00:00",
+  "choices": "ae4bfaf2beca9ba7f95421e63232005a102e2ee0886ffa6c438f0332a4f70294",
+  "drawings": {
+    "Q03": {
+      "caption.md": "4950cf9f4e794c61c2b998831b6eefdf79977ab3b3279f6acb099930b0176165",
+      "chart.pdf": "d041702b01b7cb59f33b67887a5ead3e11271ba8687a46dcf41c1ed3cf35924b",
+      "chart.png": "635312571a696fbde88cc32a638375b3b43d2439670625b828bc6450efd32c9e",
+      "chart.pptx": "527732c284dcc65ce45491ad6352db7577a5028e4ef351411d18aad5a80549c1",
+      "draw.py": "d835c563f1b6fa2c4b8244e9fdfebf1f7867db4def307721a0d0fc06231ef676",
+      "plotted.csv": "01d979137acbb5c33384e0e034ff5377bc764cb020684f6b50789bf5053f3a94"
+    },
+    "Q06": {
+      "caption.md": "655d42b97114dac7c4a1da11352b1d7b1591825501e48720bb5b83939e869599",
+      "chart.pdf": "1823d69c9a95b90a5c7f66d53f48c0e8a3c6e6fc168cb2eb7262ae0b67f702b9",
+      "chart.png": "60d633eef7d5498998aa92585c8fde036610dc3b6515f72b9f73dad72ac3df37",
+      "draw.py": "c92bbc3301eb75dd6afa09300a1569d3610f82ba37508174f4385e521ea6cdbe",
+      "plotted.csv": "1a23999adacebb16a5e6c9c8a2735541ff434f1edc6007944f57735ea1b7eb30"
+    }
+  }
+}

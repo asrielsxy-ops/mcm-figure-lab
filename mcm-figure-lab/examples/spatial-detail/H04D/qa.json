@@ -1,0 +1,12 @@
+{
+  "paper_width_mm": 160,
+  "fonts_embedded": true,
+  "raster_images": 0,
+  "text_inside_page": true,
+  "pdf_sha256": "bfc9909abbbd600122798813ca985bca03bb3e87eb0366fdc4a19f56b6198244",
+  "paired_marker_count": 32,
+  "reprojected_to_source_marker_error_px_max": 2.8,
+  "reprojected_to_source_marker_error_px_median": 1.16,
+  "crop_width_px": 1242,
+  "reference_locator": "local mean of pixels close to the measured full-color square inside a 19x19 window"
+}

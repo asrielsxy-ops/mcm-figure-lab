@@ -1,0 +1,128 @@
+{
+  "edition": "选图盲测01揭图后的版式修订",
+  "comap_2022_c_quote_zip": {
+    "landing_page": "https://comap.org/membership/member-resources/item/trading-strategies",
+    "data_url": "https://comap.org/component/zoo/?element=979148b8-68eb-4e88-83df-a28439d5b0e5&format=raw&item_id=3334&method=download&task=callelement",
+    "archive_sha256": "a09fbd63192ce1b20a939bcd86bd3b6d31e81a0512ac006084a46de2c7fc5692",
+    "source_members": [
+      "LBMA-GOLD.csv",
+      "BCHAIN-MKPRU.csv"
+    ],
+    "joined_csv_sha256": "7f38fb0712aee86baca2ed85f0d93e48c5d4285826dfdf299b293126683e1ff9"
+  },
+  "cases": {
+    "Q1": {
+      "year": 2022,
+      "problem": "C",
+      "team": "2229059",
+      "award": "O",
+      "figure": 1,
+      "pdf_page": 7,
+      "printed_page": 4,
+      "source_url": "https://reformship.github.io/pages/3competition/4mcm/MCM%20Outstanding/2022/C/2229059.pdf#page=7",
+      "award_url": "https://www.contest.comap.com/undergraduate/contests/mcm/contests/2022/results/",
+      "source_crop": {
+        "clip": [
+          85,
+          127,
+          510,
+          311
+        ],
+        "scale": 4
+      },
+      "evidence": "直接按日期外连接 COMAP 官方两份日价格文件；保留没有黄金报价的 571 天。黄金原始 CSV 有 1,265 行记录，其中 1,255 行含有效报价。原图分别呈现两种资产的价格历程，横轴按日编号。",
+      "reference_pdf_sha256": "281155f79c4129ce24faf100a11ad5351831407bf7d9574fe5602d46a6700b41",
+      "data_sha256": "7f38fb0712aee86baca2ed85f0d93e48c5d4285826dfdf299b293126683e1ff9",
+      "data_source": "comap_2022_c_quote_zip"
+    },
+    "Q2": {
+      "year": 2022,
+      "problem": "C",
+      "team": "2214713",
+      "award": "F",
+      "figure": 2,
+      "pdf_page": 5,
+      "printed_page": 4,
+      "source_url": "https://raw.githubusercontent.com/rong-hash/MCM_2022/master/2214713.pdf#page=5",
+      "award_url": "https://www.contest.comap.com/undergraduate/contests/mcm/contests/2022/results/2022_MCM_Problem_C_results.pdf#page=11",
+      "source_crop": {
+        "clip": [
+          190,
+          248,
+          421,
+          458
+        ],
+        "scale": 4
+      },
+      "evidence": "与 Q1 相同的 COMAP 官方日价格，按同一日期配对的完整报价有 1,255 对。原文 Kendall τb 报 0.558，按本次配对为 0.5596。作者另报 R²=0.546569，未在本图注明对应拟合方法；本次普通含截距一元线性拟合 R² 约 0.4218。",
+      "reference_pdf_sha256": "6973c8ec4d1282dec8bf32a75195bc4b4ced01d67b0bee4247a49071b6946760",
+      "data_sha256": "7f38fb0712aee86baca2ed85f0d93e48c5d4285826dfdf299b293126683e1ff9",
+      "data_source": "comap_2022_c_quote_zip"
+    },
+    "Q4": {
+      "year": 2023,
+      "problem": "B",
+      "team": "2300136",
+      "award": "O",
+      "figure": 7,
+      "pdf_page": 16,
+      "printed_page": 16,
+      "source_url": "https://reformship.github.io/pages/3competition/4mcm/MCM%20Outstanding/2023/B/2300136.pdf#page=16",
+      "award_url": "https://www.contest.comap.com/undergraduate/contests/mcm/contests/2023/results/",
+      "source_crop": {
+        "type": "embedded_image",
+        "xref": 123,
+        "method": "PDF 第 16 页的独立 RGB 图像；Pillow 解码后原尺寸保存为 PNG。"
+      },
+      "evidence": "四类目标在三个分区的 12 项百分比均照录图 7 标签；另据同页三组 AHP 成对比较矩阵的主特征向量独立复算，四舍五入后与 12 项标值全部一致。放牧区的整数和为 101%，来自分项舍入。",
+      "reference_pdf_sha256": "7773d0f57cf1c0a5a9dcbc66854e37557e7ef5fed5104ad7b61a452462f9b898",
+      "data_sha256": "bf0ff6c17b1d913e7455f6a16e2bb22368d908933445c0b3d50b3b1024da3f3b"
+    },
+    "Q5": {
+      "year": 2024,
+      "problem": "D",
+      "team": "2417004",
+      "award": "O",
+      "figure": "14",
+      "pdf_page": 19,
+      "printed_page": 19,
+      "source_url": "https://raw.githubusercontent.com/Jackksonns/MCM-ICM-Outstanding-Papers/main/2024/D/2417004.pdf#page=19",
+      "award_url": "https://www.contest.comap.org/undergraduate/contests/mcm/contests/2024/results/",
+      "source_crop": {
+        "clip": [
+          92,
+          157,
+          501,
+          388
+        ],
+        "scale": 3
+      },
+      "evidence": "测读 12 个逐月圆点和 4 个季节色块的上下缘，按水位轴换算后保留至 0.01 m。春季下限约 74.81 m。图 14 标题未注明湖名，测试题仅称湖泊。四季目标区间是模型阈值，不是概率区间。",
+      "reference_pdf_sha256": "8f89f3f141fbe2b372ecb97c50cffdc5efae2df21108d13422cab29ad15d38b8",
+      "data_sha256": "1b09fb14169a4066426589ad256170eb7fdbf8e768e7c80ffb66c9f3077b12b7"
+    },
+    "Q6": {
+      "year": 2024,
+      "problem": "D",
+      "team": "2417004",
+      "award": "O",
+      "figure": "15",
+      "pdf_page": 20,
+      "printed_page": 20,
+      "source_url": "https://raw.githubusercontent.com/Jackksonns/MCM-ICM-Outstanding-Papers/main/2024/D/2417004.pdf#page=20",
+      "award_url": "https://www.contest.comap.org/undergraduate/contests/mcm/contests/2024/results/",
+      "source_crop": {
+        "clip": [
+          148,
+          78,
+          441,
+          271
+        ],
+        "scale": 3
+      },
+      "evidence": "按降水输入每 5 ml 读取一点，两条曲线的纵轴分别标定，41 行。最优水位按 m 记录，满意度保留图内 0.90–1.00 的数字刻度。原文单位标签使用 %，没有换算说明，保留其原数。读数是曲线近似数字化结果，水位保留至 0.01 m，满意度保留至 0.001，显示小数位不代表测量精度。",
+      "reference_pdf_sha256": "8f89f3f141fbe2b372ecb97c50cffdc5efae2df21108d13422cab29ad15d38b8",
+      "data_sha256": "0063a03bc243d82cbe7fd509a5ae45e3ce65ef7868806bdbd02b84796f4ea224"
+    }
+  }
+}

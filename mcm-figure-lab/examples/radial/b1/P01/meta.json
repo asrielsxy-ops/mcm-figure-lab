@@ -1,0 +1,75 @@
+{
+  "id": "P01",
+  "team": "2207864",
+  "year": 2022,
+  "problem": "B",
+  "award": "O",
+  "figure": 3,
+  "pdf_page": 5,
+  "printed_page": 5,
+  "source_url": "https://reformship.github.io/pages/3competition/4mcm/MCM%20Outstanding/2022/B/2207864.pdf#page=5",
+  "award_url": "https://www.contest.comap.com/undergraduate/contests/mcm/contests/2022/results/",
+  "pdf_sha256": "05b0d2c3187a908416826363edfd36a76f9e4aa99c88a9f9bb89d4ec8c307676",
+  "crop": [
+    70.98,
+    617.82,
+    299.88,
+    754.32
+  ],
+  "crop_scale": 3,
+  "original_sha256": "af78ed09cab4ae66762f7b2f4b498046a03b72f16ed3a2684ba9187e390e72ce",
+  "question": "五州日用水量分别占五州合计的多少？哪个州超过一半？",
+  "reading": "五州三部门合计 194,098,737.17 吨/日。加州约占 54.24%；图中取整为 54%，其余四州取整为 5%、19%、6%、16%。",
+  "change": "保留原稿色序、顶部起点、顺时针方向与整数标签，改为正视圆饼，消除前侧厚度对扇区大小的干扰。",
+  "data_basis": "同页表 2 抄录五州各三部门日用水量。每州三项之和除以五州十五项合计，使用未舍入份额画角度；图 3 的标签是四舍五入的整数。",
+  "denominator": "同一份 2020 五州表格内的居民、工业、农业日用水量合计，单位为吨/日。分子为各州这三个部门合计。",
+  "geometry": {
+    "start": "12 o'clock",
+    "direction": "clockwise",
+    "state_order": [
+      "CA",
+      "AZ",
+      "CO",
+      "NM",
+      "WY"
+    ],
+    "degrees": [
+      195.25832099363987,
+      18.812303927572227,
+      68.74867782531075,
+      20.517183526609344,
+      56.663513726867805
+    ],
+    "independent_edge_measurements_degrees": [
+      [
+        196.213,
+        215.738,
+        284.562,
+        305.725
+      ],
+      [
+        195.9,
+        215.588,
+        284.337,
+        305.462
+      ],
+      [
+        195.988,
+        215.525,
+        284.075,
+        305.175
+      ],
+      [
+        196.075,
+        215.363,
+        284.175,
+        305.0
+      ]
+    ],
+    "max_abs_edge_difference_deg": 1.982,
+    "source_image_xref": 35,
+    "projection": "原图有透视。按中心 (269.5,151.5)、半宽 194.5，前后半高 102/93 像素，于四个测试半径取色。边界比对误差含透视与原图白线的影响。"
+  },
+  "fidelity": "忠实版保留原有立体投影、前缘渐变及图例；渐变和文字为独立绘制的矢量。数据色取自原图扇区内部。",
+  "data_sha256": "2ed1a7f39e5f92e7a377d7ad4d2af92bb94d4dfa8654ef6f953c1dba9bc60545"
+}

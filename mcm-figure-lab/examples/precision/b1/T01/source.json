@@ -1,0 +1,21 @@
+{
+  "year": 2023,
+  "problem": "C",
+  "team": "2309397",
+  "award": "O",
+  "figure": "11",
+  "pdf_page": 13,
+  "source_url": "https://reformship.github.io/pages/3competition/4mcm/MCM%20Outstanding/2023/C/2309397.pdf",
+  "official_url": "https://www.contest.comap.org/undergraduate/contests/mcm/contests/2023/results/2023_MCM_Problem_C_Results.pdf#page=2",
+  "award_page": 2,
+  "task_url": "https://www.comap.org/membership/member-resources/item/predicting-wordle-results",
+  "data_source_url": "https://www.comap.org/membership/member-resources/item/predicting-wordle-results",
+  "question_zh": "Wordle 七类结果各占多少，哪一类最常见？",
+  "data_basis_zh": "图 11 直接标 0、6、22、33、24、12、3%。官方附件有一行与七数完全相符，作者未说明图 11 的日期，两处吻合只作为交叉核对。",
+  "figure_type_zh": "七项绿色分块横条，按作答次数顺排。",
+  "caption": "Percentage of successful attempts",
+  "source_pdf_sha256": "b5d6620888f90d2737bc8c2f6f0547c8f2d8d432b0ccf3480b6eb4948daba37e",
+  "award_pdf_sha256": "5b530f324f954a67bb55c3e384a6aafc6970ea6c9ea7cd43ecf625b64e24bde3",
+  "original_crop_sha256": "5015a30e92ae1da094a99d92b240ed80bc5dd8f21d51ad79a03d726dba18075e",
+  "prior_figure_in_ledger": false
+}

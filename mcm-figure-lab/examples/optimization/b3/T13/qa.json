@@ -1,0 +1,26 @@
+{
+  "original_crop_pixel_check": true,
+  "data_hash_verified": true,
+  "numeric_check": "十个水量整数逐一匹配附录 9.3.2。",
+  "faithful": {
+    "width_mm": 160,
+    "raster_images": 0,
+    "all_fonts_embedded": true,
+    "all_text_inside_canvas": true,
+    "identical_replay_at_144_dpi": true,
+    "vector_paths": 18,
+    "sha256": "6a2a0998023676881f88ffb80085e20bfba3e25e714a63b4ae12faafba2a9405"
+  },
+  "variant": {
+    "width_mm": 160,
+    "raster_images": 0,
+    "all_fonts_embedded": true,
+    "all_text_inside_canvas": true,
+    "identical_replay_at_144_dpi": true,
+    "vector_paths": 30,
+    "sha256": "28a25c7133a99b54b6c58c6b7add7d4173b85ba91e89d29714c969e9508e5992"
+  },
+  "reading": "加州的两项总和最高，约 1.736 亿立方米。新墨西哥州一般用水超过发电用水约 1,518 万立方米，为五州最大差额。",
+  "data_basis": "核对图 10 与附录 9.3.2（PDF 第 23 页）的十个整数。图轴只写 million；结合模型水量的立方米单位，将表值除以一百万作图。",
+  "refinement": "保留五州顺序和并列柱，在新墨西哥州的一对柱旁用短括号标明差额；轴标写明单位，省去原图的通用标题。"
+}

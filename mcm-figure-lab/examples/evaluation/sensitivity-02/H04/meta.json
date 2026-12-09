@@ -1,0 +1,30 @@
+{
+  "title": "哪些参数解释手机续航的方差",
+  "year": 2026,
+  "team": "2612473",
+  "problem": "A",
+  "award": "O",
+  "figure": 7,
+  "pdf_page": 20,
+  "printed_page": 20,
+  "crop": [
+    107.1,
+    72.39,
+    504.93,
+    270.35
+  ],
+  "crop_scale": 3,
+  "scope": "新论文留出，赛题此前已用",
+  "holdout_level": "paper",
+  "source_url": "https://raw.githubusercontent.com/Hotpot83/MCM-2025-2026/0c8106d3c5b84b833b249678cfda2f507a9bc2f0/A%20-%20Modeling%20Smartphone%20Battery%20Drain/2612473.pdf#page=20",
+  "award_url": "https://www.contest.comap.com/undergraduate/contests/mcm/contests/2026/results/index.html",
+  "pdf_sha256": "bcccbd7416997506c0e2ebbc49954d7f0661e678035174b80c1130fcc29c23c2",
+  "data_sha256": "179d08fd97f797d3c6b114a34554995b6137882e4a93ac5d967cf4cf2f653497",
+  "original_sha256": "c881b8015154f4b3bdc0b461c686e16953e82aa0bd040a12ed0274fc1c8c0ea9",
+  "data_basis": "同篇表 10（PDF 第 19 页）逐行抄录一阶 Sobol 指数及 95% 区间半宽。将半宽换算为上下界，并用图 7 的 5 条柱端及 5 条误差线的左右端独立复核，绝对差小于 0.0001。",
+  "reading": "电池容量 0.62（0.58–0.66），总功率 0.21（0.18–0.24），合计 0.83。欧姆内阻 0.08（0.06–0.10），环境温度 0.02（0.01–0.03），传热系数 0.01（0.005–0.015）；仅最后二者的相邻区间重叠。",
+  "question": "哪些参数解释手机续航的方差",
+  "chart_type": "按一阶 Sobol 指数大小排序的横向条形图配 95% 区间。",
+  "evidence": "transcribed-table-verified-vector",
+  "reviewed_revision": "以零基线横柱编码五项一阶 Sobol 指数，柱端叠加有端帽的 95% 区间。按表 10 核对数字并就近标记，前两项合计单列为简短读数。"
+}

@@ -1,0 +1,34 @@
+{
+  "year": "2025",
+  "team": "2515324",
+  "problem": "E",
+  "award": "F",
+  "school": "Beijing Institute of Technology",
+  "source_url": "https://raw.githubusercontent.com/LUKEQ420/MCM-ICM-2025-E-Nitrogen-Cycling-Model/main/paper/2515324.pdf",
+  "sha256": "2c566c95c1d4a1b4292176805253ad4f09ccfe9154e8809beb86f399347a8cdc",
+  "figure": "7",
+  "pdf_page": 13,
+  "printed_page": 13,
+  "crop": [
+    155.906005859375,
+    72.0079345703125,
+    439.37127685546875,
+    313.4329833984375
+  ],
+  "crop_scale": 3,
+  "award_url": "https://www.contest.comap.com/undergraduate/contests/mcm/contests/2025/results/2025_ICM_Problem_E_Results.pdf#page=6",
+  "original_sha256": "772167e06f425dfac77f4d5831856dc751c879404e7b759f89b0cda5c08acd1a",
+  "title": "农业循环中的五个阶段与氮的跨边界流动",
+  "title_en": "Crop phases and nitrogen transfers",
+  "reading": "按顺时针顺序读整地播种、生长、施肥及病虫害防治、收获与采后处理、分解。播种有机氮与肥料氮流入，收获的有机氮流出。",
+  "data_basis": "图 7（PDF 第 13 页）给出五种扇区、人工和自然阶段、三个外部氮通量。第 12–13 页 §§5.4–5.4.1 解释农事活动与氮的变化，并将播种和收获作为独立脉冲。扇区大小及改进版的横向间距不表示实测历时。",
+  "refinement": "沿同一条土壤剖面排列种子、不同高度的幼苗、施肥与喷药、离土的收获物及破碎残体。将三个跨界氮通量分别贴在对应阶段的上方，时间回边绕到地表下方。",
+  "theme_evidence": "原稿按作物五阶段排成环：种子落在耕土、幼苗长大、喷雾施肥、带叶作物被收走、残体破碎；这些物象分别标定所处阶段和氮进出的方向。中央箭头表示时间顺序。",
+  "core_edges": [
+    "prepare and sow → growth → crop protection → harvest → decomposition → prepare and sow",
+    "organic nitrogen in seed → sowing",
+    "nitrogen fertilizer → crop protection",
+    "harvest → organic nitrogen exported"
+  ],
+  "faithful_departures": "保留五扇区位置、顺时针环、人工或自然阶段和三条氮通量，以原生几何形状概括原图的手绘图标。线宽及小字号调整至论文版宽可读。"
+}

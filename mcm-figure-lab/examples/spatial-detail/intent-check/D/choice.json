@@ -1,0 +1,6 @@
+{
+  "mode": "self-authored transfer check; choice saved before rendering",
+  "decision": "将五个工段逐行排列，每行并列展示资本投入、首年回款和首年净收益，共用从零开始的万元标尺。只在投入轨道上标出 25 和 40 万元两档门槛，回款柱端显示金额；在相应净收益柱端标出各额度内入选者。",
+  "fields": ["plan", "capital_outlay", "first_year_receipts", "first_year_net"],
+  "alternative": "若小问仅需在预算内最大化净收益，可改用投入—净收益散点图；当前各工段还须回看自己的回款。"
+}

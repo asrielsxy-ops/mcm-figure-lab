@@ -1,0 +1,29 @@
+{
+  "team": "2200084",
+  "year": 2022,
+  "problem": "B",
+  "award": "O",
+  "figure": "12",
+  "pdf_page": 17,
+  "crop": [
+    117.30500030517578,
+    303.08465576171875,
+    491.7168884277344,
+    512.9150390625
+  ],
+  "crop_scale": 3,
+  "pdf_sha256": "dde86de602b3838a62ce83afaa63efd86a73ca80e5c9330b5597feca8cbca4c6",
+  "original_sha256": "694cda0997bb6e39ae053554076e58548a0698b828ca903578e0680272e24acc",
+  "source_xref": 247,
+  "source_url": "https://reformship.github.io/pages/3competition/4mcm/MCM%20Outstanding/2022/B/2200084.pdf#page=17",
+  "award_url": "https://www.contest.comap.com/undergraduate/contests/mcm/contests/2022/results/",
+  "question": "比较四种可拍卖水量比例下五个州获配的水量，并根据州价值相对于对照情景的比值，判断哪些州在全部水量拍卖时受益，增益最大的是哪一州。",
+  "printed_page": 16,
+  "chart_type": "分州拍卖情景的双轴分组柱线图",
+  "evidence": "paper-reported + digitized",
+  "encoding": "同一个州内，柱高给水量，折线标点给各拍卖比例对应的相对价值。两轴分别校准。",
+  "reading": "全部拍卖时，怀俄明、新墨西哥和科罗拉多州价值比高于 1。新墨西哥为 1.3833，即比对照高 38.33%；同期加州的获配水量仍为五州最高（222.01 m³/s）。",
+  "data_basis": "15 个拍卖水量与 15 个价值比取自表 3。表中对照水量误与 50% 行重复；对照组五个蓝柱按原图 0–300 m³/s 标尺估读至整数，误差约 1–2 m³/s。比值以各州对照价值为 1。",
+  "refinement": "沿用分组柱与三条折线，同一拍卖情景的水量柱和价值比标记使用同一色相；补入比值 1 参考线，突出最大增益。",
+  "data_sha256": "11d686fc01601838965e34341271f5cd511e6d5c9ca602ad971e27477deac21a"
+}

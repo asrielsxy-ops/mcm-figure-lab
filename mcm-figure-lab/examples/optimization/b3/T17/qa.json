@@ -1,0 +1,32 @@
+{
+  "integer_windows": 88,
+  "peak_day": 58,
+  "values_57_58_59": [
+    119500,
+    129000,
+    126000
+  ],
+  "x_anchors_pixels": [
+    397.5,
+    1143.5
+  ],
+  "y_anchors_pixels": [
+    455.5,
+    157
+  ],
+  "rounding_usd": 500,
+  "pdf_checks": {
+    "faithful": {
+      "vector_paths": 11,
+      "all_fonts_embedded": true,
+      "width_mm": 160,
+      "text_within_page": true
+    },
+    "variant": {
+      "vector_paths": 25,
+      "all_fonts_embedded": true,
+      "width_mm": 160,
+      "text_within_page": true
+    }
+  }
+}

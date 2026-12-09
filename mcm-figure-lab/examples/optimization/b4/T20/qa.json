@@ -1,0 +1,32 @@
+{
+  "printed_scores": 48,
+  "ornamental_best": [
+    40,
+    20,
+    74.85
+  ],
+  "economic_best": [
+    60,
+    20,
+    77.42
+  ],
+  "faithful": {
+    "width_mm": 160.0,
+    "vector_paths": 1120,
+    "embedded_fonts": [
+      "FFQATE+ArialMT"
+    ],
+    "all_text_inside": true,
+    "bitmap_images": 0,
+    "replay_identical_pixels_at_129dpi": true
+  },
+  "variant": {
+    "width_mm": 160.0,
+    "all_fonts_embedded": true,
+    "text_within_page": true,
+    "vector_paths": 580,
+    "text_words": 84,
+    "raster_images": 0,
+    "feedback": "两类森林共用一个 0–80 分色标，放在最右端。保留两个最佳方案的细框。"
+  }
+}

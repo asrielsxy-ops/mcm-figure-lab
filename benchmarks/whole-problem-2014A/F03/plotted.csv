@@ -1,0 +1,25 @@
+density_veh_km_lane,policy,speed_mix,metric,unit,n_seeds,estimate,standard_error,ci95_low,ci95_high,comparison,driving_side
+8,keep_home_except_to_pass,mixed,flow,vehicles/h/lane,8,-7.09125,32.8719931,-84.82116207,70.63866207,automated minus human,right
+8,keep_home_except_to_pass,mixed,slowdowns,"events/1,000 vehicle-s",8,-1.701388889,15.74260744,-38.92674021,35.52396244,automated minus human,right
+8,keep_home_except_to_pass,uniform,flow,vehicles/h/lane,8,37.30125,0.4030882458,36.34809776,38.25440224,automated minus human,right
+8,keep_home_except_to_pass,uniform,slowdowns,"events/1,000 vehicle-s",8,-6.128472222,0.833100786,-8.098442545,-4.1585019,automated minus human,right
+8,symmetric_passing,mixed,flow,vehicles/h/lane,8,47.25375,26.41800934,-15.21491557,109.7224156,automated minus human,right
+8,symmetric_passing,mixed,slowdowns,"events/1,000 vehicle-s",8,-40.19097222,11.86675714,-68.25139394,-12.13055051,automated minus human,right
+8,symmetric_passing,uniform,flow,vehicles/h/lane,8,36.435,0.3202119834,35.67781898,37.19218102,automated minus human,right
+8,symmetric_passing,uniform,slowdowns,"events/1,000 vehicle-s",8,-4.809027778,1.035010979,-7.256439839,-2.361615716,automated minus human,right
+20,keep_home_except_to_pass,mixed,flow,vehicles/h/lane,8,22.245,15.27057465,-13.86417114,58.35417114,automated minus human,right
+20,keep_home_except_to_pass,mixed,slowdowns,"events/1,000 vehicle-s",8,-40,4.160312615,-49.8375761,-30.1624239,automated minus human,right
+20,keep_home_except_to_pass,uniform,flow,vehicles/h/lane,8,163.61625,3.427873632,155.5106169,171.7218831,automated minus human,right
+20,keep_home_except_to_pass,uniform,slowdowns,"events/1,000 vehicle-s",8,-48.64583333,0.7313176889,-50.37512488,-46.91654179,automated minus human,right
+20,symmetric_passing,mixed,flow,vehicles/h/lane,8,78.99375,6.07912674,64.61889948,93.36860052,automated minus human,right
+20,symmetric_passing,mixed,slowdowns,"events/1,000 vehicle-s",8,-56.47916667,4.718309975,-67.63619686,-45.32213647,automated minus human,right
+20,symmetric_passing,uniform,flow,vehicles/h/lane,8,143.9325,1.847704899,139.5633722,148.3016278,automated minus human,right
+20,symmetric_passing,uniform,slowdowns,"events/1,000 vehicle-s",8,-42.875,1.710235745,-46.91906492,-38.83093508,automated minus human,right
+36,keep_home_except_to_pass,mixed,flow,vehicles/h/lane,8,628.86,3.590684376,620.3693806,637.3506194,automated minus human,right
+36,keep_home_except_to_pass,mixed,slowdowns,"events/1,000 vehicle-s",8,-13.63811728,2.158055104,-18.74110672,-8.535127848,automated minus human,right
+36,keep_home_except_to_pass,uniform,flow,vehicles/h/lane,8,645.01875,7.772175518,626.6404753,663.3970247,automated minus human,right
+36,keep_home_except_to_pass,uniform,slowdowns,"events/1,000 vehicle-s",8,37.36882716,3.00709205,30.25818437,44.47946995,automated minus human,right
+36,symmetric_passing,mixed,flow,vehicles/h/lane,8,627.4425,5.167898077,615.2223629,639.6626371,automated minus human,right
+36,symmetric_passing,mixed,slowdowns,"events/1,000 vehicle-s",8,-11.67824074,2.540390093,-17.68530876,-5.671172719,automated minus human,right
+36,symmetric_passing,uniform,flow,vehicles/h/lane,8,644.35875,9.156073402,622.7080768,666.0094232,automated minus human,right
+36,symmetric_passing,uniform,slowdowns,"events/1,000 vehicle-s",8,32.8125,2.203839228,27.60124831,38.02375169,automated minus human,right

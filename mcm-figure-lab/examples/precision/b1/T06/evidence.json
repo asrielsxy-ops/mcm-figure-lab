@@ -1,0 +1,84 @@
+{
+  "page": 21,
+  "figure": "10",
+  "coordinate_system": "PDF points; origin at top left",
+  "origin": "Curve coordinates are graphical readings from the coloured paths. The 100 vector vertices per line are rendering geometry rather than raw sample times.",
+  "printed_graph": "Panels alpha = 1.0, 1.5, 2.0. Graph legends beta = 0.5, 1, 1.5.",
+  "printed_prose": "Section 6.2 instead enumerates beta = 1.0, 1.5, 2.0. Use the figure legends for the traces and retain the discrepancy.",
+  "equation": "Eq. 52 dx/dt = x(1-x)(alpha-beta), R=alpha*x. The plotted starting fraction is not independently specified in this section. Inferring it from the ink would not constitute recomputation from raw input.",
+  "precision": "The trace has a 0.91-point stroke in the PDF. At 38.55 points per R unit, half that width is about 0.012 R. Report endpoint summaries to about 0.01 R. A value visually consistent with a ceiling or zero is not certified equal to that bound. No confidence interval is implied.",
+  "panels": [
+    {
+      "panel": "a",
+      "x_anchors": [
+        [
+          109.06063079833984,
+          0
+        ],
+        [
+          214.5733642578125,
+          10
+        ]
+      ],
+      "y_anchors": [
+        [
+          543.387939453125,
+          0
+        ],
+        [
+          466.2955627441406,
+          2
+        ]
+      ],
+      "formula": "t=10*(x-x0)/(x10-x0); R=2*(y0-y)/(y0-y2)"
+    },
+    {
+      "panel": "b",
+      "x_anchors": [
+        [
+          253.76461791992188,
+          0
+        ],
+        [
+          359.27734375,
+          10
+        ]
+      ],
+      "y_anchors": [
+        [
+          543.387939453125,
+          0
+        ],
+        [
+          466.2955627441406,
+          2
+        ]
+      ],
+      "formula": "t=10*(x-x0)/(x10-x0); R=2*(y0-y)/(y0-y2)"
+    },
+    {
+      "panel": "c",
+      "x_anchors": [
+        [
+          398.4686279296875,
+          0
+        ],
+        [
+          503.9813537597656,
+          10
+        ]
+      ],
+      "y_anchors": [
+        [
+          543.387939453125,
+          0
+        ],
+        [
+          466.2955627441406,
+          2
+        ]
+      ],
+      "formula": "t=10*(x-x0)/(x10-x0); R=2*(y0-y)/(y0-y2)"
+    }
+  ]
+}

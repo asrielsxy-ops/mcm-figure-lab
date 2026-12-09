@@ -1,0 +1,1 @@
+Which of the twelve word attributes have positive or negative associations with difficulty, and which is largest in each direction? Preserve the source feature order and distinguish readable plot geometry from numerical model output.

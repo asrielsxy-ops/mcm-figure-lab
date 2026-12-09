@@ -1,0 +1,1 @@
+Design a diagram for a proposed repeating four-year Olympic programme. Indicate where the existing Summer and Winter sports go and when the host calendar is empty. Choose a layout in which the restart is visible.

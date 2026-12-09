@@ -1,0 +1,269 @@
+{
+  "canvas": {
+    "width": 1100,
+    "height": 660
+  },
+  "font_family": "Arial",
+  "font_size": 22,
+  "colors": {
+    "node": "#FFFFFF",
+    "border": "#242824",
+    "text": "#14392B",
+    "edge": "#355B4E",
+    "frame": "#DEE7DD"
+  },
+  "nodes": [
+    {
+      "id": "inputs-label",
+      "label": "Community traits",
+      "x": 41,
+      "y": 42,
+      "w": 222,
+      "h": 41,
+      "kind": "text",
+      "fill": "#FFFFFF",
+      "font_size": 26,
+      "text_color": "#26674A",
+      "bold": true
+    },
+    {
+      "id": "initial",
+      "label": "Initial state\nm species, K",
+      "x": 47,
+      "y": 130,
+      "w": 224,
+      "h": 95,
+      "kind": "round",
+      "fill": "#EDF5D8",
+      "font_size": 21.5,
+      "bold": true,
+      "border": "#638949"
+    },
+    {
+      "id": "interaction",
+      "label": "Interactions\nMatrix C",
+      "x": 316,
+      "y": 130,
+      "w": 225,
+      "h": 95,
+      "kind": "round",
+      "fill": "#DCEFCB",
+      "font_size": 21.5,
+      "bold": true,
+      "border": "#638949"
+    },
+    {
+      "id": "rates",
+      "label": "Growth and\nmortality rates",
+      "x": 586,
+      "y": 130,
+      "w": 191,
+      "h": 95,
+      "kind": "round",
+      "fill": "#D5ECBF",
+      "font_size": 21.5,
+      "bold": true,
+      "border": "#638949"
+    },
+    {
+      "id": "niche",
+      "label": "Species niches\nNiche widths L",
+      "x": 825,
+      "y": 130,
+      "w": 221,
+      "h": 95,
+      "kind": "round",
+      "fill": "#CAE7B4",
+      "font_size": 21.5,
+      "bold": true,
+      "border": "#638949"
+    },
+    {
+      "id": "evolution-label",
+      "label": "Community succession",
+      "x": 40,
+      "y": 293,
+      "w": 306,
+      "h": 37,
+      "kind": "text",
+      "fill": "#FFFFFF",
+      "font_size": 26,
+      "text_color": "#245B62",
+      "bold": true
+    },
+    {
+      "id": "compete",
+      "label": "Simulate species\ncompetition",
+      "x": 819,
+      "y": 382,
+      "w": 232,
+      "h": 93,
+      "kind": "round",
+      "fill": "#91D7CA",
+      "font_size": 22,
+      "bold": true,
+      "border": "#287C72"
+    },
+    {
+      "id": "human",
+      "label": "Apply human\ndisturbance",
+      "x": 545,
+      "y": 382,
+      "w": 222,
+      "h": 93,
+      "kind": "round",
+      "fill": "#FFD3A8",
+      "font_size": 22,
+      "bold": true,
+      "border": "#C47D43"
+    },
+    {
+      "id": "stable",
+      "label": "Stable?",
+      "x": 281,
+      "y": 365,
+      "w": 201,
+      "h": 127,
+      "kind": "diamond",
+      "fill": "#CAE7DC",
+      "font_size": 21,
+      "bold": true,
+      "border": "#338879"
+    },
+    {
+      "id": "stop",
+      "label": "Stable state",
+      "x": 49,
+      "y": 395,
+      "w": 166,
+      "h": 67,
+      "kind": "ellipse",
+      "fill": "#D5ECD0",
+      "font_size": 17.3,
+      "bold": true,
+      "border": "#548846"
+    },
+    {
+      "id": "repeat",
+      "label": "Next time step",
+      "x": 651,
+      "y": 552,
+      "w": 180,
+      "h": 49,
+      "kind": "round",
+      "fill": "#EDF6F3",
+      "font_size": 19,
+      "border": "#69A399"
+    },
+    {
+      "id": "yes",
+      "label": "Yes",
+      "x": 214,
+      "y": 398,
+      "w": 65,
+      "h": 27,
+      "kind": "text",
+      "fill": "#FFFFFF",
+      "font_size": 18,
+      "text_color": "#282925"
+    },
+    {
+      "id": "no",
+      "label": "No",
+      "x": 392,
+      "y": 499,
+      "w": 37,
+      "h": 23,
+      "kind": "text",
+      "fill": "#FFFFFF",
+      "font_size": 18,
+      "text_color": "#282925"
+    }
+  ],
+  "edges": [
+    {
+      "from": "initial",
+      "to": "interaction",
+      "from_side": "right",
+      "to_side": "left",
+      "route": "straight"
+    },
+    {
+      "from": "interaction",
+      "to": "rates",
+      "from_side": "right",
+      "to_side": "left",
+      "route": "straight"
+    },
+    {
+      "from": "rates",
+      "to": "niche",
+      "from_side": "right",
+      "to_side": "left",
+      "route": "straight"
+    },
+    {
+      "from": "niche",
+      "to": "compete",
+      "from_side": "bottom",
+      "to_side": "top",
+      "route": "straight"
+    },
+    {
+      "from": "compete",
+      "to": "human",
+      "from_side": "left",
+      "to_side": "right",
+      "route": "straight"
+    },
+    {
+      "from": "human",
+      "to": "stable",
+      "from_side": "left",
+      "to_side": "right",
+      "route": "straight"
+    },
+    {
+      "from": "stable",
+      "to": "stop",
+      "from_side": "left",
+      "to_side": "right",
+      "route": "straight"
+    },
+    {
+      "from": "stable",
+      "to": "repeat",
+      "from_side": "bottom",
+      "to_side": "left",
+      "route": "elbow"
+    },
+    {
+      "from": "repeat",
+      "to": "compete",
+      "from_side": "right",
+      "to_side": "bottom",
+      "route": "elbow"
+    }
+  ],
+  "frames": [
+    {
+      "name": "Trait specification panel",
+      "x": 24,
+      "y": 30,
+      "w": 1052,
+      "h": 220,
+      "fill": "#F6FAEF",
+      "dash": false
+    },
+    {
+      "name": "Dynamic simulation panel",
+      "x": 24,
+      "y": 279,
+      "w": 1052,
+      "h": 344,
+      "fill": "#F4F9F6",
+      "dash": false
+    }
+  ],
+  "source_note": "2023 A | Team 2300336 | Figure 4 | PDF page 7. https://reformship.github.io/pages/3competition/4mcm/MCM%20Outstanding/2023/A/2300336.pdf#page=7"
+}

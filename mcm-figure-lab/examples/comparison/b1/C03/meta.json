@@ -1,0 +1,36 @@
+{
+  "team": "2209466",
+  "year": 2022,
+  "problem": "A",
+  "award": "O",
+  "figure": 12,
+  "pdf_page": 16,
+  "printed_page": 16,
+  "source_url": "https://reformship.github.io/pages/3competition/4mcm/MCM%20Outstanding/2022/A/2209466.pdf#page=16",
+  "award_url": "https://www.contest.comap.com/undergraduate/contests/mcm/contests/2022/results/",
+  "pdf_sha256": "efb850d7ffa46bd01c14578cfcf74cfb3823badb2e6d3a1b61fd219b355a16ec",
+  "crop": [
+    181.8,
+    584.13,
+    413.49,
+    738.48
+  ],
+  "xref": 187,
+  "native_source_size": [
+    770,
+    513
+  ],
+  "original_sha256": "b42775ee497369e7afe8d72586af6c7924645335f4bee93ca17ba60a5ca7ed66",
+  "question": "四种骑手条件下，三条赛道各需多少秒？各组最耗时的是哪条？",
+  "reading": "女子组自设赛道最长（4303 s）；其余三组均为奥运赛道（4377、4001、4372 s）。",
+  "change": "保留分组、三种系列色、12 个原数及原有浅底；柱轴改从零起，对各组最长用时加粗。",
+  "data_basis": "逐柱转录 12 个原稿印刷数值，单位秒。女子、男子和两个专业类型是原文四个行名；男女的两条官方赛道配置有差异。",
+  "source_series_rgb": [
+    "#4d85bd",
+    "#59a95a",
+    "#f7903d"
+  ],
+  "source_plot_rgb": "#f1f5fa",
+  "fidelity": "忠实版保留 1500–5500 s 的截断刻度；改进版用零基线。两版均沿用原序、矩形框、向内刻度和虚线主网格。",
+  "data_sha256": "12e3b7e51cd76c7870d75eab5ccd83f9779cd46d2116af902b561cc461b85f78"
+}

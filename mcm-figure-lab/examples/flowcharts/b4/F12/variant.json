@@ -1,0 +1,2531 @@
+{
+  "canvas": {
+    "width": 1100,
+    "height": 660
+  },
+  "nodes": [
+    {
+      "id": "Powell maximum",
+      "label": "max",
+      "x": 94,
+      "y": 201,
+      "w": 55,
+      "h": 24,
+      "kind": "text",
+      "font_size": 16,
+      "font_family": "Arial",
+      "bold": false,
+      "text_color": "#55817C"
+    },
+    {
+      "id": "Powell minimum",
+      "label": "min",
+      "x": 94,
+      "y": 314,
+      "w": 55,
+      "h": 24,
+      "kind": "text",
+      "font_size": 16,
+      "font_family": "Arial",
+      "bold": false,
+      "text_color": "#705031"
+    },
+    {
+      "id": "Mead maximum",
+      "label": "max",
+      "x": 554,
+      "y": 287,
+      "w": 55,
+      "h": 24,
+      "kind": "text",
+      "font_size": 16,
+      "font_family": "Arial",
+      "bold": false,
+      "text_color": "#55817C"
+    },
+    {
+      "id": "Mead minimum",
+      "label": "min",
+      "x": 554,
+      "y": 399,
+      "w": 55,
+      "h": 24,
+      "kind": "text",
+      "font_size": 16,
+      "font_family": "Arial",
+      "bold": false,
+      "text_color": "#705031"
+    },
+    {
+      "id": "P lake",
+      "label": "Lake Powell",
+      "x": 90,
+      "y": 371,
+      "w": 180,
+      "h": 33,
+      "kind": "text",
+      "font_size": 25,
+      "font_family": "Georgia",
+      "bold": true,
+      "text_color": "#332C29"
+    },
+    {
+      "id": "M lake",
+      "label": "Lake Mead",
+      "x": 541,
+      "y": 449,
+      "w": 180,
+      "h": 33,
+      "kind": "text",
+      "font_size": 25,
+      "font_family": "Georgia",
+      "bold": true,
+      "text_color": "#332C29"
+    },
+    {
+      "id": "Upper dam",
+      "label": "Glen Canyon Dam",
+      "x": 299,
+      "y": 421,
+      "w": 201,
+      "h": 34,
+      "kind": "text",
+      "font_size": 22,
+      "font_family": "Arial",
+      "bold": true,
+      "text_color": "#233849"
+    },
+    {
+      "id": "Lower dam",
+      "label": "Hoover Dam",
+      "x": 764,
+      "y": 500,
+      "w": 155,
+      "h": 33,
+      "kind": "text",
+      "font_size": 22,
+      "font_family": "Arial",
+      "bold": true,
+      "text_color": "#233849"
+    },
+    {
+      "id": "Powell storage",
+      "label": "P(t)",
+      "x": 183,
+      "y": 290,
+      "w": 91,
+      "h": 40,
+      "kind": "text",
+      "font_size": 27,
+      "font_family": "Cambria",
+      "bold": true,
+      "text_color": "#3587A8"
+    },
+    {
+      "id": "Mead storage",
+      "label": "M(t)",
+      "x": 635,
+      "y": 371,
+      "w": 91,
+      "h": 40,
+      "kind": "text",
+      "font_size": 27,
+      "font_family": "Cambria",
+      "bold": true,
+      "text_color": "#3587A8"
+    },
+    {
+      "id": "Upper rainfall start",
+      "label": "",
+      "x": 179.4,
+      "y": 120.4,
+      "w": 1.2,
+      "h": 1.2,
+      "kind": "text",
+      "font_size": 2,
+      "font_family": "Arial",
+      "bold": false,
+      "text_color": "#233849"
+    },
+    {
+      "id": "Upper rainfall end",
+      "label": "",
+      "x": 179.4,
+      "y": 192.4,
+      "w": 1.2,
+      "h": 1.2,
+      "kind": "text",
+      "font_size": 2,
+      "font_family": "Arial",
+      "bold": false,
+      "text_color": "#233849"
+    },
+    {
+      "id": "Upper rainfall label",
+      "label": "Rain",
+      "x": 108,
+      "y": 130,
+      "w": 65,
+      "h": 30,
+      "kind": "text",
+      "font_size": 17,
+      "font_family": "Arial",
+      "bold": false,
+      "text_color": "#285D72"
+    },
+    {
+      "id": "Lower rainfall start",
+      "label": "",
+      "x": 600.4,
+      "y": 205.4,
+      "w": 1.2,
+      "h": 1.2,
+      "kind": "text",
+      "font_size": 2,
+      "font_family": "Arial",
+      "bold": false,
+      "text_color": "#233849"
+    },
+    {
+      "id": "Lower rainfall end",
+      "label": "",
+      "x": 600.4,
+      "y": 277.4,
+      "w": 1.2,
+      "h": 1.2,
+      "kind": "text",
+      "font_size": 2,
+      "font_family": "Arial",
+      "bold": false,
+      "text_color": "#233849"
+    },
+    {
+      "id": "Lower rainfall label",
+      "label": "Rain",
+      "x": 529,
+      "y": 215,
+      "w": 65,
+      "h": 30,
+      "kind": "text",
+      "font_size": 17,
+      "font_family": "Arial",
+      "bold": false,
+      "text_color": "#285D72"
+    },
+    {
+      "id": "P evaporates start",
+      "label": "",
+      "x": 241.4,
+      "y": 246.4,
+      "w": 1.2,
+      "h": 1.2,
+      "kind": "text",
+      "font_size": 2,
+      "font_family": "Arial",
+      "bold": false,
+      "text_color": "#233849"
+    },
+    {
+      "id": "P evaporates end",
+      "label": "",
+      "x": 241.4,
+      "y": 183.4,
+      "w": 1.2,
+      "h": 1.2,
+      "kind": "text",
+      "font_size": 2,
+      "font_family": "Arial",
+      "bold": false,
+      "text_color": "#233849"
+    },
+    {
+      "id": "P vapor",
+      "label": "Evaporation",
+      "x": 173,
+      "y": 151,
+      "w": 138,
+      "h": 31,
+      "kind": "text",
+      "font_size": 18,
+      "font_family": "Arial",
+      "bold": false,
+      "text_color": "#60556F"
+    },
+    {
+      "id": "M evaporates start",
+      "label": "",
+      "x": 668.4,
+      "y": 332.4,
+      "w": 1.2,
+      "h": 1.2,
+      "kind": "text",
+      "font_size": 2,
+      "font_family": "Arial",
+      "bold": false,
+      "text_color": "#233849"
+    },
+    {
+      "id": "M evaporates end",
+      "label": "",
+      "x": 668.4,
+      "y": 269.4,
+      "w": 1.2,
+      "h": 1.2,
+      "kind": "text",
+      "font_size": 2,
+      "font_family": "Arial",
+      "bold": false,
+      "text_color": "#233849"
+    },
+    {
+      "id": "M vapor",
+      "label": "Evaporation",
+      "x": 600,
+      "y": 237,
+      "w": 138,
+      "h": 31,
+      "kind": "text",
+      "font_size": 18,
+      "font_family": "Arial",
+      "bold": false,
+      "text_color": "#60556F"
+    },
+    {
+      "id": "P supply start",
+      "label": "",
+      "x": 283.4,
+      "y": 265.4,
+      "w": 1.2,
+      "h": 1.2,
+      "kind": "text",
+      "font_size": 2,
+      "font_family": "Arial",
+      "bold": false,
+      "text_color": "#233849"
+    },
+    {
+      "id": "P supply end",
+      "label": "",
+      "x": 320.4,
+      "y": 153.4,
+      "w": 1.2,
+      "h": 1.2,
+      "kind": "text",
+      "font_size": 2,
+      "font_family": "Arial",
+      "bold": false,
+      "text_color": "#233849"
+    },
+    {
+      "id": "P withdrawal",
+      "label": "Withdrawal",
+      "x": 259,
+      "y": 117,
+      "w": 138,
+      "h": 31,
+      "kind": "text",
+      "font_size": 18,
+      "font_family": "Arial",
+      "bold": false,
+      "text_color": "#8E522B"
+    },
+    {
+      "id": "M supply start",
+      "label": "",
+      "x": 707.4,
+      "y": 349.4,
+      "w": 1.2,
+      "h": 1.2,
+      "kind": "text",
+      "font_size": 2,
+      "font_family": "Arial",
+      "bold": false,
+      "text_color": "#233849"
+    },
+    {
+      "id": "M supply end",
+      "label": "",
+      "x": 744.4,
+      "y": 237.4,
+      "w": 1.2,
+      "h": 1.2,
+      "kind": "text",
+      "font_size": 2,
+      "font_family": "Arial",
+      "bold": false,
+      "text_color": "#233849"
+    },
+    {
+      "id": "M withdrawal",
+      "label": "Withdrawal",
+      "x": 683,
+      "y": 201,
+      "w": 138,
+      "h": 31,
+      "kind": "text",
+      "font_size": 18,
+      "font_family": "Arial",
+      "bold": false,
+      "text_color": "#8E522B"
+    },
+    {
+      "id": "Upper river arrives start",
+      "label": "",
+      "x": 22.4,
+      "y": 214.4,
+      "w": 1.2,
+      "h": 1.2,
+      "kind": "text",
+      "font_size": 2,
+      "font_family": "Arial",
+      "bold": false,
+      "text_color": "#233849"
+    },
+    {
+      "id": "Upper river arrives end",
+      "label": "",
+      "x": 97.4,
+      "y": 265.4,
+      "w": 1.2,
+      "h": 1.2,
+      "kind": "text",
+      "font_size": 2,
+      "font_family": "Arial",
+      "bold": false,
+      "text_color": "#233849"
+    },
+    {
+      "id": "Upper natural inflow",
+      "label": "Inflow",
+      "x": 15,
+      "y": 169,
+      "w": 85,
+      "h": 31,
+      "kind": "text",
+      "font_size": 19,
+      "font_family": "Arial",
+      "bold": true,
+      "text_color": "#3587A8"
+    },
+    {
+      "id": "Glen release to next pool start",
+      "label": "",
+      "x": 386.4,
+      "y": 294.4,
+      "w": 1.2,
+      "h": 1.2,
+      "kind": "text",
+      "font_size": 2,
+      "font_family": "Arial",
+      "bold": false,
+      "text_color": "#233849"
+    },
+    {
+      "id": "Glen release to next pool end",
+      "label": "",
+      "x": 551.4,
+      "y": 350.4,
+      "w": 1.2,
+      "h": 1.2,
+      "kind": "text",
+      "font_size": 2,
+      "font_family": "Arial",
+      "bold": false,
+      "text_color": "#233849"
+    },
+    {
+      "id": "Interlake release",
+      "label": "Release to Mead",
+      "x": 407,
+      "y": 260,
+      "w": 158,
+      "h": 42,
+      "kind": "text",
+      "font_size": 19,
+      "font_family": "Arial",
+      "bold": true,
+      "text_color": "#3587A8"
+    },
+    {
+      "id": "Hoover release reaches river start",
+      "label": "",
+      "x": 825.4,
+      "y": 370.4,
+      "w": 1.2,
+      "h": 1.2,
+      "kind": "text",
+      "font_size": 2,
+      "font_family": "Arial",
+      "bold": false,
+      "text_color": "#233849"
+    },
+    {
+      "id": "Hoover release reaches river end",
+      "label": "",
+      "x": 954.4,
+      "y": 429.4,
+      "w": 1.2,
+      "h": 1.2,
+      "kind": "text",
+      "font_size": 2,
+      "font_family": "Arial",
+      "bold": false,
+      "text_color": "#233849"
+    },
+    {
+      "id": "Downstream destination",
+      "label": "Release to Mexico",
+      "x": 878,
+      "y": 348,
+      "w": 203,
+      "h": 46,
+      "kind": "text",
+      "font_size": 19,
+      "font_family": "Arial",
+      "bold": true,
+      "text_color": "#3587A8"
+    },
+    {
+      "id": "upper turbine center",
+      "label": "",
+      "x": 395.4,
+      "y": 354.4,
+      "w": 1.2,
+      "h": 1.2,
+      "kind": "text",
+      "font_size": 2,
+      "font_family": "Arial",
+      "bold": false,
+      "text_color": "#233849"
+    },
+    {
+      "id": "upper electricity",
+      "label": "Power",
+      "x": 406,
+      "y": 370,
+      "w": 66,
+      "h": 28,
+      "kind": "text",
+      "font_size": 16,
+      "font_family": "Arial",
+      "bold": true,
+      "text_color": "#825E28"
+    },
+    {
+      "id": "lower turbine center",
+      "label": "",
+      "x": 827.4,
+      "y": 437.4,
+      "w": 1.2,
+      "h": 1.2,
+      "kind": "text",
+      "font_size": 2,
+      "font_family": "Arial",
+      "bold": false,
+      "text_color": "#233849"
+    },
+    {
+      "id": "lower electricity",
+      "label": "Power",
+      "x": 838,
+      "y": 453,
+      "w": 66,
+      "h": 28,
+      "kind": "text",
+      "font_size": 16,
+      "font_family": "Arial",
+      "bold": true,
+      "text_color": "#825E28"
+    }
+  ],
+  "edges": [
+    {
+      "from": "Upper rainfall start",
+      "to": "Upper rainfall end",
+      "from_side": "bottom",
+      "to_side": "top",
+      "route": "straight",
+      "color": "#397F91",
+      "width": 2.6,
+      "arrow": true
+    },
+    {
+      "from": "Lower rainfall start",
+      "to": "Lower rainfall end",
+      "from_side": "bottom",
+      "to_side": "top",
+      "route": "straight",
+      "color": "#397F91",
+      "width": 2.6,
+      "arrow": true
+    },
+    {
+      "from": "P evaporates start",
+      "to": "P evaporates end",
+      "from_side": "top",
+      "to_side": "bottom",
+      "route": "straight",
+      "color": "#817394",
+      "width": 2.6,
+      "arrow": true
+    },
+    {
+      "from": "M evaporates start",
+      "to": "M evaporates end",
+      "from_side": "top",
+      "to_side": "bottom",
+      "route": "straight",
+      "color": "#817394",
+      "width": 2.6,
+      "arrow": true
+    },
+    {
+      "from": "P supply start",
+      "to": "P supply end",
+      "from_side": "top",
+      "to_side": "bottom",
+      "route": "straight",
+      "color": "#B46E3A",
+      "width": 2.6,
+      "arrow": true
+    },
+    {
+      "from": "M supply start",
+      "to": "M supply end",
+      "from_side": "top",
+      "to_side": "bottom",
+      "route": "straight",
+      "color": "#B46E3A",
+      "width": 2.6,
+      "arrow": true
+    },
+    {
+      "from": "Upper river arrives start",
+      "to": "Upper river arrives end",
+      "from_side": "right",
+      "to_side": "left",
+      "route": "straight",
+      "color": "#3587A8",
+      "width": 3.2,
+      "arrow": true
+    },
+    {
+      "from": "Glen release to next pool start",
+      "to": "Glen release to next pool end",
+      "from_side": "right",
+      "to_side": "left",
+      "route": "straight",
+      "color": "#3587A8",
+      "width": 4.2,
+      "arrow": true
+    },
+    {
+      "from": "Hoover release reaches river start",
+      "to": "Hoover release reaches river end",
+      "from_side": "right",
+      "to_side": "left",
+      "route": "straight",
+      "color": "#3587A8",
+      "width": 4.2,
+      "arrow": true
+    },
+    {
+      "from": "upper turbine center",
+      "to": "upper electricity",
+      "from_side": "bottom",
+      "to_side": "left",
+      "route": "straight",
+      "color": "#96753C",
+      "width": 1.7,
+      "arrow": true
+    },
+    {
+      "from": "lower turbine center",
+      "to": "lower electricity",
+      "from_side": "bottom",
+      "to_side": "left",
+      "route": "straight",
+      "color": "#96753C",
+      "width": 1.7,
+      "arrow": true
+    }
+  ],
+  "frames": [
+    {
+      "name": "Powell pool",
+      "kind": "rect",
+      "x": 88,
+      "y": 251,
+      "w": 294,
+      "h": 111,
+      "fill": "#C3E4ED",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Powell surface",
+      "kind": "polygon",
+      "x": 88.0,
+      "y": 249.4,
+      "w": 294.0,
+      "h": 3.1999999999999886,
+      "fill": "#3587A8",
+      "border": false,
+      "line_width": 1,
+      "dash": false,
+      "points": [
+        [
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "name": "Powell bed",
+      "kind": "polygon",
+      "x": 88.0,
+      "y": 360.5,
+      "w": 294.0,
+      "h": 3.0,
+      "fill": "#CAAF8C",
+      "border": false,
+      "line_width": 1,
+      "dash": false,
+      "points": [
+        [
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "name": "Powell max0",
+      "kind": "rect",
+      "x": 95,
+      "y": 226,
+      "w": 8,
+      "h": 2.1,
+      "fill": "#8FBABF",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Powell max1",
+      "kind": "rect",
+      "x": 109,
+      "y": 226,
+      "w": 8,
+      "h": 2.1,
+      "fill": "#8FBABF",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Powell max2",
+      "kind": "rect",
+      "x": 123,
+      "y": 226,
+      "w": 8,
+      "h": 2.1,
+      "fill": "#8FBABF",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Powell max3",
+      "kind": "rect",
+      "x": 137,
+      "y": 226,
+      "w": 8,
+      "h": 2.1,
+      "fill": "#8FBABF",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Powell max4",
+      "kind": "rect",
+      "x": 151,
+      "y": 226,
+      "w": 8,
+      "h": 2.1,
+      "fill": "#8FBABF",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Powell max5",
+      "kind": "rect",
+      "x": 165,
+      "y": 226,
+      "w": 8,
+      "h": 2.1,
+      "fill": "#8FBABF",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Powell max6",
+      "kind": "rect",
+      "x": 179,
+      "y": 226,
+      "w": 8,
+      "h": 2.1,
+      "fill": "#8FBABF",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Powell max7",
+      "kind": "rect",
+      "x": 193,
+      "y": 226,
+      "w": 8,
+      "h": 2.1,
+      "fill": "#8FBABF",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Powell max8",
+      "kind": "rect",
+      "x": 207,
+      "y": 226,
+      "w": 8,
+      "h": 2.1,
+      "fill": "#8FBABF",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Powell max9",
+      "kind": "rect",
+      "x": 221,
+      "y": 226,
+      "w": 8,
+      "h": 2.1,
+      "fill": "#8FBABF",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Powell max10",
+      "kind": "rect",
+      "x": 235,
+      "y": 226,
+      "w": 8,
+      "h": 2.1,
+      "fill": "#8FBABF",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Powell max11",
+      "kind": "rect",
+      "x": 249,
+      "y": 226,
+      "w": 8,
+      "h": 2.1,
+      "fill": "#8FBABF",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Powell max12",
+      "kind": "rect",
+      "x": 263,
+      "y": 226,
+      "w": 8,
+      "h": 2.1,
+      "fill": "#8FBABF",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Powell max13",
+      "kind": "rect",
+      "x": 277,
+      "y": 226,
+      "w": 8,
+      "h": 2.1,
+      "fill": "#8FBABF",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Powell max14",
+      "kind": "rect",
+      "x": 291,
+      "y": 226,
+      "w": 8,
+      "h": 2.1,
+      "fill": "#8FBABF",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Powell max15",
+      "kind": "rect",
+      "x": 305,
+      "y": 226,
+      "w": 8,
+      "h": 2.1,
+      "fill": "#8FBABF",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Powell max16",
+      "kind": "rect",
+      "x": 319,
+      "y": 226,
+      "w": 8,
+      "h": 2.1,
+      "fill": "#8FBABF",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Powell max17",
+      "kind": "rect",
+      "x": 333,
+      "y": 226,
+      "w": 8,
+      "h": 2.1,
+      "fill": "#8FBABF",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Powell max18",
+      "kind": "rect",
+      "x": 347,
+      "y": 226,
+      "w": 8,
+      "h": 2.1,
+      "fill": "#8FBABF",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Powell max19",
+      "kind": "rect",
+      "x": 361,
+      "y": 226,
+      "w": 8,
+      "h": 2.1,
+      "fill": "#8FBABF",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Powell max20",
+      "kind": "rect",
+      "x": 375,
+      "y": 226,
+      "w": 1,
+      "h": 2.1,
+      "fill": "#8FBABF",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Powell min0",
+      "kind": "rect",
+      "x": 95,
+      "y": 344,
+      "w": 8,
+      "h": 2.1,
+      "fill": "#AA916F",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Powell min1",
+      "kind": "rect",
+      "x": 109,
+      "y": 344,
+      "w": 8,
+      "h": 2.1,
+      "fill": "#AA916F",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Powell min2",
+      "kind": "rect",
+      "x": 123,
+      "y": 344,
+      "w": 8,
+      "h": 2.1,
+      "fill": "#AA916F",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Powell min3",
+      "kind": "rect",
+      "x": 137,
+      "y": 344,
+      "w": 8,
+      "h": 2.1,
+      "fill": "#AA916F",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Powell min4",
+      "kind": "rect",
+      "x": 151,
+      "y": 344,
+      "w": 8,
+      "h": 2.1,
+      "fill": "#AA916F",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Powell min5",
+      "kind": "rect",
+      "x": 165,
+      "y": 344,
+      "w": 8,
+      "h": 2.1,
+      "fill": "#AA916F",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Powell min6",
+      "kind": "rect",
+      "x": 179,
+      "y": 344,
+      "w": 8,
+      "h": 2.1,
+      "fill": "#AA916F",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Powell min7",
+      "kind": "rect",
+      "x": 193,
+      "y": 344,
+      "w": 8,
+      "h": 2.1,
+      "fill": "#AA916F",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Powell min8",
+      "kind": "rect",
+      "x": 207,
+      "y": 344,
+      "w": 8,
+      "h": 2.1,
+      "fill": "#AA916F",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Powell min9",
+      "kind": "rect",
+      "x": 221,
+      "y": 344,
+      "w": 8,
+      "h": 2.1,
+      "fill": "#AA916F",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Powell min10",
+      "kind": "rect",
+      "x": 235,
+      "y": 344,
+      "w": 8,
+      "h": 2.1,
+      "fill": "#AA916F",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Powell min11",
+      "kind": "rect",
+      "x": 249,
+      "y": 344,
+      "w": 8,
+      "h": 2.1,
+      "fill": "#AA916F",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Powell min12",
+      "kind": "rect",
+      "x": 263,
+      "y": 344,
+      "w": 8,
+      "h": 2.1,
+      "fill": "#AA916F",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Powell min13",
+      "kind": "rect",
+      "x": 277,
+      "y": 344,
+      "w": 8,
+      "h": 2.1,
+      "fill": "#AA916F",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Powell min14",
+      "kind": "rect",
+      "x": 291,
+      "y": 344,
+      "w": 8,
+      "h": 2.1,
+      "fill": "#AA916F",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Powell min15",
+      "kind": "rect",
+      "x": 305,
+      "y": 344,
+      "w": 8,
+      "h": 2.1,
+      "fill": "#AA916F",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Powell min16",
+      "kind": "rect",
+      "x": 319,
+      "y": 344,
+      "w": 8,
+      "h": 2.1,
+      "fill": "#AA916F",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Powell min17",
+      "kind": "rect",
+      "x": 333,
+      "y": 344,
+      "w": 8,
+      "h": 2.1,
+      "fill": "#AA916F",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Powell min18",
+      "kind": "rect",
+      "x": 347,
+      "y": 344,
+      "w": 8,
+      "h": 2.1,
+      "fill": "#AA916F",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Powell min19",
+      "kind": "rect",
+      "x": 361,
+      "y": 344,
+      "w": 8,
+      "h": 2.1,
+      "fill": "#AA916F",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Powell min20",
+      "kind": "rect",
+      "x": 375,
+      "y": 344,
+      "w": 1,
+      "h": 2.1,
+      "fill": "#AA916F",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Mead pool",
+      "kind": "rect",
+      "x": 548,
+      "y": 337,
+      "w": 262,
+      "h": 110,
+      "fill": "#C3E4ED",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Mead surface",
+      "kind": "polygon",
+      "x": 548.0,
+      "y": 335.4,
+      "w": 262.0,
+      "h": 3.2000000000000455,
+      "fill": "#3587A8",
+      "border": false,
+      "line_width": 1,
+      "dash": false,
+      "points": [
+        [
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "name": "Mead bed",
+      "kind": "polygon",
+      "x": 548.0,
+      "y": 445.5,
+      "w": 262.0,
+      "h": 3.0,
+      "fill": "#CAAF8C",
+      "border": false,
+      "line_width": 1,
+      "dash": false,
+      "points": [
+        [
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "name": "Mead max0",
+      "kind": "rect",
+      "x": 555,
+      "y": 312,
+      "w": 8,
+      "h": 2.1,
+      "fill": "#8FBABF",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Mead max1",
+      "kind": "rect",
+      "x": 569,
+      "y": 312,
+      "w": 8,
+      "h": 2.1,
+      "fill": "#8FBABF",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Mead max2",
+      "kind": "rect",
+      "x": 583,
+      "y": 312,
+      "w": 8,
+      "h": 2.1,
+      "fill": "#8FBABF",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Mead max3",
+      "kind": "rect",
+      "x": 597,
+      "y": 312,
+      "w": 8,
+      "h": 2.1,
+      "fill": "#8FBABF",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Mead max4",
+      "kind": "rect",
+      "x": 611,
+      "y": 312,
+      "w": 8,
+      "h": 2.1,
+      "fill": "#8FBABF",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Mead max5",
+      "kind": "rect",
+      "x": 625,
+      "y": 312,
+      "w": 8,
+      "h": 2.1,
+      "fill": "#8FBABF",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Mead max6",
+      "kind": "rect",
+      "x": 639,
+      "y": 312,
+      "w": 8,
+      "h": 2.1,
+      "fill": "#8FBABF",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Mead max7",
+      "kind": "rect",
+      "x": 653,
+      "y": 312,
+      "w": 8,
+      "h": 2.1,
+      "fill": "#8FBABF",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Mead max8",
+      "kind": "rect",
+      "x": 667,
+      "y": 312,
+      "w": 8,
+      "h": 2.1,
+      "fill": "#8FBABF",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Mead max9",
+      "kind": "rect",
+      "x": 681,
+      "y": 312,
+      "w": 8,
+      "h": 2.1,
+      "fill": "#8FBABF",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Mead max10",
+      "kind": "rect",
+      "x": 695,
+      "y": 312,
+      "w": 8,
+      "h": 2.1,
+      "fill": "#8FBABF",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Mead max11",
+      "kind": "rect",
+      "x": 709,
+      "y": 312,
+      "w": 8,
+      "h": 2.1,
+      "fill": "#8FBABF",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Mead max12",
+      "kind": "rect",
+      "x": 723,
+      "y": 312,
+      "w": 8,
+      "h": 2.1,
+      "fill": "#8FBABF",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Mead max13",
+      "kind": "rect",
+      "x": 737,
+      "y": 312,
+      "w": 8,
+      "h": 2.1,
+      "fill": "#8FBABF",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Mead max14",
+      "kind": "rect",
+      "x": 751,
+      "y": 312,
+      "w": 8,
+      "h": 2.1,
+      "fill": "#8FBABF",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Mead max15",
+      "kind": "rect",
+      "x": 765,
+      "y": 312,
+      "w": 8,
+      "h": 2.1,
+      "fill": "#8FBABF",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Mead max16",
+      "kind": "rect",
+      "x": 779,
+      "y": 312,
+      "w": 8,
+      "h": 2.1,
+      "fill": "#8FBABF",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Mead max17",
+      "kind": "rect",
+      "x": 793,
+      "y": 312,
+      "w": 8,
+      "h": 2.1,
+      "fill": "#8FBABF",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Mead min0",
+      "kind": "rect",
+      "x": 555,
+      "y": 429,
+      "w": 8,
+      "h": 2.1,
+      "fill": "#AA916F",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Mead min1",
+      "kind": "rect",
+      "x": 569,
+      "y": 429,
+      "w": 8,
+      "h": 2.1,
+      "fill": "#AA916F",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Mead min2",
+      "kind": "rect",
+      "x": 583,
+      "y": 429,
+      "w": 8,
+      "h": 2.1,
+      "fill": "#AA916F",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Mead min3",
+      "kind": "rect",
+      "x": 597,
+      "y": 429,
+      "w": 8,
+      "h": 2.1,
+      "fill": "#AA916F",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Mead min4",
+      "kind": "rect",
+      "x": 611,
+      "y": 429,
+      "w": 8,
+      "h": 2.1,
+      "fill": "#AA916F",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Mead min5",
+      "kind": "rect",
+      "x": 625,
+      "y": 429,
+      "w": 8,
+      "h": 2.1,
+      "fill": "#AA916F",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Mead min6",
+      "kind": "rect",
+      "x": 639,
+      "y": 429,
+      "w": 8,
+      "h": 2.1,
+      "fill": "#AA916F",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Mead min7",
+      "kind": "rect",
+      "x": 653,
+      "y": 429,
+      "w": 8,
+      "h": 2.1,
+      "fill": "#AA916F",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Mead min8",
+      "kind": "rect",
+      "x": 667,
+      "y": 429,
+      "w": 8,
+      "h": 2.1,
+      "fill": "#AA916F",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Mead min9",
+      "kind": "rect",
+      "x": 681,
+      "y": 429,
+      "w": 8,
+      "h": 2.1,
+      "fill": "#AA916F",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Mead min10",
+      "kind": "rect",
+      "x": 695,
+      "y": 429,
+      "w": 8,
+      "h": 2.1,
+      "fill": "#AA916F",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Mead min11",
+      "kind": "rect",
+      "x": 709,
+      "y": 429,
+      "w": 8,
+      "h": 2.1,
+      "fill": "#AA916F",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Mead min12",
+      "kind": "rect",
+      "x": 723,
+      "y": 429,
+      "w": 8,
+      "h": 2.1,
+      "fill": "#AA916F",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Mead min13",
+      "kind": "rect",
+      "x": 737,
+      "y": 429,
+      "w": 8,
+      "h": 2.1,
+      "fill": "#AA916F",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Mead min14",
+      "kind": "rect",
+      "x": 751,
+      "y": 429,
+      "w": 8,
+      "h": 2.1,
+      "fill": "#AA916F",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Mead min15",
+      "kind": "rect",
+      "x": 765,
+      "y": 429,
+      "w": 8,
+      "h": 2.1,
+      "fill": "#AA916F",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Mead min16",
+      "kind": "rect",
+      "x": 779,
+      "y": 429,
+      "w": 8,
+      "h": 2.1,
+      "fill": "#AA916F",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Mead min17",
+      "kind": "rect",
+      "x": 793,
+      "y": 429,
+      "w": 8,
+      "h": 2.1,
+      "fill": "#AA916F",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "downstream water",
+      "kind": "rect",
+      "x": 858,
+      "y": 425,
+      "w": 188,
+      "h": 48,
+      "fill": "#C3E4ED",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "downstream surface",
+      "kind": "polygon",
+      "x": 858.0,
+      "y": 423.5,
+      "w": 188.0,
+      "h": 3.0,
+      "fill": "#3587A8",
+      "border": false,
+      "line_width": 1,
+      "dash": false,
+      "points": [
+        [
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "name": "upper bank",
+      "kind": "polygon",
+      "x": 64,
+      "y": 361,
+      "w": 344,
+      "h": 55,
+      "fill": "#E9DBC4",
+      "border": false,
+      "line_width": 1,
+      "dash": false,
+      "points": [
+        [
+          0.008721,
+          0.0
+        ],
+        [
+          0.869186,
+          0.0
+        ],
+        [
+          0.997093,
+          0.509091
+        ],
+        [
+          1.0,
+          1.0
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "name": "mid bank",
+      "kind": "polygon",
+      "x": 437,
+      "y": 394,
+      "w": 362,
+      "h": 82,
+      "fill": "#E9DBC4",
+      "border": false,
+      "line_width": 1,
+      "dash": false,
+      "points": [
+        [
+          0.069061,
+          0.0
+        ],
+        [
+          0.232044,
+          0.012195
+        ],
+        [
+          0.30663,
+          0.646341
+        ],
+        [
+          0.958564,
+          0.646341
+        ],
+        [
+          1.0,
+          1.0
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "name": "lower bank",
+      "kind": "rect",
+      "x": 862,
+      "y": 474,
+      "w": 185,
+      "h": 25,
+      "fill": "#E9DBC4",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Glen Canyon concrete",
+      "kind": "polygon",
+      "x": 339,
+      "y": 208,
+      "w": 108,
+      "h": 203,
+      "fill": "#B7B8AA",
+      "border": "#626B67",
+      "line_width": 1.6,
+      "dash": false,
+      "points": [
+        [
+          0.34,
+          0.0
+        ],
+        [
+          0.69,
+          0.0
+        ],
+        [
+          1.0,
+          1.0
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "name": "Hoover concrete",
+      "kind": "polygon",
+      "x": 774,
+      "y": 291,
+      "w": 105,
+      "h": 194,
+      "fill": "#B7B8AA",
+      "border": "#626B67",
+      "line_width": 1.6,
+      "dash": false,
+      "points": [
+        [
+          0.34,
+          0.0
+        ],
+        [
+          0.69,
+          0.0
+        ],
+        [
+          1.0,
+          1.0
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "name": "Upper atmospheric input cloud",
+      "kind": "polygon",
+      "x": 154.0,
+      "y": 75.0,
+      "w": 50.05000000000001,
+      "h": 25.349999999999994,
+      "fill": "#F8FDFF",
+      "border": "#68BBD3",
+      "line_width": 1.6,
+      "dash": false,
+      "points": [
+        [
+          0.0,
+          0.641026
+        ],
+        [
+          0.025974,
+          0.435897
+        ],
+        [
+          0.116883,
+          0.333333
+        ],
+        [
+          0.207792,
+          0.333333
+        ],
+        [
+          0.220779,
+          0.179487
+        ],
+        [
+          0.285714,
+          0.051282
+        ],
+        [
+          0.376623,
+          0.0
+        ],
+        [
+          0.467532,
+          0.025641
+        ],
+        [
+          0.558442,
+          0.179487
+        ],
+        [
+          0.597403,
+          0.205128
+        ],
+        [
+          0.701299,
+          0.153846
+        ],
+        [
+          0.792208,
+          0.230769
+        ],
+        [
+          0.844156,
+          0.358974
+        ],
+        [
+          0.857143,
+          0.461538
+        ],
+        [
+          0.948052,
+          0.512821
+        ],
+        [
+          1.0,
+          0.641026
+        ],
+        [
+          1.0,
+          0.794872
+        ],
+        [
+          0.961039,
+          0.923077
+        ],
+        [
+          0.883117,
+          1.0
+        ],
+        [
+          0.12987,
+          1.0
+        ],
+        [
+          0.051948,
+          0.923077
+        ],
+        [
+          0.012987,
+          0.820513
+        ]
+      ]
+    },
+    {
+      "name": "Upper atmospheric input raindrop 0",
+      "kind": "polygon",
+      "x": 165.44,
+      "y": 104.25,
+      "w": 3.1200000000000045,
+      "h": 5.200000000000003,
+      "fill": "#D5F4FA",
+      "border": "#68BBD3",
+      "line_width": 1,
+      "dash": false,
+      "points": [
+        [
+          0.0,
+          0.5
+        ],
+        [
+          0.5,
+          0.0
+        ],
+        [
+          1.0,
+          0.5
+        ],
+        [
+          0.916667,
+          0.875
+        ],
+        [
+          0.5,
+          1.0
+        ],
+        [
+          0.083333,
+          0.875
+        ]
+      ]
+    },
+    {
+      "name": "Upper atmospheric input raindrop 1",
+      "kind": "polygon",
+      "x": 176.49,
+      "y": 102.95,
+      "w": 3.1200000000000045,
+      "h": 5.200000000000003,
+      "fill": "#D5F4FA",
+      "border": "#68BBD3",
+      "line_width": 1,
+      "dash": false,
+      "points": [
+        [
+          0.0,
+          0.5
+        ],
+        [
+          0.5,
+          0.0
+        ],
+        [
+          1.0,
+          0.5
+        ],
+        [
+          0.916667,
+          0.875
+        ],
+        [
+          0.5,
+          1.0
+        ],
+        [
+          0.083333,
+          0.875
+        ]
+      ]
+    },
+    {
+      "name": "Upper atmospheric input raindrop 2",
+      "kind": "polygon",
+      "x": 187.54,
+      "y": 104.25,
+      "w": 3.1200000000000045,
+      "h": 5.200000000000003,
+      "fill": "#D5F4FA",
+      "border": "#68BBD3",
+      "line_width": 1,
+      "dash": false,
+      "points": [
+        [
+          0.0,
+          0.5
+        ],
+        [
+          0.5,
+          0.0
+        ],
+        [
+          1.0,
+          0.5
+        ],
+        [
+          0.916667,
+          0.875
+        ],
+        [
+          0.5,
+          1.0
+        ],
+        [
+          0.083333,
+          0.875
+        ]
+      ]
+    },
+    {
+      "name": "Upper atmospheric input raindrop 3",
+      "kind": "polygon",
+      "x": 170.64,
+      "y": 110.75,
+      "w": 3.1200000000000045,
+      "h": 5.200000000000003,
+      "fill": "#D5F4FA",
+      "border": "#68BBD3",
+      "line_width": 1,
+      "dash": false,
+      "points": [
+        [
+          0.0,
+          0.5
+        ],
+        [
+          0.5,
+          0.0
+        ],
+        [
+          1.0,
+          0.5
+        ],
+        [
+          0.916667,
+          0.875
+        ],
+        [
+          0.5,
+          1.0
+        ],
+        [
+          0.083333,
+          0.875
+        ]
+      ]
+    },
+    {
+      "name": "Upper atmospheric input raindrop 4",
+      "kind": "polygon",
+      "x": 182.99,
+      "y": 111.4,
+      "w": 3.1200000000000045,
+      "h": 5.199999999999989,
+      "fill": "#D5F4FA",
+      "border": "#68BBD3",
+      "line_width": 1,
+      "dash": false,
+      "points": [
+        [
+          0.0,
+          0.5
+        ],
+        [
+          0.5,
+          0.0
+        ],
+        [
+          1.0,
+          0.5
+        ],
+        [
+          0.916667,
+          0.875
+        ],
+        [
+          0.5,
+          1.0
+        ],
+        [
+          0.083333,
+          0.875
+        ]
+      ]
+    },
+    {
+      "name": "Lower atmospheric input cloud",
+      "kind": "polygon",
+      "x": 575.0,
+      "y": 160.0,
+      "w": 50.049999999999955,
+      "h": 25.349999999999994,
+      "fill": "#F8FDFF",
+      "border": "#68BBD3",
+      "line_width": 1.6,
+      "dash": false,
+      "points": [
+        [
+          0.0,
+          0.641026
+        ],
+        [
+          0.025974,
+          0.435897
+        ],
+        [
+          0.116883,
+          0.333333
+        ],
+        [
+          0.207792,
+          0.333333
+        ],
+        [
+          0.220779,
+          0.179487
+        ],
+        [
+          0.285714,
+          0.051282
+        ],
+        [
+          0.376623,
+          0.0
+        ],
+        [
+          0.467532,
+          0.025641
+        ],
+        [
+          0.558442,
+          0.179487
+        ],
+        [
+          0.597403,
+          0.205128
+        ],
+        [
+          0.701299,
+          0.153846
+        ],
+        [
+          0.792208,
+          0.230769
+        ],
+        [
+          0.844156,
+          0.358974
+        ],
+        [
+          0.857143,
+          0.461538
+        ],
+        [
+          0.948052,
+          0.512821
+        ],
+        [
+          1.0,
+          0.641026
+        ],
+        [
+          1.0,
+          0.794872
+        ],
+        [
+          0.961039,
+          0.923077
+        ],
+        [
+          0.883117,
+          1.0
+        ],
+        [
+          0.12987,
+          1.0
+        ],
+        [
+          0.051948,
+          0.923077
+        ],
+        [
+          0.012987,
+          0.820513
+        ]
+      ]
+    },
+    {
+      "name": "Lower atmospheric input raindrop 0",
+      "kind": "polygon",
+      "x": 586.44,
+      "y": 189.25,
+      "w": 3.119999999999891,
+      "h": 5.199999999999989,
+      "fill": "#D5F4FA",
+      "border": "#68BBD3",
+      "line_width": 1,
+      "dash": false,
+      "points": [
+        [
+          0.0,
+          0.5
+        ],
+        [
+          0.5,
+          0.0
+        ],
+        [
+          1.0,
+          0.5
+        ],
+        [
+          0.916667,
+          0.875
+        ],
+        [
+          0.5,
+          1.0
+        ],
+        [
+          0.083333,
+          0.875
+        ]
+      ]
+    },
+    {
+      "name": "Lower atmospheric input raindrop 1",
+      "kind": "polygon",
+      "x": 597.49,
+      "y": 187.95,
+      "w": 3.1200000000000045,
+      "h": 5.200000000000017,
+      "fill": "#D5F4FA",
+      "border": "#68BBD3",
+      "line_width": 1,
+      "dash": false,
+      "points": [
+        [
+          0.0,
+          0.5
+        ],
+        [
+          0.5,
+          0.0
+        ],
+        [
+          1.0,
+          0.5
+        ],
+        [
+          0.916667,
+          0.875
+        ],
+        [
+          0.5,
+          1.0
+        ],
+        [
+          0.083333,
+          0.875
+        ]
+      ]
+    },
+    {
+      "name": "Lower atmospheric input raindrop 2",
+      "kind": "polygon",
+      "x": 608.54,
+      "y": 189.25,
+      "w": 3.1200000000000045,
+      "h": 5.199999999999989,
+      "fill": "#D5F4FA",
+      "border": "#68BBD3",
+      "line_width": 1,
+      "dash": false,
+      "points": [
+        [
+          0.0,
+          0.5
+        ],
+        [
+          0.5,
+          0.0
+        ],
+        [
+          1.0,
+          0.5
+        ],
+        [
+          0.916667,
+          0.875
+        ],
+        [
+          0.5,
+          1.0
+        ],
+        [
+          0.083333,
+          0.875
+        ]
+      ]
+    },
+    {
+      "name": "Lower atmospheric input raindrop 3",
+      "kind": "polygon",
+      "x": 591.64,
+      "y": 195.75,
+      "w": 3.1200000000000045,
+      "h": 5.199999999999989,
+      "fill": "#D5F4FA",
+      "border": "#68BBD3",
+      "line_width": 1,
+      "dash": false,
+      "points": [
+        [
+          0.0,
+          0.5
+        ],
+        [
+          0.5,
+          0.0
+        ],
+        [
+          1.0,
+          0.5
+        ],
+        [
+          0.916667,
+          0.875
+        ],
+        [
+          0.5,
+          1.0
+        ],
+        [
+          0.083333,
+          0.875
+        ]
+      ]
+    },
+    {
+      "name": "Lower atmospheric input raindrop 4",
+      "kind": "polygon",
+      "x": 603.99,
+      "y": 196.4,
+      "w": 3.1200000000000045,
+      "h": 5.199999999999989,
+      "fill": "#D5F4FA",
+      "border": "#68BBD3",
+      "line_width": 1,
+      "dash": false,
+      "points": [
+        [
+          0.0,
+          0.5
+        ],
+        [
+          0.5,
+          0.0
+        ],
+        [
+          1.0,
+          0.5
+        ],
+        [
+          0.916667,
+          0.875
+        ],
+        [
+          0.5,
+          1.0
+        ],
+        [
+          0.083333,
+          0.875
+        ]
+      ]
+    },
+    {
+      "name": "upper turbine",
+      "kind": "ellipse",
+      "x": 385,
+      "y": 339,
+      "w": 18,
+      "h": 18,
+      "fill": "#F5D48E",
+      "border": "#796039",
+      "line_width": 1.7,
+      "dash": false
+    },
+    {
+      "name": "lower turbine",
+      "kind": "ellipse",
+      "x": 817,
+      "y": 422,
+      "w": 18,
+      "h": 18,
+      "fill": "#F5D48E",
+      "border": "#796039",
+      "line_width": 1.7,
+      "dash": false
+    }
+  ],
+  "font_family": "Arial",
+  "source_note": "The diagram follows reservoir storage from Powell to Mead to Mexico. A transfer exiting Glen Canyon simultaneously enters Mead. Rain, evaporation and withdrawals are separate exchanges at both pools. Turbine symbols associate electricity with flow across each dam. Dashed min/max marks are schematic limits, not measured elevations."
+}

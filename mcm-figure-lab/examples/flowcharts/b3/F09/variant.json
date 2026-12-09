@@ -1,0 +1,3489 @@
+{
+  "canvas": {
+    "width": 1100,
+    "height": 660
+  },
+  "font_family": "Arial",
+  "colors": {
+    "text": "#26362B",
+    "frame": "#71816B"
+  },
+  "frames": [
+    {
+      "name": "Phase 1 field",
+      "kind": "rect",
+      "x": 63,
+      "y": 196,
+      "w": 195,
+      "h": 177,
+      "fill": "#FFF4C7",
+      "border": false,
+      "line_width": 1,
+      "dash": false,
+      "rotation": 0
+    },
+    {
+      "name": "Phase 1 soil",
+      "kind": "rect",
+      "x": 63,
+      "y": 356,
+      "w": 195,
+      "h": 67,
+      "fill": "#E0C59A",
+      "border": false,
+      "line_width": 1,
+      "dash": false,
+      "rotation": 0
+    },
+    {
+      "name": "Phase 1 surface",
+      "kind": "rect",
+      "x": 63,
+      "y": 354,
+      "w": 195,
+      "h": 4,
+      "fill": "#83704E",
+      "border": false,
+      "line_width": 1,
+      "dash": false,
+      "rotation": 0
+    },
+    {
+      "name": "Phase 1 soil grain 0",
+      "kind": "polygon",
+      "x": 87.75746437496366,
+      "y": 385.02985749985464,
+      "w": 8.485071250072679,
+      "h": 3.9402850002907144,
+      "points": [
+        [
+          0.057168,
+          1.0
+        ],
+        [
+          1.0,
+          0.492423
+        ],
+        [
+          0.942832,
+          0.0
+        ],
+        [
+          0.0,
+          0.507577
+        ]
+      ],
+      "fill": "#B99A70",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Phase 1 soil grain 1",
+      "kind": "polygon",
+      "x": 116.75746437496366,
+      "y": 371.02985749985464,
+      "w": 8.485071250072679,
+      "h": 3.9402850002907144,
+      "points": [
+        [
+          0.057168,
+          1.0
+        ],
+        [
+          1.0,
+          0.492423
+        ],
+        [
+          0.942832,
+          0.0
+        ],
+        [
+          0.0,
+          0.507577
+        ]
+      ],
+      "fill": "#B99A70",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Phase 1 soil grain 2",
+      "kind": "polygon",
+      "x": 150.75746437496366,
+      "y": 396.02985749985464,
+      "w": 8.485071250072679,
+      "h": 3.9402850002907144,
+      "points": [
+        [
+          0.057168,
+          1.0
+        ],
+        [
+          1.0,
+          0.492423
+        ],
+        [
+          0.942832,
+          0.0
+        ],
+        [
+          0.0,
+          0.507577
+        ]
+      ],
+      "fill": "#B99A70",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Phase 1 soil grain 3",
+      "kind": "polygon",
+      "x": 185.75746437496366,
+      "y": 383.02985749985464,
+      "w": 8.485071250072679,
+      "h": 3.9402850002907144,
+      "points": [
+        [
+          0.057168,
+          1.0
+        ],
+        [
+          1.0,
+          0.492423
+        ],
+        [
+          0.942832,
+          0.0
+        ],
+        [
+          0.0,
+          0.507577
+        ]
+      ],
+      "fill": "#B99A70",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Phase 1 soil grain 4",
+      "kind": "polygon",
+      "x": 228.75746437496366,
+      "y": 375.02985749985464,
+      "w": 8.485071250072679,
+      "h": 3.9402850002907144,
+      "points": [
+        [
+          0.057168,
+          1.0
+        ],
+        [
+          1.0,
+          0.492423
+        ],
+        [
+          0.942832,
+          0.0
+        ],
+        [
+          0.0,
+          0.507577
+        ]
+      ],
+      "fill": "#B99A70",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Phase 1 top rule",
+      "kind": "rect",
+      "x": 66,
+      "y": 194,
+      "w": 189,
+      "h": 4,
+      "fill": "#BA8D28",
+      "border": false,
+      "line_width": 1,
+      "dash": false,
+      "rotation": 0
+    },
+    {
+      "name": "Phase 2 field",
+      "kind": "rect",
+      "x": 258,
+      "y": 196,
+      "w": 195,
+      "h": 177,
+      "fill": "#DCF3CE",
+      "border": false,
+      "line_width": 1,
+      "dash": false,
+      "rotation": 0
+    },
+    {
+      "name": "Phase 2 soil",
+      "kind": "rect",
+      "x": 258,
+      "y": 356,
+      "w": 195,
+      "h": 67,
+      "fill": "#E0C59A",
+      "border": false,
+      "line_width": 1,
+      "dash": false,
+      "rotation": 0
+    },
+    {
+      "name": "Phase 2 surface",
+      "kind": "rect",
+      "x": 258,
+      "y": 354,
+      "w": 195,
+      "h": 4,
+      "fill": "#83704E",
+      "border": false,
+      "line_width": 1,
+      "dash": false,
+      "rotation": 0
+    },
+    {
+      "name": "Phase 2 soil grain 0",
+      "kind": "polygon",
+      "x": 282.75746437496366,
+      "y": 385.02985749985464,
+      "w": 8.485071250072679,
+      "h": 3.9402850002907144,
+      "points": [
+        [
+          0.057168,
+          1.0
+        ],
+        [
+          1.0,
+          0.492423
+        ],
+        [
+          0.942832,
+          0.0
+        ],
+        [
+          0.0,
+          0.507577
+        ]
+      ],
+      "fill": "#B99A70",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Phase 2 soil grain 1",
+      "kind": "polygon",
+      "x": 311.75746437496366,
+      "y": 371.02985749985464,
+      "w": 8.485071250072679,
+      "h": 3.9402850002907144,
+      "points": [
+        [
+          0.057168,
+          1.0
+        ],
+        [
+          1.0,
+          0.492423
+        ],
+        [
+          0.942832,
+          0.0
+        ],
+        [
+          0.0,
+          0.507577
+        ]
+      ],
+      "fill": "#B99A70",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Phase 2 soil grain 2",
+      "kind": "polygon",
+      "x": 345.75746437496366,
+      "y": 396.02985749985464,
+      "w": 8.485071250072679,
+      "h": 3.9402850002907144,
+      "points": [
+        [
+          0.057168,
+          1.0
+        ],
+        [
+          1.0,
+          0.492423
+        ],
+        [
+          0.942832,
+          0.0
+        ],
+        [
+          0.0,
+          0.507577
+        ]
+      ],
+      "fill": "#B99A70",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Phase 2 soil grain 3",
+      "kind": "polygon",
+      "x": 380.75746437496366,
+      "y": 383.02985749985464,
+      "w": 8.485071250072679,
+      "h": 3.9402850002907144,
+      "points": [
+        [
+          0.057168,
+          1.0
+        ],
+        [
+          1.0,
+          0.492423
+        ],
+        [
+          0.942832,
+          0.0
+        ],
+        [
+          0.0,
+          0.507577
+        ]
+      ],
+      "fill": "#B99A70",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Phase 2 soil grain 4",
+      "kind": "polygon",
+      "x": 423.75746437496366,
+      "y": 375.02985749985464,
+      "w": 8.485071250072679,
+      "h": 3.9402850002907144,
+      "points": [
+        [
+          0.057168,
+          1.0
+        ],
+        [
+          1.0,
+          0.492423
+        ],
+        [
+          0.942832,
+          0.0
+        ],
+        [
+          0.0,
+          0.507577
+        ]
+      ],
+      "fill": "#B99A70",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Phase 2 top rule",
+      "kind": "rect",
+      "x": 261,
+      "y": 194,
+      "w": 189,
+      "h": 4,
+      "fill": "#63934F",
+      "border": false,
+      "line_width": 1,
+      "dash": false,
+      "rotation": 0
+    },
+    {
+      "name": "Phase 1 division",
+      "kind": "rect",
+      "x": 257,
+      "y": 199,
+      "w": 2,
+      "h": 153,
+      "fill": "#FFFFFF",
+      "border": false,
+      "line_width": 1,
+      "dash": false,
+      "rotation": 0
+    },
+    {
+      "name": "Phase 3 field",
+      "kind": "rect",
+      "x": 453,
+      "y": 196,
+      "w": 195,
+      "h": 177,
+      "fill": "#EEDCF5",
+      "border": false,
+      "line_width": 1,
+      "dash": false,
+      "rotation": 0
+    },
+    {
+      "name": "Phase 3 soil",
+      "kind": "rect",
+      "x": 453,
+      "y": 356,
+      "w": 195,
+      "h": 67,
+      "fill": "#E0C59A",
+      "border": false,
+      "line_width": 1,
+      "dash": false,
+      "rotation": 0
+    },
+    {
+      "name": "Phase 3 surface",
+      "kind": "rect",
+      "x": 453,
+      "y": 354,
+      "w": 195,
+      "h": 4,
+      "fill": "#83704E",
+      "border": false,
+      "line_width": 1,
+      "dash": false,
+      "rotation": 0
+    },
+    {
+      "name": "Phase 3 soil grain 0",
+      "kind": "polygon",
+      "x": 477.75746437496366,
+      "y": 385.02985749985464,
+      "w": 8.485071250072679,
+      "h": 3.9402850002907144,
+      "points": [
+        [
+          0.057168,
+          1.0
+        ],
+        [
+          1.0,
+          0.492423
+        ],
+        [
+          0.942832,
+          0.0
+        ],
+        [
+          0.0,
+          0.507577
+        ]
+      ],
+      "fill": "#B99A70",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Phase 3 soil grain 1",
+      "kind": "polygon",
+      "x": 506.75746437496366,
+      "y": 371.02985749985464,
+      "w": 8.485071250072679,
+      "h": 3.9402850002907144,
+      "points": [
+        [
+          0.057168,
+          1.0
+        ],
+        [
+          1.0,
+          0.492423
+        ],
+        [
+          0.942832,
+          0.0
+        ],
+        [
+          0.0,
+          0.507577
+        ]
+      ],
+      "fill": "#B99A70",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Phase 3 soil grain 2",
+      "kind": "polygon",
+      "x": 540.7574643749637,
+      "y": 396.02985749985464,
+      "w": 8.485071250072679,
+      "h": 3.9402850002907144,
+      "points": [
+        [
+          0.057168,
+          1.0
+        ],
+        [
+          1.0,
+          0.492423
+        ],
+        [
+          0.942832,
+          0.0
+        ],
+        [
+          0.0,
+          0.507577
+        ]
+      ],
+      "fill": "#B99A70",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Phase 3 soil grain 3",
+      "kind": "polygon",
+      "x": 575.7574643749637,
+      "y": 383.02985749985464,
+      "w": 8.485071250072679,
+      "h": 3.9402850002907144,
+      "points": [
+        [
+          0.057168,
+          1.0
+        ],
+        [
+          1.0,
+          0.492423
+        ],
+        [
+          0.942832,
+          0.0
+        ],
+        [
+          0.0,
+          0.507577
+        ]
+      ],
+      "fill": "#B99A70",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Phase 3 soil grain 4",
+      "kind": "polygon",
+      "x": 618.7574643749637,
+      "y": 375.02985749985464,
+      "w": 8.485071250072679,
+      "h": 3.9402850002907144,
+      "points": [
+        [
+          0.057168,
+          1.0
+        ],
+        [
+          1.0,
+          0.492423
+        ],
+        [
+          0.942832,
+          0.0
+        ],
+        [
+          0.0,
+          0.507577
+        ]
+      ],
+      "fill": "#B99A70",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Phase 3 top rule",
+      "kind": "rect",
+      "x": 456,
+      "y": 194,
+      "w": 189,
+      "h": 4,
+      "fill": "#9A6C9E",
+      "border": false,
+      "line_width": 1,
+      "dash": false,
+      "rotation": 0
+    },
+    {
+      "name": "Phase 2 division",
+      "kind": "rect",
+      "x": 452,
+      "y": 199,
+      "w": 2,
+      "h": 153,
+      "fill": "#FFFFFF",
+      "border": false,
+      "line_width": 1,
+      "dash": false,
+      "rotation": 0
+    },
+    {
+      "name": "Phase 4 field",
+      "kind": "rect",
+      "x": 648,
+      "y": 196,
+      "w": 195,
+      "h": 177,
+      "fill": "#FBE0BE",
+      "border": false,
+      "line_width": 1,
+      "dash": false,
+      "rotation": 0
+    },
+    {
+      "name": "Phase 4 soil",
+      "kind": "rect",
+      "x": 648,
+      "y": 356,
+      "w": 195,
+      "h": 67,
+      "fill": "#E0C59A",
+      "border": false,
+      "line_width": 1,
+      "dash": false,
+      "rotation": 0
+    },
+    {
+      "name": "Phase 4 surface",
+      "kind": "rect",
+      "x": 648,
+      "y": 354,
+      "w": 195,
+      "h": 4,
+      "fill": "#83704E",
+      "border": false,
+      "line_width": 1,
+      "dash": false,
+      "rotation": 0
+    },
+    {
+      "name": "Phase 4 soil grain 0",
+      "kind": "polygon",
+      "x": 672.7574643749637,
+      "y": 385.02985749985464,
+      "w": 8.485071250072679,
+      "h": 3.9402850002907144,
+      "points": [
+        [
+          0.057168,
+          1.0
+        ],
+        [
+          1.0,
+          0.492423
+        ],
+        [
+          0.942832,
+          0.0
+        ],
+        [
+          0.0,
+          0.507577
+        ]
+      ],
+      "fill": "#B99A70",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Phase 4 soil grain 1",
+      "kind": "polygon",
+      "x": 701.7574643749637,
+      "y": 371.02985749985464,
+      "w": 8.485071250072679,
+      "h": 3.9402850002907144,
+      "points": [
+        [
+          0.057168,
+          1.0
+        ],
+        [
+          1.0,
+          0.492423
+        ],
+        [
+          0.942832,
+          0.0
+        ],
+        [
+          0.0,
+          0.507577
+        ]
+      ],
+      "fill": "#B99A70",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Phase 4 soil grain 2",
+      "kind": "polygon",
+      "x": 735.7574643749637,
+      "y": 396.02985749985464,
+      "w": 8.485071250072679,
+      "h": 3.9402850002907144,
+      "points": [
+        [
+          0.057168,
+          1.0
+        ],
+        [
+          1.0,
+          0.492423
+        ],
+        [
+          0.942832,
+          0.0
+        ],
+        [
+          0.0,
+          0.507577
+        ]
+      ],
+      "fill": "#B99A70",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Phase 4 soil grain 3",
+      "kind": "polygon",
+      "x": 770.7574643749637,
+      "y": 383.02985749985464,
+      "w": 8.485071250072679,
+      "h": 3.9402850002907144,
+      "points": [
+        [
+          0.057168,
+          1.0
+        ],
+        [
+          1.0,
+          0.492423
+        ],
+        [
+          0.942832,
+          0.0
+        ],
+        [
+          0.0,
+          0.507577
+        ]
+      ],
+      "fill": "#B99A70",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Phase 4 soil grain 4",
+      "kind": "polygon",
+      "x": 813.7574643749637,
+      "y": 375.02985749985464,
+      "w": 8.485071250072679,
+      "h": 3.9402850002907144,
+      "points": [
+        [
+          0.057168,
+          1.0
+        ],
+        [
+          1.0,
+          0.492423
+        ],
+        [
+          0.942832,
+          0.0
+        ],
+        [
+          0.0,
+          0.507577
+        ]
+      ],
+      "fill": "#B99A70",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Phase 4 top rule",
+      "kind": "rect",
+      "x": 651,
+      "y": 194,
+      "w": 189,
+      "h": 4,
+      "fill": "#CB813D",
+      "border": false,
+      "line_width": 1,
+      "dash": false,
+      "rotation": 0
+    },
+    {
+      "name": "Phase 3 division",
+      "kind": "rect",
+      "x": 647,
+      "y": 199,
+      "w": 2,
+      "h": 153,
+      "fill": "#FFFFFF",
+      "border": false,
+      "line_width": 1,
+      "dash": false,
+      "rotation": 0
+    },
+    {
+      "name": "Phase 5 field",
+      "kind": "rect",
+      "x": 843,
+      "y": 196,
+      "w": 195,
+      "h": 177,
+      "fill": "#D4E9ED",
+      "border": false,
+      "line_width": 1,
+      "dash": false,
+      "rotation": 0
+    },
+    {
+      "name": "Phase 5 soil",
+      "kind": "rect",
+      "x": 843,
+      "y": 356,
+      "w": 195,
+      "h": 67,
+      "fill": "#E0C59A",
+      "border": false,
+      "line_width": 1,
+      "dash": false,
+      "rotation": 0
+    },
+    {
+      "name": "Phase 5 surface",
+      "kind": "rect",
+      "x": 843,
+      "y": 354,
+      "w": 195,
+      "h": 4,
+      "fill": "#83704E",
+      "border": false,
+      "line_width": 1,
+      "dash": false,
+      "rotation": 0
+    },
+    {
+      "name": "Phase 5 soil grain 0",
+      "kind": "polygon",
+      "x": 867.7574643749637,
+      "y": 385.02985749985464,
+      "w": 8.485071250072679,
+      "h": 3.9402850002907144,
+      "points": [
+        [
+          0.057168,
+          1.0
+        ],
+        [
+          1.0,
+          0.492423
+        ],
+        [
+          0.942832,
+          0.0
+        ],
+        [
+          0.0,
+          0.507577
+        ]
+      ],
+      "fill": "#B99A70",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Phase 5 soil grain 1",
+      "kind": "polygon",
+      "x": 896.7574643749637,
+      "y": 371.02985749985464,
+      "w": 8.485071250072679,
+      "h": 3.9402850002907144,
+      "points": [
+        [
+          0.057168,
+          1.0
+        ],
+        [
+          1.0,
+          0.492423
+        ],
+        [
+          0.942832,
+          0.0
+        ],
+        [
+          0.0,
+          0.507577
+        ]
+      ],
+      "fill": "#B99A70",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Phase 5 soil grain 2",
+      "kind": "polygon",
+      "x": 930.7574643749637,
+      "y": 396.02985749985464,
+      "w": 8.485071250072679,
+      "h": 3.9402850002907144,
+      "points": [
+        [
+          0.057168,
+          1.0
+        ],
+        [
+          1.0,
+          0.492423
+        ],
+        [
+          0.942832,
+          0.0
+        ],
+        [
+          0.0,
+          0.507577
+        ]
+      ],
+      "fill": "#B99A70",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Phase 5 soil grain 3",
+      "kind": "polygon",
+      "x": 965.7574643749637,
+      "y": 383.02985749985464,
+      "w": 8.485071250072679,
+      "h": 3.9402850002907144,
+      "points": [
+        [
+          0.057168,
+          1.0
+        ],
+        [
+          1.0,
+          0.492423
+        ],
+        [
+          0.942832,
+          0.0
+        ],
+        [
+          0.0,
+          0.507577
+        ]
+      ],
+      "fill": "#B99A70",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Phase 5 soil grain 4",
+      "kind": "polygon",
+      "x": 1008.7574643749637,
+      "y": 375.02985749985464,
+      "w": 8.485071250072679,
+      "h": 3.9402850002907144,
+      "points": [
+        [
+          0.057168,
+          1.0
+        ],
+        [
+          1.0,
+          0.492423
+        ],
+        [
+          0.942832,
+          0.0
+        ],
+        [
+          0.0,
+          0.507577
+        ]
+      ],
+      "fill": "#B99A70",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Phase 5 top rule",
+      "kind": "rect",
+      "x": 846,
+      "y": 194,
+      "w": 189,
+      "h": 4,
+      "fill": "#658F99",
+      "border": false,
+      "line_width": 1,
+      "dash": false,
+      "rotation": 0
+    },
+    {
+      "name": "Phase 4 division",
+      "kind": "rect",
+      "x": 842,
+      "y": 199,
+      "w": 2,
+      "h": 153,
+      "fill": "#FFFFFF",
+      "border": false,
+      "line_width": 1,
+      "dash": false,
+      "rotation": 0
+    },
+    {
+      "name": "Temporal transition 1",
+      "kind": "polygon",
+      "x": 252,
+      "y": 275,
+      "w": 9,
+      "h": 14,
+      "points": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.5
+        ],
+        [
+          0.0,
+          1.0
+        ],
+        [
+          0.444444,
+          0.5
+        ]
+      ],
+      "fill": "#71816A",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Temporal transition 2",
+      "kind": "polygon",
+      "x": 447,
+      "y": 275,
+      "w": 9,
+      "h": 14,
+      "points": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.5
+        ],
+        [
+          0.0,
+          1.0
+        ],
+        [
+          0.444444,
+          0.5
+        ]
+      ],
+      "fill": "#71816A",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Temporal transition 3",
+      "kind": "polygon",
+      "x": 642,
+      "y": 275,
+      "w": 9,
+      "h": 14,
+      "points": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.5
+        ],
+        [
+          0.0,
+          1.0
+        ],
+        [
+          0.444444,
+          0.5
+        ]
+      ],
+      "fill": "#71816A",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Temporal transition 4",
+      "kind": "polygon",
+      "x": 837,
+      "y": 275,
+      "w": 9,
+      "h": 14,
+      "points": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.5
+        ],
+        [
+          0.0,
+          1.0
+        ],
+        [
+          0.444444,
+          0.5
+        ]
+      ],
+      "fill": "#71816A",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Sowing seed 0",
+      "kind": "ellipse",
+      "x": 136.12,
+      "y": 299.88,
+      "w": 5.76,
+      "h": 10.24,
+      "fill": "#E8B94B",
+      "border": "#986B35",
+      "line_width": 0.512,
+      "dash": false,
+      "rotation": 27
+    },
+    {
+      "name": "Sowing seed 1",
+      "kind": "ellipse",
+      "x": 150.12,
+      "y": 320.88,
+      "w": 5.76,
+      "h": 10.24,
+      "fill": "#E8B94B",
+      "border": "#986B35",
+      "line_width": 0.512,
+      "dash": false,
+      "rotation": 27
+    },
+    {
+      "name": "Sowing seed 2",
+      "kind": "ellipse",
+      "x": 162.12,
+      "y": 335.88,
+      "w": 5.76,
+      "h": 10.24,
+      "fill": "#E8B94B",
+      "border": "#986B35",
+      "line_width": 0.512,
+      "dash": false,
+      "rotation": 27
+    },
+    {
+      "name": "Furrow cut 0",
+      "kind": "polygon",
+      "x": 125,
+      "y": 356,
+      "w": 13,
+      "h": 10,
+      "points": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.461538,
+          1.0
+        ],
+        [
+          1.0,
+          0.0
+        ]
+      ],
+      "fill": "#A1875F",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Furrow cut 1",
+      "kind": "polygon",
+      "x": 146,
+      "y": 356,
+      "w": 13,
+      "h": 10,
+      "points": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.461538,
+          1.0
+        ],
+        [
+          1.0,
+          0.0
+        ]
+      ],
+      "fill": "#A1875F",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Furrow cut 2",
+      "kind": "polygon",
+      "x": 167,
+      "y": 356,
+      "w": 13,
+      "h": 10,
+      "points": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.461538,
+          1.0
+        ],
+        [
+          1.0,
+          0.0
+        ]
+      ],
+      "fill": "#A1875F",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Growing plant 0 stem",
+      "kind": "polygon",
+      "x": 306.349,
+      "y": 338.26,
+      "w": 1.302000000000021,
+      "h": 16.74000000000001,
+      "points": [
+        [
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ],
+      "fill": "#316C36",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Growing plant 0 left leaf",
+      "kind": "polygon",
+      "x": 295.22,
+      "y": 338.88,
+      "w": 11.779999999999973,
+      "h": 8.680000000000007,
+      "points": [
+        [
+          1.0,
+          1.0
+        ],
+        [
+          0.851128,
+          0.478483
+        ],
+        [
+          0.408649,
+          0.099886
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.254436,
+          0.440758
+        ],
+        [
+          0.661323,
+          0.88491
+        ]
+      ],
+      "fill": "#599345",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Growing plant 0 right leaf",
+      "kind": "polygon",
+      "x": 307,
+      "y": 333.91999999999996,
+      "w": 11.160000000000025,
+      "h": 9.920000000000016,
+      "points": [
+        [
+          0.0,
+          1.0
+        ],
+        [
+          0.435018,
+          0.916195
+        ],
+        [
+          0.828444,
+          0.462562
+        ],
+        [
+          1.0,
+          0.0
+        ],
+        [
+          0.602491,
+          0.221903
+        ],
+        [
+          0.166989,
+          0.622283
+        ]
+      ],
+      "fill": "#81A951",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Growing plant 0 young leaf",
+      "kind": "polygon",
+      "x": 306.55380082623,
+      "y": 332.06,
+      "w": 2.375598032785774,
+      "h": 6.819999999999993,
+      "points": [
+        [
+          0.187826,
+          1.0
+        ],
+        [
+          0.873211,
+          0.754151
+        ],
+        [
+          1.0,
+          0.328296
+        ],
+        [
+          0.7098,
+          0.0
+        ],
+        [
+          0.273152,
+          0.302925
+        ],
+        [
+          0.0,
+          0.719509
+        ]
+      ],
+      "fill": "#599345",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Growing plant 1 stem",
+      "kind": "polygon",
+      "x": 350.929,
+      "y": 327.46,
+      "w": 2.1420000000000528,
+      "h": 27.54000000000002,
+      "points": [
+        [
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ],
+      "fill": "#316C36",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Growing plant 1 left leaf",
+      "kind": "polygon",
+      "x": 332.62,
+      "y": 328.48,
+      "w": 19.379999999999995,
+      "h": 14.279999999999973,
+      "points": [
+        [
+          1.0,
+          1.0
+        ],
+        [
+          0.851128,
+          0.478483
+        ],
+        [
+          0.408649,
+          0.099886
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.254436,
+          0.440758
+        ],
+        [
+          0.661323,
+          0.88491
+        ]
+      ],
+      "fill": "#599345",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Growing plant 1 right leaf",
+      "kind": "polygon",
+      "x": 352,
+      "y": 320.32,
+      "w": 18.360000000000014,
+      "h": 16.319999999999993,
+      "points": [
+        [
+          0.0,
+          1.0
+        ],
+        [
+          0.435018,
+          0.916195
+        ],
+        [
+          0.828444,
+          0.462562
+        ],
+        [
+          1.0,
+          0.0
+        ],
+        [
+          0.602491,
+          0.221903
+        ],
+        [
+          0.166989,
+          0.622283
+        ]
+      ],
+      "fill": "#81A951",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Growing plant 1 young leaf",
+      "kind": "polygon",
+      "x": 351.2659303915396,
+      "y": 317.26,
+      "w": 3.908241924905724,
+      "h": 11.220000000000027,
+      "points": [
+        [
+          0.187826,
+          1.0
+        ],
+        [
+          0.873211,
+          0.754151
+        ],
+        [
+          1.0,
+          0.328296
+        ],
+        [
+          0.7098,
+          0.0
+        ],
+        [
+          0.273152,
+          0.302925
+        ],
+        [
+          0.0,
+          0.719509
+        ]
+      ],
+      "fill": "#599345",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Growing plant 2 stem",
+      "kind": "polygon",
+      "x": 403.3725,
+      "y": 313.15,
+      "w": 3.2549999999999955,
+      "h": 41.85000000000002,
+      "points": [
+        [
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ],
+      "fill": "#316C36",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Growing plant 2 left leaf",
+      "kind": "polygon",
+      "x": 375.55,
+      "y": 314.7,
+      "w": 29.44999999999999,
+      "h": 21.69999999999999,
+      "points": [
+        [
+          1.0,
+          1.0
+        ],
+        [
+          0.851128,
+          0.478483
+        ],
+        [
+          0.408649,
+          0.099886
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.254436,
+          0.440758
+        ],
+        [
+          0.661323,
+          0.88491
+        ]
+      ],
+      "fill": "#599345",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Growing plant 2 right leaf",
+      "kind": "polygon",
+      "x": 405,
+      "y": 302.3,
+      "w": 27.899999999999977,
+      "h": 24.80000000000001,
+      "points": [
+        [
+          0.0,
+          1.0
+        ],
+        [
+          0.435018,
+          0.916195
+        ],
+        [
+          0.828444,
+          0.462562
+        ],
+        [
+          1.0,
+          0.0
+        ],
+        [
+          0.602491,
+          0.221903
+        ],
+        [
+          0.166989,
+          0.622283
+        ]
+      ],
+      "fill": "#81A951",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Growing plant 2 young leaf",
+      "kind": "polygon",
+      "x": 403.88450206557485,
+      "y": 297.65,
+      "w": 5.938995081964606,
+      "h": 17.05000000000001,
+      "points": [
+        [
+          0.187826,
+          1.0
+        ],
+        [
+          0.873211,
+          0.754151
+        ],
+        [
+          1.0,
+          0.328296
+        ],
+        [
+          0.7098,
+          0.0
+        ],
+        [
+          0.273152,
+          0.302925
+        ],
+        [
+          0.0,
+          0.719509
+        ]
+      ],
+      "fill": "#599345",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Fertilizer bag sack",
+      "kind": "polygon",
+      "x": 477.48,
+      "y": 323.4,
+      "w": 26.0,
+      "h": 30.160000000000025,
+      "points": [
+        [
+          0.12,
+          0.0
+        ],
+        [
+          0.88,
+          0.0
+        ],
+        [
+          0.8,
+          0.172414
+        ],
+        [
+          1.0,
+          0.862069
+        ],
+        [
+          0.92,
+          1.0
+        ],
+        [
+          0.08,
+          1.0
+        ],
+        [
+          0.0,
+          0.827586
+        ],
+        [
+          0.24,
+          0.172414
+        ]
+      ],
+      "fill": "#DEC692",
+      "border": "#947B53",
+      "line_width": 1.04,
+      "dash": false
+    },
+    {
+      "name": "Fertilizer bag band",
+      "kind": "rect",
+      "x": 484.76,
+      "y": 328.6,
+      "w": 13.52,
+      "h": 2.08,
+      "fill": "#8D724C",
+      "border": false,
+      "line_width": 1,
+      "dash": false,
+      "rotation": 0
+    },
+    {
+      "name": "Fertilizer bag sprout",
+      "kind": "polygon",
+      "x": 487.88,
+      "y": 334.84,
+      "w": 8.319999999999993,
+      "h": 9.360000000000014,
+      "points": [
+        [
+          0.0,
+          1.0
+        ],
+        [
+          0.450036,
+          0.854349
+        ],
+        [
+          0.840887,
+          0.411318
+        ],
+        [
+          1.0,
+          0.0
+        ],
+        [
+          0.594982,
+          0.252825
+        ],
+        [
+          0.157979,
+          0.659391
+        ]
+      ],
+      "fill": "#64854B",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Spray canister",
+      "kind": "polygon",
+      "x": 518.12,
+      "y": 299.36,
+      "w": 20.519999999999982,
+      "h": 24.839999999999975,
+      "points": [
+        [
+          0.105263,
+          0.0
+        ],
+        [
+          0.842105,
+          0.0
+        ],
+        [
+          1.0,
+          1.0
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ],
+      "fill": "#A7B2B7",
+      "border": "#62727A",
+      "line_width": 1.08,
+      "dash": false
+    },
+    {
+      "name": "Spray neck",
+      "kind": "polygon",
+      "x": 527.5699999999999,
+      "y": 292.88,
+      "w": 2.7000000000000455,
+      "h": 7.560000000000002,
+      "points": [
+        [
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ],
+      "fill": "#566878",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Spray nozzle",
+      "kind": "polygon",
+      "x": 528.5229841040693,
+      "y": 287.2696983382254,
+      "w": 14.834031791861321,
+      "h": 6.9006033235492055,
+      "points": [
+        [
+          0.053528,
+          1.0
+        ],
+        [
+          1.0,
+          0.373968
+        ],
+        [
+          0.946472,
+          0.0
+        ],
+        [
+          0.0,
+          0.626032
+        ]
+      ],
+      "fill": "#566878",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Spray spray 0",
+      "kind": "ellipse",
+      "x": 544.04,
+      "y": 288.56,
+      "w": 2.3760000000000003,
+      "h": 2.3760000000000003,
+      "fill": "#7398A4",
+      "border": false,
+      "line_width": 1,
+      "dash": false,
+      "rotation": 0
+    },
+    {
+      "name": "Spray spray 1",
+      "kind": "ellipse",
+      "x": 547.28,
+      "y": 291.8,
+      "w": 2.3760000000000003,
+      "h": 2.3760000000000003,
+      "fill": "#7398A4",
+      "border": false,
+      "line_width": 1,
+      "dash": false,
+      "rotation": 0
+    },
+    {
+      "name": "Spray spray 2",
+      "kind": "ellipse",
+      "x": 550.52,
+      "y": 295.04,
+      "w": 2.3760000000000003,
+      "h": 2.3760000000000003,
+      "fill": "#7398A4",
+      "border": false,
+      "line_width": 1,
+      "dash": false,
+      "rotation": 0
+    },
+    {
+      "name": "Treated crop stem",
+      "kind": "polygon",
+      "x": 568.761,
+      "y": 322.14,
+      "w": 2.4780000000000655,
+      "h": 31.860000000000014,
+      "points": [
+        [
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ],
+      "fill": "#316C36",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Treated crop left leaf",
+      "kind": "polygon",
+      "x": 547.58,
+      "y": 323.32,
+      "w": 22.41999999999996,
+      "h": 16.519999999999982,
+      "points": [
+        [
+          1.0,
+          1.0
+        ],
+        [
+          0.851128,
+          0.478483
+        ],
+        [
+          0.408649,
+          0.099886
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.254436,
+          0.440758
+        ],
+        [
+          0.661323,
+          0.88491
+        ]
+      ],
+      "fill": "#599345",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Treated crop right leaf",
+      "kind": "polygon",
+      "x": 570,
+      "y": 313.88,
+      "w": 21.24000000000001,
+      "h": 18.879999999999995,
+      "points": [
+        [
+          0.0,
+          1.0
+        ],
+        [
+          0.435018,
+          0.916195
+        ],
+        [
+          0.828444,
+          0.462562
+        ],
+        [
+          1.0,
+          0.0
+        ],
+        [
+          0.602491,
+          0.221903
+        ],
+        [
+          0.166989,
+          0.622283
+        ]
+      ],
+      "fill": "#81A951",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Treated crop young leaf",
+      "kind": "polygon",
+      "x": 569.1507822176635,
+      "y": 310.34,
+      "w": 4.521299481753658,
+      "h": 12.980000000000018,
+      "points": [
+        [
+          0.187826,
+          1.0
+        ],
+        [
+          0.873211,
+          0.754151
+        ],
+        [
+          1.0,
+          0.328296
+        ],
+        [
+          0.7098,
+          0.0
+        ],
+        [
+          0.273152,
+          0.302925
+        ],
+        [
+          0.0,
+          0.719509
+        ]
+      ],
+      "fill": "#599345",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Harvest hole",
+      "kind": "polygon",
+      "x": 706,
+      "y": 355,
+      "w": 19,
+      "h": 20,
+      "points": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.473684,
+          1.0
+        ],
+        [
+          1.0,
+          0.0
+        ]
+      ],
+      "fill": "#A68A62",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Lifted carrot root",
+      "kind": "polygon",
+      "x": 704.36,
+      "y": 310.88,
+      "w": 30.720000000000027,
+      "h": 38.39999999999998,
+      "points": [
+        [
+          0.333333,
+          0.133333
+        ],
+        [
+          0.625,
+          0.0
+        ],
+        [
+          1.0,
+          0.166667
+        ],
+        [
+          0.958333,
+          0.4
+        ],
+        [
+          0.166667,
+          0.933333
+        ],
+        [
+          0.0,
+          1.0
+        ],
+        [
+          0.25,
+          0.5
+        ]
+      ],
+      "fill": "#EF983C",
+      "border": "#A86631",
+      "line_width": 1.024,
+      "dash": false
+    },
+    {
+      "name": "Lifted carrot foliage 0",
+      "kind": "polygon",
+      "x": 726.5171272807439,
+      "y": 290.4,
+      "w": 7.524401712514305,
+      "h": 25.600000000000023,
+      "points": [
+        [
+          0.117335,
+          1.0
+        ],
+        [
+          0.798282,
+          0.748829
+        ],
+        [
+          1.0,
+          0.323887
+        ],
+        [
+          0.797787,
+          0.0
+        ],
+        [
+          0.334832,
+          0.305585
+        ],
+        [
+          0.0,
+          0.722703
+        ]
+      ],
+      "fill": "#599345",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Lifted carrot foliage 1",
+      "kind": "polygon",
+      "x": 727.4,
+      "y": 295.52,
+      "w": 20.480000000000018,
+      "h": 20.480000000000018,
+      "points": [
+        [
+          0.0,
+          1.0
+        ],
+        [
+          0.409931,
+          0.849931
+        ],
+        [
+          0.807657,
+          0.407657
+        ],
+        [
+          1.0,
+          0.0
+        ],
+        [
+          0.615035,
+          0.255035
+        ],
+        [
+          0.182041,
+          0.662041
+        ]
+      ],
+      "fill": "#83AC4E",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Lifted carrot foliage 2",
+      "kind": "polygon",
+      "x": 727.4,
+      "y": 308.32,
+      "w": 25.600000000000023,
+      "h": 9.134091876544232,
+      "points": [
+        [
+          0.0,
+          0.840806
+        ],
+        [
+          0.32224,
+          1.0
+        ],
+        [
+          0.734999,
+          0.579212
+        ],
+        [
+          1.0,
+          0.0
+        ],
+        [
+          0.65888,
+          0.071748
+        ],
+        [
+          0.234656,
+          0.385425
+        ]
+      ],
+      "fill": "#316C36",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Lifted carrot ridge 0",
+      "kind": "polygon",
+      "x": 724.55378329888,
+      "y": 323.10756659776007,
+      "w": 5.692433402239999,
+      "h": 3.7048668044798774,
+      "points": [
+        [
+          0.0,
+          0.309017
+        ],
+        [
+          0.89944,
+          1.0
+        ],
+        [
+          1.0,
+          0.690983
+        ],
+        [
+          0.10056,
+          0.0
+        ]
+      ],
+      "fill": "#BC7430",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Lifted carrot ridge 1",
+      "kind": "polygon",
+      "x": 720.71378329888,
+      "y": 332.06756659776005,
+      "w": 5.692433402239999,
+      "h": 3.7048668044798774,
+      "points": [
+        [
+          0.0,
+          0.309017
+        ],
+        [
+          0.89944,
+          1.0
+        ],
+        [
+          1.0,
+          0.690983
+        ],
+        [
+          0.10056,
+          0.0
+        ]
+      ],
+      "fill": "#BC7430",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Harvest basket",
+      "kind": "polygon",
+      "x": 758,
+      "y": 332,
+      "w": 53,
+      "h": 22,
+      "points": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0
+        ],
+        [
+          0.867925,
+          1.0
+        ],
+        [
+          0.132075,
+          1.0
+        ]
+      ],
+      "fill": "#D1A46B",
+      "border": "#997447",
+      "line_width": 1.4,
+      "dash": false
+    },
+    {
+      "name": "Basket carrot 0 root",
+      "kind": "polygon",
+      "x": 760.37,
+      "y": 324.96,
+      "w": 12.240000000000009,
+      "h": 15.300000000000011,
+      "points": [
+        [
+          0.333333,
+          0.133333
+        ],
+        [
+          0.625,
+          0.0
+        ],
+        [
+          1.0,
+          0.166667
+        ],
+        [
+          0.958333,
+          0.4
+        ],
+        [
+          0.166667,
+          0.933333
+        ],
+        [
+          0.0,
+          1.0
+        ],
+        [
+          0.25,
+          0.5
+        ]
+      ],
+      "fill": "#EF983C",
+      "border": "#A86631",
+      "line_width": 0.6,
+      "dash": false
+    },
+    {
+      "name": "Basket carrot 0 foliage 0",
+      "kind": "polygon",
+      "x": 769.1982304009214,
+      "y": 316.8,
+      "w": 2.998003807329951,
+      "h": 10.199999999999989,
+      "points": [
+        [
+          0.117335,
+          1.0
+        ],
+        [
+          0.798282,
+          0.748829
+        ],
+        [
+          1.0,
+          0.323887
+        ],
+        [
+          0.797787,
+          0.0
+        ],
+        [
+          0.334832,
+          0.305585
+        ],
+        [
+          0.0,
+          0.722703
+        ]
+      ],
+      "fill": "#599345",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Basket carrot 0 foliage 1",
+      "kind": "polygon",
+      "x": 769.55,
+      "y": 318.84,
+      "w": 8.159999999999968,
+      "h": 8.160000000000025,
+      "points": [
+        [
+          0.0,
+          1.0
+        ],
+        [
+          0.409931,
+          0.849931
+        ],
+        [
+          0.807657,
+          0.407657
+        ],
+        [
+          1.0,
+          0.0
+        ],
+        [
+          0.615035,
+          0.255035
+        ],
+        [
+          0.182041,
+          0.662041
+        ]
+      ],
+      "fill": "#83AC4E",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Basket carrot 0 foliage 2",
+      "kind": "polygon",
+      "x": 769.55,
+      "y": 323.94,
+      "w": 10.200000000000045,
+      "h": 3.639364732060585,
+      "points": [
+        [
+          0.0,
+          0.840806
+        ],
+        [
+          0.32224,
+          1.0
+        ],
+        [
+          0.734999,
+          0.579212
+        ],
+        [
+          1.0,
+          0.0
+        ],
+        [
+          0.65888,
+          0.071748
+        ],
+        [
+          0.234656,
+          0.385425
+        ]
+      ],
+      "fill": "#316C36",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Basket carrot 0 ridge 0",
+      "kind": "polygon",
+      "x": 768.4159605331475,
+      "y": 329.831921066295,
+      "w": 2.268078933704942,
+      "h": 1.4761578674099383,
+      "points": [
+        [
+          0.0,
+          0.309017
+        ],
+        [
+          0.89944,
+          1.0
+        ],
+        [
+          1.0,
+          0.690983
+        ],
+        [
+          0.10056,
+          0.0
+        ]
+      ],
+      "fill": "#BC7430",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Basket carrot 0 ridge 1",
+      "kind": "polygon",
+      "x": 766.8859605331476,
+      "y": 333.401921066295,
+      "w": 2.268078933704942,
+      "h": 1.4761578674099383,
+      "points": [
+        [
+          0.0,
+          0.309017
+        ],
+        [
+          0.89944,
+          1.0
+        ],
+        [
+          1.0,
+          0.690983
+        ],
+        [
+          0.10056,
+          0.0
+        ]
+      ],
+      "fill": "#BC7430",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Basket carrot 1 root",
+      "kind": "polygon",
+      "x": 771.37,
+      "y": 324.96,
+      "w": 12.240000000000009,
+      "h": 15.300000000000011,
+      "points": [
+        [
+          0.333333,
+          0.133333
+        ],
+        [
+          0.625,
+          0.0
+        ],
+        [
+          1.0,
+          0.166667
+        ],
+        [
+          0.958333,
+          0.4
+        ],
+        [
+          0.166667,
+          0.933333
+        ],
+        [
+          0.0,
+          1.0
+        ],
+        [
+          0.25,
+          0.5
+        ]
+      ],
+      "fill": "#EF983C",
+      "border": "#A86631",
+      "line_width": 0.6,
+      "dash": false
+    },
+    {
+      "name": "Basket carrot 1 foliage 0",
+      "kind": "polygon",
+      "x": 780.1982304009214,
+      "y": 316.8,
+      "w": 2.998003807329951,
+      "h": 10.199999999999989,
+      "points": [
+        [
+          0.117335,
+          1.0
+        ],
+        [
+          0.798282,
+          0.748829
+        ],
+        [
+          1.0,
+          0.323887
+        ],
+        [
+          0.797787,
+          0.0
+        ],
+        [
+          0.334832,
+          0.305585
+        ],
+        [
+          0.0,
+          0.722703
+        ]
+      ],
+      "fill": "#599345",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Basket carrot 1 foliage 1",
+      "kind": "polygon",
+      "x": 780.55,
+      "y": 318.84,
+      "w": 8.159999999999968,
+      "h": 8.160000000000025,
+      "points": [
+        [
+          0.0,
+          1.0
+        ],
+        [
+          0.409931,
+          0.849931
+        ],
+        [
+          0.807657,
+          0.407657
+        ],
+        [
+          1.0,
+          0.0
+        ],
+        [
+          0.615035,
+          0.255035
+        ],
+        [
+          0.182041,
+          0.662041
+        ]
+      ],
+      "fill": "#83AC4E",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Basket carrot 1 foliage 2",
+      "kind": "polygon",
+      "x": 780.55,
+      "y": 323.94,
+      "w": 10.200000000000045,
+      "h": 3.639364732060585,
+      "points": [
+        [
+          0.0,
+          0.840806
+        ],
+        [
+          0.32224,
+          1.0
+        ],
+        [
+          0.734999,
+          0.579212
+        ],
+        [
+          1.0,
+          0.0
+        ],
+        [
+          0.65888,
+          0.071748
+        ],
+        [
+          0.234656,
+          0.385425
+        ]
+      ],
+      "fill": "#316C36",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Basket carrot 1 ridge 0",
+      "kind": "polygon",
+      "x": 779.4159605331475,
+      "y": 329.831921066295,
+      "w": 2.268078933704942,
+      "h": 1.4761578674099383,
+      "points": [
+        [
+          0.0,
+          0.309017
+        ],
+        [
+          0.89944,
+          1.0
+        ],
+        [
+          1.0,
+          0.690983
+        ],
+        [
+          0.10056,
+          0.0
+        ]
+      ],
+      "fill": "#BC7430",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Basket carrot 1 ridge 1",
+      "kind": "polygon",
+      "x": 777.8859605331476,
+      "y": 333.401921066295,
+      "w": 2.268078933704942,
+      "h": 1.4761578674099383,
+      "points": [
+        [
+          0.0,
+          0.309017
+        ],
+        [
+          0.89944,
+          1.0
+        ],
+        [
+          1.0,
+          0.690983
+        ],
+        [
+          0.10056,
+          0.0
+        ]
+      ],
+      "fill": "#BC7430",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Basket carrot 2 root",
+      "kind": "polygon",
+      "x": 783.37,
+      "y": 324.96,
+      "w": 12.240000000000009,
+      "h": 15.300000000000011,
+      "points": [
+        [
+          0.333333,
+          0.133333
+        ],
+        [
+          0.625,
+          0.0
+        ],
+        [
+          1.0,
+          0.166667
+        ],
+        [
+          0.958333,
+          0.4
+        ],
+        [
+          0.166667,
+          0.933333
+        ],
+        [
+          0.0,
+          1.0
+        ],
+        [
+          0.25,
+          0.5
+        ]
+      ],
+      "fill": "#EF983C",
+      "border": "#A86631",
+      "line_width": 0.6,
+      "dash": false
+    },
+    {
+      "name": "Basket carrot 2 foliage 0",
+      "kind": "polygon",
+      "x": 792.1982304009214,
+      "y": 316.8,
+      "w": 2.998003807329951,
+      "h": 10.199999999999989,
+      "points": [
+        [
+          0.117335,
+          1.0
+        ],
+        [
+          0.798282,
+          0.748829
+        ],
+        [
+          1.0,
+          0.323887
+        ],
+        [
+          0.797787,
+          0.0
+        ],
+        [
+          0.334832,
+          0.305585
+        ],
+        [
+          0.0,
+          0.722703
+        ]
+      ],
+      "fill": "#599345",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Basket carrot 2 foliage 1",
+      "kind": "polygon",
+      "x": 792.55,
+      "y": 318.84,
+      "w": 8.159999999999968,
+      "h": 8.160000000000025,
+      "points": [
+        [
+          0.0,
+          1.0
+        ],
+        [
+          0.409931,
+          0.849931
+        ],
+        [
+          0.807657,
+          0.407657
+        ],
+        [
+          1.0,
+          0.0
+        ],
+        [
+          0.615035,
+          0.255035
+        ],
+        [
+          0.182041,
+          0.662041
+        ]
+      ],
+      "fill": "#83AC4E",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Basket carrot 2 foliage 2",
+      "kind": "polygon",
+      "x": 792.55,
+      "y": 323.94,
+      "w": 10.200000000000045,
+      "h": 3.639364732060585,
+      "points": [
+        [
+          0.0,
+          0.840806
+        ],
+        [
+          0.32224,
+          1.0
+        ],
+        [
+          0.734999,
+          0.579212
+        ],
+        [
+          1.0,
+          0.0
+        ],
+        [
+          0.65888,
+          0.071748
+        ],
+        [
+          0.234656,
+          0.385425
+        ]
+      ],
+      "fill": "#316C36",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Basket carrot 2 ridge 0",
+      "kind": "polygon",
+      "x": 791.4159605331475,
+      "y": 329.831921066295,
+      "w": 2.268078933704942,
+      "h": 1.4761578674099383,
+      "points": [
+        [
+          0.0,
+          0.309017
+        ],
+        [
+          0.89944,
+          1.0
+        ],
+        [
+          1.0,
+          0.690983
+        ],
+        [
+          0.10056,
+          0.0
+        ]
+      ],
+      "fill": "#BC7430",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Basket carrot 2 ridge 1",
+      "kind": "polygon",
+      "x": 789.8859605331476,
+      "y": 333.401921066295,
+      "w": 2.268078933704942,
+      "h": 1.4761578674099383,
+      "points": [
+        [
+          0.0,
+          0.309017
+        ],
+        [
+          0.89944,
+          1.0
+        ],
+        [
+          1.0,
+          0.690983
+        ],
+        [
+          0.10056,
+          0.0
+        ]
+      ],
+      "fill": "#BC7430",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Coarse leaves residue 0",
+      "kind": "ellipse",
+      "x": 886.5,
+      "y": 333.0,
+      "w": 19.5,
+      "h": 9.0,
+      "fill": "#86A35D",
+      "border": "#82905E",
+      "line_width": 0.75,
+      "dash": false,
+      "rotation": -32
+    },
+    {
+      "name": "Coarse leaves residue 1",
+      "kind": "ellipse",
+      "x": 901.5,
+      "y": 346.5,
+      "w": 19.5,
+      "h": 9.0,
+      "fill": "#D99347",
+      "border": "#82905E",
+      "line_width": 0.75,
+      "dash": false,
+      "rotation": 12
+    },
+    {
+      "name": "Coarse leaves residue 2",
+      "kind": "ellipse",
+      "x": 910.5,
+      "y": 328.5,
+      "w": 19.5,
+      "h": 9.0,
+      "fill": "#ABBE73",
+      "border": "#82905E",
+      "line_width": 0.75,
+      "dash": false,
+      "rotation": 34
+    },
+    {
+      "name": "Small fragments residue 0",
+      "kind": "ellipse",
+      "x": 926.88,
+      "y": 344.28,
+      "w": 8.84,
+      "h": 4.08,
+      "fill": "#86A35D",
+      "border": "#82905E",
+      "line_width": 0.5,
+      "dash": false,
+      "rotation": -32
+    },
+    {
+      "name": "Small fragments residue 1",
+      "kind": "ellipse",
+      "x": 933.68,
+      "y": 350.4,
+      "w": 8.84,
+      "h": 4.08,
+      "fill": "#D99347",
+      "border": "#82905E",
+      "line_width": 0.5,
+      "dash": false,
+      "rotation": 12
+    },
+    {
+      "name": "Small fragments residue 2",
+      "kind": "ellipse",
+      "x": 937.76,
+      "y": 342.24,
+      "w": 8.84,
+      "h": 4.08,
+      "fill": "#ABBE73",
+      "border": "#82905E",
+      "line_width": 0.5,
+      "dash": false,
+      "rotation": 34
+    },
+    {
+      "name": "Finer matter particle 0",
+      "kind": "ellipse",
+      "x": 960.76,
+      "y": 356.03,
+      "w": 6.18,
+      "h": 6.18,
+      "fill": "#A6DCE2",
+      "border": "#588A9A",
+      "line_width": 0.721,
+      "dash": false,
+      "rotation": 0
+    },
+    {
+      "name": "Finer matter particle 1",
+      "kind": "ellipse",
+      "x": 973.12,
+      "y": 348.82,
+      "w": 8.24,
+      "h": 8.24,
+      "fill": "#A6DCE2",
+      "border": "#588A9A",
+      "line_width": 0.721,
+      "dash": false,
+      "rotation": 0
+    },
+    {
+      "name": "Finer matter particle 2",
+      "kind": "ellipse",
+      "x": 978.27,
+      "y": 363.24,
+      "w": 5.15,
+      "h": 5.15,
+      "fill": "#A6DCE2",
+      "border": "#588A9A",
+      "line_width": 0.721,
+      "dash": false,
+      "rotation": 0
+    }
+  ],
+  "nodes": [
+    {
+      "id": "Control 1",
+      "label": "Managed",
+      "x": 71,
+      "y": 204,
+      "w": 179,
+      "h": 21,
+      "kind": "text",
+      "font_family": "Arial",
+      "font_size": 15,
+      "text_color": "#82522B",
+      "bold": true
+    },
+    {
+      "id": "Control 2",
+      "label": "Natural",
+      "x": 266,
+      "y": 204,
+      "w": 179,
+      "h": 21,
+      "kind": "text",
+      "font_family": "Arial",
+      "font_size": 15,
+      "text_color": "#47764F",
+      "bold": true
+    },
+    {
+      "id": "Control 3",
+      "label": "Managed",
+      "x": 461,
+      "y": 204,
+      "w": 179,
+      "h": 21,
+      "kind": "text",
+      "font_family": "Arial",
+      "font_size": 15,
+      "text_color": "#82522B",
+      "bold": true
+    },
+    {
+      "id": "Control 4",
+      "label": "Managed",
+      "x": 656,
+      "y": 204,
+      "w": 179,
+      "h": 21,
+      "kind": "text",
+      "font_family": "Arial",
+      "font_size": 15,
+      "text_color": "#82522B",
+      "bold": true
+    },
+    {
+      "id": "Control 5",
+      "label": "Natural",
+      "x": 851,
+      "y": 204,
+      "w": 179,
+      "h": 21,
+      "kind": "text",
+      "font_family": "Arial",
+      "font_size": 15,
+      "text_color": "#47764F",
+      "bold": true
+    },
+    {
+      "id": "Phase label 1",
+      "label": "Prepare & sow",
+      "x": 65,
+      "y": 231,
+      "w": 191,
+      "h": 32,
+      "kind": "text",
+      "font_family": "Arial",
+      "font_size": 21,
+      "text_color": "#26362B",
+      "bold": true
+    },
+    {
+      "id": "Phase label 2",
+      "label": "Growth",
+      "x": 260,
+      "y": 231,
+      "w": 191,
+      "h": 32,
+      "kind": "text",
+      "font_family": "Arial",
+      "font_size": 21,
+      "text_color": "#26362B",
+      "bold": true
+    },
+    {
+      "id": "Phase label 3",
+      "label": "Crop protection",
+      "x": 455,
+      "y": 231,
+      "w": 191,
+      "h": 32,
+      "kind": "text",
+      "font_family": "Arial",
+      "font_size": 21,
+      "text_color": "#26362B",
+      "bold": true
+    },
+    {
+      "id": "Phase label 4",
+      "label": "Harvest",
+      "x": 650,
+      "y": 231,
+      "w": 191,
+      "h": 32,
+      "kind": "text",
+      "font_family": "Arial",
+      "font_size": 21,
+      "text_color": "#26362B",
+      "bold": true
+    },
+    {
+      "id": "Phase label 5",
+      "label": "Decomposition",
+      "x": 845,
+      "y": 231,
+      "w": 191,
+      "h": 32,
+      "kind": "text",
+      "font_family": "Arial",
+      "font_size": 21,
+      "text_color": "#26362B",
+      "bold": true
+    },
+    {
+      "id": "Seed nitrogen",
+      "label": "Organic N in seed",
+      "x": 59,
+      "y": 100,
+      "w": 196,
+      "h": 41,
+      "kind": "text",
+      "font_family": "Arial",
+      "font_size": 20,
+      "text_color": "#28577A",
+      "bold": true
+    },
+    {
+      "id": "Added nitrogen",
+      "label": "Fertilizer N",
+      "x": 457,
+      "y": 100,
+      "w": 178,
+      "h": 41,
+      "kind": "text",
+      "font_family": "Arial",
+      "font_size": 20,
+      "text_color": "#28577A",
+      "bold": true
+    },
+    {
+      "id": "Removed nitrogen",
+      "label": "Harvested organic N",
+      "x": 633,
+      "y": 100,
+      "w": 217,
+      "h": 41,
+      "kind": "text",
+      "font_family": "Arial",
+      "font_size": 20,
+      "text_color": "#28577A",
+      "bold": true
+    },
+    {
+      "id": "Seed entry",
+      "label": "",
+      "x": 156.5,
+      "y": 190.5,
+      "w": 1,
+      "h": 1,
+      "kind": "text",
+      "font_family": "Arial",
+      "font_size": 2,
+      "text_color": "#26362B",
+      "bold": false
+    },
+    {
+      "id": "Fertilizer entry",
+      "label": "",
+      "x": 545.5,
+      "y": 190.5,
+      "w": 1,
+      "h": 1,
+      "kind": "text",
+      "font_family": "Arial",
+      "font_size": 2,
+      "text_color": "#26362B",
+      "bold": false
+    },
+    {
+      "id": "Harvest exit",
+      "label": "",
+      "x": 741.5,
+      "y": 190.5,
+      "w": 1,
+      "h": 1,
+      "kind": "text",
+      "font_family": "Arial",
+      "font_size": 2,
+      "text_color": "#26362B",
+      "bold": false
+    },
+    {
+      "id": "Final phase",
+      "label": "",
+      "x": 940.5,
+      "y": 425.5,
+      "w": 1,
+      "h": 1,
+      "kind": "text",
+      "font_family": "Arial",
+      "font_size": 2,
+      "text_color": "#26362B",
+      "bold": false
+    },
+    {
+      "id": "Lower right",
+      "label": "",
+      "x": 940.5,
+      "y": 480.5,
+      "w": 1,
+      "h": 1,
+      "kind": "text",
+      "font_family": "Arial",
+      "font_size": 2,
+      "text_color": "#26362B",
+      "bold": false
+    },
+    {
+      "id": "Lower left",
+      "label": "",
+      "x": 158.5,
+      "y": 480.5,
+      "w": 1,
+      "h": 1,
+      "kind": "text",
+      "font_family": "Arial",
+      "font_size": 2,
+      "text_color": "#26362B",
+      "bold": false
+    },
+    {
+      "id": "Next sowing",
+      "label": "",
+      "x": 158.5,
+      "y": 425.5,
+      "w": 1,
+      "h": 1,
+      "kind": "text",
+      "font_family": "Arial",
+      "font_size": 2,
+      "text_color": "#26362B",
+      "bold": false
+    },
+    {
+      "id": "Next cycle label",
+      "label": "Next agricultural cycle",
+      "x": 386,
+      "y": 490,
+      "w": 329,
+      "h": 34,
+      "kind": "text",
+      "font_family": "Arial",
+      "font_size": 19,
+      "text_color": "#415246",
+      "bold": false
+    }
+  ],
+  "edges": [
+    {
+      "from": "Seed nitrogen",
+      "to": "Seed entry",
+      "from_side": "bottom",
+      "to_side": "top",
+      "route": "straight",
+      "width": 4.5,
+      "arrow": true,
+      "color": "#5283AF"
+    },
+    {
+      "from": "Added nitrogen",
+      "to": "Fertilizer entry",
+      "from_side": "bottom",
+      "to_side": "top",
+      "route": "straight",
+      "width": 4.5,
+      "arrow": true,
+      "color": "#5283AF"
+    },
+    {
+      "from": "Harvest exit",
+      "to": "Removed nitrogen",
+      "from_side": "top",
+      "to_side": "bottom",
+      "route": "straight",
+      "width": 4.5,
+      "arrow": true,
+      "color": "#5283AF"
+    },
+    {
+      "from": "Final phase",
+      "to": "Lower right",
+      "from_side": "bottom",
+      "to_side": "top",
+      "route": "straight",
+      "width": 2.6,
+      "arrow": false,
+      "color": "#56685A"
+    },
+    {
+      "from": "Lower right",
+      "to": "Lower left",
+      "from_side": "left",
+      "to_side": "right",
+      "route": "straight",
+      "width": 2.6,
+      "arrow": false,
+      "color": "#56685A"
+    },
+    {
+      "from": "Lower left",
+      "to": "Next sowing",
+      "from_side": "top",
+      "to_side": "bottom",
+      "route": "straight",
+      "width": 2.6,
+      "arrow": true,
+      "color": "#56685A"
+    }
+  ],
+  "source_note": "One pass of the cycle runs left to right along the same soil surface. The return arrow denotes temporal recurrence, not a nitrogen transfer. Blue arrows follow the three boundary flows in Figure 7. Phase widths do not encode duration."
+}

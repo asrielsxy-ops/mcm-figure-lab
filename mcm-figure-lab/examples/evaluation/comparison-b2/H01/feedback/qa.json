@@ -1,0 +1,204 @@
+{
+  "paper_width_mm": 160,
+  "chart_sha256": "b769d1b69cae56d7d8a795af2367209bc448f4808511e7a5554b789f4e88052b",
+  "data_sha256": "b408266260cd4c420a2d061d8a5778f4e2444c48569e70000e75c1facb6d59b4",
+  "code_color_values": {
+    "Australia": [
+      {
+        "code": "NSW",
+        "percentage": "33.0%",
+        "fill": "#006B70",
+        "clockwise_bearing_deg": [
+          0.0,
+          -118.8
+        ],
+        "placement": "inside",
+        "minimum_glyph_clearance_to_wedge_pt": 15.222
+      },
+      {
+        "code": "QLD",
+        "percentage": "24.0%",
+        "fill": "#DC7C35",
+        "clockwise_bearing_deg": [
+          -118.8,
+          -205.2
+        ],
+        "placement": "inside",
+        "minimum_glyph_clearance_to_wedge_pt": 13.45
+      },
+      {
+        "code": "VIC",
+        "percentage": "17.6%",
+        "fill": "#8DB8D0",
+        "clockwise_bearing_deg": [
+          -205.2,
+          -268.56
+        ],
+        "placement": "inside",
+        "minimum_glyph_clearance_to_wedge_pt": 19.194
+      },
+      {
+        "code": "WA",
+        "percentage": "14.5%",
+        "fill": "#A69CBD",
+        "clockwise_bearing_deg": [
+          -268.56,
+          -320.76
+        ],
+        "placement": "inside",
+        "minimum_glyph_clearance_to_wedge_pt": 15.325
+      },
+      {
+        "code": "SA",
+        "percentage": "5.0%",
+        "fill": "#ABC698",
+        "clockwise_bearing_deg": [
+          -320.76,
+          -338.76
+        ],
+        "placement": "inside",
+        "minimum_glyph_clearance_to_wedge_pt": 6.477
+      },
+      {
+        "code": "NT",
+        "percentage": "2.8%",
+        "fill": "#E8CA83",
+        "clockwise_bearing_deg": [
+          -338.76,
+          -348.84
+        ],
+        "placement": "inside",
+        "minimum_glyph_clearance_to_wedge_pt": 2.618
+      },
+      {
+        "code": "TAS",
+        "percentage": "2.5%",
+        "fill": "#97ACB8",
+        "clockwise_bearing_deg": [
+          -348.84,
+          -357.84
+        ],
+        "placement": "inside",
+        "minimum_glyph_clearance_to_wedge_pt": 1.997
+      },
+      {
+        "code": "ACT",
+        "percentage": "0.6%",
+        "fill": "#CED1D3",
+        "clockwise_bearing_deg": [
+          -357.84,
+          -360.0
+        ],
+        "placement": "rim_with_leader",
+        "leader_xy_pt": [
+          [
+            199.283,
+            110.825
+          ],
+          [
+            207.981,
+            110.989
+          ]
+        ]
+      }
+    ],
+    "Southeast Asia": [
+      {
+        "code": "PHL",
+        "percentage": "33.8%",
+        "fill": "#006B70",
+        "clockwise_bearing_deg": [
+          0.0,
+          -121.68
+        ],
+        "placement": "inside",
+        "minimum_glyph_clearance_to_wedge_pt": 15.517
+      },
+      {
+        "code": "IDN",
+        "percentage": "30.5%",
+        "fill": "#DC7C35",
+        "clockwise_bearing_deg": [
+          -121.68,
+          -231.48
+        ],
+        "placement": "inside",
+        "minimum_glyph_clearance_to_wedge_pt": 14.236
+      },
+      {
+        "code": "VNM",
+        "percentage": "12.8%",
+        "fill": "#8DB8D0",
+        "clockwise_bearing_deg": [
+          -231.48,
+          -277.56
+        ],
+        "placement": "inside",
+        "minimum_glyph_clearance_to_wedge_pt": 11.347
+      },
+      {
+        "code": "THA",
+        "percentage": "8.4%",
+        "fill": "#A69CBD",
+        "clockwise_bearing_deg": [
+          -277.56,
+          -307.8
+        ],
+        "placement": "inside",
+        "minimum_glyph_clearance_to_wedge_pt": 4.639
+      },
+      {
+        "code": "MYS",
+        "percentage": "5.3%",
+        "fill": "#ABC698",
+        "clockwise_bearing_deg": [
+          -307.8,
+          -326.88
+        ],
+        "placement": "inside",
+        "minimum_glyph_clearance_to_wedge_pt": 5.966
+      },
+      {
+        "code": "MMR",
+        "percentage": "4.2%",
+        "fill": "#E8CA83",
+        "clockwise_bearing_deg": [
+          -326.88,
+          -342.0
+        ],
+        "placement": "inside",
+        "minimum_glyph_clearance_to_wedge_pt": 4.126
+      },
+      {
+        "code": "LAO",
+        "percentage": "2.6%",
+        "fill": "#97ACB8",
+        "clockwise_bearing_deg": [
+          -342.0,
+          -351.36
+        ],
+        "placement": "inside",
+        "minimum_glyph_clearance_to_wedge_pt": 1.737
+      },
+      {
+        "code": "KHM",
+        "percentage": "2.4%",
+        "fill": "#CED1D3",
+        "clockwise_bearing_deg": [
+          -351.36,
+          -360.0
+        ],
+        "placement": "inside",
+        "minimum_glyph_clearance_to_wedge_pt": 1.441
+      }
+    ]
+  },
+  "test": "Each exported text object rendered in isolation at 288 dpi. Visible glyphs checked against actual angle bounds and both radii. Each text mask was compared with the accumulated ink of earlier labels.",
+  "number_of_leaders": 1,
+  "inside_count": 15,
+  "outside_count": 1,
+  "overlapping_glyph_masks": 0,
+  "inside_percentages_include_location_code": true,
+  "palette_order": "same within-region rank colors as the frozen blind submission",
+  "angular_origin": "horizontal right, clockwise, both panels"
+}

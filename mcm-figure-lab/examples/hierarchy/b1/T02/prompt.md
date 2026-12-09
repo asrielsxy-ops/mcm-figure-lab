@@ -1,0 +1,1 @@
+For five states, identify the shares of total daily water consumption by sector. Which state accounts for the largest share of agricultural use? Use 2020 estimates from the paper, measured in tons per day.

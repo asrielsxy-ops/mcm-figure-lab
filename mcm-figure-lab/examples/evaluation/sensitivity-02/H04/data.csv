@@ -1,0 +1,6 @@
+factor,first_order_sobol,ci95_lower,ci95_upper
+Battery Capacity,0.620,0.580,0.660
+Total Power,0.210,0.180,0.240
+Ohmic Resistance,0.080,0.060,0.100
+Ambient Temperature,0.020,0.010,0.030
+Heat Transfer,0.010,0.005,0.015

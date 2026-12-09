@@ -1,0 +1,28 @@
+{
+  "faithful": {
+    "pdf_sha256": "dac4589beaf0cd589e01440d62b91d9b20236659d5ba3dbca5644a53fe306dc8",
+    "reproduced_in_clean_directory_dpi": 144,
+    "vector_polygons": 2,
+    "largest_vertex_error_pdf_points": 0.03046,
+    "checked_reference": "论文矢量多边形的十个顶点",
+    "all_printed_values_present": true,
+    "all_text_within_page": true,
+    "embedded_fonts": [
+      "CZMZNA+TimesNewRomanPSMT",
+      "BQICKQ+TimesNewRomanPS-BoldMT"
+    ]
+  },
+  "variant": {
+    "pdf_sha256": "70b29d78b62300275e1f42fbfdbe50f05949bd8bd74139fdf169c125bb7ce0e2",
+    "reproduced_in_clean_directory_dpi": 144,
+    "vector_polygons": 2,
+    "largest_vertex_error_pdf_points": 0.00094,
+    "checked_reference": "表7公布值重构的五轴位置",
+    "all_printed_values_present": true,
+    "all_text_within_page": true,
+    "embedded_fonts": [
+      "GFOPUB+TimesNewRomanPSMT",
+      "BQICKQ+TimesNewRomanPS-BoldMT"
+    ]
+  }
+}

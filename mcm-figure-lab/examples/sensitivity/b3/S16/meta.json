@@ -1,0 +1,28 @@
+{
+  "team": "2416613",
+  "year": "2024",
+  "problem": "C",
+  "award": "F",
+  "sha256": "3b60b689e6fee128c5a8adea53cfaba692d72a501b855acba4ffd5a8f0af12aa",
+  "source_url": "https://raw.githubusercontent.com/Lubiyangka/MM-LSTM/main/2416613.pdf",
+  "award_evidence_url": "https://www.contest.comap.com/undergraduate/contests/mcm/contests/2024/results/2024_MCM_Problem_C_Results.pdf#page=9",
+  "award_url": "https://www.contest.comap.com/undergraduate/contests/mcm/contests/2024/results/2024_MCM_Problem_C_Results.pdf#page=9",
+  "title": "输入特征数量怎样影响网球模型的准确率与损失",
+  "pdf_page": 23,
+  "figure": 13,
+  "crop": [
+    74,
+    486,
+    553,
+    635
+  ],
+  "crop_scale": 3,
+  "question": "在论文所示五种网球 LSTM 输入设置下，比较剩余梯度贡献、预测准确率与测试损失的变化，找出哪个设置的准确率最低、损失最高。分别读出它们的量级。",
+  "chart": "成对双轴参数响应曲线",
+  "data_basis": "按两幅原生 833/832 × 553 像素图各自左右轴校准。取五个整数设置处的橙色折线位置，并由附近可见的红色虚线段拟合虚线在该设置的交点；估读至 0.001，约 ±0.002。数字描述图中的横轴设置，不据正文另行换算删除个数。",
+  "reading": "按图面标示的特征数量，24 时准确率最低（约 0.832），测试损失最高（约 0.153）。到 25 时准确率略回升、损失下降，剩余梯度贡献仍在下降。",
+  "refinement": "保持左右并排及每幅独立双轴，用橙色右轴对应准确率与损失；保留红色虚线作为同一梯度贡献参照。",
+  "pdf_sha256": "3b60b689e6fee128c5a8adea53cfaba692d72a501b855acba4ffd5a8f0af12aa",
+  "data_sha256": "27936fd437801e8779c9dfdc0220af6dd860aba68995824b50be4184e825dd20",
+  "source_crop_sha256": "e6c49e42ddf54c1abe736673307cced19af33004ef2b98cb2906cb95bdcc3d6c"
+}

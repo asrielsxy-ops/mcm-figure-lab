@@ -1,0 +1,27 @@
+{
+  "team": "2220714",
+  "year": 2022,
+  "problem": "E",
+  "award": "O",
+  "figure": "6.2",
+  "pdf_page": 18,
+  "printed_page": 18,
+  "source_url": "https://reformship.github.io/pages/3competition/4mcm/MCM%20Outstanding/2022/E/2220714.pdf#page=18",
+  "award_url": "https://www.contest.comap.com/undergraduate/contests/mcm/contests/2022/results/",
+  "pdf_sha256": "013b96e5133c307c2af9eed462ee22d89ce207d7a10d04a9c32ede87f297f808",
+  "crop": [
+    212,
+    72.6,
+    407.3,
+    274.2
+  ],
+  "crop_scale": 4,
+  "question": "在给定的采伐比例与轮伐周期组合中，哪个方案的综合评价得分最高？",
+  "reading": "在 24 个候选组合中，采伐 40%、轮伐周期 15 年的综合得分最高（91.85）；第二名为 20%、10 年（87.46），相差 4.39 分。",
+  "data_basis": "原图逐格印有 24 个综合评价分数，逐项转录并保留显示精度；原文按生态、旅游和经济指标综合评价。",
+  "refinement": "保留原有黄绿渐变和矩阵位置；调整深绿格的文字明度，并略加粗最高分 91.85。",
+  "chart_type": "采伐比例与轮伐周期的双参数评分热力图",
+  "source_xref": 148,
+  "original_sha256": "41c00fe542cf1a9bc3885fda6b4488da2893e6c879fc7715168e535d84a8e240",
+  "data_sha256": "7d0e8cdbcd62c3b09012e4fd589f17a0d941bf56b104f0481de0ae28cd5f1e3a"
+}

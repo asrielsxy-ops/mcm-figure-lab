@@ -1,0 +1,59 @@
+{
+  "paper": "2218897, Figure 9, PDF page 20",
+  "panels": [
+    {
+      "name": "People",
+      "box": [
+        0.0,
+        0,
+        0.3333333333333333,
+        1
+      ],
+      "min_span": 0.2,
+      "stroke": {
+        "rgb": "#FF0000",
+        "opacity": 1
+      },
+      "fill": {
+        "rgb": "#FF0000",
+        "opacity": 0.35
+      }
+    },
+    {
+      "name": "Technology",
+      "box": [
+        0.3333333333333333,
+        0,
+        0.6666666666666666,
+        1
+      ],
+      "min_span": 0.2,
+      "stroke": {
+        "rgb": "#008000",
+        "opacity": 1
+      },
+      "fill": {
+        "rgb": "#008000",
+        "opacity": 0.35
+      }
+    },
+    {
+      "name": "Process",
+      "box": [
+        0.6666666666666666,
+        0,
+        1.0,
+        1
+      ],
+      "min_span": 0.2,
+      "stroke": {
+        "rgb": "#0000FF",
+        "opacity": 1
+      },
+      "fill": {
+        "rgb": "#0000FF",
+        "opacity": 0.35
+      }
+    }
+  ]
+}

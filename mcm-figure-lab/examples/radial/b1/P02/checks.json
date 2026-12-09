@@ -1,0 +1,22 @@
+{
+  "faithful.pdf": {
+    "sha256": "71ef30d9a637746087c2bb9a990e8619924e9107840dc7430d57387009f0dec2",
+    "vectors": 80,
+    "raster_objects": 0,
+    "page_width_mm": 228.6,
+    "all_fonts_embedded": true,
+    "printed_values_verified": true,
+    "all_text_inside": true,
+    "independent_pixel_match_dpi": 144
+  },
+  "variant.pdf": {
+    "sha256": "f86ef0a9de66b8e5fdb1c38170637ec8be8b9636151096e7d29b914817c91f21",
+    "vectors": 11,
+    "raster_objects": 0,
+    "page_width_mm": 178.56,
+    "all_fonts_embedded": true,
+    "printed_values_verified": true,
+    "all_text_inside": true,
+    "independent_pixel_match_dpi": 144
+  }
+}

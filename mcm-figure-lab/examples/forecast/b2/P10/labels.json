@@ -1,0 +1,506 @@
+[
+  {
+    "text": "20",
+    "ink_box_pt": [
+      18.8333,
+      148.25,
+      24.1667,
+      152.25
+    ],
+    "bold": false,
+    "rgb": 2500134,
+    "rotation": 0
+  },
+  {
+    "text": "25",
+    "ink_box_pt": [
+      39.8333,
+      148.25,
+      45.0,
+      152.25
+    ],
+    "bold": false,
+    "rgb": 2500134,
+    "rotation": 0
+  },
+  {
+    "text": "30",
+    "ink_box_pt": [
+      61.1667,
+      148.25,
+      66.3333,
+      152.25
+    ],
+    "bold": false,
+    "rgb": 2500134,
+    "rotation": 0
+  },
+  {
+    "text": "35",
+    "ink_box_pt": [
+      82.25,
+      148.25,
+      87.25,
+      152.25
+    ],
+    "bold": false,
+    "rgb": 2500134,
+    "rotation": 0
+  },
+  {
+    "text": "40",
+    "ink_box_pt": [
+      103.1667,
+      148.25,
+      108.5833,
+      152.25
+    ],
+    "bold": false,
+    "rgb": 2500134,
+    "rotation": 0
+  },
+  {
+    "text": "45",
+    "ink_box_pt": [
+      124.3333,
+      148.25,
+      129.4167,
+      152.25
+    ],
+    "bold": false,
+    "rgb": 2500134,
+    "rotation": 0
+  },
+  {
+    "text": "50",
+    "ink_box_pt": [
+      145.5833,
+      148.25,
+      150.8333,
+      152.25
+    ],
+    "bold": false,
+    "rgb": 2500134,
+    "rotation": 0
+  },
+  {
+    "text": "55",
+    "ink_box_pt": [
+      166.6667,
+      148.3333,
+      171.5833,
+      152.25
+    ],
+    "bold": false,
+    "rgb": 2500134,
+    "rotation": 0
+  },
+  {
+    "text": "60",
+    "ink_box_pt": [
+      187.75,
+      148.25,
+      193.0,
+      152.25
+    ],
+    "bold": false,
+    "rgb": 2500134,
+    "rotation": 0
+  },
+  {
+    "text": "Simulation Time[year]",
+    "ink_box_pt": [
+      75.25,
+      155.0833,
+      139.5,
+      161.0
+    ],
+    "bold": true,
+    "rgb": 2500134,
+    "rotation": 0
+  },
+  {
+    "text": "0",
+    "ink_box_pt": [
+      16.6667,
+      142.8333,
+      19.25,
+      146.8333
+    ],
+    "bold": false,
+    "rgb": 2500134,
+    "rotation": 0
+  },
+  {
+    "text": "100",
+    "ink_box_pt": [
+      11.4167,
+      123.75,
+      18.9167,
+      127.75
+    ],
+    "bold": false,
+    "rgb": 2500134,
+    "rotation": 0
+  },
+  {
+    "text": "200",
+    "ink_box_pt": [
+      10.8333,
+      104.75,
+      18.9167,
+      108.75
+    ],
+    "bold": false,
+    "rgb": 2500134,
+    "rotation": 0
+  },
+  {
+    "text": "300",
+    "ink_box_pt": [
+      11.0,
+      85.5833,
+      18.9167,
+      89.6667
+    ],
+    "bold": false,
+    "rgb": 2500134,
+    "rotation": 0
+  },
+  {
+    "text": "400",
+    "ink_box_pt": [
+      10.8333,
+      66.5833,
+      18.9167,
+      70.5833
+    ],
+    "bold": false,
+    "rgb": 2500134,
+    "rotation": 0
+  },
+  {
+    "text": "500",
+    "ink_box_pt": [
+      11.0,
+      47.5833,
+      18.9167,
+      51.5833
+    ],
+    "bold": false,
+    "rgb": 2500134,
+    "rotation": 0
+  },
+  {
+    "text": "600",
+    "ink_box_pt": [
+      11.0,
+      28.5833,
+      18.9167,
+      32.5833
+    ],
+    "bold": false,
+    "rgb": 2500134,
+    "rotation": 0
+  },
+  {
+    "text": "700",
+    "ink_box_pt": [
+      11.0,
+      9.5,
+      18.9167,
+      13.5
+    ],
+    "bold": false,
+    "rgb": 2500134,
+    "rotation": 0
+  },
+  {
+    "text": "Total Weight[kg]",
+    "ink_box_pt": [
+      3.6667,
+      54.4167,
+      9.5833,
+      101.5833
+    ],
+    "bold": true,
+    "rgb": 2500134,
+    "rotation": 90
+  },
+  {
+    "text": "Evolution of The Total Weight of Species in The Community",
+    "ink_box_pt": [
+      25.5833,
+      4.8333,
+      179.6667,
+      10.4167
+    ],
+    "bold": true,
+    "rgb": 0,
+    "rotation": 0
+  },
+  {
+    "text": "normal",
+    "ink_box_pt": [
+      171.3333,
+      16.5833,
+      185.5,
+      20.1667
+    ],
+    "bold": false,
+    "rgb": 0,
+    "rotation": 0
+  },
+  {
+    "text": "severe",
+    "ink_box_pt": [
+      171.5833,
+      23.6667,
+      184.75,
+      26.0833
+    ],
+    "bold": false,
+    "rgb": 0,
+    "rotation": 0
+  },
+  {
+    "text": "20",
+    "ink_box_pt": [
+      232.5833,
+      145.5833,
+      237.8333,
+      149.5
+    ],
+    "bold": false,
+    "rgb": 2500134,
+    "rotation": 0
+  },
+  {
+    "text": "25",
+    "ink_box_pt": [
+      253.0833,
+      145.5833,
+      258.0,
+      149.5
+    ],
+    "bold": false,
+    "rgb": 2500134,
+    "rotation": 0
+  },
+  {
+    "text": "30",
+    "ink_box_pt": [
+      273.75,
+      145.5833,
+      278.8333,
+      149.5
+    ],
+    "bold": false,
+    "rgb": 2500134,
+    "rotation": 0
+  },
+  {
+    "text": "35",
+    "ink_box_pt": [
+      294.3333,
+      145.5833,
+      299.1667,
+      149.5
+    ],
+    "bold": false,
+    "rgb": 2500134,
+    "rotation": 0
+  },
+  {
+    "text": "40",
+    "ink_box_pt": [
+      314.6667,
+      145.5833,
+      319.8333,
+      149.5
+    ],
+    "bold": false,
+    "rgb": 2500134,
+    "rotation": 0
+  },
+  {
+    "text": "45",
+    "ink_box_pt": [
+      335.1667,
+      145.5833,
+      340.1667,
+      149.5
+    ],
+    "bold": false,
+    "rgb": 2500134,
+    "rotation": 0
+  },
+  {
+    "text": "50",
+    "ink_box_pt": [
+      355.9167,
+      145.5833,
+      360.9167,
+      149.5
+    ],
+    "bold": false,
+    "rgb": 2500134,
+    "rotation": 0
+  },
+  {
+    "text": "55",
+    "ink_box_pt": [
+      376.3333,
+      145.6667,
+      381.1667,
+      149.5
+    ],
+    "bold": false,
+    "rgb": 2500134,
+    "rotation": 0
+  },
+  {
+    "text": "60",
+    "ink_box_pt": [
+      396.9167,
+      145.5833,
+      402.0,
+      149.5
+    ],
+    "bold": false,
+    "rgb": 2500134,
+    "rotation": 0
+  },
+  {
+    "text": "Simulation Time[year]",
+    "ink_box_pt": [
+      287.4167,
+      152.1667,
+      350.0,
+      158.0
+    ],
+    "bold": true,
+    "rgb": 2500134,
+    "rotation": 0
+  },
+  {
+    "text": "0",
+    "ink_box_pt": [
+      230.5833,
+      140.3333,
+      233.0833,
+      144.25
+    ],
+    "bold": false,
+    "rgb": 2500134,
+    "rotation": 0
+  },
+  {
+    "text": "0.05",
+    "ink_box_pt": [
+      223.4167,
+      114.4167,
+      232.4167,
+      118.3333
+    ],
+    "bold": false,
+    "rgb": 2500134,
+    "rotation": 0
+  },
+  {
+    "text": "0.1",
+    "ink_box_pt": [
+      226.4167,
+      88.3333,
+      232.5833,
+      92.3333
+    ],
+    "bold": false,
+    "rgb": 2500134,
+    "rotation": 0
+  },
+  {
+    "text": "0.15",
+    "ink_box_pt": [
+      223.4167,
+      62.5,
+      232.4167,
+      66.4167
+    ],
+    "bold": false,
+    "rgb": 2500134,
+    "rotation": 0
+  },
+  {
+    "text": "0.2",
+    "ink_box_pt": [
+      226.4167,
+      36.6667,
+      233.0,
+      40.5833
+    ],
+    "bold": false,
+    "rgb": 2500134,
+    "rotation": 0
+  },
+  {
+    "text": "0.25",
+    "ink_box_pt": [
+      223.4167,
+      10.75,
+      232.4167,
+      14.6667
+    ],
+    "bold": false,
+    "rgb": 2500134,
+    "rotation": 0
+  },
+  {
+    "text": "Individual Biomass[kg]",
+    "ink_box_pt": [
+      216.4167,
+      43.9167,
+      222.1667,
+      108.5833
+    ],
+    "bold": true,
+    "rgb": 2500134,
+    "rotation": 90
+  },
+  {
+    "text": "Evolution of The Individual Biomass of Species in The Community",
+    "ink_box_pt": [
+      231.0833,
+      6.1667,
+      396.9167,
+      11.6667
+    ],
+    "bold": true,
+    "rgb": 0,
+    "rotation": 0
+  },
+  {
+    "text": "normal",
+    "ink_box_pt": [
+      380.9167,
+      17.5833,
+      394.6667,
+      21.0833
+    ],
+    "bold": false,
+    "rgb": 0,
+    "rotation": 0
+  },
+  {
+    "text": "severe",
+    "ink_box_pt": [
+      381.1667,
+      24.4167,
+      394.0,
+      26.8333
+    ],
+    "bold": false,
+    "rgb": 0,
+    "rotation": 0
+  }
+]

@@ -1,0 +1,75 @@
+{
+  "projection_reprojection_px": [
+    0.71,
+    0.49,
+    0.41,
+    0.39,
+    0.48,
+    0.36,
+    0.46
+  ],
+  "read_image_width": 1504,
+  "projection": [
+    [
+      457.6063479405424,
+      577.230710006288,
+      -38.620567492365886,
+      167.63325606309323
+    ],
+    [
+      54.687400356440655,
+      -62.66415259799889,
+      -726.9774187996103,
+      887.3899275483575
+    ],
+    [
+      -0.13935227651760812,
+      0.1634864289276775,
+      -0.06053258074303608,
+      1.0
+    ]
+  ],
+  "calibrated_fee_gold": [
+    0.0029528385177457496,
+    4.451756975394657e-05
+  ],
+  "calibrated_fee_bitcoin": [
+    0.0029062663800446605,
+    8.765635857629747e-05
+  ],
+  "edge_overlap": [
+    0.00010245385320108377,
+    0.001975431465629788
+  ],
+  "samples": 238,
+  "gold_fee_count": 7,
+  "btc_fee_count": 34,
+  "profit_range": [
+    273800,
+    289000
+  ],
+  "max_gold_span": 500,
+  "max_btc_span": 15200,
+  "interior_colorbar_check_median_thousands": 0.067,
+  "interior_colorbar_check_p95_thousands": 0.727,
+  "max_change_thousands_under_btc_jitter_000015": 0.95,
+  "faithful": {
+    "width_mm": 160.0,
+    "vector_paths": 5457,
+    "raster_images": 0,
+    "all_fonts_embedded": true,
+    "all_words_inside": true,
+    "replay_identical_at_144dpi": true,
+    "original_pixel_crop_verified": true
+  },
+  "variant": {
+    "width_mm": 160.0,
+    "height_mm": 118,
+    "vector_paths": 5457,
+    "raster_images": 0,
+    "all_fonts_embedded": true,
+    "all_words_inside": true,
+    "verified_source_data_sha256": "aafe16e9223c552fef5de5429653d09adb2769521983e3ebadb4e91e0a90def3",
+    "replay_identical_at_144dpi": true
+  }
+}

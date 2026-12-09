@@ -1,0 +1,298 @@
+{
+  "canvas": {
+    "width": 1100,
+    "height": 660
+  },
+  "font_family": "Arial",
+  "font_size": 22,
+  "colors": {
+    "node": "#FFFFFF",
+    "border": "#242824",
+    "text": "#172117",
+    "edge": "#4A4543"
+  },
+  "nodes": [
+    {
+      "id": "forecast",
+      "label": "Gold or Bitcoin\nforecast",
+      "x": 20,
+      "y": 270,
+      "w": 165,
+      "h": 90,
+      "kind": "round",
+      "fill": "#F6E8F2",
+      "font_size": 22,
+      "bold": true,
+      "border": "#9B537E"
+    },
+    {
+      "id": "confidence",
+      "label": "P(signal) >\n50% + k?",
+      "x": 221,
+      "y": 246,
+      "w": 210,
+      "h": 138,
+      "kind": "diamond",
+      "fill": "#DAEEBD",
+      "font_size": 18.6,
+      "bold": true,
+      "border": "#648742"
+    },
+    {
+      "id": "signal",
+      "label": "Signal\nsign?",
+      "x": 480,
+      "y": 251,
+      "w": 144,
+      "h": 128,
+      "kind": "diamond",
+      "fill": "#EBDDF2",
+      "font_size": 20,
+      "bold": true,
+      "border": "#91669F"
+    },
+    {
+      "id": "upcheck",
+      "label": "Positive growth\nand expected gain\nabove fee rate?",
+      "x": 670,
+      "y": 87,
+      "w": 235,
+      "h": 144,
+      "kind": "round",
+      "fill": "#FBE5E5",
+      "font_size": 22,
+      "bold": true,
+      "border": "#C45C5D"
+    },
+    {
+      "id": "dncheck",
+      "label": "Negative growth\nand expected loss\nabove fee rate?",
+      "x": 670,
+      "y": 430,
+      "w": 235,
+      "h": 144,
+      "kind": "round",
+      "fill": "#E0EBF9",
+      "font_size": 22,
+      "bold": true,
+      "border": "#558CBF"
+    },
+    {
+      "id": "weak",
+      "label": "Hold",
+      "x": 275,
+      "y": 491,
+      "w": 102,
+      "h": 55,
+      "kind": "ellipse",
+      "fill": "#FFF0A3",
+      "font_size": 21,
+      "bold": true,
+      "border": "#AD8B3F"
+    },
+    {
+      "id": "hold",
+      "label": "Hold",
+      "x": 737,
+      "y": 295,
+      "w": 102,
+      "h": 55,
+      "kind": "ellipse",
+      "fill": "#FFF0A3",
+      "font_size": 21,
+      "bold": true,
+      "border": "#AD8B3F"
+    },
+    {
+      "id": "buy",
+      "label": "Buy",
+      "x": 950,
+      "y": 130,
+      "w": 126,
+      "h": 58,
+      "kind": "round",
+      "fill": "#E79B9B",
+      "font_size": 24,
+      "bold": true,
+      "border": "#A13D43"
+    },
+    {
+      "id": "sell",
+      "label": "Sell",
+      "x": 950,
+      "y": 473,
+      "w": 126,
+      "h": 58,
+      "kind": "round",
+      "fill": "#A5C9EA",
+      "font_size": 24,
+      "bold": true,
+      "border": "#4779A3"
+    },
+    {
+      "id": "strong",
+      "label": "Yes",
+      "x": 432,
+      "y": 284,
+      "w": 47,
+      "h": 22,
+      "kind": "text",
+      "fill": "#FFFFFF",
+      "font_size": 17,
+      "text_color": "#282925"
+    },
+    {
+      "id": "weak-no",
+      "label": "No",
+      "x": 331,
+      "y": 427,
+      "w": 33,
+      "h": 24,
+      "kind": "text",
+      "fill": "#FFFFFF",
+      "font_size": 17,
+      "text_color": "#282925"
+    },
+    {
+      "id": "upsign",
+      "label": "+1",
+      "x": 571,
+      "y": 159,
+      "w": 50,
+      "h": 25,
+      "kind": "text",
+      "fill": "#FFFFFF",
+      "font_size": 21,
+      "text_color": "#A13D43",
+      "bold": true
+    },
+    {
+      "id": "dnsign",
+      "label": "−1",
+      "x": 571,
+      "y": 468,
+      "w": 50,
+      "h": 25,
+      "kind": "text",
+      "fill": "#FFFFFF",
+      "font_size": 21,
+      "text_color": "#386899",
+      "bold": true
+    },
+    {
+      "id": "no-buy",
+      "label": "No",
+      "x": 797,
+      "y": 253,
+      "w": 34,
+      "h": 24,
+      "kind": "text",
+      "fill": "#FFFFFF",
+      "font_size": 17,
+      "text_color": "#282925"
+    },
+    {
+      "id": "no-sell",
+      "label": "No",
+      "x": 797,
+      "y": 379,
+      "w": 34,
+      "h": 24,
+      "kind": "text",
+      "fill": "#FFFFFF",
+      "font_size": 17,
+      "text_color": "#282925"
+    },
+    {
+      "id": "yes-buy",
+      "label": "Yes",
+      "x": 903,
+      "y": 126,
+      "w": 45,
+      "h": 25,
+      "kind": "text",
+      "fill": "#FFFFFF",
+      "font_size": 17,
+      "text_color": "#282925"
+    },
+    {
+      "id": "yes-sell",
+      "label": "Yes",
+      "x": 903,
+      "y": 469,
+      "w": 45,
+      "h": 25,
+      "kind": "text",
+      "fill": "#FFFFFF",
+      "font_size": 17,
+      "text_color": "#282925"
+    }
+  ],
+  "edges": [
+    {
+      "from": "forecast",
+      "to": "confidence",
+      "from_side": "right",
+      "to_side": "left",
+      "route": "straight"
+    },
+    {
+      "from": "confidence",
+      "to": "signal",
+      "from_side": "right",
+      "to_side": "left",
+      "route": "straight"
+    },
+    {
+      "from": "confidence",
+      "to": "weak",
+      "from_side": "bottom",
+      "to_side": "top",
+      "route": "straight"
+    },
+    {
+      "from": "signal",
+      "to": "upcheck",
+      "from_side": "top",
+      "to_side": "left",
+      "route": "elbow"
+    },
+    {
+      "from": "signal",
+      "to": "dncheck",
+      "from_side": "bottom",
+      "to_side": "left",
+      "route": "elbow"
+    },
+    {
+      "from": "upcheck",
+      "to": "hold",
+      "from_side": "bottom",
+      "to_side": "top",
+      "route": "straight"
+    },
+    {
+      "from": "dncheck",
+      "to": "hold",
+      "from_side": "top",
+      "to_side": "bottom",
+      "route": "straight"
+    },
+    {
+      "from": "upcheck",
+      "to": "buy",
+      "from_side": "right",
+      "to_side": "left",
+      "route": "straight"
+    },
+    {
+      "from": "dncheck",
+      "to": "sell",
+      "from_side": "right",
+      "to_side": "left",
+      "route": "straight"
+    }
+  ],
+  "frames": [],
+  "source_note": "2022 C | Team 2205329 | Figure 8 | PDF page 11. https://raw.githubusercontent.com/lhj-lhj/2022-MCM-ICM-Finalist/main/2022_02_22_%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B%E8%8E%B7%E5%A5%96%E8%AE%BA%E6%96%87.pdf#page=11"
+}

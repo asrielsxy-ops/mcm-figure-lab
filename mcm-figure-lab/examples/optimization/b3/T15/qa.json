@@ -1,0 +1,26 @@
+{
+  "original_crop_pixel_check": true,
+  "data_hash_verified": true,
+  "numeric_check": "四个独立纵标校准、226 个里程、904 个估读值；两组冲刺手起点均比同组计时赛专家高约 300 W 以上。",
+  "faithful": {
+    "width_mm": 160,
+    "raster_images": 0,
+    "all_fonts_embedded": true,
+    "all_text_inside_canvas": true,
+    "identical_replay_at_144_dpi": true,
+    "vector_paths": 49,
+    "sha256": "c05fd7d10662d9cbc849ebccd7bac7c08e9ce5e3831f9337dda61f5c9310dc5f"
+  },
+  "variant": {
+    "width_mm": 160,
+    "raster_images": 0,
+    "all_fonts_embedded": true,
+    "all_text_inside_canvas": true,
+    "identical_replay_at_144_dpi": true,
+    "vector_paths": 49,
+    "sha256": "bd72f4c47baa27c2087e9f9f6ee3f174ffd9469d852f1d8a9ebc90dcf5bf0500"
+  },
+  "reading": "起点估读，男、女冲刺手约 440、410 W，对应计时赛专家约 95、90 W。冲刺手在前 3 公里显著回落。图中读数反映该模型对此赛道的建议。",
+  "data_basis": "图 12 的四条原始曲线由内嵌栅格读取。按横轴五个 5 km 刻度及每幅自身的纵轴刻度校准；每隔 2 个像素取同色线中心，纵值取至 5 W。纵向 1 像素约 4.7–5.0 W，读数约有 5–10 W 图面误差，端点及陡变处可能更大。不能据此重建优化器逐步输出。",
+  "refinement": "总体按性别左右并排，每幅只放两条，便于对照同一性别的冲刺手和计时赛专家。两幅统一距离、功率标尺；轴注明公里与瓦特，颜色对应原稿。"
+}

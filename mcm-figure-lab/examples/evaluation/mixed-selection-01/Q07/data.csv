@@ -1,0 +1,13 @@
+fold,verified_status,assigned_status,number_of_images
+1,negative,negative,1059
+1,negative,positive,0
+1,positive,negative,3
+1,positive,positive,134
+2,negative,negative,1058
+2,negative,positive,4
+2,positive,negative,2
+2,positive,positive,132
+3,negative,negative,1050
+3,negative,positive,2
+3,positive,negative,4
+3,positive,positive,140

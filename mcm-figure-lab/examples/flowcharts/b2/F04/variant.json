@@ -1,0 +1,331 @@
+{
+  "canvas": {
+    "width": 1100,
+    "height": 660
+  },
+  "font_family": "Arial",
+  "font_size": 22,
+  "colors": {
+    "node": "#FFFFFF",
+    "border": "#376E9D",
+    "text": "#173C56",
+    "edge": "#376E9D"
+  },
+  "nodes": [
+    {
+      "id": "evaluate",
+      "label": "Assess staff\ncapabilities",
+      "x": 24,
+      "y": 335,
+      "w": 176,
+      "h": 88,
+      "kind": "round",
+      "fill": "#D5E9FA",
+      "font_size": 23,
+      "bold": true,
+      "border": "#376E9D",
+      "line_width": 1.8
+    },
+    {
+      "id": "shortage",
+      "label": "Skill gap?",
+      "x": 257,
+      "y": 317,
+      "w": 154,
+      "h": 124,
+      "kind": "diamond",
+      "fill": "#D5E9FA",
+      "font_size": 22,
+      "bold": true,
+      "border": "#376E9D",
+      "line_width": 1.8
+    },
+    {
+      "id": "estimate",
+      "label": "Size the\nskill gap",
+      "x": 470,
+      "y": 335,
+      "w": 156,
+      "h": 88,
+      "kind": "round",
+      "fill": "#D5E9FA",
+      "font_size": 23,
+      "bold": true,
+      "border": "#376E9D",
+      "line_width": 1.8
+    },
+    {
+      "id": "contract",
+      "label": "Contract hire",
+      "x": 718,
+      "y": 263,
+      "w": 185,
+      "h": 76,
+      "kind": "round",
+      "fill": "#F8DFB8",
+      "font_size": 22,
+      "bold": true,
+      "border": "#A26522",
+      "line_width": 1.8
+    },
+    {
+      "id": "hire",
+      "label": "Direct hire",
+      "x": 718,
+      "y": 427,
+      "w": 185,
+      "h": 76,
+      "kind": "round",
+      "fill": "#F8DFB8",
+      "font_size": 22,
+      "bold": true,
+      "border": "#A26522",
+      "line_width": 1.8
+    },
+    {
+      "id": "review",
+      "label": "Recalculate\nthe skill gap",
+      "x": 665,
+      "y": 124,
+      "w": 213,
+      "h": 81,
+      "kind": "round",
+      "fill": "#D5E9FA",
+      "font_size": 23,
+      "bold": true,
+      "border": "#376E9D",
+      "line_width": 1.8
+    },
+    {
+      "id": "optimal",
+      "label": "Optimal?",
+      "x": 231,
+      "y": 107,
+      "w": 206,
+      "h": 116,
+      "kind": "diamond",
+      "fill": "#D5E9FA",
+      "font_size": 20,
+      "bold": true,
+      "border": "#376E9D",
+      "line_width": 1.8
+    },
+    {
+      "id": "gap-yes",
+      "label": "Yes",
+      "x": 417,
+      "y": 343,
+      "w": 49,
+      "h": 30,
+      "kind": "text",
+      "fill": "#FFFFFF",
+      "font_size": 18,
+      "text_color": "#376E9D",
+      "bold": true
+    },
+    {
+      "id": "return-no",
+      "label": "No",
+      "x": 115,
+      "y": 182,
+      "w": 49,
+      "h": 29,
+      "kind": "text",
+      "fill": "#FFFFFF",
+      "font_size": 18,
+      "text_color": "#376E9D",
+      "bold": true
+    },
+    {
+      "id": "urgent",
+      "label": "Short-term need",
+      "x": 703,
+      "y": 222,
+      "w": 216,
+      "h": 31,
+      "kind": "text",
+      "fill": "#FFFFFF",
+      "font_size": 20,
+      "text_color": "#A26522"
+    },
+    {
+      "id": "long",
+      "label": "Long-term need",
+      "x": 703,
+      "y": 516,
+      "w": 216,
+      "h": 30,
+      "kind": "text",
+      "fill": "#FFFFFF",
+      "font_size": 20,
+      "text_color": "#A26522"
+    },
+    {
+      "id": "return-lower",
+      "label": "",
+      "x": 993,
+      "y": 464.0,
+      "w": 2,
+      "h": 2,
+      "kind": "rect",
+      "fill": "#376E9D",
+      "font_size": 4,
+      "border": "#376E9D",
+      "line_width": 0.1
+    },
+    {
+      "id": "return-upper",
+      "label": "",
+      "x": 993,
+      "y": 300.0,
+      "w": 2,
+      "h": 2,
+      "kind": "rect",
+      "fill": "#376E9D",
+      "font_size": 4,
+      "border": "#376E9D",
+      "line_width": 0.1
+    },
+    {
+      "id": "return-turn",
+      "label": "",
+      "x": 993,
+      "y": 163.5,
+      "w": 2,
+      "h": 2,
+      "kind": "rect",
+      "fill": "#376E9D",
+      "font_size": 4,
+      "border": "#376E9D",
+      "line_width": 0.1
+    },
+    {
+      "id": "loop-turn",
+      "label": "",
+      "x": 111.0,
+      "y": 164.0,
+      "w": 2,
+      "h": 2,
+      "kind": "rect",
+      "fill": "#376E9D",
+      "font_size": 4,
+      "border": "#376E9D",
+      "line_width": 0.1
+    }
+  ],
+  "edges": [
+    {
+      "from": "evaluate",
+      "to": "shortage",
+      "from_side": "right",
+      "to_side": "left",
+      "route": "straight"
+    },
+    {
+      "from": "shortage",
+      "to": "estimate",
+      "from_side": "right",
+      "to_side": "left",
+      "route": "straight"
+    },
+    {
+      "from": "estimate",
+      "to": "contract",
+      "from_side": "right",
+      "to_side": "left",
+      "route": "elbow",
+      "color": "#A26522"
+    },
+    {
+      "from": "estimate",
+      "to": "hire",
+      "from_side": "right",
+      "to_side": "left",
+      "route": "elbow",
+      "color": "#A26522"
+    },
+    {
+      "from": "hire",
+      "to": "return-lower",
+      "from_side": "right",
+      "to_side": "left",
+      "route": "straight",
+      "arrow": false,
+      "color": "#376E9D"
+    },
+    {
+      "from": "contract",
+      "to": "return-upper",
+      "from_side": "right",
+      "to_side": "left",
+      "route": "straight",
+      "arrow": false,
+      "color": "#376E9D"
+    },
+    {
+      "from": "return-lower",
+      "to": "return-upper",
+      "from_side": "top",
+      "to_side": "bottom",
+      "route": "straight",
+      "arrow": false,
+      "color": "#376E9D"
+    },
+    {
+      "from": "return-upper",
+      "to": "return-turn",
+      "from_side": "top",
+      "to_side": "bottom",
+      "route": "straight",
+      "arrow": false,
+      "color": "#376E9D"
+    },
+    {
+      "from": "return-turn",
+      "to": "review",
+      "from_side": "left",
+      "to_side": "right",
+      "route": "straight",
+      "color": "#376E9D"
+    },
+    {
+      "from": "review",
+      "to": "optimal",
+      "from_side": "left",
+      "to_side": "right",
+      "route": "straight",
+      "color": "#376E9D"
+    },
+    {
+      "from": "optimal",
+      "to": "loop-turn",
+      "from_side": "left",
+      "to_side": "right",
+      "route": "straight",
+      "arrow": false,
+      "color": "#376E9D"
+    },
+    {
+      "from": "loop-turn",
+      "to": "evaluate",
+      "from_side": "bottom",
+      "to_side": "top",
+      "route": "straight",
+      "color": "#376E9D"
+    }
+  ],
+  "frames": [
+    {
+      "name": "Hiring options",
+      "x": 687,
+      "y": 212,
+      "w": 246,
+      "h": 345,
+      "fill": "#FFFAF1",
+      "kind": "round",
+      "border": "",
+      "dash": false
+    }
+  ],
+  "source_note": "2022 D | Team 2208928 | Figure 4 | PDF page 13. https://reformship.github.io/pages/3competition/4mcm/MCM%20Outstanding/2022/D/2208928.pdf#page=13"
+}

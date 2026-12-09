@@ -1,0 +1,37 @@
+{
+  "0.26": {
+    "visible": 141,
+    "range_pixels": [
+      91,
+      717
+    ]
+  },
+  "0.28": {
+    "visible": 109,
+    "range_pixels": [
+      100,
+      725
+    ]
+  },
+  "0.3": {
+    "visible": 123,
+    "range_pixels": [
+      109,
+      736
+    ]
+  },
+  "0.32": {
+    "visible": 126,
+    "range_pixels": [
+      117,
+      743
+    ]
+  },
+  "0.34": {
+    "visible": 143,
+    "range_pixels": [
+      126,
+      753
+    ]
+  }
+}

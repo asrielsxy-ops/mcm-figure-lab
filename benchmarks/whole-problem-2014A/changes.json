@@ -1,0 +1,92 @@
+{
+  "sealed_plan_sha256": "3eb0a092ec59825dc8f321d83029fae17b11eedeea4ee21b706051c859b9b0f7",
+  "publication_plan_sha256": "014733a6db59037d67cd4f6ea98693f6f9db6357003ed1a20e08f79ff788f563",
+  "reproduction_command": "python F01/draw.py input F01",
+  "other_ids": [
+    "F02",
+    "F03"
+  ],
+  "renderer": "freeway_figures.py",
+  "dependencies": [
+    "Python",
+    "pandas",
+    "numpy",
+    "scipy",
+    "matplotlib"
+  ],
+  "qa": "逐图从独立临时工作目录使用附带输入重绘。重绘的 PNG、作图 CSV 与图注逐字节验证通过。三份作图 CSV 共 72 行，分别与封存版本逐字节相同。逐图检查 PDF 文字范围与 170 mm 版宽，视检图二人工控制行刻度及下方间距。",
+  "figures": [
+    {
+      "figure": "F01",
+      "change": "图注明示流量出自人工控制下的三个设定模拟密度。图内原有文字没有 Observed，PDF 和 PNG 与封存稿逐字节相同。中文计划与正文提要同步澄清模拟口径。",
+      "changed": [
+        "caption.md"
+      ],
+      "byte_identical": [
+        "chart.pdf",
+        "chart.png",
+        "draw.py",
+        "plotted.csv"
+      ],
+      "plotted_csv_sha256": "1f5af13cf657dc366b4e19a4165e768e94326c45d2f9105375c63ddf3a982576",
+      "pdf_sha256": "59302c4df99fbb226488b2c3e3475edde84b92b277025782340861606f821e53",
+      "added_pdf_text": [],
+      "removed_pdf_text": [],
+      "changed_png_pixel_bounds": null
+    },
+    {
+      "figure": "F02",
+      "change": "人工控制行补齐三组横轴数值刻度。英文图注明确密度 36 的四个流量政策差区间均包含零；判断等价需预设等价界值并作相应检验。",
+      "changed": [
+        "caption.md",
+        "chart.pdf",
+        "chart.png"
+      ],
+      "byte_identical": [
+        "draw.py",
+        "plotted.csv"
+      ],
+      "plotted_csv_sha256": "e9370f37a6179301616ba9751100e726e8d217b6bd40ce8400d20ee461b7ac1c",
+      "pdf_sha256": "533971359258e4b6dfd71bea9c58254adc6d5f804ee963d771d76f96d931f719",
+      "added_pdf_text": [
+        "−100",
+        "−50",
+        "0",
+        "50",
+        "−25",
+        "0",
+        "25",
+        "50",
+        "75",
+        "−30",
+        "−20",
+        "−10",
+        "0"
+      ],
+      "removed_pdf_text": [],
+      "changed_png_pixel_bounds": [
+        187,
+        529,
+        1607,
+        550
+      ]
+    },
+    {
+      "figure": "F03",
+      "change": "独立图目录完整复制封存稿，图面、图注、作图数据及入口脚本的 SHA-256 全部一致。",
+      "changed": [],
+      "byte_identical": [
+        "caption.md",
+        "chart.pdf",
+        "chart.png",
+        "draw.py",
+        "plotted.csv"
+      ],
+      "plotted_csv_sha256": "5bad0ec69032d589931c9d94f6f09163ee9afce80ae1676c9f39bc126c4a9fc8",
+      "pdf_sha256": "6030ff62161b3d0f71e46f32717698fd1c3c7f5ded63255a4e5137cc09429d4b",
+      "added_pdf_text": [],
+      "removed_pdf_text": [],
+      "changed_png_pixel_bounds": null
+    }
+  ]
+}

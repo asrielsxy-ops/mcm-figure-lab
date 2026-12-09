@@ -1,0 +1,49 @@
+{
+  "total_candidates": 68,
+  "triplets": 136,
+  "numeric_readings": 408,
+  "condition_sizes": {
+    "max_depth": 13,
+    "max_features": 20,
+    "max_samples": 20,
+    "n_estimators": 15
+  },
+  "upper_bounds_under_translucent_legend": [
+    "max_features 45",
+    "max_features 55",
+    "max_features 60",
+    "max_features 65",
+    "max_features 70",
+    "max_features 75",
+    "max_features 80",
+    "max_samples 200",
+    "max_samples 210",
+    "max_samples 220",
+    "max_samples 230",
+    "max_samples 240",
+    "max_samples 250",
+    "max_samples 260",
+    "max_samples 270"
+  ],
+  "bounds_definition": "unspecified",
+  "check_all_low_mean_high_order": true,
+  "faithful": {
+    "width_mm": 160.0,
+    "vector_paths": 237,
+    "raster_images": 0,
+    "all_fonts_embedded": true,
+    "all_words_inside": true,
+    "replay_identical_at_144dpi": true,
+    "original_pixel_crop_verified": true
+  },
+  "variant": {
+    "width_mm": 160.0,
+    "height_mm": 146,
+    "vector_paths": 116,
+    "raster_images": 0,
+    "all_fonts_embedded": true,
+    "all_words_inside": true,
+    "verified_source_data_sha256": "67457cad5f871459f1e79d7ece81d4828326de3a33e451ebd0484023f51697e6",
+    "replay_identical_at_144dpi": true
+  }
+}

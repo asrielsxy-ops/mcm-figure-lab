@@ -1,0 +1,79 @@
+{
+  "power_plateaus": 39,
+  "passing_intervals_km": [
+    [
+      5.0,
+      10.0
+    ],
+    [
+      15.9,
+      18.0
+    ],
+    [
+      27.5,
+      32.0
+    ],
+    [
+      37.0,
+      40.0
+    ]
+  ],
+  "sprinter_w_at_peaks": [
+    531,
+    531,
+    500,
+    500
+  ],
+  "pixel_centers": [
+    300,
+    389,
+    489,
+    660,
+    752,
+    813,
+    880,
+    999,
+    1099,
+    1200,
+    1400,
+    1498,
+    1640
+  ],
+  "pixel_boundaries": [
+    250,
+    364,
+    414,
+    579,
+    738,
+    777,
+    844,
+    976,
+    1042,
+    1158,
+    1306,
+    1472,
+    1571,
+    1711
+  ],
+  "faithful": {
+    "width_mm": 160.0,
+    "vector_paths": 31,
+    "embedded_fonts": [
+      "BJADUS+TimesNewRomanPSMT"
+    ],
+    "all_text_inside": true,
+    "bitmap_images": 0,
+    "replay_identical_pixels_at_129dpi": true
+  },
+  "variant": {
+    "width_mm": 160.0,
+    "vector_paths": 32,
+    "embedded_fonts": [
+      "DEVQSM+TimesNewRomanPSMT",
+      "RQQYDT+TimesNewRomanPSMT"
+    ],
+    "all_text_inside": true,
+    "bitmap_images": 0,
+    "replay_identical_pixels_at_129dpi": true
+  }
+}

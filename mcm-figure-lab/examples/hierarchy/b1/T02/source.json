@@ -1,0 +1,20 @@
+{
+  "year": 2022,
+  "problem": "B",
+  "team": "2207864",
+  "award": "O",
+  "figure": "4",
+  "pdf_page": 5,
+  "source_url": "https://reformship.github.io/pages/3competition/4mcm/MCM%20Outstanding/2022/B/2207864.pdf",
+  "official_url": "https://www.contest.comap.org/undergraduate/contests/mcm/contests/2022/results/2022_MCM_Problem_B_results.pdf#page=2",
+  "award_page": 2,
+  "task_url": "https://www.comap.org/membership/member-resources/item/water-and-hydroelectric-power-sharing",
+  "question_zh": "五州用水分为哪三类？农业用水最多的州贡献了农业总量的多少？",
+  "data_basis_zh": "同页表2有五州、三种用途共15个吨/日值，先合计再求份额。原稿图4整数标签为15%、9%、76%；表值计算为14.82%、8.63%、76.55%。农业内加州为49.50%。人口列不计入水量。",
+  "figure_type_zh": "用途构成与农业子组的州别份额",
+  "caption": "Proportion of water consumption",
+  "source_pdf_sha256": "05b0d2c3187a908416826363edfd36a76f9e4aa99c88a9f9bb89d4ec8c307676",
+  "award_pdf_sha256": "b1b864d3a7e2cd26d900d79e95b1ab72959d320b9a626fe0c97b1e5d1d560a56",
+  "original_crop_sha256": "b58ba4b5127cad39fb5b2fd734fd6581c4f012b67a75073bbf5a126272c32436",
+  "prior_exposure": "本组新增训练图号"
+}

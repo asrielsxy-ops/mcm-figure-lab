@@ -1,0 +1,335 @@
+{
+  "canvas": {
+    "width": 1100,
+    "height": 660
+  },
+  "font_family": "Arial",
+  "colors": {
+    "edge": "#605447",
+    "frame": "#CCBEA7"
+  },
+  "frames": [
+    {
+      "name": "Tread 1",
+      "x": 20,
+      "y": 288,
+      "w": 260,
+      "h": 302,
+      "fill": "#F2EBDF",
+      "border": "#CCBEA7",
+      "dash": false
+    },
+    {
+      "name": "Tread 2",
+      "x": 280,
+      "y": 238,
+      "w": 265,
+      "h": 352,
+      "fill": "#F5EFE4",
+      "border": "#CCBEA7",
+      "dash": false
+    },
+    {
+      "name": "Tread 3",
+      "x": 545,
+      "y": 188,
+      "w": 265,
+      "h": 402,
+      "fill": "#EEE9DD",
+      "border": "#CCBEA7",
+      "dash": false
+    },
+    {
+      "name": "Tread 4",
+      "x": 810,
+      "y": 138,
+      "w": 270,
+      "h": 452,
+      "fill": "#F2EBDD",
+      "border": "#CCBEA7",
+      "dash": false
+    }
+  ],
+  "nodes": [
+    {
+      "id": "tread0",
+      "label": "",
+      "x": 21,
+      "y": 289,
+      "w": 258,
+      "h": 7,
+      "kind": "rect",
+      "fill": "#CF8A45",
+      "border": "#CF8A45",
+      "line_width": 0.1
+    },
+    {
+      "id": "tread1",
+      "label": "",
+      "x": 281,
+      "y": 239,
+      "w": 263,
+      "h": 7,
+      "kind": "rect",
+      "fill": "#D29555",
+      "border": "#D29555",
+      "line_width": 0.1
+    },
+    {
+      "id": "tread2",
+      "label": "",
+      "x": 546,
+      "y": 189,
+      "w": 263,
+      "h": 7,
+      "kind": "rect",
+      "fill": "#6C918B",
+      "border": "#6C918B",
+      "line_width": 0.1
+    },
+    {
+      "id": "tread3",
+      "label": "",
+      "x": 811,
+      "y": 139,
+      "w": 268,
+      "h": 7,
+      "kind": "rect",
+      "fill": "#5E8983",
+      "border": "#5E8983",
+      "line_width": 0.1
+    },
+    {
+      "id": "wear",
+      "label": "Stone-step wear model",
+      "x": 350,
+      "y": 34,
+      "w": 330,
+      "h": 73,
+      "kind": "round",
+      "fill": "#403B34",
+      "border": "#403B34",
+      "text_color": "#FFFFFF",
+      "bold": true,
+      "font_size": 23
+    },
+    {
+      "id": "q4",
+      "label": "Q4   Match to\nhistorical records",
+      "x": 763,
+      "y": 34,
+      "w": 295,
+      "h": 73,
+      "kind": "rect",
+      "fill": "#FFFDF9",
+      "border": "#A79B89",
+      "text_color": "#372F28",
+      "font_size": 21
+    },
+    {
+      "id": "single",
+      "label": "Wear per\nfootfall",
+      "x": 39,
+      "y": 317,
+      "w": 221,
+      "h": 73,
+      "kind": "round",
+      "fill": "#945224",
+      "border": "#945224",
+      "text_color": "#FFFFFF",
+      "bold": true,
+      "font_size": 23
+    },
+    {
+      "id": "q1",
+      "label": "Q1   Frequency\nof stair use",
+      "x": 39,
+      "y": 450,
+      "w": 221,
+      "h": 72,
+      "kind": "rect",
+      "fill": "#FFFDF9",
+      "border": "#A79B89",
+      "text_color": "#372F28",
+      "font_size": 21
+    },
+    {
+      "id": "foot",
+      "label": "Footfall probability",
+      "x": 298,
+      "y": 267,
+      "w": 228,
+      "h": 73,
+      "kind": "round",
+      "fill": "#945224",
+      "border": "#945224",
+      "text_color": "#FFFFFF",
+      "bold": true,
+      "font_size": 23
+    },
+    {
+      "id": "q23",
+      "label": "Q2–3   Direction\nand group size",
+      "x": 298,
+      "y": 395,
+      "w": 228,
+      "h": 72,
+      "kind": "rect",
+      "fill": "#FFFDF9",
+      "border": "#A79B89",
+      "text_color": "#372F28",
+      "font_size": 21
+    },
+    {
+      "id": "archie",
+      "label": "Archie’s law",
+      "x": 568,
+      "y": 217,
+      "w": 215,
+      "h": 73,
+      "kind": "round",
+      "fill": "#3A6762",
+      "border": "#3A6762",
+      "text_color": "#FFFFFF",
+      "bold": true,
+      "font_size": 23
+    },
+    {
+      "id": "q56",
+      "label": "Q5–6   Age\nand repairs",
+      "x": 568,
+      "y": 344,
+      "w": 215,
+      "h": 72,
+      "kind": "rect",
+      "fill": "#FFFDF9",
+      "border": "#A79B89",
+      "text_color": "#372F28",
+      "font_size": 21
+    },
+    {
+      "id": "archard",
+      "label": "Archard’s theory",
+      "x": 833,
+      "y": 167,
+      "w": 223,
+      "h": 73,
+      "kind": "round",
+      "fill": "#3A6762",
+      "border": "#3A6762",
+      "text_color": "#FFFFFF",
+      "bold": true,
+      "font_size": 23
+    },
+    {
+      "id": "q7",
+      "label": "Q7   Material\nprovenance",
+      "x": 833,
+      "y": 294,
+      "w": 223,
+      "h": 72,
+      "kind": "rect",
+      "fill": "#FFFDF9",
+      "border": "#A79B89",
+      "text_color": "#372F28",
+      "font_size": 21
+    },
+    {
+      "id": "q8",
+      "label": "Q8   Short, heavy use\nor prolonged, light use?",
+      "x": 432,
+      "y": 491,
+      "w": 231,
+      "h": 80,
+      "kind": "rect",
+      "fill": "#FFFDF9",
+      "border": "#A79B89",
+      "text_color": "#372F28",
+      "font_size": 21
+    }
+  ],
+  "edges": [
+    {
+      "from": "wear",
+      "to": "q4",
+      "from_side": "right",
+      "to_side": "left",
+      "route": "straight"
+    },
+    {
+      "from": "wear",
+      "to": "single",
+      "from_side": "bottom",
+      "to_side": "top",
+      "route": "straight"
+    },
+    {
+      "from": "wear",
+      "to": "foot",
+      "from_side": "bottom",
+      "to_side": "top",
+      "route": "straight"
+    },
+    {
+      "from": "wear",
+      "to": "archie",
+      "from_side": "bottom",
+      "to_side": "top",
+      "route": "straight",
+      "arrow": false
+    },
+    {
+      "from": "wear",
+      "to": "archard",
+      "from_side": "bottom",
+      "to_side": "top",
+      "route": "straight",
+      "arrow": false
+    },
+    {
+      "from": "single",
+      "to": "q1",
+      "from_side": "bottom",
+      "to_side": "top",
+      "route": "straight"
+    },
+    {
+      "from": "foot",
+      "to": "q23",
+      "from_side": "bottom",
+      "to_side": "top",
+      "route": "straight"
+    },
+    {
+      "from": "archie",
+      "to": "q56",
+      "from_side": "bottom",
+      "to_side": "top",
+      "route": "straight"
+    },
+    {
+      "from": "archard",
+      "to": "q7",
+      "from_side": "bottom",
+      "to_side": "top",
+      "route": "straight"
+    },
+    {
+      "from": "foot",
+      "to": "q8",
+      "from_side": "right",
+      "to_side": "top",
+      "route": "straight",
+      "width": 2.4
+    },
+    {
+      "from": "archie",
+      "to": "q8",
+      "from_side": "left",
+      "to_side": "top",
+      "route": "straight",
+      "width": 2.4
+    }
+  ],
+  "source_note": "English node labels follow §1.2–1.3 and Figure 2 of team 2524491."
+}

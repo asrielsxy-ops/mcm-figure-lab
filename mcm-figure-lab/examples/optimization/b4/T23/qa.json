@@ -1,0 +1,39 @@
+{
+  "absolute_change_min": 54.187,
+  "relative_reduction_pct": 38.6589,
+  "before_share_of_sum_pct": 61.98,
+  "independent_text_checks": [
+    "140.167",
+    "85.98",
+    "38%",
+    "62%"
+  ],
+  "shares_of_combined_time_rounded": [
+    62,
+    38
+  ],
+  "semantic_palette": {
+    "Before optimization": "#8DBBFF",
+    "After optimization": "#FDCDA2"
+  },
+  "pdf_checks": {
+    "faithful": {
+      "vector_paths": 28,
+      "all_fonts_embedded": true,
+      "width_mm": 160.0,
+      "text_within_page": true,
+      "standalone_rerender_pixels_equal": true,
+      "text_words": 34,
+      "raster_images": 0
+    },
+    "variant": {
+      "width_mm": 160.0,
+      "all_fonts_embedded": true,
+      "text_within_page": true,
+      "vector_paths": 28,
+      "text_words": 34,
+      "raster_images": 0,
+      "feedback": "定稿采用忠实版。左柱给出两项平均时长，右饼保留原稿的两项占比；饼中 38% 以两项时长之和为分母，原流程的相对降幅约为 38.7%。"
+    }
+  }
+}

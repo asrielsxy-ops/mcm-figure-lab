@@ -1,0 +1,20 @@
+{
+  "original_crop_byte_equal": true,
+  "native_size_px": [
+    840,
+    630
+  ],
+  "faithful_paths_without_bitmaps": true,
+  "faithful_font_embedded": true,
+  "blue_stroke_bidirectional_95th_percentile_distance_px": 1.0,
+  "blue_stroke_bidirectional_max_distance_px": 2.236,
+  "data_check": {
+    "iteration_1_20_100_estimates_s": [
+      6146,
+      4830,
+      4326
+    ],
+    "first_iteration_within_4_s_of_final": 40,
+    "reported_unit": "s"
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "year_count": 61,
+  "values_per_year": 2,
+  "boundary_year": 2023,
+  "2023_readings": {
+    "point2_left": 0.83,
+    "point28_right": 59.99
+  },
+  "2072_readings": {
+    "point2_left": 3.233,
+    "point28_right": 95.88
+  },
+  "2073_readings": {
+    "point2_left": 3.235,
+    "point28_right": 91.46
+  },
+  "reading_precision_note": "CSV carries calibration digits; image resolution is about 0.031 left-axis or 0.171 right-axis units per pixel. Occluded early-time symbols are less certain.",
+  "redraw": {
+    "paths": 130,
+    "embedded_fonts": [
+      "Times New Roman Bold",
+      "Times New Roman Regular"
+    ],
+    "text_labels": 27,
+    "raster_objects": 0
+  },
+  "variant": {
+    "paths": 131,
+    "embedded_fonts": [
+      "Times New Roman Bold",
+      "Times New Roman Regular"
+    ],
+    "text_labels": 27,
+    "raster_objects": 0
+  },
+  "trial_changed_bbox_native_px": [
+    966,
+    177,
+    976,
+    188
+  ],
+  "forecast_series_ink_distance_px": {
+    "2": {
+      "p95": [
+        1.0,
+        1.0
+      ],
+      "p99": [
+        1.0,
+        3.0
+      ]
+    },
+    "28": {
+      "p95": [
+        1.0,
+        1.0
+      ],
+      "p99": [
+        1.0,
+        2.0
+      ]
+    }
+  },
+  "ink_distance_method": "Native 1099 x 386 px, x=352..972, y=50..240. Two-way nearest same-hue pixel distance ordered [source to redraw, redraw to source], per chromatic thresholds in validate.py. Excludes the early region with overlapping marks."
+}

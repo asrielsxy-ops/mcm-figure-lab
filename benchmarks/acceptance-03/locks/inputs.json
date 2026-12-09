@@ -1,0 +1,123 @@
+{
+  "utc": "2026-12-09T04:46:41.695159+00:00",
+  "protocol": "9b7d58df036632c47489145a233f66cd28c8b8467f04f806df0045d38ddab07f",
+  "cases": {
+    "Q01": {
+      "whole": "2016 A",
+      "team": "46830",
+      "figure": "11",
+      "inputs": {
+        "data.csv": "9c3ec95207466a044184ac2a3ddabee3850ec5d9685b5c572ff3195edbed58c2",
+        "prompt.md": "05eab0baf642bc7bbd7138087d43757d6f9628a8732b5df7ef39f7fd8a3d4210",
+        "samples.csv": "0f2a2b04876abd1b725c46144078238b446d295f1396e89d4974d2645ed0f091"
+      },
+      "key": {
+        "evidence.json": "b8dfb1ed4a42e20d52603090597cc3d52de4a10658b86d6d565fad5d3721da72",
+        "meta.json": "294484ad4aba43760877d8ee5966a71f74126229cb3d3d4f03dcf0f3e3965d21",
+        "original.png": "85ec81e005d6ae8b86caa1f2be6a1bac9d12c838db3e2c77b636d3aae70c31ea"
+      }
+    },
+    "Q02": {
+      "whole": "2016 E",
+      "team": "52831",
+      "figure": "5",
+      "inputs": {
+        "data.csv": "84e6d4b664aaf16c8fe9e6e6998a2c7e2bdf6ed071da6f6bbf387ae3ca2f854d",
+        "endpoints.csv": "e01d5f9616de21ff16b3dfd6ecb1191445c6ad2466f329b4965f8d5feebbd2f1",
+        "prompt.md": "be497909372551a2cd2e87324a17fd974edd52a66f1f2d7a109928afd05a6eae"
+      },
+      "key": {
+        "evidence.json": "c66b77f7c73af55a63fa2ca5288b8cc98643701a750ba71e7608c5fec644dcb5",
+        "meta.json": "62e4c682138973007199ea1fed58acaf1c19dc2403479a813f3d36330704fe8e",
+        "original.png": "02fd5b27c27a27698b176dc6d957c11ca00c260f1296906b2b98f2765e8dc3f7"
+      }
+    },
+    "Q03": {
+      "whole": "2016 C",
+      "team": "47823",
+      "figure": "4",
+      "inputs": {
+        "data.csv": "6189e274492089a7e3cd6cd3bf1b56d09e497ef2f15115c87879e7825862ab0c",
+        "prompt.md": "c730492a2ab469a631102956cebfd4f2772f9bf13081f9de388ecdee8a60a6c5"
+      },
+      "key": {
+        "evidence.json": "140b0cbfa6a94eb960b7daeb55ca08226d7e64f8fdaf019e55ff2ed0cc574b9e",
+        "meta.json": "adfaf247df9deedf51f9452a7f2834d7342cddcd5575d808d299cd113d942cdd",
+        "original-labels.txt": "0c1c55ce68b3f1028b5beaeda0d06e16b96e09ee82a61c2af0bae0d34ca518a3",
+        "original.png": "f3418ed0cca32ed72104751e8f5afddf33cc315096583df3f206e98debb6ac0b"
+      }
+    },
+    "Q04": {
+      "whole": "2017 E",
+      "team": "68242",
+      "figure": "6",
+      "inputs": {
+        "data.csv": "af31ebbe97670b177601c702da0de2787c1278a7388f28d3d282c9f38c7a4dfe",
+        "prompt.md": "b2b51b549dbe2d05dd192400835ea45e20fa75f2c69018c7db51f5933646a903"
+      },
+      "key": {
+        "evidence.json": "b5a4098b89b3a1ebb158a0ac9b2bdc12cf40fe6019f663903a31a9532e55b2ac",
+        "meta.json": "7490a98e66e5eed701a601090117d10de941db1c8708f1b8c21907f3b8eca7f2",
+        "original.png": "bb002f681ef18fdffe4ab7f0b8293af259fd654f262372d888e36243f418dbd0"
+      }
+    },
+    "Q05": {
+      "whole": "2016 A",
+      "team": "44398",
+      "figure": "17",
+      "inputs": {
+        "data.csv": "9b9e190fa620fa323a3482a99a43196cbd361cd2440730c992867fb15b7abc38",
+        "prompt.md": "cb4bf779b008139c86acbc5f42eeb92fca6804cb5f15c3d437a66b18336ea339"
+      },
+      "key": {
+        "evidence.json": "ca04e627caa20cf5377205b16a2cce437842fc913eea7a739f9b9648ba6566b6",
+        "meta.json": "a7f270876c17d06d7b63857432955eb2cb8b7ca1818e131310c5fa920417fa14",
+        "original.png": "383b1eab8ac2e8104919b93e6c479250a31ca0b1b924f0c2e1d81658cece6a81"
+      }
+    },
+    "Q06": {
+      "whole": "2016 E",
+      "team": "53494",
+      "figure": "§2.2B（未编号）",
+      "inputs": {
+        "data.csv": "4d85cc5cc79460456375a7b174ff295c2d03f70cac3acf33846ed4293a81896c",
+        "prompt.md": "9028ddfc29266d802265de61480e71b9ba37a97f782611331896cbf7c4d734e8"
+      },
+      "key": {
+        "evidence.json": "7da1de553d933cfe255659b4bde6a7d2648fab6f3375aec439866375710af43a",
+        "meta.json": "d44f651e934c59b1bab4ffb525afc6a4ad9c4e339eff9a95ad93d094baccf880",
+        "original-labels.txt": "69706cf90ee07710dfea6860560bfae31f17cac5e8d747f30caf9f906805077d",
+        "original.png": "d7038fa5ef3a5ae2bff4252bcf8fab25e72ef853d7638df0c2e58ab9be3c8641"
+      }
+    },
+    "Q07": {
+      "whole": "2016 C",
+      "team": "50193",
+      "figure": "4",
+      "inputs": {
+        "data.csv": "2f3f48411c59dbadd8fa8daf7be32047205851c72851c4332b4a96d348a6a702",
+        "prompt.md": "f2a7aba0fd8f7110d50f145f79014af7dd9b525aaa1cb49db90a3858d3fea672"
+      },
+      "key": {
+        "evidence.json": "8990fb55880b344e5ba47a05256a32286e5f8d109528e07cb65d91b2d6efe01b",
+        "meta.json": "5eae553b61c774ae2bc92bcd6493f6f7cbacbdff2c8d431624c96d406695b12d",
+        "original.png": "ff74a563f6f37b41db4b17561aff2010c5c602b2d089b9a90148df9be8c48883"
+      }
+    },
+    "Q08": {
+      "whole": "2017 E",
+      "team": "61502",
+      "figure": "3.1",
+      "inputs": {
+        "data.csv": "25f26e62f5560911bcb704f059ac35beb4ee9f0013e3d9969d8bc5d1df9763a6",
+        "prompt.md": "cc55e782d9d522c58187d23f343d24609ef4ad5ab49ee242afab778f0d1a3eeb",
+        "reported.csv": "a77f7536d80af319f8c333a6520bf0ae1a8695680c5772794d5b4e7102bc735e"
+      },
+      "key": {
+        "evidence.json": "368fd683f757402a08972bfd813ca000e3988bb07a43e118d10e35bfd3ea0627",
+        "meta.json": "9196e2d4a45f62d99fe9f1b494002e1447e78f1b5761e60d585597af27c31d5c",
+        "original.png": "be7a420c19bd6c77e44e1110307c95c4f4f4a42be6b317324a015d3562854736"
+      }
+    }
+  }
+}

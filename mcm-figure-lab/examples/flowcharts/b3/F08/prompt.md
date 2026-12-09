@@ -1,0 +1,1 @@
+Trace carbon through a forest and its harvested wood products. Show forest uptake and respiration, losses during production, and the distinct routes through durable products or fuel. Choose a physical stock-and-flow diagram, keeping carbon transfers and atmospheric exchange visually distinct.

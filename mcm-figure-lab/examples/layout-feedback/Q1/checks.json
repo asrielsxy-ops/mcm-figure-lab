@@ -1,0 +1,43 @@
+{
+  "design": "原图左右并排，保留比特币居左黑线、黄金居右红线；同一日历范围、独立纵轴、两幅浅灰紫绘图区和可辨的四边框。标出实际报价最高点。",
+  "plot_background": "#EAEAF2",
+  "grid": "white",
+  "layout": "1 × 2",
+  "data_condition": "按日历保留缺报价日，黄金缺值用 NaN 断开，不以前值填充。",
+  "observed_peaks": {
+    "Bitcoin": [
+      "2021-04-14",
+      63554.44
+    ],
+    "Gold": [
+      "2020-08-06",
+      2067.15
+    ]
+  },
+  "frames": [
+    {
+      "left": true,
+      "right": true,
+      "bottom": true,
+      "top": true
+    },
+    {
+      "left": true,
+      "right": true,
+      "bottom": true,
+      "top": true
+    }
+  ],
+  "page_size_pt": [
+    561.5999755859375,
+    221.75999450683594
+  ],
+  "fonts": [
+    "DejaVuSans"
+  ],
+  "raster_image_count": 0,
+  "outside_canvas_text_count": 0,
+  "pdf_text_span_count": 28,
+  "overlapping_pdf_text_pairs": 0,
+  "data_sha256": "7f38fb0712aee86baca2ed85f0d93e48c5d4285826dfdf299b293126683e1ff9"
+}

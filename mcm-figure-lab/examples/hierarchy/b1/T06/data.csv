@@ -1,0 +1,4 @@
+domain,symbol,short_measure,definition
+Economic,EC,Light pollution emitted,Total amount of light pollution produced in the economic system
+Society,SC,Land area at risk (%),Proportion of land at risk from light pollution
+Environment,EN,Organisms affected,Number of organisms affected by light pollution in an area

@@ -1,0 +1,8 @@
+feature,short_label,run_1_approx,run_2_approx,run_3_approx,reported_weight,reported_plus_minus
+The sum of the frequencies of letters,Letter frequency sum,1.445,1.408,0.911,1.253,0.558
+Word commonness,Word commonness,0.773,0.672,0.598,0.678,0.118
+Number of consonant(non-repetition),Distinct consonants,4.161,4.797,3.729,4.226,0.502
+Number of consonant,Consonants,0.755,1.003,0.939,0.896,0.187
+Number of vowels(non-repetition),Distinct vowels,5.248,3.894,2.836,3.993,1.211
+Number of vowels,Vowels,1.224,0.663,0.663,0.844,0.385
+Date,Date,0.838,0.386,0.331,0.517,0.314

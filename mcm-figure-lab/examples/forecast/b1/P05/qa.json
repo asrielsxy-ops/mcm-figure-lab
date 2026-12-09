@@ -1,0 +1,89 @@
+{
+  "renderer": "PyMuPDF at source raster dimensions",
+  "fonts_in_both": [
+    "FWJNEZ+DejaVuSans",
+    "GXDUII+DejaVuSans"
+  ],
+  "source_font_evidence": "Raster glyph shape and dimensions",
+  "same_source_text_role_boxes_px": {
+    "points": {
+      "source": [
+        769,
+        474,
+        808,
+        487
+      ],
+      "redraw": [
+        769,
+        474,
+        808,
+        487
+      ]
+    },
+    "prediction_legend": {
+      "source": [
+        245,
+        93,
+        310,
+        103
+      ],
+      "redraw": [
+        245,
+        93,
+        311,
+        103
+      ]
+    },
+    "vertical_axis": {
+      "source": [
+        120,
+        190,
+        133,
+        317
+      ],
+      "redraw": [
+        120,
+        189,
+        133,
+        316
+      ]
+    },
+    "x_tick_200": {
+      "source": [
+        888,
+        456,
+        911,
+        465
+      ],
+      "redraw": [
+        888,
+        455,
+        912,
+        464
+      ]
+    }
+  },
+  "vector_path_counts": [
+    253,
+    256
+  ],
+  "embedded_raster_images_in_either_pdf": 0,
+  "identical_text_in_both": true,
+  "variant_change_bbox_px": [
+    594,
+    187,
+    608,
+    434
+  ],
+  "fraction_source_pixels_within_20_rgb_per_channel": 0.9627069525666017,
+  "data_stroke_p99_distance_px": {
+    "Truth": {
+      "source_to_redraw": 1.0,
+      "redraw_to_source": 1.0
+    },
+    "Prediction": {
+      "source_to_redraw": 1.0,
+      "redraw_to_source": 1.0
+    }
+  }
+}

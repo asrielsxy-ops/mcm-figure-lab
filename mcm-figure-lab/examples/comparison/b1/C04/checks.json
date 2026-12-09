@@ -1,0 +1,31 @@
+{
+  "case": "C04",
+  "values_checked": 25,
+  "unit": "s",
+  "exports": {
+    "faithful": {
+      "pixel_identical_144dpi": true,
+      "raster_count": 0,
+      "text_spans_overlapping": 0,
+      "outside_text": 0,
+      "fonts": [
+        "Calibri-Light"
+      ],
+      "paths": 31,
+      "sha256": "2f7eafee6eb3e3a25a0af48c20dbf4b2d6f4a3740a724e14beedbac71699403d"
+    },
+    "variant": {
+      "pixel_identical_144dpi": true,
+      "raster_count": 0,
+      "text_spans_overlapping": 0,
+      "outside_text": 0,
+      "fonts": [
+        "Calibri-Bold",
+        "Calibri-Light",
+        "Calibri-Light"
+      ],
+      "paths": 29,
+      "sha256": "76389c5ccf06fe269fa237d04ae421ce0fa762415c0d4c188472b75d27797432"
+    }
+  }
+}

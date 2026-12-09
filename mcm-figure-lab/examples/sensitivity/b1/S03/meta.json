@@ -1,0 +1,24 @@
+{
+  "team": "2307336",
+  "year": "2023",
+  "problem": "E",
+  "award": "O",
+  "source_url": "https://reformship.github.io/pages/3competition/4mcm/MCM%20Outstanding/2023/E/2307336.pdf",
+  "award_evidence_url": "https://www.contest.comap.com/undergraduate/contests/mcm/contests/2023/results/",
+  "sha256": "e113c8316644711021fd1b47106655a3944fe7ba26e827a0af80eadf7ea7da03",
+  "figure": 16,
+  "pdf_page": 20,
+  "crop": [
+    115,
+    485,
+    480,
+    705
+  ],
+  "crop_scale": 3,
+  "title": "四项指标对光污染风险评分的影响",
+  "reading": "L 从 −10% 到 +10% 时约从 1.216 升到 1.331，是本组变化最大的指标；约 +6% 后曲线趋平。",
+  "data_basis": "按图16原嵌图的横轴和 0.02 分刻度取线中心。等距读数精度约 ±0.002 分。重叠处只记录能识别的系列，两端可读点间沿线连接。",
+  "refinement": "沿用原稿的四种指标色与同轴比较，图例置顶，保留水平参考网格。",
+  "data_sha256": "3f6aaaaaaac835ea49cea9176633e34ae89b8e8f913022344d5fc3aa673670f0",
+  "source_crop_sha256": "079d15b084bd9ba5ad4b4fefb9bd99885427d61600772bf4cdcdd728bf0acce3"
+}

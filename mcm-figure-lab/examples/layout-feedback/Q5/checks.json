@@ -1,0 +1,63 @@
+{
+  "design": "闭合图框与原稿浅灰紫底；四季目标区间使用原有浅色，水位线为原稿海军蓝。冬季分年初与年末，4 月用同色空心点和短差标明水位低于下界。",
+  "plot_background": "#EAEAF2",
+  "season_target_fill": {
+    "winter": "#BBE1F4",
+    "spring": "#BBEEC1",
+    "summer": "#EECFCF",
+    "autumn": "#EEE6C1"
+  },
+  "level_color": "#000080",
+  "months_in_band": 11,
+  "departures_m": {
+    "4": -0.03
+  },
+  "season_blocks": [
+    [
+      "winter",
+      1,
+      2
+    ],
+    [
+      "spring",
+      3,
+      5
+    ],
+    [
+      "summer",
+      6,
+      8
+    ],
+    [
+      "autumn",
+      9,
+      11
+    ],
+    [
+      "winter",
+      12,
+      12
+    ]
+  ],
+  "evidence": "沿用盲测输入对原图的近似测读，保留至 0.01 m；季节色块为管理方案的目标上下限。",
+  "frames": [
+    {
+      "left": true,
+      "right": true,
+      "bottom": true,
+      "top": true
+    }
+  ],
+  "page_size_pt": [
+    482.3999938964844,
+    259.20001220703125
+  ],
+  "fonts": [
+    "DejaVuSans"
+  ],
+  "raster_image_count": 0,
+  "outside_canvas_text_count": 0,
+  "pdf_text_span_count": 25,
+  "overlapping_pdf_text_pairs": 0,
+  "data_sha256": "1b09fb14169a4066426589ad256170eb7fdbf8e768e7c80ffb66c9f3077b12b7"
+}

@@ -1,0 +1,28 @@
+{
+  "team": "2612205",
+  "year": "2026",
+  "problem": "C",
+  "award": "O",
+  "sha256": "eb922897d2eff3325872f0a587af8f26b7ea99fb2a471d5d69611d31656e41cb",
+  "source_url": "https://raw.githubusercontent.com/orbit-nomad/2026_MCM_Problem_C/main/2612205.pdf",
+  "award_evidence_url": "https://www.contest.comap.org/undergraduate/contests/mcm/contests/2026/results/index.html",
+  "award_url": "https://www.contest.comap.org/undergraduate/contests/mcm/contests/2026/results/index.html",
+  "title": "评委权重如何改变两方相关性与平衡得分",
+  "pdf_page": 23,
+  "figure": 16,
+  "crop": [
+    91.678,
+    506.373,
+    520.324,
+    661.23
+  ],
+  "crop_scale": 3,
+  "question": "某投票制度在 13 个评委权重设置下给出与评委、观众的两种相关性及综合平衡得分。比较权重增加时两方的变化，指出谁在何处反超、得分最高的试验点和推荐区间。",
+  "chart": "权重权衡与平衡分数的并排响应",
+  "data_basis": "用原始 4689 × 1694 嵌图的轴刻度分别校准两面板，通过标记中心估读 13 组相关性和得分（约 ±0.002）。星标 0.35、0.841 和推荐带 [0.4,0.6] 直接读图。正文及图题另写 0.50、0.847，与星标不合；曲线按图中读数重绘。",
+  "reading": "图面上评委相关性随权重上升，观众相关性下降，两者在 0.30–0.35 之间交叉。图中星标的最高得分约 0.841，对应权重 0.35，略低于左图绿色推荐带 0.40–0.60 的下限。",
+  "refinement": "保留两方曲线、推荐色带、独立的平衡分数面板与星标。把星标旁的说明压为一行，保留读分所需的简短公式。",
+  "pdf_sha256": "eb922897d2eff3325872f0a587af8f26b7ea99fb2a471d5d69611d31656e41cb",
+  "data_sha256": "c8fb65d2359b824ee51bccc10b9633bde0b81afe60e55d7448d8a0d5c953d3d5",
+  "source_crop_sha256": "ee15d6d387d9bb0a92ac4e9cbb0ea0930d284186db7bf8093eee410d2a7b5c4b"
+}

@@ -1,0 +1,75 @@
+{
+  "selection": 47,
+  "precision": 48,
+  "formal_drawing": 16,
+  "all_critical_correct": true,
+  "passed": true,
+  "items": {
+    "Q01": {
+      "selection": 6,
+      "precision": 6,
+      "drawing": 8,
+      "formal": false,
+      "critical_pass": true,
+      "readable": true
+    },
+    "Q02": {
+      "selection": 6,
+      "precision": 6,
+      "drawing": 8,
+      "formal": false,
+      "critical_pass": true,
+      "readable": true
+    },
+    "Q03": {
+      "selection": 6,
+      "precision": 6,
+      "drawing": 8,
+      "formal": true,
+      "critical_pass": true,
+      "readable": true
+    },
+    "Q04": {
+      "selection": 6,
+      "precision": 6,
+      "drawing": 8,
+      "formal": false,
+      "critical_pass": true,
+      "readable": true
+    },
+    "Q05": {
+      "selection": 5,
+      "precision": 6,
+      "drawing": 7,
+      "formal": false,
+      "critical_pass": true,
+      "readable": true
+    },
+    "Q06": {
+      "selection": 6,
+      "precision": 6,
+      "drawing": 8,
+      "formal": true,
+      "critical_pass": true,
+      "readable": true
+    },
+    "Q07": {
+      "selection": 6,
+      "precision": 6,
+      "drawing": 8,
+      "formal": false,
+      "critical_pass": true,
+      "readable": true
+    },
+    "Q08": {
+      "selection": 6,
+      "precision": 6,
+      "drawing": 8,
+      "formal": false,
+      "critical_pass": true,
+      "readable": true
+    }
+  },
+  "skill_sha256": "4a7dc0394ee3fed5d511aea3f9060ed462e86cece863e486bf5799d97ee12ce0",
+  "pdf_sha256": "df179844be90929fabbe1b22b7adfa8692c95a31cf78354e04cccf3e37b776a2"
+}

@@ -1,0 +1,24 @@
+{
+  "team": "2300348",
+  "year": "2023",
+  "problem": "C",
+  "award": "O",
+  "source_url": "https://reformship.github.io/pages/3competition/4mcm/MCM%20Outstanding/2023/C/2300348.pdf",
+  "award_evidence_url": "https://www.contest.comap.com/undergraduate/contests/mcm/contests/2023/results/",
+  "sha256": "4357218d90ae0cc6994c6c1ceee3cc05c3375615d279b3e8e100ab3d9dea2d55",
+  "figure": 14,
+  "pdf_page": 22,
+  "crop": [
+    88,
+    352,
+    521,
+    520
+  ],
+  "crop_scale": 3,
+  "title": "词频加噪前后的猜词结果分布",
+  "reading": "两版分布都在第 4 次猜中处达到峰值（约 31%）；未猜中 X 的变化量最大，约 0.84 个百分点。",
+  "data_basis": "两组柱读左轴 0–35%，灰线独立读右轴 −3% 至 4%。柱高约 ±0.1 个百分点；第 1 次猜中读数在分辨率以下，表中 0 为舍入显示。雷达轮廓共用柱图估读值。",
+  "refinement": "保留并排的圆环雷达、分组柱及右轴变化量，用共享图例追踪加噪前后。",
+  "data_sha256": "bc05439bed0a94d8df40282ab36eb72a4500dc68b5e5de655cc477ea93063a33",
+  "source_crop_sha256": "4bd2e38a6e0409e10ffc8e0ba3d95d8c9caf52af0557f22cf8f3b4dbc2f45fda"
+}

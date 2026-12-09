@@ -1,0 +1,63 @@
+{
+  "team": "2218144",
+  "year": 2022,
+  "problem": "E",
+  "award": "O",
+  "figure": 7,
+  "pdf_page": 17,
+  "printed_page": 17,
+  "pdf_sha256": "28d238d7861bcbb7fbfc07f582ea00e519f9d6f79cc738ab76eb2118c8c818df",
+  "source_url": "https://reformship.github.io/pages/3competition/4mcm/MCM%20Outstanding/2022/E/2218144.pdf#page=17",
+  "award_url": "https://www.contest.comap.com/undergraduate/contests/mcm/contests/2022/results/",
+  "crop": [
+    127.55901336669922,
+    422.3884582519531,
+    467.72003173828125,
+    529.5010986328125
+  ],
+  "xref": 349,
+  "native_size": [
+    1518,
+    478
+  ],
+  "original_sha256": "44a7ecc0b7fc73b5ab6334bfdab9c1178c5a4987b31b59a52774838b387126fc",
+  "question": "碳汇、经济价值和生态保护三个维度内，哪个指标的权重最大，各占多少？",
+  "reading": "CS：WP 45%；EV：CW 47%；EP：RS 33%。三组均分别合计 100%。",
+  "change": "三环保留同尺寸与原色序，各环最大项直接写指标代码和百分数；浅底上的白字改为深色。",
+  "data_basis": "照录图 7 的 12 个扇区标值与图例。每圈使用本维度四项权重作分母。邻近文字给出 EV 末项 0.26、EP 首项 0.13，图面分别标为 FL 28%、AAW 31%；本次按图中值保留各组闭合，不将邻文修成同一口径。",
+  "chart": "三个维度并排的单层环形图",
+  "source_font": "原位图的无衬线字形，按可辨字形匹配 Calibri Bold，降级至 DejaVu Sans。不是 PDF 文字层识别。",
+  "denominator": "CS、EV、EP 各自的四个指标总权重；不能跨圈把三个最大值相加解读为一份总占比。",
+  "calibration": "在原图每环半径128–188像素上以中位数抑制白字，按色块切分测量。保存从东向顺时针的起止角，用实测边界保留源图约1度的起始偏转。实测份额与印刷百分数对应360度的最大角度差约0.52度。每环的四色均取内部像素。",
+  "id": "D01",
+  "data_sha256": "0319eb694134d40c717770e05c473fcbaa1371129bc62d44b56df8ae60366074",
+  "checks": {
+    "faithful": {
+      "page_pt": [
+        0.0,
+        0.0,
+        576.0,
+        181.37548828125
+      ],
+      "vector_paths": 25,
+      "raster_objects": 0,
+      "all_text_within_page": true,
+      "repeat_pixel_identical_at_dpi": 144,
+      "source_pdf_sha256": "b5738d7f09666cd8ea21c381f375fc486adb3b5f5e88c87d6a87c20159bcdd81"
+    },
+    "variant": {
+      "page_pt": [
+        0.0,
+        0.0,
+        576.0,
+        181.37548828125
+      ],
+      "vector_paths": 25,
+      "raster_objects": 0,
+      "all_text_within_page": true,
+      "repeat_pixel_identical_at_dpi": 144,
+      "source_pdf_sha256": "d1765e8cefa1a4f0a3a15072dc260a8cad6598407a1cc2aa38316cf799230f18"
+    }
+  },
+  "source_chart_label_values": true
+}

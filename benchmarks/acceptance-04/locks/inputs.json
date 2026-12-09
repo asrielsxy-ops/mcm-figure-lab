@@ -1,0 +1,124 @@
+{
+  "utc": "2026-12-09T06:01:35.105759+00:00",
+  "protocol": "5aecb3ae4f850459660efc80fa4e0547825093b66061fd21077fed4b3cb22516",
+  "cases": {
+    "Q01": {
+      "whole": "2015 C",
+      "team": "37284",
+      "figure": "15",
+      "inputs": {
+        "data.csv": "de42f1705204e1e1e87d9ccb4267042a4f7ab83690bca44137ebc2eb8739cc00",
+        "prompt.md": "e56c4e6c412a703a9a71e739b2754f32ba9d9b1f19532d6f59bcb66576f1fa96"
+      },
+      "key": {
+        "evidence.json": "f042d64523382c5b7b4885a32028f02506ceb76f6cd191c1eb14cb89ba81f26f",
+        "meta.json": "fbe09c947dad5a45ac197322a4c34ca1aace032fe7a80bc63d32fbf8e6253386",
+        "original.png": "52599243ff8f72e1716f523b3d869b9358c95b2d452a097ad8bd034ee5418398"
+      }
+    },
+    "Q02": {
+      "whole": "2014 B",
+      "team": "26911",
+      "figure": "3",
+      "inputs": {
+        "data.csv": "818273cddc27befba6bea091bfcb78499271889f57a6497c3efdbaa1180b4c84",
+        "prompt.md": "b1171810e4c22e31ee846459b0dd09ccf0d5954561eac7dba865e561ac2fc7eb"
+      },
+      "key": {
+        "evidence.json": "4e60ee517e02fbe1e1f69fb9536ba9b69aa0b8577484884449630b0895e016dd",
+        "meta.json": "7b6bf37165ed29360d72fb7288b9382144604ee4b3ba9f093c479bbcf39463b9",
+        "original-labels.txt": "e2cbf6e2af502f5e2f248a090d000472efb67535a08f096173f336e985456fe1",
+        "original.png": "10cf310fe568c51998a49aecf78981e44d043cdd23b116d8d59ebb35bd742405"
+      }
+    },
+    "Q03": {
+      "whole": "2015 D",
+      "team": "35780",
+      "figure": "5–6",
+      "inputs": {
+        "data.csv": "aa42ef20d0f56350edbdef70500bd2d2480a56353b707250ecc5f1a786ef3847",
+        "prompt.md": "ff68c2ac2a0d0ceb106ce591684ec93770c5e6f38975d434cef7505adbf61826"
+      },
+      "key": {
+        "evidence.json": "bd04523178031c803e358c0e00100cafa38548f9d13c80468e36484c8a813804",
+        "meta.json": "b97bfa8e6b71247492b35c7aeb6df4b26f6b86b35d4beebbfd770e871fbfc6bc",
+        "original-labels.txt": "c46e875d070009315c1abf38d6f0cd9962f8e15e749e5082853b71f0e7f0bd3d",
+        "original.png": "087125c0763b04efe3a5ac38053b8fe68ee59e81eae31439db2bc65324acdb61"
+      }
+    },
+    "Q04": {
+      "whole": "2016 D",
+      "team": "54740",
+      "figure": "1(b)",
+      "inputs": {
+        "data.csv": "3d335778ffb2867d2f97168e1e4c7f5c292a93d791385233199205604b3b049e",
+        "prompt.md": "51a121b5eb00ee907a95efd39440ad21af164d2e36c4f23391257cd769261c11",
+        "text.csv": "fd6bb80f1807bcc2818dee0ac2a01db881d33927f16dbae2b9a5cf00aa596337"
+      },
+      "key": {
+        "evidence.json": "c73292b519e2008e26c8af648191b35b06e72ab7089aa5ba563ca8fe723c5771",
+        "meta.json": "571e3c2f17b3d678098b641949a31a280b626d9a19fc99ab6e1faab7dea4d67f",
+        "original.png": "7d8f81d2d18f7deb190302f5d4968107d247722857814b86bc78b0985f74dd12"
+      }
+    },
+    "Q05": {
+      "whole": "2015 C",
+      "team": "37075",
+      "figure": "3",
+      "inputs": {
+        "data.csv": "97f051c176c169ee76c634d81e031b1bf3a721e10dd0058881c950db46f79363",
+        "isolated.csv": "77b2fc25156f3523e9af1184658cc0d38787f89ff443887ce67ad12b2be8a307",
+        "prompt.md": "ed3b2e0df9bb9b376480d00a06dc5f6045393eaf1ace679ce7c4c93607852c77"
+      },
+      "key": {
+        "evidence.json": "38e146ed34cdcf3bd6d45fd4e2e8763affb9ad76d08d90a5be34f387aa1ff010",
+        "meta.json": "8c67ebcb5a4651d4d191115d770ba3860c78201e5d23e5b0c59f35179429d712",
+        "original.png": "76694e6b11b03ac1698b9447e6cd1febdccc7467b72d93ceb9124df54863e9cf"
+      }
+    },
+    "Q06": {
+      "whole": "2014 B",
+      "team": "26160",
+      "figure": "3",
+      "inputs": {
+        "data.csv": "de5fde1243a53b5397c2516f865f21476ae7fc6ffb17282db8388d0def8463c3",
+        "prompt.md": "f7519bd9860b93e191f45768c64acdf60aadcacf55c1ea047b2cf2dff952be45"
+      },
+      "key": {
+        "evidence.json": "9871503512ea029884e8cf521d0a60caaa09a46a3563833e3f10e6be19187511",
+        "meta.json": "4a90bad7076ed523a3924b8dc5ad02d4776d0bb461d036e9edb1482a13d309ab",
+        "original.png": "a1ce8c62c0e36113accc6157acec060aefdbcc6df3de6a9b1ba8df263f130016"
+      }
+    },
+    "Q07": {
+      "whole": "2015 D",
+      "team": "38727",
+      "figure": "3",
+      "inputs": {
+        "data.csv": "ade4d0c2e368c868a697c74ad8cb018ed5682c74d318636fd862199eb584e914",
+        "prompt.md": "9127abdba24d8276c3c493fe9ec0709d694e45ba64ea0ecf7e00148cf56bfb14",
+        "reported.csv": "c6186535fc36d8376fabb22e0cef64b394bdd4936db2bf1394ea03e0a7f942d6"
+      },
+      "key": {
+        "evidence.json": "651fc7f0c0856f46414742886fb1c36c89eac84a73a13bf9c2c82df4de85ed92",
+        "meta.json": "e963bf1e59cac133c540a047c3ae58a9e6d9a903d76aae7b1c806708fd34496a",
+        "original.png": "089fd8a60d1d21eb1edc1972231a0d2095133dd382d1b93fdfda563fab9fb24f"
+      }
+    },
+    "Q08": {
+      "whole": "2016 D",
+      "team": "49436",
+      "figure": "9",
+      "inputs": {
+        "data.csv": "31ce028938a9a3204056d13fe6a3b2fef9c130ef4d6769054aa2c2de5b91357f",
+        "prompt.md": "2a14f1bb0c84ca2356dd35b31889270622fe0c4548cd7f0d42577ca7b84b6611",
+        "summary.csv": "ca4e862ca1b22b391cb9f4b42caa40776474b5eff38deee7b23982d4d1ca62cf"
+      },
+      "key": {
+        "evidence.json": "0fe4be27aa10780bd4055b92539f7f3838939906e9ceaa72290012386cdf2fb2",
+        "meta.json": "44adf74e10a6634815983fee07cae40a0d7327b15258422c83d07f28e936becb",
+        "original.png": "407a1b5fca98c24f8d045133b2b3a492584d5889978e2ba3b1eb599ea5e1dce9"
+      }
+    }
+  }
+}

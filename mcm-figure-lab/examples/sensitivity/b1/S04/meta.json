@@ -1,0 +1,24 @@
+{
+  "team": "2220722",
+  "year": "2022",
+  "problem": "F",
+  "award": "O",
+  "source_url": "https://reformship.github.io/pages/3competition/4mcm/MCM%20Outstanding/2022/F/2220722.pdf",
+  "award_evidence_url": "https://www.contest.comap.com/undergraduate/contests/mcm/contests/2022/results/",
+  "sha256": "e490e6dd4098aaa03b959f2f5b480a6f5474c018bc12a6ca41b6d5ec56447685",
+  "figure": 13,
+  "pdf_page": 23,
+  "crop": [
+    109,
+    505,
+    502,
+    667
+  ],
+  "crop_scale": 3,
+  "title": "人均 GDP 扰动会改变芬兰公平性指标的走势吗",
+  "reading": "基准、增加 5% 和减少 5% 三条曲线在 2016–2020 年均上升。到 2020 年，得分约为 0.456、0.461 和 0.451；方向相同，幅度有别。",
+  "data_basis": "从图 13 五个年份各三种标记的中心估读，0.43 至 0.47 对应约 197 像素，读数精度约 ±0.0004。横轴是年份，扰动量是人均 GDP 的变动。",
+  "refinement": "保留蓝菱形、橙方块和灰三角；三种情景分别沿年份连线，图例点明被扰动的是人均 GDP。",
+  "data_sha256": "77170269d21aece65e01d0e8ec017d175e4f955172ced50ba035bbb7f3f0806e",
+  "source_crop_sha256": "232d3c25fcf5a6303a90f803b772ae60fe0fb82da260232ad237c7c0131744ef"
+}

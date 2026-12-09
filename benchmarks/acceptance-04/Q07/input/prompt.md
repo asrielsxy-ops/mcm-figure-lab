@@ -1,0 +1,3 @@
+How does Bhutan's six-part instability profile change between the baseline and the plan's 2035 projection? Which component shows the largest improvement, and which one does not improve? Larger index values are worse on the common 0–10 scale.
+
+data.csv records display measurements in points for each component. The distance is zero for an index of zero; the full-scale distance corresponds to 10. Allow ±0.5 point along the direction of each component measurement. reported.csv contains the baseline values explicitly given in the text. Use a precision appropriate to each source. The 2035 values are model projections.

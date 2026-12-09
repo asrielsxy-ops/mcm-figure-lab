@@ -1,0 +1,213 @@
+{
+  "canvas": {
+    "width": 1100,
+    "height": 660
+  },
+  "font_family": "Times New Roman",
+  "font_size": 22,
+  "colors": {
+    "node": "#FFFFFF",
+    "border": "#43474A",
+    "text": "#25282A",
+    "edge": "#383A3A"
+  },
+  "nodes": [
+    {
+      "id": "start",
+      "label": "Begin",
+      "x": 200,
+      "y": 30,
+      "w": 108,
+      "h": 43,
+      "kind": "round",
+      "fill": "#F2BBBB",
+      "font_size": 22
+    },
+    {
+      "id": "initial",
+      "label": "Define the initial state of\nthe plant community",
+      "x": 96,
+      "y": 119,
+      "w": 316,
+      "h": 70,
+      "kind": "round",
+      "fill": "#97DADB",
+      "font_size": 22
+    },
+    {
+      "id": "interaction",
+      "label": "Define population interactions",
+      "x": 86,
+      "y": 250,
+      "w": 336,
+      "h": 67,
+      "kind": "round",
+      "fill": "#97DADB",
+      "font_size": 21
+    },
+    {
+      "id": "rates",
+      "label": "Define species growth\nand mortality rates",
+      "x": 91,
+      "y": 385,
+      "w": 326,
+      "h": 75,
+      "kind": "round",
+      "fill": "#97DADB",
+      "font_size": 22
+    },
+    {
+      "id": "niche",
+      "label": "Define species niche\ncharacteristics",
+      "x": 401,
+      "y": 524,
+      "w": 278,
+      "h": 75,
+      "kind": "rect",
+      "fill": "#97DADB",
+      "font_size": 22
+    },
+    {
+      "id": "compete",
+      "label": "Simulate interspecific competition",
+      "x": 693,
+      "y": 385,
+      "w": 366,
+      "h": 75,
+      "kind": "round",
+      "fill": "#97DADB",
+      "font_size": 21
+    },
+    {
+      "id": "human",
+      "label": "Simulate human interference",
+      "x": 703,
+      "y": 250,
+      "w": 346,
+      "h": 67,
+      "kind": "round",
+      "fill": "#97DADB",
+      "font_size": 21
+    },
+    {
+      "id": "stable",
+      "label": "Community\nstabilized?",
+      "x": 738,
+      "y": 111,
+      "w": 276,
+      "h": 94,
+      "kind": "diamond",
+      "fill": "#97DADB",
+      "font_size": 21
+    },
+    {
+      "id": "stop",
+      "label": "End",
+      "x": 822,
+      "y": 30,
+      "w": 108,
+      "h": 43,
+      "kind": "round",
+      "fill": "#F2BBBB",
+      "font_size": 22
+    },
+    {
+      "id": "repeat",
+      "label": "No",
+      "x": 546,
+      "y": 270,
+      "w": 45,
+      "h": 30,
+      "kind": "text",
+      "fill": "#FFFFFF",
+      "font_size": 20,
+      "text_color": "#282925"
+    },
+    {
+      "id": "yes",
+      "label": "Yes",
+      "x": 884,
+      "y": 77,
+      "w": 46,
+      "h": 26,
+      "kind": "text",
+      "fill": "#FFFFFF",
+      "font_size": 18,
+      "text_color": "#282925"
+    }
+  ],
+  "edges": [
+    {
+      "from": "start",
+      "to": "initial",
+      "from_side": "bottom",
+      "to_side": "top",
+      "route": "straight"
+    },
+    {
+      "from": "initial",
+      "to": "interaction",
+      "from_side": "bottom",
+      "to_side": "top",
+      "route": "straight"
+    },
+    {
+      "from": "interaction",
+      "to": "rates",
+      "from_side": "bottom",
+      "to_side": "top",
+      "route": "straight"
+    },
+    {
+      "from": "rates",
+      "to": "niche",
+      "from_side": "bottom",
+      "to_side": "left",
+      "route": "elbow"
+    },
+    {
+      "from": "niche",
+      "to": "compete",
+      "from_side": "right",
+      "to_side": "bottom",
+      "route": "elbow"
+    },
+    {
+      "from": "compete",
+      "to": "human",
+      "from_side": "top",
+      "to_side": "bottom",
+      "route": "straight"
+    },
+    {
+      "from": "human",
+      "to": "stable",
+      "from_side": "top",
+      "to_side": "bottom",
+      "route": "straight"
+    },
+    {
+      "from": "stable",
+      "to": "stop",
+      "from_side": "top",
+      "to_side": "bottom",
+      "route": "straight"
+    },
+    {
+      "from": "stable",
+      "to": "repeat",
+      "from_side": "left",
+      "to_side": "top",
+      "route": "elbow"
+    },
+    {
+      "from": "repeat",
+      "to": "compete",
+      "from_side": "bottom",
+      "to_side": "left",
+      "route": "elbow"
+    }
+  ],
+  "frames": [],
+  "source_note": "2023 A | Team 2300336 | Figure 4 | PDF page 7. https://reformship.github.io/pages/3competition/4mcm/MCM%20Outstanding/2023/A/2300336.pdf#page=7"
+}

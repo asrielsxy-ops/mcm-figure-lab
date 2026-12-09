@@ -1,0 +1,23 @@
+source,quantity,repeat,read_row_px,calibrated_recipients,reading_min_recipients,reading_max_recipients,recipients
+published figure (estimated),final recipients,1,140,51.333,50.974,51.692,51
+published figure (estimated),final recipients,2,169,46.128,45.769,46.487,46
+published figure (estimated),final recipients,3,158,48.103,47.744,48.462,48
+published figure (estimated),final recipients,4,180,44.154,43.795,44.513,44
+published figure (estimated),final recipients,5,179,44.333,43.974,44.692,44
+published figure (estimated),final recipients,6,186,43.077,42.718,43.436,43
+published figure (estimated),final recipients,7,225,36.077,35.718,36.436,36
+published figure (estimated),final recipients,8,192,42.000,41.641,42.359,42
+published figure (estimated),final recipients,9,175,45.051,44.692,45.410,45
+published figure (estimated),final recipients,10,186,43.077,42.718,43.436,43
+published figure (estimated),final recipients,11,170,45.949,45.590,46.308,46
+published figure (estimated),final recipients,12,225,36.077,35.718,36.436,36
+published figure (estimated),final recipients,13,154,48.821,48.462,49.179,49
+published figure (estimated),final recipients,14,208,39.128,38.769,39.487,39
+published figure (estimated),final recipients,15,231,35.000,34.641,35.359,35
+published figure (estimated),final recipients,16,153,49.000,48.641,49.359,49
+published figure (estimated),final recipients,17,153,49.000,48.641,49.359,49
+published figure (estimated),final recipients,18,180,44.154,43.795,44.513,44
+published figure (estimated),final recipients,19,164,47.026,46.667,47.385,47
+published figure (estimated),final recipients,20,197,41.103,40.744,41.462,41
+printed summary,observed,,,,,,44
+printed summary,simulation mean,,,,,,43.85

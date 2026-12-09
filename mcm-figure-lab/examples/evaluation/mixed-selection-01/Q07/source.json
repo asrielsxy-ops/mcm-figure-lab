@@ -1,0 +1,14 @@
+{
+  "year": 2021,
+  "problem": "C",
+  "team": "2107870",
+  "award": "O",
+  "figure": "14",
+  "pdf_page": 20,
+  "source_url": "https://reformship.github.io/pages/3competition/4mcm/MCM%20Outstanding/2021/C/2107870.pdf",
+  "official_url": "https://www.contest.comap.com/undergraduate/contests/mcm/contests/2021/results/2021_MCM_Problem_C_Results.pdf#page=2",
+  "data_basis_zh": "原图3个验证折各有四个印刷整数，已核对全部12数，第一、二、三折均为1196张。阳性=1，阴性=0，阈值0.50；正文没有逐张预测分数。",
+  "status": "reviewed_revision_after_unblinding",
+  "source_table_sha256": "27e8187e5d6e6a797030fb6d4c5dc2c18eafab0752ae805bfbd321fa96931956",
+  "revision_zh": "三轮使用同一阈值 0.50。底色对应样本数，百分比以各行的真实类别样本数为分母。"
+}

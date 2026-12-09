@@ -1,0 +1,1 @@
+An assessment of cultural heritage at risk from climate displacement assigns a global weight to each indicator. What portion of the full assessment belongs to material culture and to intangible culture? Show where each indicator's weight belongs, and identify the largest contributor within intangible culture. The eight weights are percentages of the complete assessment.

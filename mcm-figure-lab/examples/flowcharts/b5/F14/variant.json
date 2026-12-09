@@ -1,0 +1,2078 @@
+{
+  "canvas": {
+    "width": 1100,
+    "height": 660
+  },
+  "font_family": "Arial",
+  "frames": [
+    {
+      "name": "Production bed",
+      "kind": "round",
+      "x": 285,
+      "y": 312,
+      "w": 268,
+      "h": 148,
+      "fill": "#F7F1E5",
+      "border": "#CAB8A0",
+      "line_width": 1.7,
+      "dash": false
+    },
+    {
+      "name": "At end of service bed",
+      "kind": "round",
+      "x": 648,
+      "y": 312,
+      "w": 218,
+      "h": 148,
+      "fill": "#F7F1E5",
+      "border": "#CAB8A0",
+      "line_width": 1.7,
+      "dash": false
+    },
+    {
+      "name": "Harvest tree trunk",
+      "kind": "polygon",
+      "x": 114.78,
+      "y": 358.6,
+      "w": 36.18000000000001,
+      "h": 77.72000000000003,
+      "fill": "#67513E",
+      "border": false,
+      "line_width": 1,
+      "dash": false,
+      "points": [
+        [
+          0.259259,
+          1.0
+        ],
+        [
+          0.518519,
+          0.982759
+        ],
+        [
+          0.481481,
+          0.551724
+        ],
+        [
+          1.0,
+          0.034483
+        ],
+        [
+          0.814815,
+          0.0
+        ],
+        [
+          0.444444,
+          0.37931
+        ],
+        [
+          0.185185,
+          0.155172
+        ],
+        [
+          0.0,
+          0.189655
+        ],
+        [
+          0.296296,
+          0.517241
+        ]
+      ]
+    },
+    {
+      "name": "Harvest tree crown 0",
+      "kind": "ellipse",
+      "x": 92.0,
+      "y": 339.84000000000003,
+      "w": 45.56,
+      "h": 45.56,
+      "fill": "#647642",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Harvest tree crown 1",
+      "kind": "ellipse",
+      "x": 116.12,
+      "y": 335.82,
+      "w": 53.6,
+      "h": 53.6,
+      "fill": "#425D36",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Harvest tree crown 2",
+      "kind": "ellipse",
+      "x": 92.0,
+      "y": 325.1,
+      "w": 40.2,
+      "h": 40.2,
+      "fill": "#79904E",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Harvest tree crown 3",
+      "kind": "ellipse",
+      "x": 134.88,
+      "y": 327.78,
+      "w": 37.52,
+      "h": 37.52,
+      "fill": "#647C3C",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Harvest tree crown 4",
+      "kind": "ellipse",
+      "x": 106.74,
+      "y": 315.72,
+      "w": 45.56,
+      "h": 45.56,
+      "fill": "#58743C",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Harvest tree crown 5",
+      "kind": "ellipse",
+      "x": 113.44,
+      "y": 305.0,
+      "w": 32.160000000000004,
+      "h": 32.160000000000004,
+      "fill": "#6C8849",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Harvest tree crown 6",
+      "kind": "ellipse",
+      "x": 90.66,
+      "y": 357.26,
+      "w": 24.12,
+      "h": 24.12,
+      "fill": "#526C3A",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Harvest tree crown 7",
+      "kind": "ellipse",
+      "x": 110.76,
+      "y": 355.92,
+      "w": 34.84,
+      "h": 34.84,
+      "fill": "#607B43",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Harvest tree crown 8",
+      "kind": "ellipse",
+      "x": 124.16,
+      "y": 331.8,
+      "w": 29.48,
+      "h": 29.48,
+      "fill": "#728D4A",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Harvest tree crown 9",
+      "kind": "ellipse",
+      "x": 100.04,
+      "y": 339.84000000000003,
+      "w": 24.12,
+      "h": 24.12,
+      "fill": "#839958",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Roundwood supply 0 bark",
+      "kind": "polygon",
+      "x": 145.0,
+      "y": 414.8,
+      "w": 18.19999999999999,
+      "h": 21.69999999999999,
+      "fill": "#C77A30",
+      "border": "#95602D",
+      "line_width": 0.63,
+      "dash": false,
+      "points": [
+        [
+          0.0,
+          0.709677
+        ],
+        [
+          0.576923,
+          0.0
+        ],
+        [
+          1.0,
+          0.16129
+        ],
+        [
+          0.5,
+          1.0
+        ]
+      ]
+    },
+    {
+      "name": "Roundwood supply 0 end",
+      "kind": "ellipse",
+      "x": 145,
+      "y": 428.1,
+      "w": 9.799999999999999,
+      "h": 8.399999999999999,
+      "fill": "#E8AF65",
+      "border": "#825126",
+      "line_width": 0.63,
+      "dash": false
+    },
+    {
+      "name": "Roundwood supply 0 ring",
+      "kind": "ellipse",
+      "x": 147.1,
+      "y": 430.2,
+      "w": 4.8999999999999995,
+      "h": 3.5,
+      "fill": null,
+      "border": "#9B692F",
+      "line_width": 0.5599999999999999,
+      "dash": false
+    },
+    {
+      "name": "Roundwood supply 0 bark grain",
+      "kind": "polygon",
+      "x": 153.06509975652904,
+      "y": 420.17673317101935,
+      "w": 6.269800486941932,
+      "h": 8.846533657961288,
+      "fill": "#98542D",
+      "border": false,
+      "line_width": 1,
+      "dash": false,
+      "points": [
+        [
+          0.10683,
+          1.0
+        ],
+        [
+          1.0,
+          0.050476
+        ],
+        [
+          0.89317,
+          0.0
+        ],
+        [
+          0.0,
+          0.949524
+        ]
+      ]
+    },
+    {
+      "name": "Roundwood supply 1 bark",
+      "kind": "polygon",
+      "x": 157.0,
+      "y": 415.8,
+      "w": 18.19999999999999,
+      "h": 21.69999999999999,
+      "fill": "#C77A30",
+      "border": "#95602D",
+      "line_width": 0.63,
+      "dash": false,
+      "points": [
+        [
+          0.0,
+          0.709677
+        ],
+        [
+          0.576923,
+          0.0
+        ],
+        [
+          1.0,
+          0.16129
+        ],
+        [
+          0.5,
+          1.0
+        ]
+      ]
+    },
+    {
+      "name": "Roundwood supply 1 end",
+      "kind": "ellipse",
+      "x": 157,
+      "y": 429.1,
+      "w": 9.799999999999999,
+      "h": 8.399999999999999,
+      "fill": "#E8AF65",
+      "border": "#825126",
+      "line_width": 0.63,
+      "dash": false
+    },
+    {
+      "name": "Roundwood supply 1 ring",
+      "kind": "ellipse",
+      "x": 159.1,
+      "y": 431.2,
+      "w": 4.8999999999999995,
+      "h": 3.5,
+      "fill": null,
+      "border": "#9B692F",
+      "line_width": 0.5599999999999999,
+      "dash": false
+    },
+    {
+      "name": "Roundwood supply 1 bark grain",
+      "kind": "polygon",
+      "x": 165.06509975652904,
+      "y": 421.17673317101935,
+      "w": 6.269800486941932,
+      "h": 8.846533657961288,
+      "fill": "#98542D",
+      "border": false,
+      "line_width": 1,
+      "dash": false,
+      "points": [
+        [
+          0.10683,
+          1.0
+        ],
+        [
+          1.0,
+          0.050476
+        ],
+        [
+          0.89317,
+          0.0
+        ],
+        [
+          0.0,
+          0.949524
+        ]
+      ]
+    },
+    {
+      "name": "Roundwood supply 2 bark",
+      "kind": "polygon",
+      "x": 151.0,
+      "y": 406.8,
+      "w": 18.19999999999999,
+      "h": 21.69999999999999,
+      "fill": "#C77A30",
+      "border": "#95602D",
+      "line_width": 0.63,
+      "dash": false,
+      "points": [
+        [
+          0.0,
+          0.709677
+        ],
+        [
+          0.576923,
+          0.0
+        ],
+        [
+          1.0,
+          0.16129
+        ],
+        [
+          0.5,
+          1.0
+        ]
+      ]
+    },
+    {
+      "name": "Roundwood supply 2 end",
+      "kind": "ellipse",
+      "x": 151,
+      "y": 420.1,
+      "w": 9.799999999999999,
+      "h": 8.399999999999999,
+      "fill": "#E8AF65",
+      "border": "#825126",
+      "line_width": 0.63,
+      "dash": false
+    },
+    {
+      "name": "Roundwood supply 2 ring",
+      "kind": "ellipse",
+      "x": 153.1,
+      "y": 422.2,
+      "w": 4.8999999999999995,
+      "h": 3.5,
+      "fill": null,
+      "border": "#9B692F",
+      "line_width": 0.5599999999999999,
+      "dash": false
+    },
+    {
+      "name": "Roundwood supply 2 bark grain",
+      "kind": "polygon",
+      "x": 159.06509975652904,
+      "y": 412.17673317101935,
+      "w": 6.269800486941932,
+      "h": 8.846533657961288,
+      "fill": "#98542D",
+      "border": false,
+      "line_width": 1,
+      "dash": false,
+      "points": [
+        [
+          0.10683,
+          1.0
+        ],
+        [
+          1.0,
+          0.050476
+        ],
+        [
+          0.89317,
+          0.0
+        ],
+        [
+          0.0,
+          0.949524
+        ]
+      ]
+    },
+    {
+      "name": "Products leaving mill paper sheet",
+      "kind": "polygon",
+      "x": 334.5,
+      "y": 368.5,
+      "w": 31.5,
+      "h": 46.5,
+      "fill": "#F3F1EA",
+      "border": "#BEB9A9",
+      "line_width": 1.2000000000000002,
+      "dash": false,
+      "points": [
+        [
+          0.0,
+          0.096774
+        ],
+        [
+          0.857143,
+          0.0
+        ],
+        [
+          1.0,
+          0.903226
+        ],
+        [
+          0.285714,
+          1.0
+        ],
+        [
+          0.095238,
+          0.935484
+        ]
+      ]
+    },
+    {
+      "name": "Products leaving mill paper fold",
+      "kind": "polygon",
+      "x": 337.5,
+      "y": 409.0,
+      "w": 12.0,
+      "h": 6.0,
+      "fill": "#D5CFBD",
+      "border": false,
+      "line_width": 1,
+      "dash": false,
+      "points": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0
+        ],
+        [
+          0.625,
+          1.0
+        ]
+      ]
+    },
+    {
+      "name": "Products leaving mill panels plank 0",
+      "kind": "polygon",
+      "x": 399.0,
+      "y": 377.5,
+      "w": 21.0,
+      "h": 43.5,
+      "fill": "#B87945",
+      "border": "#9A653D",
+      "line_width": 1.125,
+      "dash": false,
+      "points": [
+        [
+          0.0,
+          1.0
+        ],
+        [
+          0.5,
+          0.0
+        ],
+        [
+          1.0,
+          0.0
+        ],
+        [
+          0.571429,
+          1.0
+        ]
+      ]
+    },
+    {
+      "name": "Products leaving mill panels grain 0",
+      "kind": "polygon",
+      "x": 404.4761230499215,
+      "y": 383.3690307624804,
+      "w": 8.547753900156977,
+      "h": 30.261938475039187,
+      "fill": "#9C603C",
+      "border": false,
+      "line_width": 1,
+      "dash": false,
+      "points": [
+        [
+          0.122577,
+          1.0
+        ],
+        [
+          1.0,
+          0.008656
+        ],
+        [
+          0.877423,
+          0.0
+        ],
+        [
+          0.0,
+          0.991344
+        ]
+      ]
+    },
+    {
+      "name": "Products leaving mill panels plank 1",
+      "kind": "polygon",
+      "x": 408.0,
+      "y": 368.5,
+      "w": 21.0,
+      "h": 43.5,
+      "fill": "#DCA46A",
+      "border": "#9A653D",
+      "line_width": 1.125,
+      "dash": false,
+      "points": [
+        [
+          0.0,
+          1.0
+        ],
+        [
+          0.5,
+          0.0
+        ],
+        [
+          1.0,
+          0.0
+        ],
+        [
+          0.571429,
+          1.0
+        ]
+      ]
+    },
+    {
+      "name": "Products leaving mill panels grain 1",
+      "kind": "polygon",
+      "x": 413.4761230499215,
+      "y": 374.3690307624804,
+      "w": 8.547753900156977,
+      "h": 30.261938475039187,
+      "fill": "#9C603C",
+      "border": false,
+      "line_width": 1,
+      "dash": false,
+      "points": [
+        [
+          0.122577,
+          1.0
+        ],
+        [
+          1.0,
+          0.008656
+        ],
+        [
+          0.877423,
+          0.0
+        ],
+        [
+          0.0,
+          0.991344
+        ]
+      ]
+    },
+    {
+      "name": "Products leaving mill panels plank 2",
+      "kind": "polygon",
+      "x": 415.5,
+      "y": 376.0,
+      "w": 21.0,
+      "h": 43.5,
+      "fill": "#BB7447",
+      "border": "#9A653D",
+      "line_width": 1.125,
+      "dash": false,
+      "points": [
+        [
+          0.0,
+          1.0
+        ],
+        [
+          0.5,
+          0.0
+        ],
+        [
+          1.0,
+          0.0
+        ],
+        [
+          0.571429,
+          1.0
+        ]
+      ]
+    },
+    {
+      "name": "Products leaving mill panels grain 2",
+      "kind": "polygon",
+      "x": 420.9761230499215,
+      "y": 381.8690307624804,
+      "w": 8.547753900156977,
+      "h": 30.261938475039187,
+      "fill": "#9C603C",
+      "border": false,
+      "line_width": 1,
+      "dash": false,
+      "points": [
+        [
+          0.122577,
+          1.0
+        ],
+        [
+          1.0,
+          0.008656
+        ],
+        [
+          0.877423,
+          0.0
+        ],
+        [
+          0.0,
+          0.991344
+        ]
+      ]
+    },
+    {
+      "name": "Products leaving mill roundwood bark",
+      "kind": "polygon",
+      "x": 472.5,
+      "y": 370.0,
+      "w": 39.0,
+      "h": 46.5,
+      "fill": "#C77A30",
+      "border": "#95602D",
+      "line_width": 1.35,
+      "dash": false,
+      "points": [
+        [
+          0.0,
+          0.709677
+        ],
+        [
+          0.576923,
+          0.0
+        ],
+        [
+          1.0,
+          0.16129
+        ],
+        [
+          0.5,
+          1.0
+        ]
+      ]
+    },
+    {
+      "name": "Products leaving mill roundwood end",
+      "kind": "ellipse",
+      "x": 472.5,
+      "y": 398.5,
+      "w": 21.0,
+      "h": 18.0,
+      "fill": "#E8AF65",
+      "border": "#825126",
+      "line_width": 1.35,
+      "dash": false
+    },
+    {
+      "name": "Products leaving mill roundwood ring",
+      "kind": "ellipse",
+      "x": 477.0,
+      "y": 403.0,
+      "w": 10.5,
+      "h": 7.5,
+      "fill": null,
+      "border": "#9B692F",
+      "line_width": 1.2000000000000002,
+      "dash": false
+    },
+    {
+      "name": "Products leaving mill roundwood bark grain",
+      "kind": "polygon",
+      "x": 489.7823566211336,
+      "y": 381.52157108075573,
+      "w": 13.435286757732797,
+      "h": 18.95685783848853,
+      "fill": "#98542D",
+      "border": false,
+      "line_width": 1,
+      "dash": false,
+      "points": [
+        [
+          0.10683,
+          1.0
+        ],
+        [
+          1.0,
+          0.050476
+        ],
+        [
+          0.89317,
+          0.0
+        ],
+        [
+          0.0,
+          0.949524
+        ]
+      ]
+    },
+    {
+      "name": "Products after service paper sheet",
+      "kind": "polygon",
+      "x": 673.0,
+      "y": 370.2,
+      "w": 29.399999999999977,
+      "h": 43.400000000000034,
+      "fill": "#F3F1EA",
+      "border": "#BEB9A9",
+      "line_width": 1.1199999999999999,
+      "dash": false,
+      "points": [
+        [
+          0.0,
+          0.096774
+        ],
+        [
+          0.857143,
+          0.0
+        ],
+        [
+          1.0,
+          0.903226
+        ],
+        [
+          0.285714,
+          1.0
+        ],
+        [
+          0.095238,
+          0.935484
+        ]
+      ]
+    },
+    {
+      "name": "Products after service paper fold",
+      "kind": "polygon",
+      "x": 675.8,
+      "y": 408.0,
+      "w": 11.200000000000045,
+      "h": 5.600000000000023,
+      "fill": "#D5CFBD",
+      "border": false,
+      "line_width": 1,
+      "dash": false,
+      "points": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0
+        ],
+        [
+          0.625,
+          1.0
+        ]
+      ]
+    },
+    {
+      "name": "Products after service panels plank 0",
+      "kind": "polygon",
+      "x": 733.2,
+      "y": 378.6,
+      "w": 19.600000000000023,
+      "h": 40.599999999999966,
+      "fill": "#B87945",
+      "border": "#9A653D",
+      "line_width": 1.0499999999999998,
+      "dash": false,
+      "points": [
+        [
+          0.0,
+          1.0
+        ],
+        [
+          0.5,
+          0.0
+        ],
+        [
+          1.0,
+          0.0
+        ],
+        [
+          0.571429,
+          1.0
+        ]
+      ]
+    },
+    {
+      "name": "Products after service panels grain 0",
+      "kind": "polygon",
+      "x": 738.3110481799268,
+      "y": 384.0777620449817,
+      "w": 7.977903640146451,
+      "h": 28.244475910036613,
+      "fill": "#9C603C",
+      "border": false,
+      "line_width": 1,
+      "dash": false,
+      "points": [
+        [
+          0.122577,
+          1.0
+        ],
+        [
+          1.0,
+          0.008656
+        ],
+        [
+          0.877423,
+          0.0
+        ],
+        [
+          0.0,
+          0.991344
+        ]
+      ]
+    },
+    {
+      "name": "Products after service panels plank 1",
+      "kind": "polygon",
+      "x": 741.6,
+      "y": 370.2,
+      "w": 19.600000000000023,
+      "h": 40.60000000000002,
+      "fill": "#DCA46A",
+      "border": "#9A653D",
+      "line_width": 1.0499999999999998,
+      "dash": false,
+      "points": [
+        [
+          0.0,
+          1.0
+        ],
+        [
+          0.5,
+          0.0
+        ],
+        [
+          1.0,
+          0.0
+        ],
+        [
+          0.571429,
+          1.0
+        ]
+      ]
+    },
+    {
+      "name": "Products after service panels grain 1",
+      "kind": "polygon",
+      "x": 746.7110481799268,
+      "y": 375.6777620449817,
+      "w": 7.977903640146451,
+      "h": 28.244475910036613,
+      "fill": "#9C603C",
+      "border": false,
+      "line_width": 1,
+      "dash": false,
+      "points": [
+        [
+          0.122577,
+          1.0
+        ],
+        [
+          1.0,
+          0.008656
+        ],
+        [
+          0.877423,
+          0.0
+        ],
+        [
+          0.0,
+          0.991344
+        ]
+      ]
+    },
+    {
+      "name": "Products after service panels plank 2",
+      "kind": "polygon",
+      "x": 748.6,
+      "y": 377.2,
+      "w": 19.600000000000023,
+      "h": 40.60000000000002,
+      "fill": "#BB7447",
+      "border": "#9A653D",
+      "line_width": 1.0499999999999998,
+      "dash": false,
+      "points": [
+        [
+          0.0,
+          1.0
+        ],
+        [
+          0.5,
+          0.0
+        ],
+        [
+          1.0,
+          0.0
+        ],
+        [
+          0.571429,
+          1.0
+        ]
+      ]
+    },
+    {
+      "name": "Products after service panels grain 2",
+      "kind": "polygon",
+      "x": 753.7110481799268,
+      "y": 382.6777620449817,
+      "w": 7.977903640146451,
+      "h": 28.244475910036613,
+      "fill": "#9C603C",
+      "border": false,
+      "line_width": 1,
+      "dash": false,
+      "points": [
+        [
+          0.122577,
+          1.0
+        ],
+        [
+          1.0,
+          0.008656
+        ],
+        [
+          0.877423,
+          0.0
+        ],
+        [
+          0.0,
+          0.991344
+        ]
+      ]
+    },
+    {
+      "name": "Products after service roundwood bark",
+      "kind": "polygon",
+      "x": 801.8,
+      "y": 371.6,
+      "w": 36.39999999999998,
+      "h": 43.39999999999998,
+      "fill": "#C77A30",
+      "border": "#95602D",
+      "line_width": 1.26,
+      "dash": false,
+      "points": [
+        [
+          0.0,
+          0.709677
+        ],
+        [
+          0.576923,
+          0.0
+        ],
+        [
+          1.0,
+          0.16129
+        ],
+        [
+          0.5,
+          1.0
+        ]
+      ]
+    },
+    {
+      "name": "Products after service roundwood end",
+      "kind": "ellipse",
+      "x": 801.8,
+      "y": 398.2,
+      "w": 19.599999999999998,
+      "h": 16.799999999999997,
+      "fill": "#E8AF65",
+      "border": "#825126",
+      "line_width": 1.26,
+      "dash": false
+    },
+    {
+      "name": "Products after service roundwood ring",
+      "kind": "ellipse",
+      "x": 806.0,
+      "y": 402.4,
+      "w": 9.799999999999999,
+      "h": 7.0,
+      "fill": null,
+      "border": "#9B692F",
+      "line_width": 1.1199999999999999,
+      "dash": false
+    },
+    {
+      "name": "Products after service roundwood bark grain",
+      "kind": "polygon",
+      "x": 817.9301995130579,
+      "y": 382.3534663420387,
+      "w": 12.539600973884035,
+      "h": 17.693067315922633,
+      "fill": "#98542D",
+      "border": false,
+      "line_width": 1,
+      "dash": false,
+      "points": [
+        [
+          0.10683,
+          1.0
+        ],
+        [
+          1.0,
+          0.050476
+        ],
+        [
+          0.89317,
+          0.0
+        ],
+        [
+          0.0,
+          0.949524
+        ]
+      ]
+    },
+    {
+      "name": "Unrecovered ends worn paper sheet",
+      "kind": "polygon",
+      "x": 995.425,
+      "y": 336.38500000000005,
+      "w": 29.295000000000073,
+      "h": 43.24499999999995,
+      "fill": "#F3F1EA",
+      "border": "#BEB9A9",
+      "line_width": 1.116,
+      "dash": false,
+      "points": [
+        [
+          0.0,
+          0.096774
+        ],
+        [
+          0.857143,
+          0.0
+        ],
+        [
+          1.0,
+          0.903226
+        ],
+        [
+          0.285714,
+          1.0
+        ],
+        [
+          0.095238,
+          0.935484
+        ]
+      ]
+    },
+    {
+      "name": "Unrecovered ends worn paper fold",
+      "kind": "polygon",
+      "x": 998.215,
+      "y": 374.05,
+      "w": 11.159999999999968,
+      "h": 5.579999999999984,
+      "fill": "#D5CFBD",
+      "border": false,
+      "line_width": 1,
+      "dash": false,
+      "points": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0
+        ],
+        [
+          0.625,
+          1.0
+        ]
+      ]
+    },
+    {
+      "name": "Unrecovered ends offcut",
+      "kind": "polygon",
+      "x": 940.4,
+      "y": 394.2,
+      "w": 58.89999999999998,
+      "h": 20.150000000000034,
+      "fill": "#D2995A",
+      "border": "#AB7441",
+      "line_width": 1,
+      "dash": false,
+      "points": [
+        [
+          0.052632,
+          0.230769
+        ],
+        [
+          0.552632,
+          0.0
+        ],
+        [
+          1.0,
+          0.538462
+        ],
+        [
+          0.921053,
+          1.0
+        ],
+        [
+          0.0,
+          0.923077
+        ]
+      ]
+    },
+    {
+      "name": "Unrecovered ends stump 0",
+      "kind": "cylinder",
+      "x": 1016.35,
+      "y": 395.75,
+      "w": 20.150000000000002,
+      "h": 27.900000000000002,
+      "fill": "#A38153",
+      "border": "#755A38",
+      "line_width": 0.8,
+      "dash": false
+    },
+    {
+      "name": "Unrecovered ends stump 1",
+      "kind": "cylinder",
+      "x": 1030.3,
+      "y": 406.6,
+      "w": 20.150000000000002,
+      "h": 27.900000000000002,
+      "fill": "#A38153",
+      "border": "#755A38",
+      "line_width": 0.8,
+      "dash": false
+    },
+    {
+      "name": "Unrecovered ends stump 2",
+      "kind": "cylinder",
+      "x": 1052.0,
+      "y": 391.1,
+      "w": 20.150000000000002,
+      "h": 27.900000000000002,
+      "fill": "#A38153",
+      "border": "#755A38",
+      "line_width": 0.8,
+      "dash": false
+    },
+    {
+      "name": "Returning recovered sheet unwound",
+      "kind": "polygon",
+      "x": 555.0,
+      "y": 244.16,
+      "w": 69.96000000000004,
+      "h": 38.28,
+      "fill": "#D9BE93",
+      "border": false,
+      "line_width": 1,
+      "dash": false,
+      "points": [
+        [
+          0.0,
+          0.206897
+        ],
+        [
+          0.603774,
+          0.0
+        ],
+        [
+          1.0,
+          0.62069
+        ],
+        [
+          0.320755,
+          1.0
+        ]
+      ]
+    },
+    {
+      "name": "Returning recovered sheet roll",
+      "kind": "polygon",
+      "x": 549.72,
+      "y": 234.92,
+      "w": 52.799999999999955,
+      "h": 21.120000000000033,
+      "fill": "#B78D58",
+      "border": false,
+      "line_width": 1,
+      "dash": false,
+      "points": [
+        [
+          0.0,
+          0.5
+        ],
+        [
+          0.875,
+          0.0
+        ],
+        [
+          1.0,
+          0.1875
+        ],
+        [
+          1.0,
+          0.5625
+        ],
+        [
+          0.075,
+          1.0
+        ]
+      ]
+    },
+    {
+      "name": "Returning recovered sheet rolled end",
+      "kind": "ellipse",
+      "x": 547.08,
+      "y": 244.16,
+      "w": 11.88,
+      "h": 14.520000000000001,
+      "fill": "#BDA37F",
+      "border": "#986E43",
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Returning recovered sheet hollow",
+      "kind": "ellipse",
+      "x": 551.04,
+      "y": 248.12,
+      "w": 3.96,
+      "h": 6.6000000000000005,
+      "fill": "#795A3C",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    }
+  ],
+  "nodes": [
+    {
+      "id": "Mill caption",
+      "kind": "text",
+      "label": "New products",
+      "x": 297,
+      "y": 320,
+      "w": 244,
+      "h": 42,
+      "font_size": 28,
+      "font_family": "Arial",
+      "text_color": "#302D29",
+      "bold": true
+    },
+    {
+      "id": "Retirement caption",
+      "kind": "text",
+      "label": "End of service",
+      "x": 653,
+      "y": 320,
+      "w": 208,
+      "h": 42,
+      "font_size": 26,
+      "font_family": "Arial",
+      "text_color": "#302D29",
+      "bold": true
+    },
+    {
+      "id": "Forest caption",
+      "kind": "text",
+      "label": "Primary wood",
+      "x": 40,
+      "y": 465,
+      "w": 180,
+      "h": 39,
+      "font_size": 24,
+      "font_family": "Arial",
+      "text_color": "#302D29",
+      "bold": true
+    },
+    {
+      "id": "Primary carbon",
+      "kind": "text",
+      "label": "mᵢ(y)",
+      "x": 64,
+      "y": 505,
+      "w": 130,
+      "h": 35,
+      "font_size": 24,
+      "font_family": "Cambria",
+      "text_color": "#AB5E19",
+      "bold": false
+    },
+    {
+      "id": "Discard title",
+      "kind": "text",
+      "label": "Unrecovered",
+      "x": 897,
+      "y": 461,
+      "w": 185,
+      "h": 39,
+      "font_size": 24,
+      "font_family": "Arial",
+      "text_color": "#302D29",
+      "bold": true
+    },
+    {
+      "id": "Discard amount",
+      "kind": "text",
+      "label": "(1−αᵢ) pᵢ(y)",
+      "x": 890,
+      "y": 501,
+      "w": 198,
+      "h": 36,
+      "font_size": 24,
+      "font_family": "Cambria",
+      "text_color": "#A4482E",
+      "bold": false
+    },
+    {
+      "id": "Return quantity",
+      "kind": "text",
+      "label": "Recovered wood   αᵢ pᵢ(y)",
+      "x": 341,
+      "y": 136,
+      "w": 362,
+      "h": 46,
+      "font_size": 26,
+      "font_family": "Arial",
+      "text_color": "#307F47",
+      "bold": true
+    },
+    {
+      "id": "Use lifetime",
+      "kind": "text",
+      "label": "x years",
+      "x": 544,
+      "y": 340,
+      "w": 109,
+      "h": 38,
+      "font_size": 22,
+      "font_family": "Arial",
+      "text_color": "#302D29",
+      "bold": true
+    },
+    {
+      "id": "Harvest to new goods origin",
+      "kind": "text",
+      "label": "",
+      "x": 179.8,
+      "y": 392.4,
+      "w": 1.2,
+      "h": 1.2,
+      "font_size": 2,
+      "font_family": "Arial",
+      "text_color": "#252A2B",
+      "bold": false
+    },
+    {
+      "id": "Harvest to new goods destination",
+      "kind": "text",
+      "label": "",
+      "x": 280.0,
+      "y": 392.4,
+      "w": 1.2,
+      "h": 1.2,
+      "font_size": 2,
+      "font_family": "Arial",
+      "text_color": "#252A2B",
+      "bold": false
+    },
+    {
+      "id": "Service time origin",
+      "kind": "text",
+      "label": "",
+      "x": 557.8,
+      "y": 392.4,
+      "w": 1.2,
+      "h": 1.2,
+      "font_size": 2,
+      "font_family": "Arial",
+      "text_color": "#252A2B",
+      "bold": false
+    },
+    {
+      "id": "Service time destination",
+      "kind": "text",
+      "label": "",
+      "x": 643.0,
+      "y": 392.4,
+      "w": 1.2,
+      "h": 1.2,
+      "font_size": 2,
+      "font_family": "Arial",
+      "text_color": "#252A2B",
+      "bold": false
+    },
+    {
+      "id": "Retirement to discarded material origin",
+      "kind": "text",
+      "label": "",
+      "x": 868.8,
+      "y": 392.4,
+      "w": 1.2,
+      "h": 1.2,
+      "font_size": 2,
+      "font_family": "Arial",
+      "text_color": "#252A2B",
+      "bold": false
+    },
+    {
+      "id": "Retirement to discarded material destination",
+      "kind": "text",
+      "label": "",
+      "x": 927.0,
+      "y": 392.4,
+      "w": 1.2,
+      "h": 1.2,
+      "font_size": 2,
+      "font_family": "Arial",
+      "text_color": "#252A2B",
+      "bold": false
+    },
+    {
+      "id": "Wood recovery0 origin",
+      "kind": "text",
+      "label": "",
+      "x": 756.4,
+      "y": 306.0,
+      "w": 1.2,
+      "h": 1.2,
+      "font_size": 2,
+      "font_family": "Arial",
+      "text_color": "#252A2B",
+      "bold": false
+    },
+    {
+      "id": "Wood recovery0 destination",
+      "kind": "text",
+      "label": "",
+      "x": 733.6666666666666,
+      "y": 280.2755555555555,
+      "w": 1.2,
+      "h": 1.2,
+      "font_size": 2,
+      "font_family": "Arial",
+      "text_color": "#252A2B",
+      "bold": false
+    },
+    {
+      "id": "Wood recovery1 origin",
+      "kind": "text",
+      "label": "",
+      "x": 734.2666666666667,
+      "y": 280.87555555555554,
+      "w": 1.2,
+      "h": 1.2,
+      "font_size": 2,
+      "font_family": "Arial",
+      "text_color": "#252A2B",
+      "bold": false
+    },
+    {
+      "id": "Wood recovery1 destination",
+      "kind": "text",
+      "label": "",
+      "x": 710.3333333333333,
+      "y": 259.8355555555556,
+      "w": 1.2,
+      "h": 1.2,
+      "font_size": 2,
+      "font_family": "Arial",
+      "text_color": "#252A2B",
+      "bold": false
+    },
+    {
+      "id": "Wood recovery2 origin",
+      "kind": "text",
+      "label": "",
+      "x": 711.5333333333333,
+      "y": 259.8355555555556,
+      "w": 1.2,
+      "h": 1.2,
+      "font_size": 2,
+      "font_family": "Arial",
+      "text_color": "#252A2B",
+      "bold": false
+    },
+    {
+      "id": "Wood recovery2 destination",
+      "kind": "text",
+      "label": "",
+      "x": 687.6,
+      "y": 242.28000000000003,
+      "w": 1.2,
+      "h": 1.2,
+      "font_size": 2,
+      "font_family": "Arial",
+      "text_color": "#252A2B",
+      "bold": false
+    },
+    {
+      "id": "Wood recovery3 origin",
+      "kind": "text",
+      "label": "",
+      "x": 688.8000000000001,
+      "y": 242.28000000000003,
+      "w": 1.2,
+      "h": 1.2,
+      "font_size": 2,
+      "font_family": "Arial",
+      "text_color": "#252A2B",
+      "bold": false
+    },
+    {
+      "id": "Wood recovery3 destination",
+      "kind": "text",
+      "label": "",
+      "x": 664.8666666666667,
+      "y": 228.2088888888889,
+      "w": 1.2,
+      "h": 1.2,
+      "font_size": 2,
+      "font_family": "Arial",
+      "text_color": "#252A2B",
+      "bold": false
+    },
+    {
+      "id": "Wood recovery4 origin",
+      "kind": "text",
+      "label": "",
+      "x": 666.0666666666667,
+      "y": 228.2088888888889,
+      "w": 1.2,
+      "h": 1.2,
+      "font_size": 2,
+      "font_family": "Arial",
+      "text_color": "#252A2B",
+      "bold": false
+    },
+    {
+      "id": "Wood recovery4 destination",
+      "kind": "text",
+      "label": "",
+      "x": 642.1333333333333,
+      "y": 217.62222222222226,
+      "w": 1.2,
+      "h": 1.2,
+      "font_size": 2,
+      "font_family": "Arial",
+      "text_color": "#252A2B",
+      "bold": false
+    },
+    {
+      "id": "Wood recovery5 origin",
+      "kind": "text",
+      "label": "",
+      "x": 643.3333333333334,
+      "y": 217.62222222222226,
+      "w": 1.2,
+      "h": 1.2,
+      "font_size": 2,
+      "font_family": "Arial",
+      "text_color": "#252A2B",
+      "bold": false
+    },
+    {
+      "id": "Wood recovery5 destination",
+      "kind": "text",
+      "label": "",
+      "x": 619.4,
+      "y": 210.52,
+      "w": 1.2,
+      "h": 1.2,
+      "font_size": 2,
+      "font_family": "Arial",
+      "text_color": "#252A2B",
+      "bold": false
+    },
+    {
+      "id": "Wood recovery6 origin",
+      "kind": "text",
+      "label": "",
+      "x": 620.6,
+      "y": 210.52,
+      "w": 1.2,
+      "h": 1.2,
+      "font_size": 2,
+      "font_family": "Arial",
+      "text_color": "#252A2B",
+      "bold": false
+    },
+    {
+      "id": "Wood recovery6 destination",
+      "kind": "text",
+      "label": "",
+      "x": 596.6666666666666,
+      "y": 206.90222222222224,
+      "w": 1.2,
+      "h": 1.2,
+      "font_size": 2,
+      "font_family": "Arial",
+      "text_color": "#252A2B",
+      "bold": false
+    },
+    {
+      "id": "Wood recovery7 origin",
+      "kind": "text",
+      "label": "",
+      "x": 597.8666666666667,
+      "y": 206.90222222222224,
+      "w": 1.2,
+      "h": 1.2,
+      "font_size": 2,
+      "font_family": "Arial",
+      "text_color": "#252A2B",
+      "bold": false
+    },
+    {
+      "id": "Wood recovery7 destination",
+      "kind": "text",
+      "label": "",
+      "x": 573.9333333333333,
+      "y": 206.76888888888888,
+      "w": 1.2,
+      "h": 1.2,
+      "font_size": 2,
+      "font_family": "Arial",
+      "text_color": "#252A2B",
+      "bold": false
+    },
+    {
+      "id": "Wood recovery8 origin",
+      "kind": "text",
+      "label": "",
+      "x": 575.1333333333333,
+      "y": 206.76888888888888,
+      "w": 1.2,
+      "h": 1.2,
+      "font_size": 2,
+      "font_family": "Arial",
+      "text_color": "#252A2B",
+      "bold": false
+    },
+    {
+      "id": "Wood recovery8 destination",
+      "kind": "text",
+      "label": "",
+      "x": 551.1999999999999,
+      "y": 210.12,
+      "w": 1.2,
+      "h": 1.2,
+      "font_size": 2,
+      "font_family": "Arial",
+      "text_color": "#252A2B",
+      "bold": false
+    },
+    {
+      "id": "Wood recovery9 origin",
+      "kind": "text",
+      "label": "",
+      "x": 552.4,
+      "y": 210.12,
+      "w": 1.2,
+      "h": 1.2,
+      "font_size": 2,
+      "font_family": "Arial",
+      "text_color": "#252A2B",
+      "bold": false
+    },
+    {
+      "id": "Wood recovery9 destination",
+      "kind": "text",
+      "label": "",
+      "x": 528.4666666666667,
+      "y": 216.95555555555558,
+      "w": 1.2,
+      "h": 1.2,
+      "font_size": 2,
+      "font_family": "Arial",
+      "text_color": "#252A2B",
+      "bold": false
+    },
+    {
+      "id": "Wood recovery10 origin",
+      "kind": "text",
+      "label": "",
+      "x": 529.6666666666667,
+      "y": 216.95555555555558,
+      "w": 1.2,
+      "h": 1.2,
+      "font_size": 2,
+      "font_family": "Arial",
+      "text_color": "#252A2B",
+      "bold": false
+    },
+    {
+      "id": "Wood recovery10 destination",
+      "kind": "text",
+      "label": "",
+      "x": 505.7333333333333,
+      "y": 227.27555555555554,
+      "w": 1.2,
+      "h": 1.2,
+      "font_size": 2,
+      "font_family": "Arial",
+      "text_color": "#252A2B",
+      "bold": false
+    },
+    {
+      "id": "Wood recovery11 origin",
+      "kind": "text",
+      "label": "",
+      "x": 506.93333333333334,
+      "y": 227.27555555555554,
+      "w": 1.2,
+      "h": 1.2,
+      "font_size": 2,
+      "font_family": "Arial",
+      "text_color": "#252A2B",
+      "bold": false
+    },
+    {
+      "id": "Wood recovery11 destination",
+      "kind": "text",
+      "label": "",
+      "x": 483.0,
+      "y": 241.08,
+      "w": 1.2,
+      "h": 1.2,
+      "font_size": 2,
+      "font_family": "Arial",
+      "text_color": "#252A2B",
+      "bold": false
+    },
+    {
+      "id": "Wood recovery12 origin",
+      "kind": "text",
+      "label": "",
+      "x": 484.20000000000005,
+      "y": 241.08,
+      "w": 1.2,
+      "h": 1.2,
+      "font_size": 2,
+      "font_family": "Arial",
+      "text_color": "#252A2B",
+      "bold": false
+    },
+    {
+      "id": "Wood recovery12 destination",
+      "kind": "text",
+      "label": "",
+      "x": 460.26666666666665,
+      "y": 258.3688888888889,
+      "w": 1.2,
+      "h": 1.2,
+      "font_size": 2,
+      "font_family": "Arial",
+      "text_color": "#252A2B",
+      "bold": false
+    },
+    {
+      "id": "Wood recovery13 origin",
+      "kind": "text",
+      "label": "",
+      "x": 461.4666666666667,
+      "y": 258.3688888888889,
+      "w": 1.2,
+      "h": 1.2,
+      "font_size": 2,
+      "font_family": "Arial",
+      "text_color": "#252A2B",
+      "bold": false
+    },
+    {
+      "id": "Wood recovery13 destination",
+      "kind": "text",
+      "label": "",
+      "x": 437.5333333333333,
+      "y": 279.1422222222222,
+      "w": 1.2,
+      "h": 1.2,
+      "font_size": 2,
+      "font_family": "Arial",
+      "text_color": "#252A2B",
+      "bold": false
+    },
+    {
+      "id": "Wood recovery14 origin",
+      "kind": "text",
+      "label": "",
+      "x": 438.1333333333333,
+      "y": 278.54222222222216,
+      "w": 1.2,
+      "h": 1.2,
+      "font_size": 2,
+      "font_family": "Arial",
+      "text_color": "#252A2B",
+      "bold": false
+    },
+    {
+      "id": "Wood recovery14 destination",
+      "kind": "text",
+      "label": "",
+      "x": 415.4,
+      "y": 304.0,
+      "w": 1.2,
+      "h": 1.2,
+      "font_size": 2,
+      "font_family": "Arial",
+      "text_color": "#252A2B",
+      "bold": false
+    }
+  ],
+  "edges": [
+    {
+      "from": "Harvest to new goods origin",
+      "to": "Harvest to new goods destination",
+      "from_side": "right",
+      "to_side": "left",
+      "color": "#AB5E19",
+      "width": 3.4,
+      "arrow": true,
+      "route": "straight"
+    },
+    {
+      "from": "Service time origin",
+      "to": "Service time destination",
+      "from_side": "right",
+      "to_side": "left",
+      "color": "#302D29",
+      "width": 3.4,
+      "arrow": true,
+      "route": "straight"
+    },
+    {
+      "from": "Retirement to discarded material origin",
+      "to": "Retirement to discarded material destination",
+      "from_side": "right",
+      "to_side": "left",
+      "color": "#91613A",
+      "width": 3.4,
+      "arrow": true,
+      "route": "straight"
+    },
+    {
+      "from": "Wood recovery0 origin",
+      "to": "Wood recovery0 destination",
+      "from_side": "top",
+      "to_side": "bottom",
+      "color": "#307F47",
+      "width": 3.7,
+      "arrow": false,
+      "route": "straight"
+    },
+    {
+      "from": "Wood recovery1 origin",
+      "to": "Wood recovery1 destination",
+      "from_side": "left",
+      "to_side": "right",
+      "color": "#307F47",
+      "width": 3.7,
+      "arrow": false,
+      "route": "straight"
+    },
+    {
+      "from": "Wood recovery2 origin",
+      "to": "Wood recovery2 destination",
+      "from_side": "left",
+      "to_side": "right",
+      "color": "#307F47",
+      "width": 3.7,
+      "arrow": false,
+      "route": "straight"
+    },
+    {
+      "from": "Wood recovery3 origin",
+      "to": "Wood recovery3 destination",
+      "from_side": "left",
+      "to_side": "right",
+      "color": "#307F47",
+      "width": 3.7,
+      "arrow": false,
+      "route": "straight"
+    },
+    {
+      "from": "Wood recovery4 origin",
+      "to": "Wood recovery4 destination",
+      "from_side": "left",
+      "to_side": "right",
+      "color": "#307F47",
+      "width": 3.7,
+      "arrow": false,
+      "route": "straight"
+    },
+    {
+      "from": "Wood recovery5 origin",
+      "to": "Wood recovery5 destination",
+      "from_side": "left",
+      "to_side": "right",
+      "color": "#307F47",
+      "width": 3.7,
+      "arrow": false,
+      "route": "straight"
+    },
+    {
+      "from": "Wood recovery6 origin",
+      "to": "Wood recovery6 destination",
+      "from_side": "left",
+      "to_side": "right",
+      "color": "#307F47",
+      "width": 3.7,
+      "arrow": false,
+      "route": "straight"
+    },
+    {
+      "from": "Wood recovery7 origin",
+      "to": "Wood recovery7 destination",
+      "from_side": "left",
+      "to_side": "right",
+      "color": "#307F47",
+      "width": 3.7,
+      "arrow": false,
+      "route": "straight"
+    },
+    {
+      "from": "Wood recovery8 origin",
+      "to": "Wood recovery8 destination",
+      "from_side": "left",
+      "to_side": "right",
+      "color": "#307F47",
+      "width": 3.7,
+      "arrow": false,
+      "route": "straight"
+    },
+    {
+      "from": "Wood recovery9 origin",
+      "to": "Wood recovery9 destination",
+      "from_side": "left",
+      "to_side": "right",
+      "color": "#307F47",
+      "width": 3.7,
+      "arrow": false,
+      "route": "straight"
+    },
+    {
+      "from": "Wood recovery10 origin",
+      "to": "Wood recovery10 destination",
+      "from_side": "left",
+      "to_side": "right",
+      "color": "#307F47",
+      "width": 3.7,
+      "arrow": false,
+      "route": "straight"
+    },
+    {
+      "from": "Wood recovery11 origin",
+      "to": "Wood recovery11 destination",
+      "from_side": "left",
+      "to_side": "right",
+      "color": "#307F47",
+      "width": 3.7,
+      "arrow": false,
+      "route": "straight"
+    },
+    {
+      "from": "Wood recovery12 origin",
+      "to": "Wood recovery12 destination",
+      "from_side": "left",
+      "to_side": "right",
+      "color": "#307F47",
+      "width": 3.7,
+      "arrow": false,
+      "route": "straight"
+    },
+    {
+      "from": "Wood recovery13 origin",
+      "to": "Wood recovery13 destination",
+      "from_side": "left",
+      "to_side": "right",
+      "color": "#307F47",
+      "width": 3.7,
+      "arrow": false,
+      "route": "straight"
+    },
+    {
+      "from": "Wood recovery14 origin",
+      "to": "Wood recovery14 destination",
+      "from_side": "bottom",
+      "to_side": "top",
+      "color": "#307F47",
+      "width": 3.7,
+      "arrow": true,
+      "route": "straight"
+    }
+  ],
+  "source_note": "For product class i, new primary carbon and recovered carbon are combined in the next product generation. The algebraic steady-state identity on page 8 is p_i(y) = m_i(y) + alpha_i p_i(y). The lifetime x is symbolic. No measured carbon stocks or rates are supplied."
+}

@@ -1,0 +1,468 @@
+{
+  "canvas": {
+    "width": 1100,
+    "height": 660
+  },
+  "font_family": "Arial",
+  "font_size": 22,
+  "colors": {
+    "node": "#FFFFFF",
+    "border": "#85827E",
+    "text": "#181818",
+    "edge": "#333333"
+  },
+  "nodes": [
+    {
+      "id": "direction",
+      "label": "Direction",
+      "x": 15,
+      "y": 294,
+      "w": 130,
+      "h": 66,
+      "kind": "rect",
+      "fill": "#F2B1DB",
+      "font_size": 21,
+      "bold": true
+    },
+    {
+      "id": "prob-up",
+      "label": "P >\n50% + k",
+      "x": 198,
+      "y": 139,
+      "w": 166,
+      "h": 110,
+      "kind": "diamond",
+      "fill": "#ABDB85",
+      "font_size": 19,
+      "bold": true
+    },
+    {
+      "id": "hold-prob-up",
+      "label": "Hold",
+      "x": 236.0,
+      "y": 47,
+      "w": 90,
+      "h": 42,
+      "kind": "ellipse",
+      "fill": "#FFF0A1",
+      "font_size": 20,
+      "bold": true
+    },
+    {
+      "id": "no-prob-up",
+      "label": "N",
+      "x": 287.0,
+      "y": 119.0,
+      "w": 23,
+      "h": 20,
+      "kind": "text",
+      "fill": "#FFFFFF",
+      "font_size": 16,
+      "text_color": "#282925"
+    },
+    {
+      "id": "sign-up",
+      "label": "Return\n> 0",
+      "x": 401,
+      "y": 139,
+      "w": 178,
+      "h": 110,
+      "kind": "diamond",
+      "fill": "#B4D6EF",
+      "font_size": 18.7,
+      "bold": true
+    },
+    {
+      "id": "hold-sign-up",
+      "label": "Hold",
+      "x": 445.0,
+      "y": 47,
+      "w": 90,
+      "h": 42,
+      "kind": "ellipse",
+      "fill": "#FFF0A1",
+      "font_size": 20,
+      "bold": true
+    },
+    {
+      "id": "no-sign-up",
+      "label": "N",
+      "x": 496.0,
+      "y": 119.0,
+      "w": 23,
+      "h": 20,
+      "kind": "text",
+      "fill": "#FFFFFF",
+      "font_size": 16,
+      "text_color": "#282925"
+    },
+    {
+      "id": "fee-up",
+      "label": "Gain rate\n> fee rate",
+      "x": 620,
+      "y": 139,
+      "w": 244,
+      "h": 110,
+      "kind": "diamond",
+      "fill": "#E8B4F5",
+      "font_size": 18.7,
+      "bold": true
+    },
+    {
+      "id": "hold-fee-up",
+      "label": "Hold",
+      "x": 697.0,
+      "y": 47,
+      "w": 90,
+      "h": 42,
+      "kind": "ellipse",
+      "fill": "#FFF0A1",
+      "font_size": 20,
+      "bold": true
+    },
+    {
+      "id": "no-fee-up",
+      "label": "N",
+      "x": 748.0,
+      "y": 119.0,
+      "w": 23,
+      "h": 20,
+      "kind": "text",
+      "fill": "#FFFFFF",
+      "font_size": 16,
+      "text_color": "#282925"
+    },
+    {
+      "id": "act-up",
+      "label": "Purchase",
+      "x": 925,
+      "y": 167,
+      "w": 143,
+      "h": 54,
+      "kind": "ellipse",
+      "fill": "#F6C1C6",
+      "font_size": 17,
+      "bold": true
+    },
+    {
+      "id": "branch-up",
+      "label": "+1",
+      "x": 146,
+      "y": 163,
+      "w": 36,
+      "h": 21,
+      "kind": "text",
+      "fill": "#FFFFFF",
+      "font_size": 17,
+      "text_color": "#282925",
+      "bold": true
+    },
+    {
+      "id": "y-up-0",
+      "label": "Y",
+      "x": 365,
+      "y": 169,
+      "w": 25,
+      "h": 20,
+      "kind": "text",
+      "fill": "#FFFFFF",
+      "font_size": 16,
+      "text_color": "#282925"
+    },
+    {
+      "id": "y-up-1",
+      "label": "Y",
+      "x": 582,
+      "y": 169,
+      "w": 25,
+      "h": 20,
+      "kind": "text",
+      "fill": "#FFFFFF",
+      "font_size": 16,
+      "text_color": "#282925"
+    },
+    {
+      "id": "y-up-2",
+      "label": "Y",
+      "x": 875,
+      "y": 169,
+      "w": 25,
+      "h": 20,
+      "kind": "text",
+      "fill": "#FFFFFF",
+      "font_size": 16,
+      "text_color": "#282925"
+    },
+    {
+      "id": "prob-down",
+      "label": "P >\n50% + k",
+      "x": 198,
+      "y": 409,
+      "w": 166,
+      "h": 110,
+      "kind": "diamond",
+      "fill": "#ABDB85",
+      "font_size": 19,
+      "bold": true
+    },
+    {
+      "id": "hold-prob-down",
+      "label": "Hold",
+      "x": 236.0,
+      "y": 563,
+      "w": 90,
+      "h": 42,
+      "kind": "ellipse",
+      "fill": "#FFF0A1",
+      "font_size": 20,
+      "bold": true
+    },
+    {
+      "id": "no-prob-down",
+      "label": "N",
+      "x": 287.0,
+      "y": 512.0,
+      "w": 23,
+      "h": 20,
+      "kind": "text",
+      "fill": "#FFFFFF",
+      "font_size": 16,
+      "text_color": "#282925"
+    },
+    {
+      "id": "sign-down",
+      "label": "Return\n< 0",
+      "x": 401,
+      "y": 409,
+      "w": 178,
+      "h": 110,
+      "kind": "diamond",
+      "fill": "#B4D6EF",
+      "font_size": 18.7,
+      "bold": true
+    },
+    {
+      "id": "hold-sign-down",
+      "label": "Hold",
+      "x": 445.0,
+      "y": 563,
+      "w": 90,
+      "h": 42,
+      "kind": "ellipse",
+      "fill": "#FFF0A1",
+      "font_size": 20,
+      "bold": true
+    },
+    {
+      "id": "no-sign-down",
+      "label": "N",
+      "x": 496.0,
+      "y": 512.0,
+      "w": 23,
+      "h": 20,
+      "kind": "text",
+      "fill": "#FFFFFF",
+      "font_size": 16,
+      "text_color": "#282925"
+    },
+    {
+      "id": "fee-down",
+      "label": "Loss rate\n> fee rate",
+      "x": 620,
+      "y": 409,
+      "w": 244,
+      "h": 110,
+      "kind": "diamond",
+      "fill": "#E8B4F5",
+      "font_size": 18.7,
+      "bold": true
+    },
+    {
+      "id": "hold-fee-down",
+      "label": "Hold",
+      "x": 697.0,
+      "y": 563,
+      "w": 90,
+      "h": 42,
+      "kind": "ellipse",
+      "fill": "#FFF0A1",
+      "font_size": 20,
+      "bold": true
+    },
+    {
+      "id": "no-fee-down",
+      "label": "N",
+      "x": 748.0,
+      "y": 512.0,
+      "w": 23,
+      "h": 20,
+      "kind": "text",
+      "fill": "#FFFFFF",
+      "font_size": 16,
+      "text_color": "#282925"
+    },
+    {
+      "id": "act-down",
+      "label": "Sell",
+      "x": 925,
+      "y": 437,
+      "w": 143,
+      "h": 54,
+      "kind": "ellipse",
+      "fill": "#DCE5F8",
+      "font_size": 17,
+      "bold": true
+    },
+    {
+      "id": "branch-down",
+      "label": "−1",
+      "x": 146,
+      "y": 433,
+      "w": 36,
+      "h": 21,
+      "kind": "text",
+      "fill": "#FFFFFF",
+      "font_size": 17,
+      "text_color": "#282925",
+      "bold": true
+    },
+    {
+      "id": "y-down-0",
+      "label": "Y",
+      "x": 365,
+      "y": 439,
+      "w": 25,
+      "h": 20,
+      "kind": "text",
+      "fill": "#FFFFFF",
+      "font_size": 16,
+      "text_color": "#282925"
+    },
+    {
+      "id": "y-down-1",
+      "label": "Y",
+      "x": 582,
+      "y": 439,
+      "w": 25,
+      "h": 20,
+      "kind": "text",
+      "fill": "#FFFFFF",
+      "font_size": 16,
+      "text_color": "#282925"
+    },
+    {
+      "id": "y-down-2",
+      "label": "Y",
+      "x": 875,
+      "y": 439,
+      "w": 25,
+      "h": 20,
+      "kind": "text",
+      "fill": "#FFFFFF",
+      "font_size": 16,
+      "text_color": "#282925"
+    }
+  ],
+  "edges": [
+    {
+      "from": "prob-up",
+      "to": "hold-prob-up",
+      "from_side": "top",
+      "to_side": "bottom",
+      "route": "straight"
+    },
+    {
+      "from": "sign-up",
+      "to": "hold-sign-up",
+      "from_side": "top",
+      "to_side": "bottom",
+      "route": "straight"
+    },
+    {
+      "from": "fee-up",
+      "to": "hold-fee-up",
+      "from_side": "top",
+      "to_side": "bottom",
+      "route": "straight"
+    },
+    {
+      "from": "direction",
+      "to": "prob-up",
+      "from_side": "top",
+      "to_side": "left",
+      "route": "elbow"
+    },
+    {
+      "from": "prob-up",
+      "to": "sign-up",
+      "from_side": "right",
+      "to_side": "left",
+      "route": "straight"
+    },
+    {
+      "from": "sign-up",
+      "to": "fee-up",
+      "from_side": "right",
+      "to_side": "left",
+      "route": "straight"
+    },
+    {
+      "from": "fee-up",
+      "to": "act-up",
+      "from_side": "right",
+      "to_side": "left",
+      "route": "straight"
+    },
+    {
+      "from": "prob-down",
+      "to": "hold-prob-down",
+      "from_side": "bottom",
+      "to_side": "top",
+      "route": "straight"
+    },
+    {
+      "from": "sign-down",
+      "to": "hold-sign-down",
+      "from_side": "bottom",
+      "to_side": "top",
+      "route": "straight"
+    },
+    {
+      "from": "fee-down",
+      "to": "hold-fee-down",
+      "from_side": "bottom",
+      "to_side": "top",
+      "route": "straight"
+    },
+    {
+      "from": "direction",
+      "to": "prob-down",
+      "from_side": "bottom",
+      "to_side": "left",
+      "route": "elbow"
+    },
+    {
+      "from": "prob-down",
+      "to": "sign-down",
+      "from_side": "right",
+      "to_side": "left",
+      "route": "straight"
+    },
+    {
+      "from": "sign-down",
+      "to": "fee-down",
+      "from_side": "right",
+      "to_side": "left",
+      "route": "straight"
+    },
+    {
+      "from": "fee-down",
+      "to": "act-down",
+      "from_side": "right",
+      "to_side": "left",
+      "route": "straight"
+    }
+  ],
+  "frames": [],
+  "source_note": "2022 C | Team 2205329 | Figure 8 | PDF page 11. https://raw.githubusercontent.com/lhj-lhj/2022-MCM-ICM-Finalist/main/2022_02_22_%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B%E8%8E%B7%E5%A5%96%E8%AE%BA%E6%96%87.pdf#page=11"
+}

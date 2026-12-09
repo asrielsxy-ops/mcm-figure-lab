@@ -1,0 +1,300 @@
+{
+  "case": "2022 A · 2210307 · 印刷第17页图13",
+  "source_image": {
+    "source": "论文内嵌的RGB位图（xref 123）",
+    "pixels": [
+      1280,
+      380
+    ],
+    "font_identification": "位图未提供字体名称；以下字体和字重是从字形与占幅反推的近似选择。"
+  },
+  "roles": [
+    {
+      "role": "三条竖排彩色纵轴名称",
+      "selected": "Segoe UI Bold",
+      "size_pt": {
+        "Power (watts)": 10.3,
+        "Speed (mi/h)": 10.4,
+        "Elevation (ft)": 10.3
+      },
+      "basis": "原图字端不带衬线，笔画明显粗于图例。将文字旋转正向后比对 P、w、t 和括号的形状，并核对三行字的长度。",
+      "fallback_order": [
+        "Segoe UI Bold",
+        "Ebrima Bold",
+        "DejaVu Sans Bold"
+      ]
+    },
+    {
+      "role": "横轴及三条纵轴的数值刻度",
+      "selected": "Trebuchet MS Bold",
+      "size_pt": 9.6,
+      "basis": "数字高度仅约10至11像素，字体识别的不确定性最高。比较300、3000、2400的数字轮廓、字宽和笔画密度后选取这一近似字重，颜色由浅灰像素估计。",
+      "fallback_order": [
+        "Trebuchet MS Bold",
+        "Calibri Bold",
+        "DejaVu Sans Bold"
+      ]
+    },
+    {
+      "role": "底部图例",
+      "selected": "Segoe UI Regular",
+      "size_pt": 13.4,
+      "basis": "对照小写 p、e、w、d、a 等轮廓及三个单词的占幅，常规字重与原图最接近。Ebrima Regular 与其轮廓很接近。",
+      "fallback_order": [
+        "Segoe UI Regular",
+        "Ebrima Regular",
+        "DejaVu Sans Regular"
+      ]
+    }
+  ],
+  "comparison_method": {
+    "render": "将修订前后的矢量PDF按100dpi以PyMuPDF渲染为1280×380，与原图使用相同的裁框；竖排先旋转为横排。坐标以原图左上角为原点，右/下界不含。",
+    "ink": "每像素墨量为255减去RGB最小通道值。仅在计算包围盒时，用各裁框最大墨量的22%作为阈值。",
+    "agreement": "在未平移或伸缩的同一裁框内，计算完整墨量数组的余弦相似度。1为最大值；数值同时反映字形、字号与位置。"
+  },
+  "samples": [
+    {
+      "text": "Power (watts)",
+      "crop_xyxy": [
+        18,
+        98,
+        44,
+        217
+      ],
+      "rotate_ccw_deg": 270,
+      "original_ink_wh_px": [
+        91,
+        13
+      ],
+      "previous_ink_wh_px": [
+        98,
+        12
+      ],
+      "updated_ink_wh_px": [
+        91,
+        13
+      ],
+      "previous_agreement": 0.509,
+      "updated_agreement": 0.881
+    },
+    {
+      "text": "Speed (mi/h)",
+      "crop_xyxy": [
+        1169,
+        98,
+        1196,
+        217
+      ],
+      "rotate_ccw_deg": 90,
+      "original_ink_wh_px": [
+        88,
+        15
+      ],
+      "previous_ink_wh_px": [
+        92,
+        13
+      ],
+      "updated_ink_wh_px": [
+        87,
+        15
+      ],
+      "previous_agreement": 0.663,
+      "updated_agreement": 0.847
+    },
+    {
+      "text": "Elevation (ft)",
+      "crop_xyxy": [
+        1252,
+        98,
+        1279,
+        217
+      ],
+      "rotate_ccw_deg": 90,
+      "original_ink_wh_px": [
+        85,
+        13
+      ],
+      "previous_ink_wh_px": [
+        94,
+        12
+      ],
+      "updated_ink_wh_px": [
+        85,
+        14
+      ],
+      "previous_agreement": 0.471,
+      "updated_agreement": 0.783
+    },
+    {
+      "text": "power",
+      "crop_xyxy": [
+        402,
+        332,
+        472,
+        369
+      ],
+      "rotate_ccw_deg": 0,
+      "original_ink_wh_px": [
+        51,
+        14
+      ],
+      "previous_ink_wh_px": [
+        53,
+        14
+      ],
+      "updated_ink_wh_px": [
+        50,
+        14
+      ],
+      "previous_agreement": 0.698,
+      "updated_agreement": 0.948
+    },
+    {
+      "text": "speed",
+      "crop_xyxy": [
+        580,
+        332,
+        648,
+        369
+      ],
+      "rotate_ccw_deg": 0,
+      "original_ink_wh_px": [
+        49,
+        18
+      ],
+      "previous_ink_wh_px": [
+        50,
+        17
+      ],
+      "updated_ink_wh_px": [
+        47,
+        19
+      ],
+      "previous_agreement": 0.537,
+      "updated_agreement": 0.868
+    },
+    {
+      "text": "elevation",
+      "crop_xyxy": [
+        764,
+        332,
+        855,
+        369
+      ],
+      "rotate_ccw_deg": 0,
+      "original_ink_wh_px": [
+        74,
+        15
+      ],
+      "previous_ink_wh_px": [
+        78,
+        14
+      ],
+      "updated_ink_wh_px": [
+        74,
+        14
+      ],
+      "previous_agreement": 0.442,
+      "updated_agreement": 0.751
+    },
+    {
+      "text": "300",
+      "crop_xyxy": [
+        46,
+        22,
+        80,
+        42
+      ],
+      "rotate_ccw_deg": 0,
+      "original_ink_wh_px": [
+        23,
+        11
+      ],
+      "previous_ink_wh_px": [
+        23,
+        10
+      ],
+      "updated_ink_wh_px": [
+        22,
+        10
+      ],
+      "previous_agreement": 0.643,
+      "updated_agreement": 0.895
+    },
+    {
+      "text": "3000",
+      "crop_xyxy": [
+        1207,
+        22,
+        1250,
+        46
+      ],
+      "rotate_ccw_deg": 0,
+      "original_ink_wh_px": [
+        30,
+        10
+      ],
+      "previous_ink_wh_px": [
+        31,
+        10
+      ],
+      "updated_ink_wh_px": [
+        30,
+        10
+      ],
+      "previous_agreement": 0.545,
+      "updated_agreement": 0.964
+    },
+    {
+      "text": "2400",
+      "crop_xyxy": [
+        1206,
+        105,
+        1250,
+        132
+      ],
+      "rotate_ccw_deg": 0,
+      "original_ink_wh_px": [
+        31,
+        11
+      ],
+      "previous_ink_wh_px": [
+        31,
+        10
+      ],
+      "updated_ink_wh_px": [
+        30,
+        10
+      ],
+      "previous_agreement": 0.594,
+      "updated_agreement": 0.919
+    }
+  ],
+  "embedded_fonts": [
+    {
+      "pdf_name": "HGDEXW+SegoeUI",
+      "format": "ttf",
+      "embedded_bytes": 13724
+    },
+    {
+      "pdf_name": "ETPQTM+SegoeUI-Bold",
+      "format": "ttf",
+      "embedded_bytes": 13808
+    },
+    {
+      "pdf_name": "TNZULL+TrebuchetMS-Bold",
+      "format": "ttf",
+      "embedded_bytes": 11504
+    }
+  ],
+  "cross_machine": "交付PDF已嵌入实际用到的TrueType字形子集，阅读PDF无需本机安装所选字体。重新运行redraw.py时，每个角色按上述顺序查找已安装字体，末项是Matplotlib自带字体。以回退字体重绘时，字宽可能变化。未附带系统字体文件。",
+  "curve_integrity": {
+    "crop_xyxy": [
+      95,
+      19,
+      1131,
+      304
+    ],
+    "changed_pixels_before_vs_after": 0
+  }
+}

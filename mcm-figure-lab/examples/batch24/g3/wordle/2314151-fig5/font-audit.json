@@ -1,0 +1,151 @@
+{
+  "id": "2023-C-2314151-fig5",
+  "source_evidence": "PDF 第 12 页、印刷第 11 页图 5，嵌入图像 xref 39，软蒙版 41。图内文字已栅格化，原字体名称和字号无法从 PDF 读取。按同宽度原图的字形、黑字宽高和基线层级进行视觉匹配。",
+  "selection": "用行名、列名、系数、色标数字及色标说明五个样本比较 Times New Roman、DejaVu Serif、Cambria、Georgia、Palatino Linotype、Book Antiqua、STIXGeneral 的常规体。Times New Roman 在行名、系数、色标数字和色标说明的候选测试中最接近，列名样本 STIX 和 Times 系相近。整图统一使用 Times New Roman 常规体，各类文字独立校准字号。",
+  "portability": "首选已安装 Times New Roman，缺失时依次改用 Liberation Serif、STIXGeneral，并发出提示。更换字族或字体文件版本须按同宽度重新测读。公开案例只存代码、名称和测量值。",
+  "embedded_pdf_font": {
+    "postscript_name": "TimesNewRomanPSMT",
+    "subtype": "Type0",
+    "embedded_format": "ttf",
+    "embedded_subset_bytes": 47128
+  },
+  "comparison_protocol": "原图为 1612×310 像素，将两版 PDF 均按 1612 像素宽等比例渲染。各角色按下列原图窗口及 PDF 对应文字跨度裁出，RGB 三通道均值小于 96 的像素计为字形墨迹。宽高取最小包围框。将两个墨迹掩模平移至最大交集，用交并比比较字形。此指标只评价给定字样及渲染条件，不识别字体身份。",
+  "revised_roles": [
+    {
+      "role": "heading",
+      "sample": "Number of vowels",
+      "font": "Times New Roman",
+      "weight": "regular",
+      "fontsize_pt": 12.7,
+      "source_roi_xyxy": [
+        168,
+        2,
+        396,
+        42
+      ],
+      "source_ink_wh_px": [
+        191,
+        18
+      ],
+      "previous_ink_wh_px": [
+        192,
+        16
+      ],
+      "revised_ink_wh_px": [
+        192,
+        18
+      ],
+      "previous_aligned_ink_iou": 0.458,
+      "revised_aligned_ink_iou": 0.584
+    },
+    {
+      "role": "coefficient",
+      "sample": "-0.319578",
+      "font": "Times New Roman",
+      "weight": "regular",
+      "fontsize_pt": 12.75,
+      "source_roi_xyxy": [
+        170,
+        103,
+        397,
+        168
+      ],
+      "source_ink_wh_px": [
+        105,
+        17
+      ],
+      "previous_ink_wh_px": [
+        123,
+        18
+      ],
+      "revised_ink_wh_px": [
+        104,
+        18
+      ],
+      "previous_aligned_ink_iou": 0.183,
+      "revised_aligned_ink_iou": 0.778
+    },
+    {
+      "role": "row label",
+      "sample": "percent_hard",
+      "font": "Times New Roman",
+      "weight": "regular",
+      "fontsize_pt": 12.9,
+      "source_roi_xyxy": [
+        0,
+        95,
+        160,
+        173
+      ],
+      "source_ink_wh_px": [
+        138,
+        24
+      ],
+      "previous_ink_wh_px": [
+        158,
+        23
+      ],
+      "revised_ink_wh_px": [
+        136,
+        24
+      ],
+      "previous_aligned_ink_iou": 0.201,
+      "revised_aligned_ink_iou": 0.808
+    },
+    {
+      "role": "scale tick",
+      "sample": "0",
+      "font": "Times New Roman",
+      "weight": "regular",
+      "fontsize_pt": 10.1,
+      "source_roi_xyxy": [
+        730,
+        204,
+        790,
+        247
+      ],
+      "source_ink_wh_px": [
+        8,
+        14
+      ],
+      "previous_ink_wh_px": [
+        11,
+        15
+      ],
+      "revised_ink_wh_px": [
+        9,
+        14
+      ],
+      "previous_aligned_ink_iou": 0.311,
+      "revised_aligned_ink_iou": 0.8
+    },
+    {
+      "role": "scale caption",
+      "sample": "partial correlation coefficient",
+      "font": "Times New Roman",
+      "weight": "regular",
+      "fontsize_pt": 8.9,
+      "source_roi_xyxy": [
+        145,
+        272,
+        398,
+        302
+      ],
+      "source_ink_wh_px": [
+        212,
+        17
+      ],
+      "previous_ink_wh_px": [
+        255,
+        20
+      ],
+      "revised_ink_wh_px": [
+        211,
+        16
+      ],
+      "previous_aligned_ink_iou": 0.226,
+      "revised_aligned_ink_iou": 0.353
+    }
+  ],
+  "position_checks": "独立定位两行列名的基线；色标说明两行对共同中心对齐。色块位置、颜色、色标和六个数值均沿用前版。原图末列第二行在 the frequencies of 截断，予以保留。"
+}

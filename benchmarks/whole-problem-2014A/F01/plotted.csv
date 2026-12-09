@@ -1,0 +1,13 @@
+density_veh_km_lane,policy,control,speed_mix,metric,unit,n_seeds,estimate,standard_error,ci95_low,ci95_high,comparison,driving_side
+8,keep_home_except_to_pass,human,mixed,flow,vehicles/h/lane,8,768.32625,9.289287213,746.3605762,790.2919238,absolute,right
+8,keep_home_except_to_pass,human,uniform,flow,vehicles/h/lane,8,821.85375,0.4228767868,820.8538053,822.8536947,absolute,right
+8,symmetric_passing,human,mixed,flow,vehicles/h/lane,8,696.75,23.01672304,642.3240985,751.1759015,absolute,right
+8,symmetric_passing,human,uniform,flow,vehicles/h/lane,8,822.82125,0.3703831872,821.9454329,823.6970671,absolute,right
+20,keep_home_except_to_pass,human,mixed,flow,vehicles/h/lane,8,1607.45625,9.220822116,1585.65247,1629.26003,absolute,right
+20,keep_home_except_to_pass,human,uniform,flow,vehicles/h/lane,8,1977.33,3.45918343,1969.150331,1985.509669,absolute,right
+20,symmetric_passing,human,mixed,flow,vehicles/h/lane,8,1536.1425,6.063212771,1521.80528,1550.47972,absolute,right
+20,symmetric_passing,human,uniform,flow,vehicles/h/lane,8,1997.42625,1.922663645,1992.879873,2001.972627,absolute,right
+36,keep_home_except_to_pass,human,mixed,flow,vehicles/h/lane,8,1871.865,3.821006318,1862.829756,1880.900244,absolute,right
+36,keep_home_except_to_pass,human,uniform,flow,vehicles/h/lane,8,1886.92875,7.555170518,1869.063611,1904.793889,absolute,right
+36,symmetric_passing,human,mixed,flow,vehicles/h/lane,8,1875.0825,5.736048836,1861.5189,1888.6461,absolute,right
+36,symmetric_passing,human,uniform,flow,vehicles/h/lane,8,1884.48375,8.389664759,1864.645345,1904.322155,absolute,right

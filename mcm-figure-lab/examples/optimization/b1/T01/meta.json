@@ -1,0 +1,53 @@
+{
+  "team": "2200289",
+  "year": 2022,
+  "problem": "A",
+  "award": "O",
+  "figure": "11",
+  "pdf_page": 16,
+  "printed_page": 15,
+  "source_url": "https://reformship.github.io/pages/3competition/4mcm/MCM%20Outstanding/2022/A/2200289.pdf#page=16",
+  "award_url": "https://www.contest.comap.com/undergraduate/contests/mcm/contests/2022/results/",
+  "crop": [
+    198.42498779296875,
+    508.49871826171875,
+    396.85064697265625,
+    657.3179931640625
+  ],
+  "crop_scale": 4,
+  "pdf_sha256": "a0feb053a3472e97f48d371d5b34d69a8bfd3389b9812485c722c6c9d90e558a",
+  "native_size_px": [
+    840,
+    630
+  ],
+  "native_xref": 122,
+  "question": "东京个人计时赛模型用模拟退火分配骑行功率，以总用时最小为目标，并限制剩余能量和安全速度。根据给出的迭代记录，比较第 1、20 与 100 轮的完赛用时，并判断何时起进一步改进已小到在这些读数中难以分辨。数据是对模型结果的近似读数。",
+  "chart_type": "单次求解的目标函数迭代轨迹",
+  "reading": "第 1、20、100 轮约为 6,150、4,830、4,330 秒。约第 40 轮后，图上的用时变化已很难辨认。",
+  "data_basis": "按一次模拟退火运行的原生位图读出 100 个整数迭代位置。不是重新运行求解器。纵轴 1 像素约 3.9 秒；早段陡峭处读数约有十余秒误差，平台约有数秒误差。",
+  "accuracy": "原图 x=109、759 对应 0、100 轮，y=560、46 对应 4,200、6,200 秒。蓝线中心反读，第 1 点取可见端点。整数仅为作图坐标，正文结论取十秒量级。",
+  "refinement": "只用一个原色小圆点提示约第 40 轮的平台起点，保留原有封闭细框、单条蓝线和迭代轴。",
+  "objective": "限制可用能量、最高安全速度及总能量，最小化完赛总用时。作者以恒功率 6146 秒作基线；单次轨迹后段平坦不能证明全局最优。",
+  "source_features": "MATLAB 风格的四边框与向内刻度，白底单蓝线，无标题、无图例、无网格。",
+  "calibration": {
+    "x_ticks_px": [
+      109,
+      759
+    ],
+    "iteration": [
+      0,
+      100
+    ],
+    "y_ticks_px": [
+      560,
+      46
+    ],
+    "time_s": [
+      4200,
+      6200
+    ],
+    "native_xref": 122
+  },
+  "data_sha256": "0e9c387e6c6620e196f89765d0d191275bb073abbfdfdb4fec4b03ad4f78bf3a",
+  "original_sha256": "d58b9e806622bd39f3864cb314eb2eabd167c0a78e9ca250bcf34dd696158e04"
+}

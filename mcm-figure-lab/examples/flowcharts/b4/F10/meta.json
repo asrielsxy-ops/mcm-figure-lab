@@ -1,0 +1,42 @@
+{
+  "year": "2023",
+  "team": "2303950",
+  "problem": "A",
+  "award": "O",
+  "source_url": "https://reformship.github.io/pages/3competition/4mcm/MCM%20Outstanding/2023/A/2303950.pdf",
+  "award_evidence_url": "https://www.contest.comap.com/undergraduate/contests/mcm/contests/2023/results/",
+  "sha256": "1a4391237b13ae8472532c77065375f067bd5f2c337824ac69c8436de84117e4",
+  "figure": "6",
+  "pdf_page": 13,
+  "printed_page": 13,
+  "crop": [
+    152.85000610351562,
+    603.0,
+    513.4500122070312,
+    737.75
+  ],
+  "crop_scale": 3,
+  "original_sha256": "bf22ca4327d10da463b94356ea4d678a2983d2aafff51aaf37b6b745d1aa46c3",
+  "award_url": "https://www.contest.comap.com/undergraduate/contests/mcm/contests/2023/results/",
+  "title": "荒漠植物根系的逐阶二叉分枝",
+  "title_en": "Binary branching in a desert plant root system",
+  "theme_evidence": "原图让根段本身充当树的边。主根在分枝点一分为二，随后各分为二；一根斜向红色双箭头沿一段根标出连接长度。",
+  "reading": "从一条主根追到二条子根、四条末端根，可得到这一棵三阶根系共七个根段。标尺长度为两个相邻分枝点之间的一段。",
+  "data_basis": "核对 PDF 第 13 页图 6 和第 14 页式（27）。原稿用二叉理想化关系 L_total = L_normal (2^z − 1) 联系总根长、平均连接长度与阶数；图上三阶是示意，线段不是按实测长度绘制。",
+  "refinement": "在土层线和植株冠部下保留七条根段，沿三阶给出 1、2、4 的段数。斜标尺保留原稿测量区段，以 L = (1 + 2 + 4)ℓ 示范三阶的总长度。",
+  "description_en": "The paper uses the root system itself as a binary tree. One link branches into two, then four. The redesign marks the shared soil surface and shows how seven links at the mean length account for total root length.",
+  "faithful_departures": "沿用原图的三阶连接、四条水平虚线及红色双向长度标尺。字体匹配为 Arial Black；微小间距与线宽依据 PPT 版宽调整。",
+  "core_edges": [
+    "One primary root segment → two second-order segments → four third-order segments",
+    "The connection-length dimension spans the adjacent first and right second branch points",
+    "Seven segments, multiplied by the mean segment length, give total length for three orders"
+  ],
+  "award_pdf_url": "https://www.contest.comap.com/undergraduate/contests/mcm/contests/2023/results/2023_MCM_Problem_A_Results.pdf#page=1",
+  "verified_award": {
+    "team": "2303950",
+    "designation": "Outstanding Winner",
+    "official_pdf": "https://www.contest.comap.com/undergraduate/contests/mcm/contests/2023/results/2023_MCM_Problem_A_Results.pdf#page=2",
+    "pdf_page": 2,
+    "pdf_sha256": "8195da7c0d84f78f0598c003ff7415f83b40cfb0ab9238b8ad3a2a9a12ce9309"
+  }
+}

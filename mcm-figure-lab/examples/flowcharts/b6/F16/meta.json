@@ -1,0 +1,46 @@
+{
+  "year": "2024",
+  "problem": "D",
+  "team": "2417004",
+  "school": "East China Normal University",
+  "award": "O",
+  "figure": "7",
+  "pdf_page": 8,
+  "printed_page": 8,
+  "crop": [
+    94,
+    81,
+    501,
+    194
+  ],
+  "crop_scale": 3,
+  "source_url": "https://reformship.github.io/pages/3competition/4mcm/MCM%20Outstanding/2024/D/2417004.pdf",
+  "award_url": "https://www.contest.comap.org/undergraduate/contests/mcm/contests/2024/results/",
+  "award_pdf_url": "https://www.contest.comap.com/undergraduate/contests/mcm/contests/2024/results/2024_ICM_Problem_D_Results.pdf#page=2",
+  "source_pdf_path": "work/flow6/F16/2417004.pdf",
+  "catalog_source_url": "https://raw.githubusercontent.com/Jackksonns/MCM-ICM-Outstanding-Papers/main/2024/D/2417004.pdf",
+  "catalog_sha256": "8f89f3f141fbe2b372ecb97c50cffdc5efae2df21108d13422cab29ad15d38b8",
+  "sha256": "f4a78075bbff32329e66f235e2cefd8c09b64202c172fc7282da637795803fe4",
+  "original_sha256": "0c2f0819ceb5e4c0e948e0478e13f0e9d5c9cbf21b89b9eb4c021ad6ca8e80cf",
+  "source_figure_title": "Two types of flow in the river",
+  "title": "两湖河道的自然流与闸控流",
+  "title_en": "Natural and regulated river flow between two lakes",
+  "description_en": "Two lake profiles share the same channel geometry. The dam is drawn directly over the controlled section. Both panels conserve discharge from the upstream outlet to the downstream inlet.",
+  "theme_evidence": "两湖和河道在两个横向面板占同样的位置。流向箭头穿过河道，闸门直接落于控制断面。读者可从水面、河道与闸门判断哪一种流受人为控制。",
+  "reading": "两种情况下，A 湖的出流都是 B 湖的入流；闸控情况下，图中的撇号区分调节后的流量。",
+  "data_basis": "PDF 第 8 页图 7 及同页式（7）、（8）。湖面、闸门提升高度和箭头长度均为结构示意，无实测流量或水位刻度。与目录中的扫描件对照核实页眉队号、图题以及同页式号。",
+  "refinement": "左右对齐湖盆、河床和水位，在同一断面内绘出闸板。面板下保留一行论文原式，显示闸控的是流量的变化，连续关系仍然成立。",
+  "faithful_departures": "保留左右布局、两湖蓝色、通道轮廓、流向与两种流量记号；将阀门和箭头用 PPT 几何重绘，不复刻位图中的微弱水面渐变。",
+  "core_edges": [
+    "Lake A discharges to Lake B through the river in both panels.",
+    "The dam changes discharge by the adjustment to the previous flow.",
+    "The same controlled flow leaves the upstream lake and enters the downstream lake."
+  ],
+  "verified_award": {
+    "team": "2417004",
+    "designation": "Outstanding Winner",
+    "official_pdf": "https://www.contest.comap.com/undergraduate/contests/mcm/contests/2024/results/2024_ICM_Problem_D_Results.pdf#page=2",
+    "pdf_page": 2,
+    "pdf_sha256": "ce86e1fe6ab1e29c9543faf5f3de1b67b84fe9cf6d18d62c1853ba6a4687f421"
+  }
+}

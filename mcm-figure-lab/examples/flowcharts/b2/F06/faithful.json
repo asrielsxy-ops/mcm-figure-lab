@@ -1,0 +1,342 @@
+{
+  "canvas": {
+    "width": 1100,
+    "height": 660
+  },
+  "font_family": "Calibri",
+  "colors": {
+    "edge": "#9D9B9A",
+    "text": "#202023"
+  },
+  "nodes": [
+    {
+      "id": "organic",
+      "label": "Organic Nitrogen",
+      "x": 30,
+      "y": 233,
+      "w": 255,
+      "h": 75,
+      "kind": "round",
+      "fill": "#D4FEB4",
+      "border": "#444565",
+      "line_width": 1.4,
+      "font_size": 24
+    },
+    {
+      "id": "decomposer",
+      "label": "Decomposer",
+      "x": 441,
+      "y": 217,
+      "w": 210,
+      "h": 107,
+      "kind": "ellipse",
+      "fill": "#D1EFEB",
+      "border": "#444565",
+      "line_width": 1.4,
+      "font_size": 24
+    },
+    {
+      "id": "inorganic",
+      "label": "Inorganic Nitrogen",
+      "x": 818,
+      "y": 233,
+      "w": 252,
+      "h": 75,
+      "kind": "round",
+      "fill": "#FFE7B7",
+      "border": "#444565",
+      "line_width": 1.4,
+      "font_size": 24
+    },
+    {
+      "id": "food",
+      "label": "Food Chain",
+      "x": 461,
+      "y": 445,
+      "w": 170,
+      "h": 125,
+      "kind": "ellipse",
+      "fill": "#EAEDFD",
+      "border": "#444565",
+      "line_width": 1.4,
+      "font_size": 24
+    },
+    {
+      "id": "mortality-rate",
+      "label": "γDND(t)",
+      "x": 253,
+      "y": 154,
+      "w": 220,
+      "h": 48,
+      "kind": "text",
+      "runs": [
+        [
+          {
+            "text": "γ"
+          },
+          {
+            "text": "D",
+            "baseline": -23000
+          },
+          {
+            "text": "N"
+          },
+          {
+            "text": "D",
+            "baseline": -23000
+          },
+          {
+            "text": "(t)"
+          }
+        ]
+      ],
+      "font_family": "Cambria Math",
+      "font_size": 25,
+      "text_color": "#16171B"
+    },
+    {
+      "id": "decomposition-rate",
+      "label": "dND(t)Norg(t)",
+      "x": 278,
+      "y": 280,
+      "w": 170,
+      "h": 51,
+      "kind": "text",
+      "runs": [
+        [
+          {
+            "text": "dN"
+          },
+          {
+            "text": "D",
+            "baseline": -23000
+          },
+          {
+            "text": "(t)N"
+          },
+          {
+            "text": "org",
+            "baseline": -23000
+          },
+          {
+            "text": "(t)"
+          }
+        ]
+      ],
+      "font_family": "Cambria Math",
+      "font_size": 23,
+      "text_color": "#16171B"
+    },
+    {
+      "id": "mineralization-rate",
+      "label": "(d−δ)ND(t)Norg(t)",
+      "x": 610,
+      "y": 281,
+      "w": 212,
+      "h": 51,
+      "kind": "text",
+      "runs": [
+        [
+          {
+            "text": "(d−δ)N"
+          },
+          {
+            "text": "D",
+            "baseline": -23000
+          },
+          {
+            "text": "(t)N"
+          },
+          {
+            "text": "org",
+            "baseline": -23000
+          },
+          {
+            "text": "(t)"
+          }
+        ]
+      ],
+      "font_family": "Cambria Math",
+      "font_size": 22,
+      "text_color": "#16171B"
+    },
+    {
+      "id": "uptake-rate",
+      "label": "rNorg(t)N0(t)",
+      "x": 774,
+      "y": 446,
+      "w": 236,
+      "h": 51,
+      "kind": "text",
+      "runs": [
+        [
+          {
+            "text": "rN"
+          },
+          {
+            "text": "org",
+            "baseline": -23000
+          },
+          {
+            "text": "(t)N"
+          },
+          {
+            "text": "0",
+            "baseline": -23000
+          },
+          {
+            "text": "(t)"
+          }
+        ]
+      ],
+      "font_family": "Cambria Math",
+      "font_size": 24,
+      "text_color": "#16171B"
+    },
+    {
+      "id": "feeding-return",
+      "label": "∑ki=1 (αi−1,i−βi−1,i) Ni−1(t)Ni(t)",
+      "x": 15,
+      "y": 410,
+      "w": 323,
+      "h": 54,
+      "kind": "text",
+      "runs": [
+        [
+          {
+            "text": "∑"
+          },
+          {
+            "text": "k",
+            "baseline": 35000
+          },
+          {
+            "text": "i=1",
+            "baseline": -23000
+          },
+          {
+            "text": " (α"
+          },
+          {
+            "text": "i−1,i",
+            "baseline": -23000
+          },
+          {
+            "text": "−β"
+          },
+          {
+            "text": "i−1,i",
+            "baseline": -23000
+          },
+          {
+            "text": ") N"
+          },
+          {
+            "text": "i−1",
+            "baseline": -23000
+          },
+          {
+            "text": "(t)N"
+          },
+          {
+            "text": "i",
+            "baseline": -23000
+          },
+          {
+            "text": "(t)"
+          }
+        ]
+      ],
+      "font_family": "Cambria Math",
+      "font_size": 21,
+      "text_color": "#16171B"
+    },
+    {
+      "id": "natural-return",
+      "label": "∑ki=0 γiNi(t)",
+      "x": 120,
+      "y": 472,
+      "w": 208,
+      "h": 48,
+      "kind": "text",
+      "runs": [
+        [
+          {
+            "text": "∑"
+          },
+          {
+            "text": "k",
+            "baseline": 35000
+          },
+          {
+            "text": "i=0",
+            "baseline": -23000
+          },
+          {
+            "text": " γ"
+          },
+          {
+            "text": "i",
+            "baseline": -23000
+          },
+          {
+            "text": "N"
+          },
+          {
+            "text": "i",
+            "baseline": -23000
+          },
+          {
+            "text": "(t)"
+          }
+        ]
+      ],
+      "font_family": "Cambria Math",
+      "font_size": 23,
+      "text_color": "#16171B"
+    }
+  ],
+  "edges": [
+    {
+      "from": "organic",
+      "to": "decomposer",
+      "from_side": "right",
+      "to_side": "left",
+      "route": "straight",
+      "width": 7
+    },
+    {
+      "from": "decomposer",
+      "to": "inorganic",
+      "from_side": "right",
+      "to_side": "left",
+      "route": "straight",
+      "width": 7
+    },
+    {
+      "from": "decomposer",
+      "to": "organic",
+      "from_side": "top",
+      "to_side": "top",
+      "route": "curved",
+      "width": 7
+    },
+    {
+      "from": "inorganic",
+      "to": "food",
+      "from_side": "bottom",
+      "to_side": "right",
+      "route": "curved",
+      "width": 7
+    },
+    {
+      "from": "food",
+      "to": "organic",
+      "from_side": "left",
+      "to_side": "bottom",
+      "route": "curved",
+      "width": 7
+    }
+  ],
+  "source_note": "Team 2515324, Figure 4, page 7. Symbols on transfer arrows follow the figure, including the organic-nitrogen symbol on the producer-uptake term."
+}

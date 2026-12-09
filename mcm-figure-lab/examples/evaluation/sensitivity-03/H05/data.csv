@@ -1,0 +1,6 @@
+parameter,mu_star_cold,sigma_cold,mu_star_room
+DC-DC efficiency,1.35,0.18,1.05
+Ohmic activation energy,1.02,0.48,0.05
+Baseline internal resistance,0.68,0.14,0.10
+Peukert coefficient,0.58,0.32,0.12
+Ambient thermal resistance,0.42,0.25,0.15

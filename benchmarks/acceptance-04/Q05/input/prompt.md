@@ -1,0 +1,3 @@
+For each of five modeled years, how do the typical employee turnover rate and its spread change? Compare the medians in years 4 and 5, whether their middle halves overlap, and which year has the widest middle half. Account for the isolated readings without assuming an underlying sample size or a statistical test.
+
+data.csv and isolated.csv give display-coordinate readings in points. A vertical coordinate of 440.610 corresponds to 10% turnover and 365.247 to 25%, with linear calibration. Allow ±0.25 point in each vertical reading. Regular endpoints are the published non-isolated bounds; the source does not specify their computation. The paper separately describes the first and fifth medians as 18% and 20% in rounded prose. The simulation samples are unavailable.

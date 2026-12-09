@@ -1,0 +1,17 @@
+domain,indicator
+Process,Frequency of audit visits
+Process,Data accuracy
+Process,Repeatability
+Process,Data consistency
+Process,Projects delivered on budget
+Technology,Server downtime
+Technology,Mean time to repair
+Technology,Cost breakdown
+Technology,Relevance
+Technology,Number of products
+People,Multi-type
+People,Proficiency
+People,Turnover
+People,Education level
+People,Experience
+People,Ability

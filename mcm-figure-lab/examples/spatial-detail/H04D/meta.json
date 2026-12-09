@@ -1,0 +1,71 @@
+{
+  "team": "2501567",
+  "year": "2025",
+  "problem": "A",
+  "award": "O",
+  "figure": "9",
+  "pdf_page": 16,
+  "printed_page": 15,
+  "crop": [
+    98,
+    459,
+    512,
+    684
+  ],
+  "crop_scale": 3,
+  "source_url": "https://raw.githubusercontent.com/Jackksonns/MCM-ICM-Outstanding-Papers/main/2025/A/2501567.pdf#page=16",
+  "award_url": "https://www.contest.comap.org/undergraduate/contests/mcm/contests/2025/results/",
+  "pdf_sha256": "99f75a4412d9608cf56aa9689b93cb6408505ad0d86a6b24e0654ca3738d1811",
+  "title": "不同通行情景下的模型阶数与 BIC",
+  "technique": "整数阶数沿横轴排列，两种情景占据独立纵深层。用同一根绝对 BIC 竖轴比较模型，保留红蓝方点和透视网格。",
+  "reading": "一人情景在 k=4 附近最低，约 13,120；两人情景在 k=8 附近最低，约 14,740。原文下一页也给出阶数 4、8。",
+  "evidence": "原页 32 个方形标记已分情景估读。按两层各自的 13,000 底线、纵向刻度恢复绝对量级；每个值约有 60 BIC 的估读误差，几何重绘保留该精度。",
+  "calibration": {
+    "source_crop_px": [
+      1242,
+      675
+    ],
+    "vertical_axis_front_ticks_xy_BIC": [
+      [
+        189,
+        497.5,
+        14000
+      ],
+      [
+        189,
+        285,
+        18000
+      ],
+      [
+        189,
+        180.5,
+        20000
+      ]
+    ],
+    "front_floor_BIC": 13000,
+    "depth_planes": [
+      {
+        "people": 1,
+        "floor_px_y": 512.5,
+        "minimum_px_y": 506.1,
+        "px_per_2000": 103.69230769230771,
+        "estimated_absolute_minimum": 13120
+      },
+      {
+        "people": 2,
+        "floor_px_y": 443.5,
+        "minimum_px_y": 356.8,
+        "px_per_2000": 99.53846153846155,
+        "estimated_absolute_minimum": 14740
+      }
+    ],
+    "value_reconstruction": "Each relative BIC from the archived digitization was added to its own estimated, nearest-ten absolute minimum. Absolute BIC read-off approximately ±60 per point.",
+    "matrix_geometry": "Vanishing-direction perspective fit from front/back floor widths 847/787 px and left-front/left-back floor coordinates (189.5,549.5) and (309.5,411.5); vertical front height 423 px for 8000 BIC.",
+    "colors_from_marker_interiors": {
+      "one_person": "#c94345",
+      "two_people": "#4087bb"
+    }
+  },
+  "data_sha256": "a16cf7c151aef3bbebfc67c16a1cfcac927fe1ad1c0913e32797a3f381ae43bf",
+  "original_sha256": "bb7a9eac66dce849e84a96508e7e41e261544db34771c72e6677648958887c02"
+}

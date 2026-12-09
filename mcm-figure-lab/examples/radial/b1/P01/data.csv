@@ -1,0 +1,6 @@
+state,state_name,residential_t_per_day,industrial_t_per_day,agricultural_t_per_day,published_pct,top_color
+CA,California,19759850.64,11965687.33,73550555.16,54,#FF8E6C
+AZ,Arizona,4610631.82,3838407.77,1693861.62,5,#FFC382
+CO,Colorado,3088896.19,772224.05,33205634.06,19,#6B75BC
+NM,New Mexico,908498.88,57916.80,10095693.80,6,#FFB8A2
+WY,Wyoming,395878.39,118513.52,30036487.14,16,#52BAD5

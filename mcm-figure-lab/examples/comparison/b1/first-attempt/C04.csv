@@ -1,0 +1,26 @@
+direction,test_setting,time_s
+none,no wind,2586
+north,A,2712
+north,B,2842
+north,C,3171
+northeast,A,2643
+northeast,B,2732
+northeast,C,2902
+east,A,2539
+east,B,2521
+east,C,2437
+southeast,A,2460
+southeast,B,2374
+southeast,C,2197
+south,A,2529
+south,B,2449
+south,C,2308
+southwest,A,2622
+southwest,B,2644
+southwest,C,2731
+west,A,2711
+west,B,2836
+west,C,3158
+northwest,A,2680
+northwest,B,2777
+northwest,C,2971

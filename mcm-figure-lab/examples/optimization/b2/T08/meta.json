@@ -1,0 +1,49 @@
+{
+  "team": "2216618",
+  "year": 2022,
+  "problem": "E",
+  "award": "O",
+  "figure": "11",
+  "pdf_page": 21,
+  "crop": [
+    126.06499481201172,
+    261.1935119628906,
+    466.22296142578125,
+    516.31201171875
+  ],
+  "crop_scale": 3,
+  "source_url": "https://reformship.github.io/pages/3competition/4mcm/MCM%20Outstanding/2022/E/2216618.pdf#page=21",
+  "award_url": "https://www.contest.comap.com/undergraduate/contests/mcm/contests/2022/results/",
+  "pdf_sha256": "e8de5391927a6605ea161a8bc928a58f114476448c7a5d543e484ad79d2021f1",
+  "question": "在该林分优化模型的给定条件下，优先采伐哪种自然寿命的树种能获得最高总固碳量？超过这一寿命后，结果怎样变化？",
+  "data_sha256": "c56182103470ffae977f9f426e0c16152fa0c86fa1ddf6b7d2c4b51f27200597",
+  "original_sha256": "5e03057672c3e052023a934662d432c58f7a051373e53a50c184b1a72b8714d6",
+  "printed_page": 21,
+  "reading": "树种自然寿命为 231 年时，图示总固碳量最高，标值 800.354。其后下降，接近 240 年时降得尤其快。231 年指树种寿命。",
+  "data_basis": "峰值坐标逐字转录自图 11，其余点从蓝线估读。纵轴未列物理单位。正文另给约 59.9 年的采伐树龄条件。",
+  "refinement": "保留亮蓝曲线与红色峰值，将原有峰值标注移到投影线左侧，调整主线粗细，并修正纵轴词间空格。",
+  "chart_type": "以候选树种寿命为决策量的单目标响应曲线",
+  "source_xref": 219,
+  "calibration": {
+    "native_width": 840,
+    "native_height": 630,
+    "x_axis_pixels": [
+      109,
+      759
+    ],
+    "x_range": [
+      180,
+      240
+    ],
+    "y_axis_pixels": [
+      560,
+      47
+    ],
+    "y_range": [
+      200,
+      900
+    ],
+    "method": "按蓝色笔画中心每 3 像素估读，纵值舍入到 2 个图示单位。红点及其遮挡区域由标出坐标补足，240 年端点按贴框曲线下端读取。",
+    "approximation": "横向 1 像素约 0.092 年，纵向 1 像素约 1.36 个图示单位。右端陡降，末值只宜解读为约 230。"
+  }
+}

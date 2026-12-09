@@ -1,0 +1,37 @@
+region,indicator,average_approx,expected_approx
+Protected land,Population density,0.005,
+Protected land,Building density,0.026,
+Protected land,Building type,0.022,0.008
+Protected land,Species density,0.195,0.073
+Protected land,Plant coverage,0.082,0.018
+Protected land,Road density,0.022,
+Protected land,Road types,,
+Protected land,Nighttime light intensity,,
+Protected land,Power consumption,0.030,
+Suburban community,Population density,0.177,0.111
+Suburban community,Building density,0.559,0.370
+Suburban community,Building type,0.156,0.114
+Suburban community,Species density,0.700,0.559
+Suburban community,Plant coverage,0.593,0.556
+Suburban community,Road density,0.288,0.144
+Suburban community,Road types,0.078,0.057
+Suburban community,Nighttime light intensity,0.045,0.025
+Suburban community,Power consumption,0.300,0.232
+Rural community,Population density,0.022,
+Rural community,Building density,0.168,
+Rural community,Building type,0.061,0.037
+Rural community,Species density,0.741,0.491
+Rural community,Plant coverage,0.349,0.230
+Rural community,Road density,0.077,
+Rural community,Road types,0.033,
+Rural community,Nighttime light intensity,,
+Rural community,Power consumption,0.138,
+Urban community,Population density,0.620,0.487
+Urban community,Building density,0.918,0.859
+Urban community,Building type,0.518,0.359
+Urban community,Species density,0.639,0.541
+Urban community,Plant coverage,0.843,0.737
+Urban community,Road density,0.773,0.533
+Urban community,Road types,0.552,0.180
+Urban community,Nighttime light intensity,0.468,0.220
+Urban community,Power consumption,0.753,0.470

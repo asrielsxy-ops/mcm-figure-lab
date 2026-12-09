@@ -1,0 +1,1611 @@
+{
+  "canvas": {
+    "width": 1100,
+    "height": 660
+  },
+  "nodes": [
+    {
+      "id": "International licence",
+      "kind": "rect",
+      "x": 63,
+      "y": 60,
+      "w": 53,
+      "h": 64,
+      "fill": "#F0F5F4",
+      "border": "#57757E",
+      "line_width": 1.7,
+      "label": ""
+    },
+    {
+      "id": "Document line 0",
+      "kind": "rect",
+      "x": 72,
+      "y": 72,
+      "w": 33,
+      "h": 2,
+      "fill": "#759497",
+      "border": "#759497",
+      "line_width": 0.6,
+      "label": ""
+    },
+    {
+      "id": "Document line 1",
+      "kind": "rect",
+      "x": 72,
+      "y": 80,
+      "w": 33,
+      "h": 2,
+      "fill": "#759497",
+      "border": "#759497",
+      "line_width": 0.6,
+      "label": ""
+    },
+    {
+      "id": "Document line 2",
+      "kind": "rect",
+      "x": 72,
+      "y": 88,
+      "w": 22,
+      "h": 2,
+      "fill": "#759497",
+      "border": "#759497",
+      "line_width": 0.6,
+      "label": ""
+    },
+    {
+      "id": "Seal",
+      "kind": "ellipse",
+      "x": 91,
+      "y": 98,
+      "w": 14,
+      "h": 14,
+      "fill": "#C8903B",
+      "border": "#C8903B",
+      "line_width": 0.6,
+      "label": ""
+    },
+    {
+      "id": "Licence caption",
+      "kind": "text",
+      "x": 116,
+      "y": 65,
+      "w": 160,
+      "h": 45,
+      "label": "Mining licence",
+      "font_size": 22,
+      "bold": true,
+      "text_color": "#293E48"
+    },
+    {
+      "id": "Asteroid",
+      "kind": "polygon",
+      "x": 52,
+      "y": 197,
+      "w": 185,
+      "h": 98,
+      "fill": "#50667A",
+      "border": "#50667A",
+      "line_width": 0.6,
+      "label": "",
+      "points": [
+        [
+          0.0,
+          0.6938775510204082
+        ],
+        [
+          0.07027027027027027,
+          0.2755102040816326
+        ],
+        [
+          0.2810810810810811,
+          0.030612244897959183
+        ],
+        [
+          0.5783783783783784,
+          0.0
+        ],
+        [
+          0.8,
+          0.10204081632653061
+        ],
+        [
+          0.9783783783783784,
+          0.3979591836734694
+        ],
+        [
+          1.0,
+          0.6224489795918368
+        ],
+        [
+          0.827027027027027,
+          0.8571428571428571
+        ],
+        [
+          0.518918918918919,
+          1.0
+        ],
+        [
+          0.1945945945945946,
+          0.9387755102040817
+        ]
+      ]
+    },
+    {
+      "id": "Lit surface",
+      "kind": "polygon",
+      "x": 52,
+      "y": 197,
+      "w": 124,
+      "h": 68,
+      "fill": "#74889A",
+      "border": "#74889A",
+      "line_width": 0.6,
+      "label": "",
+      "points": [
+        [
+          0.0,
+          1.0
+        ],
+        [
+          0.10483870967741936,
+          0.39705882352941174
+        ],
+        [
+          0.41935483870967744,
+          0.04411764705882353
+        ],
+        [
+          0.8629032258064516,
+          0.0
+        ],
+        [
+          1.0,
+          0.17647058823529413
+        ],
+        [
+          0.7580645161290323,
+          0.4852941176470588
+        ],
+        [
+          0.47580645161290325,
+          0.6470588235294118
+        ]
+      ]
+    },
+    {
+      "id": "Lower facet",
+      "kind": "polygon",
+      "x": 52,
+      "y": 241,
+      "w": 113,
+      "h": 54,
+      "fill": "#405365",
+      "border": "#405365",
+      "line_width": 0.6,
+      "label": "",
+      "points": [
+        [
+          0.0,
+          0.4444444444444444
+        ],
+        [
+          0.5221238938053098,
+          0.0
+        ],
+        [
+          1.0,
+          0.07407407407407407
+        ],
+        [
+          0.8584070796460177,
+          1.0
+        ],
+        [
+          0.3185840707964602,
+          0.8888888888888888
+        ]
+      ]
+    },
+    {
+      "id": "Mineral seam",
+      "kind": "polygon",
+      "x": 130,
+      "y": 203,
+      "w": 36,
+      "h": 80,
+      "fill": "#F2BA54",
+      "border": "#F2BA54",
+      "line_width": 0.6,
+      "label": "",
+      "points": [
+        [
+          0.2777777777777778,
+          0.05
+        ],
+        [
+          0.6388888888888888,
+          0.0
+        ],
+        [
+          0.3055555555555556,
+          0.2875
+        ],
+        [
+          1.0,
+          0.4125
+        ],
+        [
+          0.5833333333333334,
+          0.6375
+        ],
+        [
+          0.3888888888888889,
+          0.95
+        ],
+        [
+          0.19444444444444445,
+          1.0
+        ],
+        [
+          0.3055555555555556,
+          0.625
+        ],
+        [
+          0.5833333333333334,
+          0.45
+        ],
+        [
+          0.0,
+          0.325
+        ]
+      ]
+    },
+    {
+      "id": "Small crater",
+      "kind": "ellipse",
+      "x": 84,
+      "y": 219,
+      "w": 23,
+      "h": 10,
+      "fill": "#51687C",
+      "border": "#51687C",
+      "line_width": 0.6,
+      "label": ""
+    },
+    {
+      "id": "Dark crater",
+      "kind": "ellipse",
+      "x": 176,
+      "y": 246,
+      "w": 26,
+      "h": 13,
+      "fill": "#415361",
+      "border": "#415361",
+      "line_width": 0.6,
+      "label": ""
+    },
+    {
+      "id": "Mining site",
+      "kind": "text",
+      "x": 2,
+      "y": 327,
+      "w": 174,
+      "h": 62,
+      "label": "Asteroid mining",
+      "font_size": 21,
+      "bold": true,
+      "text_color": "#293E48"
+    },
+    {
+      "id": "Retained metal",
+      "kind": "trapezoid",
+      "x": 322,
+      "y": 79,
+      "w": 39,
+      "h": 17,
+      "fill": "#E6AF50",
+      "border": "#A5712A",
+      "line_width": 1.2,
+      "label": ""
+    },
+    {
+      "id": "Metal bar 1",
+      "kind": "trapezoid",
+      "x": 346,
+      "y": 68,
+      "w": 39,
+      "h": 17,
+      "fill": "#E6AF50",
+      "border": "#A5712A",
+      "line_width": 1.2,
+      "label": ""
+    },
+    {
+      "id": "Metal bar 2",
+      "kind": "trapezoid",
+      "x": 365,
+      "y": 85,
+      "w": 39,
+      "h": 17,
+      "fill": "#E6AF50",
+      "border": "#A5712A",
+      "line_width": 1.2,
+      "label": ""
+    },
+    {
+      "id": "Retained share caption",
+      "kind": "text",
+      "x": 249,
+      "y": 20,
+      "w": 267,
+      "h": 37,
+      "label": "Miner’s retained share",
+      "font_size": 19,
+      "bold": true,
+      "text_color": "#774C21"
+    },
+    {
+      "id": "International body",
+      "kind": "rect",
+      "x": 468,
+      "y": 223,
+      "w": 133,
+      "h": 71,
+      "fill": "#CBE4E8",
+      "border": "#3D7583",
+      "line_width": 1.6,
+      "label": ""
+    },
+    {
+      "id": "Column 0",
+      "kind": "rect",
+      "x": 476,
+      "y": 230,
+      "w": 10,
+      "h": 58,
+      "fill": "#FFFEF4",
+      "border": "#FFFEF4",
+      "line_width": 0.6,
+      "label": ""
+    },
+    {
+      "id": "Capital 0",
+      "kind": "rect",
+      "x": 474,
+      "y": 229,
+      "w": 14,
+      "h": 4,
+      "fill": "#6998A1",
+      "border": "#6998A1",
+      "line_width": 0.6,
+      "label": ""
+    },
+    {
+      "id": "Foot 0",
+      "kind": "rect",
+      "x": 474,
+      "y": 285,
+      "w": 14,
+      "h": 4,
+      "fill": "#6998A1",
+      "border": "#6998A1",
+      "line_width": 0.6,
+      "label": ""
+    },
+    {
+      "id": "Column 1",
+      "kind": "rect",
+      "x": 502,
+      "y": 230,
+      "w": 10,
+      "h": 58,
+      "fill": "#FFFEF4",
+      "border": "#FFFEF4",
+      "line_width": 0.6,
+      "label": ""
+    },
+    {
+      "id": "Capital 1",
+      "kind": "rect",
+      "x": 500,
+      "y": 229,
+      "w": 14,
+      "h": 4,
+      "fill": "#6998A1",
+      "border": "#6998A1",
+      "line_width": 0.6,
+      "label": ""
+    },
+    {
+      "id": "Foot 1",
+      "kind": "rect",
+      "x": 500,
+      "y": 285,
+      "w": 14,
+      "h": 4,
+      "fill": "#6998A1",
+      "border": "#6998A1",
+      "line_width": 0.6,
+      "label": ""
+    },
+    {
+      "id": "Column 2",
+      "kind": "rect",
+      "x": 528,
+      "y": 230,
+      "w": 10,
+      "h": 58,
+      "fill": "#FFFEF4",
+      "border": "#FFFEF4",
+      "line_width": 0.6,
+      "label": ""
+    },
+    {
+      "id": "Capital 2",
+      "kind": "rect",
+      "x": 526,
+      "y": 229,
+      "w": 14,
+      "h": 4,
+      "fill": "#6998A1",
+      "border": "#6998A1",
+      "line_width": 0.6,
+      "label": ""
+    },
+    {
+      "id": "Foot 2",
+      "kind": "rect",
+      "x": 526,
+      "y": 285,
+      "w": 14,
+      "h": 4,
+      "fill": "#6998A1",
+      "border": "#6998A1",
+      "line_width": 0.6,
+      "label": ""
+    },
+    {
+      "id": "Column 3",
+      "kind": "rect",
+      "x": 554,
+      "y": 230,
+      "w": 10,
+      "h": 58,
+      "fill": "#FFFEF4",
+      "border": "#FFFEF4",
+      "line_width": 0.6,
+      "label": ""
+    },
+    {
+      "id": "Capital 3",
+      "kind": "rect",
+      "x": 552,
+      "y": 229,
+      "w": 14,
+      "h": 4,
+      "fill": "#6998A1",
+      "border": "#6998A1",
+      "line_width": 0.6,
+      "label": ""
+    },
+    {
+      "id": "Foot 3",
+      "kind": "rect",
+      "x": 552,
+      "y": 285,
+      "w": 14,
+      "h": 4,
+      "fill": "#6998A1",
+      "border": "#6998A1",
+      "line_width": 0.6,
+      "label": ""
+    },
+    {
+      "id": "Column 4",
+      "kind": "rect",
+      "x": 580,
+      "y": 230,
+      "w": 10,
+      "h": 58,
+      "fill": "#FFFEF4",
+      "border": "#FFFEF4",
+      "line_width": 0.6,
+      "label": ""
+    },
+    {
+      "id": "Capital 4",
+      "kind": "rect",
+      "x": 578,
+      "y": 229,
+      "w": 14,
+      "h": 4,
+      "fill": "#6998A1",
+      "border": "#6998A1",
+      "line_width": 0.6,
+      "label": ""
+    },
+    {
+      "id": "Foot 4",
+      "kind": "rect",
+      "x": 578,
+      "y": 285,
+      "w": 14,
+      "h": 4,
+      "fill": "#6998A1",
+      "border": "#6998A1",
+      "line_width": 0.6,
+      "label": ""
+    },
+    {
+      "id": "Pediment",
+      "kind": "polygon",
+      "x": 457,
+      "y": 183,
+      "w": 156,
+      "h": 42,
+      "fill": "#6295A1",
+      "border": "#3C7180",
+      "line_width": 1.6,
+      "label": "",
+      "points": [
+        [
+          0.0,
+          1.0
+        ],
+        [
+          0.4935897435897436,
+          0.0
+        ],
+        [
+          1.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "id": "Pediment insert",
+      "kind": "polygon",
+      "x": 478,
+      "y": 190,
+      "w": 112,
+      "h": 27,
+      "fill": "#DBEEF0",
+      "border": "#DBEEF0",
+      "line_width": 0.6,
+      "label": "",
+      "points": [
+        [
+          0.0,
+          1.0
+        ],
+        [
+          0.5,
+          0.0
+        ],
+        [
+          1.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "id": "Seal on pediment",
+      "kind": "ellipse",
+      "x": 527,
+      "y": 197,
+      "w": 14,
+      "h": 14,
+      "fill": "#C08635",
+      "border": "#C08635",
+      "line_width": 0.6,
+      "label": ""
+    },
+    {
+      "id": "Upper step",
+      "kind": "rect",
+      "x": 462,
+      "y": 293,
+      "w": 146,
+      "h": 6,
+      "fill": "#74A4AA",
+      "border": "#74A4AA",
+      "line_width": 0.6,
+      "label": ""
+    },
+    {
+      "id": "Lower step",
+      "kind": "rect",
+      "x": 456,
+      "y": 300,
+      "w": 158,
+      "h": 7,
+      "fill": "#426F79",
+      "border": "#426F79",
+      "line_width": 0.6,
+      "label": ""
+    },
+    {
+      "id": "Body caption",
+      "kind": "text",
+      "x": 408,
+      "y": 324,
+      "w": 250,
+      "h": 36,
+      "label": "International body",
+      "font_size": 22,
+      "bold": true,
+      "text_color": "#293E48"
+    },
+    {
+      "id": "Contribution form",
+      "kind": "text",
+      "x": 245,
+      "y": 213,
+      "w": 211,
+      "h": 35,
+      "label": "Minerals or cash",
+      "font_size": 22,
+      "bold": true,
+      "text_color": "#167BB1"
+    },
+    {
+      "id": "Community ground",
+      "kind": "polygon",
+      "x": 815,
+      "y": 177,
+      "w": 257,
+      "h": 25,
+      "fill": "#E8DDBC",
+      "border": "#E8DDBC",
+      "line_width": 0.6,
+      "label": "",
+      "points": [
+        [
+          0.0,
+          0.32
+        ],
+        [
+          0.1556420233463035,
+          0.04
+        ],
+        [
+          0.8365758754863813,
+          0.0
+        ],
+        [
+          1.0,
+          0.52
+        ],
+        [
+          0.8832684824902723,
+          1.0
+        ],
+        [
+          0.11284046692607004,
+          1.0
+        ]
+      ]
+    },
+    {
+      "id": "Community hall",
+      "kind": "rect",
+      "x": 823,
+      "y": 137,
+      "w": 63,
+      "h": 47,
+      "fill": "#F7DBA5",
+      "border": "#977B60",
+      "line_width": 1,
+      "label": ""
+    },
+    {
+      "id": "Community hall roof",
+      "kind": "polygon",
+      "x": 817,
+      "y": 116,
+      "w": 75,
+      "h": 22,
+      "fill": "#BD6B42",
+      "border": "#BD6B42",
+      "line_width": 0.6,
+      "label": "",
+      "points": [
+        [
+          0.0,
+          1.0
+        ],
+        [
+          0.5,
+          0.0
+        ],
+        [
+          1.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "id": "Community hall door",
+      "kind": "rect",
+      "x": 850.09,
+      "y": 163,
+      "w": 11.34,
+      "h": 21,
+      "fill": "#826B55",
+      "border": "#826B55",
+      "line_width": 0.6,
+      "label": ""
+    },
+    {
+      "id": "Community hall window",
+      "kind": "rect",
+      "x": 829,
+      "y": 144,
+      "w": 10,
+      "h": 11,
+      "fill": "#7FAFBC",
+      "border": "#7FAFBC",
+      "line_width": 0.6,
+      "label": ""
+    },
+    {
+      "id": "Rear home",
+      "kind": "rect",
+      "x": 893,
+      "y": 108,
+      "w": 60,
+      "h": 52,
+      "fill": "#EEC89C",
+      "border": "#977B60",
+      "line_width": 1,
+      "label": ""
+    },
+    {
+      "id": "Rear home roof",
+      "kind": "polygon",
+      "x": 887,
+      "y": 87,
+      "w": 72,
+      "h": 22,
+      "fill": "#985644",
+      "border": "#985644",
+      "line_width": 0.6,
+      "label": "",
+      "points": [
+        [
+          0.0,
+          1.0
+        ],
+        [
+          0.5,
+          0.0
+        ],
+        [
+          1.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "id": "Rear home door",
+      "kind": "rect",
+      "x": 918.8,
+      "y": 139,
+      "w": 10.799999999999999,
+      "h": 21,
+      "fill": "#826B55",
+      "border": "#826B55",
+      "line_width": 0.6,
+      "label": ""
+    },
+    {
+      "id": "Rear home window",
+      "kind": "rect",
+      "x": 899,
+      "y": 115,
+      "w": 10,
+      "h": 11,
+      "fill": "#7FAFBC",
+      "border": "#7FAFBC",
+      "line_width": 0.6,
+      "label": ""
+    },
+    {
+      "id": "Right home",
+      "kind": "rect",
+      "x": 975,
+      "y": 134,
+      "w": 70,
+      "h": 50,
+      "fill": "#F4D7A4",
+      "border": "#977B60",
+      "line_width": 1,
+      "label": ""
+    },
+    {
+      "id": "Right home roof",
+      "kind": "polygon",
+      "x": 969,
+      "y": 113,
+      "w": 82,
+      "h": 22,
+      "fill": "#B26346",
+      "border": "#B26346",
+      "line_width": 0.6,
+      "label": "",
+      "points": [
+        [
+          0.0,
+          1.0
+        ],
+        [
+          0.5,
+          0.0
+        ],
+        [
+          1.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "id": "Right home door",
+      "kind": "rect",
+      "x": 1005.1,
+      "y": 163,
+      "w": 12.6,
+      "h": 21,
+      "fill": "#826B55",
+      "border": "#826B55",
+      "line_width": 0.6,
+      "label": ""
+    },
+    {
+      "id": "Right home window",
+      "kind": "rect",
+      "x": 981,
+      "y": 141,
+      "w": 10,
+      "h": 11,
+      "fill": "#7FAFBC",
+      "border": "#7FAFBC",
+      "line_width": 0.6,
+      "label": ""
+    },
+    {
+      "id": "Resident 1 head",
+      "kind": "ellipse",
+      "x": 913,
+      "y": 154,
+      "w": 10,
+      "h": 10,
+      "fill": "#A86D45",
+      "border": "#A86D45",
+      "line_width": 0.6,
+      "label": ""
+    },
+    {
+      "id": "Resident 1 torso",
+      "kind": "round",
+      "x": 910,
+      "y": 164,
+      "w": 16,
+      "h": 17,
+      "fill": "#C8793D",
+      "border": "#C8793D",
+      "line_width": 0.6,
+      "label": ""
+    },
+    {
+      "id": "Resident 1 left leg",
+      "kind": "rect",
+      "x": 912,
+      "y": 180,
+      "w": 4,
+      "h": 12,
+      "fill": "#4B5B62",
+      "border": "#4B5B62",
+      "line_width": 0.6,
+      "label": ""
+    },
+    {
+      "id": "Resident 1 right leg",
+      "kind": "rect",
+      "x": 920,
+      "y": 180,
+      "w": 4,
+      "h": 12,
+      "fill": "#4B5B62",
+      "border": "#4B5B62",
+      "line_width": 0.6,
+      "label": ""
+    },
+    {
+      "id": "Resident 2 head",
+      "kind": "ellipse",
+      "x": 935,
+      "y": 149,
+      "w": 10,
+      "h": 10,
+      "fill": "#A86D45",
+      "border": "#A86D45",
+      "line_width": 0.6,
+      "label": ""
+    },
+    {
+      "id": "Resident 2 torso",
+      "kind": "round",
+      "x": 932,
+      "y": 159,
+      "w": 16,
+      "h": 17,
+      "fill": "#347C84",
+      "border": "#347C84",
+      "line_width": 0.6,
+      "label": ""
+    },
+    {
+      "id": "Resident 2 left leg",
+      "kind": "rect",
+      "x": 934,
+      "y": 175,
+      "w": 4,
+      "h": 12,
+      "fill": "#4B5B62",
+      "border": "#4B5B62",
+      "line_width": 0.6,
+      "label": ""
+    },
+    {
+      "id": "Resident 2 right leg",
+      "kind": "rect",
+      "x": 942,
+      "y": 175,
+      "w": 4,
+      "h": 12,
+      "fill": "#4B5B62",
+      "border": "#4B5B62",
+      "line_width": 0.6,
+      "label": ""
+    },
+    {
+      "id": "Community caption",
+      "kind": "text",
+      "x": 790,
+      "y": 215,
+      "w": 296,
+      "h": 37,
+      "label": "Beneficiary community",
+      "font_size": 23,
+      "bold": true,
+      "text_color": "#293E48"
+    },
+    {
+      "id": "Distribution",
+      "kind": "text",
+      "x": 630,
+      "y": 140,
+      "w": 143,
+      "h": 30,
+      "label": "Resources",
+      "font_size": 21,
+      "bold": true,
+      "text_color": "#167BB1"
+    },
+    {
+      "id": "Distant hillside",
+      "kind": "polygon",
+      "x": 826,
+      "y": 447,
+      "w": 242,
+      "h": 60,
+      "fill": "#BED7AA",
+      "border": "#BED7AA",
+      "line_width": 0.6,
+      "label": "",
+      "points": [
+        [
+          0.0,
+          0.9333333333333333
+        ],
+        [
+          0.13636363636363635,
+          0.38333333333333336
+        ],
+        [
+          0.2768595041322314,
+          0.2833333333333333
+        ],
+        [
+          0.4256198347107438,
+          0.0
+        ],
+        [
+          0.5661157024793388,
+          0.3
+        ],
+        [
+          0.7355371900826446,
+          0.0
+        ],
+        [
+          1.0,
+          0.6
+        ],
+        [
+          0.9669421487603306,
+          1.0
+        ]
+      ]
+    },
+    {
+      "id": "Riverbank",
+      "kind": "polygon",
+      "x": 805,
+      "y": 474,
+      "w": 266,
+      "h": 73,
+      "fill": "#82B782",
+      "border": "#82B782",
+      "line_width": 0.6,
+      "label": "",
+      "points": [
+        [
+          0.0,
+          0.4246575342465753
+        ],
+        [
+          0.14661654135338345,
+          0.0821917808219178
+        ],
+        [
+          0.3233082706766917,
+          0.0136986301369863
+        ],
+        [
+          0.4699248120300752,
+          0.1095890410958904
+        ],
+        [
+          0.6165413533834586,
+          0.0
+        ],
+        [
+          0.8345864661654135,
+          0.0410958904109589
+        ],
+        [
+          1.0,
+          0.2328767123287671
+        ],
+        [
+          0.9661654135338346,
+          0.6438356164383562
+        ],
+        [
+          0.7518796992481203,
+          0.9315068493150684
+        ],
+        [
+          0.45864661654135336,
+          1.0
+        ],
+        [
+          0.18421052631578946,
+          0.7945205479452054
+        ]
+      ]
+    },
+    {
+      "id": "River",
+      "kind": "polygon",
+      "x": 805,
+      "y": 496,
+      "w": 262,
+      "h": 31,
+      "fill": "#63BCCA",
+      "border": "#63BCCA",
+      "line_width": 0.6,
+      "label": "",
+      "points": [
+        [
+          0.0,
+          0.3548387096774194
+        ],
+        [
+          0.16412213740458015,
+          0.0
+        ],
+        [
+          0.3435114503816794,
+          0.25806451612903225
+        ],
+        [
+          0.5038167938931297,
+          0.41935483870967744
+        ],
+        [
+          0.6755725190839694,
+          0.12903225806451613
+        ],
+        [
+          0.8320610687022901,
+          0.16129032258064516
+        ],
+        [
+          1.0,
+          0.3548387096774194
+        ],
+        [
+          0.9083969465648855,
+          0.4838709677419355
+        ],
+        [
+          0.7633587786259542,
+          0.45161290322580644
+        ],
+        [
+          0.6374045801526718,
+          0.6451612903225806
+        ],
+        [
+          0.4770992366412214,
+          1.0
+        ],
+        [
+          0.3702290076335878,
+          0.967741935483871
+        ],
+        [
+          0.2099236641221374,
+          0.6451612903225806
+        ],
+        [
+          0.05343511450381679,
+          0.6129032258064516
+        ]
+      ]
+    },
+    {
+      "id": "Forest edge trunk",
+      "kind": "rect",
+      "x": 843.54,
+      "y": 456.3,
+      "w": 4.92,
+      "h": 28.7,
+      "fill": "#6B654C",
+      "border": "#6B654C",
+      "line_width": 0.6,
+      "label": ""
+    },
+    {
+      "id": "Forest edge",
+      "kind": "triangle",
+      "x": 826.32,
+      "y": 421.86,
+      "w": 39.36,
+      "h": 50.019999999999996,
+      "fill": "#327B59",
+      "border": "#327B59",
+      "line_width": 0.6,
+      "label": ""
+    },
+    {
+      "id": "Forest edge treetop",
+      "kind": "triangle",
+      "x": 831.24,
+      "y": 407.92,
+      "w": 29.52,
+      "h": 39.36,
+      "fill": "#468C69",
+      "border": "#468C69",
+      "line_width": 0.6,
+      "label": ""
+    },
+    {
+      "id": "Tall conifer trunk",
+      "kind": "rect",
+      "x": 867.64,
+      "y": 437.8,
+      "w": 6.720000000000001,
+      "h": 39.2,
+      "fill": "#6B654C",
+      "border": "#6B654C",
+      "line_width": 0.6,
+      "label": ""
+    },
+    {
+      "id": "Tall conifer",
+      "kind": "triangle",
+      "x": 844.12,
+      "y": 390.76,
+      "w": 53.760000000000005,
+      "h": 68.32000000000001,
+      "fill": "#286D52",
+      "border": "#286D52",
+      "line_width": 0.6,
+      "label": ""
+    },
+    {
+      "id": "Tall conifer treetop",
+      "kind": "triangle",
+      "x": 850.84,
+      "y": 371.71999999999997,
+      "w": 40.32000000000001,
+      "h": 53.760000000000005,
+      "fill": "#398564",
+      "border": "#398564",
+      "line_width": 0.6,
+      "label": ""
+    },
+    {
+      "id": "Middle pine trunk",
+      "kind": "rect",
+      "x": 906.54,
+      "y": 444.3,
+      "w": 4.92,
+      "h": 28.7,
+      "fill": "#6B654C",
+      "border": "#6B654C",
+      "line_width": 0.6,
+      "label": ""
+    },
+    {
+      "id": "Middle pine",
+      "kind": "triangle",
+      "x": 889.32,
+      "y": 409.86,
+      "w": 39.36,
+      "h": 50.019999999999996,
+      "fill": "#377C54",
+      "border": "#377C54",
+      "line_width": 0.6,
+      "label": ""
+    },
+    {
+      "id": "Middle pine treetop",
+      "kind": "triangle",
+      "x": 894.24,
+      "y": 395.92,
+      "w": 29.52,
+      "h": 39.36,
+      "fill": "#529668",
+      "border": "#529668",
+      "line_width": 0.6,
+      "label": ""
+    },
+    {
+      "id": "Far pine trunk",
+      "kind": "rect",
+      "x": 999.9,
+      "y": 455.5,
+      "w": 4.199999999999999,
+      "h": 24.5,
+      "fill": "#6B654C",
+      "border": "#6B654C",
+      "line_width": 0.6,
+      "label": ""
+    },
+    {
+      "id": "Far pine",
+      "kind": "triangle",
+      "x": 985.2,
+      "y": 426.1,
+      "w": 33.599999999999994,
+      "h": 42.699999999999996,
+      "fill": "#3D815D",
+      "border": "#3D815D",
+      "line_width": 0.6,
+      "label": ""
+    },
+    {
+      "id": "Far pine treetop",
+      "kind": "triangle",
+      "x": 989.4,
+      "y": 414.2,
+      "w": 25.2,
+      "h": 33.599999999999994,
+      "fill": "#539A73",
+      "border": "#539A73",
+      "line_width": 0.6,
+      "label": ""
+    },
+    {
+      "id": "Far conifer trunk",
+      "kind": "rect",
+      "x": 1026.06,
+      "y": 446.7,
+      "w": 5.88,
+      "h": 34.3,
+      "fill": "#6B654C",
+      "border": "#6B654C",
+      "line_width": 0.6,
+      "label": ""
+    },
+    {
+      "id": "Far conifer",
+      "kind": "triangle",
+      "x": 1005.48,
+      "y": 405.54,
+      "w": 47.04,
+      "h": 59.78,
+      "fill": "#2C6B53",
+      "border": "#2C6B53",
+      "line_width": 0.6,
+      "label": ""
+    },
+    {
+      "id": "Far conifer treetop",
+      "kind": "triangle",
+      "x": 1011.36,
+      "y": 388.88,
+      "w": 35.28,
+      "h": 47.04,
+      "fill": "#358366",
+      "border": "#358366",
+      "line_width": 0.6,
+      "label": ""
+    },
+    {
+      "id": "Ecosystem caption",
+      "kind": "text",
+      "x": 792,
+      "y": 556,
+      "w": 298,
+      "h": 41,
+      "label": "Terrestrial ecosystem",
+      "font_size": 23,
+      "bold": true,
+      "text_color": "#293E48"
+    },
+    {
+      "id": "Maintenance",
+      "kind": "text",
+      "x": 715,
+      "y": 303,
+      "w": 241,
+      "h": 38,
+      "label": "Maintenance funds",
+      "font_size": 20,
+      "bold": true,
+      "text_color": "#167BB1"
+    },
+    {
+      "id": "Earth mine",
+      "kind": "polygon",
+      "x": 315,
+      "y": 484,
+      "w": 174,
+      "h": 42,
+      "fill": "#D5B58D",
+      "border": "#A48765",
+      "line_width": 1.2,
+      "label": "",
+      "points": [
+        [
+          0.0,
+          0.047619047619047616
+        ],
+        [
+          0.20114942528735633,
+          0.047619047619047616
+        ],
+        [
+          0.27011494252873564,
+          0.30952380952380953
+        ],
+        [
+          0.3620689655172414,
+          0.30952380952380953
+        ],
+        [
+          0.43103448275862066,
+          0.5952380952380952
+        ],
+        [
+          0.5574712643678161,
+          0.5952380952380952
+        ],
+        [
+          0.6206896551724138,
+          0.2857142857142857
+        ],
+        [
+          0.7586206896551724,
+          0.2857142857142857
+        ],
+        [
+          0.8390804597701149,
+          0.0
+        ],
+        [
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          1.0
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "id": "Quarry stratum",
+      "kind": "polygon",
+      "x": 315,
+      "y": 510,
+      "w": 174,
+      "h": 15,
+      "fill": "#B38863",
+      "border": "#B38863",
+      "line_width": 0.6,
+      "label": "",
+      "points": [
+        [
+          0.0,
+          0.2
+        ],
+        [
+          0.20114942528735633,
+          0.2
+        ],
+        [
+          0.3045977011494253,
+          0.6666666666666666
+        ],
+        [
+          0.6839080459770115,
+          0.6666666666666666
+        ],
+        [
+          0.7931034482758621,
+          0.0
+        ],
+        [
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.4666666666666667
+        ],
+        [
+          0.8160919540229885,
+          0.4666666666666667
+        ],
+        [
+          0.7241379310344828,
+          1.0
+        ],
+        [
+          0.27586206896551724,
+          1.0
+        ],
+        [
+          0.1839080459770115,
+          0.5333333333333333
+        ],
+        [
+          0.0,
+          0.5333333333333333
+        ]
+      ]
+    },
+    {
+      "id": "Displaced mining",
+      "kind": "text",
+      "x": 274,
+      "y": 544,
+      "w": 247,
+      "h": 36,
+      "label": "Less mining on Earth",
+      "font_size": 22,
+      "bold": true,
+      "text_color": "#293E48"
+    },
+    {
+      "id": "Displacement",
+      "kind": "text",
+      "x": 228,
+      "y": 383,
+      "w": 167,
+      "h": 32,
+      "label": "Expected shift",
+      "font_size": 19,
+      "bold": true,
+      "text_color": "#237B5B"
+    },
+    {
+      "id": "Avoided damage",
+      "kind": "text",
+      "x": 531,
+      "y": 461,
+      "w": 218,
+      "h": 35,
+      "label": "Avoided damage",
+      "font_size": 21,
+      "bold": true,
+      "text_color": "#237B5B"
+    }
+  ],
+  "edges": [
+    {
+      "from": "International licence",
+      "to": "Asteroid",
+      "from_side": "bottom",
+      "to_side": "top",
+      "color": "#697F87",
+      "route": "straight",
+      "width": 2.3,
+      "dash": false
+    },
+    {
+      "from": "Asteroid",
+      "to": "Retained metal",
+      "from_side": "right",
+      "to_side": "left",
+      "color": "#BC7725",
+      "route": "straight",
+      "width": 2.9,
+      "dash": false
+    },
+    {
+      "from": "Asteroid",
+      "to": "International body",
+      "from_side": "right",
+      "to_side": "left",
+      "color": "#167BB1",
+      "route": "straight",
+      "width": 3.4,
+      "dash": false
+    },
+    {
+      "from": "International body",
+      "to": "Community hall",
+      "from_side": "right",
+      "to_side": "left",
+      "color": "#167BB1",
+      "route": "straight",
+      "width": 3.4,
+      "dash": false
+    },
+    {
+      "from": "International body",
+      "to": "Forest edge",
+      "from_side": "right",
+      "to_side": "left",
+      "color": "#167BB1",
+      "route": "straight",
+      "width": 3.4,
+      "dash": false
+    },
+    {
+      "from": "Asteroid",
+      "to": "Earth mine",
+      "from_side": "bottom",
+      "to_side": "left",
+      "color": "#237B5B",
+      "route": "straight",
+      "width": 2.7,
+      "dash": true
+    },
+    {
+      "from": "Earth mine",
+      "to": "River",
+      "from_side": "right",
+      "to_side": "left",
+      "color": "#237B5B",
+      "route": "straight",
+      "width": 2.7,
+      "dash": true
+    }
+  ],
+  "font_family": "Arial",
+  "colors": {
+    "text": "#293E48"
+  },
+  "source_note": "Post-reveal H04 revision. An international agreement licenses asteroid extraction. The mining country retains part of the value and contributes minerals or cash. International transfers reach a community in a less-developed economy and finance environmental maintenance. Dashed links represent the proposed reduction of terrestrial extraction and its expected environmental effect. Arrow widths do not represent quantities. Team 2211240, Figure 11, PDF page 15."
+}

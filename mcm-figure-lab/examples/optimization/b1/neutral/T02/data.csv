@@ -1,0 +1,12 @@
+approx_start_s,approx_end_s,section,power_w_per_kg
+0,190,Straight,6.5
+190,898,Uphill,6.4
+898,1214,Straight,6.5
+1214,1254,D,3.23
+1254,1404,Straight,6.5
+1404,1432,C,4.94
+1432,1970,Straight,6.5
+1970,2001,A,2.94
+2001,2381,Straight,6.5
+2381,2412,Downhill,5.1
+2412,2794,Straight,6.5

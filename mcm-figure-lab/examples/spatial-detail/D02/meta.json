@@ -1,0 +1,68 @@
+{
+  "team": "2310767",
+  "year": 2023,
+  "problem": "C",
+  "award": "O",
+  "figure": "12",
+  "pdf_page": 18,
+  "printed_page": 18,
+  "crop": [
+    176.0,
+    64.0,
+    422.0,
+    244.0
+  ],
+  "crop_scale": 3,
+  "source_url": "https://reformship.github.io/pages/3competition/4mcm/MCM%20Outstanding/2023/C/2310767.pdf#page=18",
+  "award_url": "https://www.contest.comap.com/undergraduate/contests/mcm/contests/2023/results/",
+  "pdf_sha256": "e13acf9381338c33172cca6838c0a4a7acaec70e95d3e4d1335e009fdcaca793",
+  "title": "Wordle 难度的三个因子",
+  "technique": "以三个连续因子作空间坐标，以颜色区分难度。按图 12 的三根刻度轴复核方向，在统一坐标系中用正交投影展示三类点云。",
+  "evidence": "从前页三幅两两投影的矢量点中心恢复 355 组近似坐标；依图 12 三维轴校正因子次序，逐色回投核对。",
+  "reading": "可见 105 个困难、100 个中等、150 个简单样本。三类总体聚集，也有交叠；重绘没有还原单词身份。",
+  "calibration": {
+    "source_projections": "Figure 11, PDF p.17",
+    "projection_redundancy_max_factor_error": 0.00020554838187525348,
+    "same_color_max_reprojection_error_PDF_pt": 0.044495300283702716,
+    "counts": [
+      105,
+      100,
+      150
+    ],
+    "approximation": "round recovered coordinate to 0.001; classes from source marker colors. Native axis labels in Figure 11 conflict between paired panels; factor names follow validated Figure 12 axes.",
+    "camera": "orthographic; varying depth must not change category hue",
+    "width_mm": 160,
+    "class_counts": {
+      "difficult": 105,
+      "middle": 100,
+      "easy": 150
+    },
+    "source_page_chart_extraction": {
+      "page_origin": "PDF points from top left, unrotated page 17. Match marker centers by vector draw order across three small panels.",
+      "marker_window": "Page y 501..582, closed vector markers under 1.4 pt wide. Panel x windows in pt: [98,218], [241,359], [382,500].",
+      "first_panel": {
+        "factor2": "(x-169.951)/17.522",
+        "factor1": "(547.506-y)/10.045"
+      },
+      "middle_panel": {
+        "factor3": "(x-293.875)/13.156",
+        "factor1": "(547.506-y)/10.045"
+      },
+      "last_panel": {
+        "factor3": "(x-435.394)/13.156",
+        "factor2": "(530.785-y)/11.728"
+      },
+      "figure12_reprojection_before_rounding": "u=11.738*factor3-10.95*factor2+u0; v=1.424*factor3+2.718*factor2-16.14*factor1+v0. Match projected and figure point clouds by their centroids before class-restricted nearest-point residuals."
+    }
+  },
+  "verification": {
+    "exact_original_crop_matches_PDF_pixels": true,
+    "redraw_width_mm": 160,
+    "all_pdf_text_within_page": true,
+    "redraw_embedded_fonts": true,
+    "redraw_embedded_images": 0,
+    "redraw_vector_paths": 392,
+    "original_crop_sha256": "61323a6b5c8b4d066bcb8b9f3ab17c54626328a2cae6c6586e60ae3c10a3a171",
+    "data_sha256": "c4e4b238556114147b9665083b7ba7635fb3d66d50491a89efa56c5b6ae65566"
+  }
+}

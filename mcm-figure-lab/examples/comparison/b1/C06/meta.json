@@ -1,0 +1,88 @@
+{
+  "id": "C06",
+  "team": "2507817",
+  "year": 2025,
+  "problem": "C",
+  "award": "O",
+  "source_url": "https://raw.githubusercontent.com/Jackksonns/MCM-ICM-Outstanding-Papers/main/2025/C/2507817.pdf#page=16",
+  "award_url": "https://www.contest.comap.org/undergraduate/contests/mcm/contests/2025/results/",
+  "pdf_sha256": "cace9bf3043203674c5e6f63601254c628135fbe7aff9c4689111c0f3a2630df",
+  "crop_scale": 4,
+  "figure": 14,
+  "pdf_page": 16,
+  "crop": [
+    211,
+    505,
+    379,
+    652
+  ],
+  "question": "五支代表队各自的获牌概率是多少，最高两队相差多少？",
+  "reading": "表 11 给出 LBN 0.290、GUM 0.230、PLE 0.220、ANG 0.206、ESA 0.201。前两队相差 0.060，即 6 个百分点。",
+  "change": "沿用原稿的五个等宽金色扇瓣，逐瓣标出所问的概率，前两队用粗体。",
+  "data_basis": "概率逐项取自紧邻的表 11。每一瓣的径向长度编码该队的独立概率，不以五队之和归一。",
+  "selection_context": "与 C05 为同一模型下的另一项任务。比较对象是五支代表队各自的模型输出，这两例所用数据表不同。",
+  "source_graphic": "等角、等宽的环形极坐标条形图，金色径向渐变、中心图例、左侧镜像径向刻度，队名与原方向对应。",
+  "printed_page": 16,
+  "original_sha256": "d2539c948184862db872287da1287e6d9cc3666f45df447f1941440a01cf49d0",
+  "data_sha256": "79fe63d405ab0e2938b3a849129dd81ad7a7d4ed0a3954bc5ba93143272f938a",
+  "audit": {
+    "faithful": {
+      "single_page": true,
+      "vector_paths": 383,
+      "raster_objects": 0,
+      "all_text_inside": true,
+      "fonts": [
+        "STIXGeneral-Regular"
+      ],
+      "pdf_sha256": "6fe29121e120f610304b53d709a9db56e98c09f7cc524c7e4864dfb933c9fc35"
+    },
+    "variant": {
+      "single_page": true,
+      "vector_paths": 383,
+      "raster_objects": 0,
+      "all_text_inside": true,
+      "fonts": [
+        "STIXGeneral-Bold",
+        "STIXGeneral-Regular"
+      ],
+      "pdf_sha256": "915350dd2e0bdad49cb72ee2553fa4190f016e750b08e2c6aa304f6a1bbed60a"
+    },
+    "both_rebuild_byte_identically": true,
+    "radius_check_on_4x_original_crop": {
+      "center_px": [
+        397,
+        294
+      ],
+      "inner_radius_px": 119,
+      "radial_px_per_unit_probability": 435,
+      "radii": [
+        {
+          "noc": "LBN",
+          "estimated_radius_px": 246,
+          "draw_radius_px": 245.15
+        },
+        {
+          "noc": "GUM",
+          "estimated_radius_px": 220,
+          "draw_radius_px": 219.05
+        },
+        {
+          "noc": "PLE",
+          "estimated_radius_px": 215,
+          "draw_radius_px": 214.7
+        },
+        {
+          "noc": "ANG",
+          "estimated_radius_px": 208,
+          "draw_radius_px": 208.61
+        },
+        {
+          "noc": "ESA",
+          "estimated_radius_px": 207,
+          "draw_radius_px": 206.435
+        }
+      ],
+      "max_absolute_difference_px": 0.95
+    }
+  }
+}

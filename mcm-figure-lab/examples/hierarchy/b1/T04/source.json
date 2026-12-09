@@ -1,0 +1,20 @@
+{
+  "year": 2019,
+  "problem": "E",
+  "team": "1903455",
+  "award": "O",
+  "figure": "2",
+  "pdf_page": 5,
+  "source_url": "https://raw.githubusercontent.com/Jackksonns/MCM-ICM-Outstanding-Papers/main/2019/E/1903455.pdf",
+  "official_url": "https://www.contest.comap.org/undergraduate/contests/mcm/contests/2019/results/2019_ICM_Problem_E_Results.pdf#page=2",
+  "award_page": 2,
+  "task_url": "https://www.comap.org/component/zoo/?element=71992483-3d3b-47dc-a146-3c901bdea04f&format=raw&item_id=3362&method=download&task=callelement",
+  "question_zh": "各生态指标属于哪类服务？类别与指标两个层面分别以哪一项权重最高？",
+  "data_basis_zh": "图 2 提供分类，表 2（PDF 第 9 页）提供两级权重。两级各自合计 1，具体子项之和并不等于其父类权重。图中未绘制这些权重。沿用论文英文 Solid regulation。",
+  "figure_type_zh": "用地球图标、四条主枝与十一个叶节点说明生态服务分类的关系图",
+  "caption": "Ecological Services System",
+  "source_pdf_sha256": "a20e5c5d605c335fdbfef290bb83e586540e024488bbd46e73fe3b3b3a007681",
+  "award_pdf_sha256": "bb92d0e32375d4e4afe0a0b8addb33d1abf183029af6505dd55048abefd6ad31",
+  "original_crop_sha256": "fe663ddc31a5c2bdb60f60bd553833c1665660292196e5bba0b9f9bca4233b64",
+  "prior_exposure": "第四轮混合盲测 Q04"
+}

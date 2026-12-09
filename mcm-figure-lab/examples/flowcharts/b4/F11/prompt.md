@@ -1,0 +1,1 @@
+Show how the same week of a dance competition produces an elimination under three simulated rules. For a judges’ save, shortlist the two smallest combined shares and select by their raw judges’ totals. Choose a three-way rule comparison that preserves the second-stage dependency.

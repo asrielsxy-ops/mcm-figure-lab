@@ -1,0 +1,1533 @@
+{
+  "canvas": {
+    "width": 1100,
+    "height": 660
+  },
+  "font_family": "Arial",
+  "frames": [
+    {
+      "name": "Natural water",
+      "kind": "polygon",
+      "x": 53,
+      "y": 267,
+      "w": 452,
+      "h": 150,
+      "fill": "#8BDFFF",
+      "border": false,
+      "line_width": 1,
+      "dash": false,
+      "points": [
+        [
+          0.019912,
+          0.0
+        ],
+        [
+          0.331858,
+          0.0
+        ],
+        [
+          0.331858,
+          0.213333
+        ],
+        [
+          0.347345,
+          0.26
+        ],
+        [
+          0.70354,
+          0.26
+        ],
+        [
+          0.719027,
+          0.213333
+        ],
+        [
+          0.719027,
+          0.08
+        ],
+        [
+          0.977876,
+          0.08
+        ],
+        [
+          0.962389,
+          0.193333
+        ],
+        [
+          0.993363,
+          0.386667
+        ],
+        [
+          0.962389,
+          0.66
+        ],
+        [
+          1.0,
+          0.826667
+        ],
+        [
+          0.973451,
+          1.0
+        ],
+        [
+          0.719027,
+          1.0
+        ],
+        [
+          0.719027,
+          0.533333
+        ],
+        [
+          0.70354,
+          0.48
+        ],
+        [
+          0.347345,
+          0.48
+        ],
+        [
+          0.331858,
+          0.533333
+        ],
+        [
+          0.331858,
+          1.0
+        ],
+        [
+          0.0,
+          1.0
+        ],
+        [
+          0.033186,
+          0.8
+        ],
+        [
+          0.0,
+          0.62
+        ],
+        [
+          0.035398,
+          0.32
+        ],
+        [
+          0.0,
+          0.166667
+        ]
+      ]
+    },
+    {
+      "name": "Natural upper bank 1",
+      "kind": "polygon",
+      "x": 201.95,
+      "y": 220.0,
+      "w": 2.1000000000000227,
+      "h": 79.0,
+      "fill": "#182C53",
+      "border": false,
+      "line_width": 1,
+      "dash": false,
+      "points": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "name": "Natural upper bank 2",
+      "kind": "polygon",
+      "x": 202.25753787975412,
+      "y": 298.2575378797541,
+      "w": 8.48492424049175,
+      "h": 8.48492424049175,
+      "fill": "#182C53",
+      "border": false,
+      "line_width": 1,
+      "dash": false,
+      "points": [
+        [
+          0.0,
+          0.175007
+        ],
+        [
+          0.824993,
+          1.0
+        ],
+        [
+          1.0,
+          0.824993
+        ],
+        [
+          0.175007,
+          0.0
+        ]
+      ]
+    },
+    {
+      "name": "Natural upper bank 3",
+      "kind": "polygon",
+      "x": 210.0,
+      "y": 304.95,
+      "w": 161.0,
+      "h": 2.1000000000000227,
+      "fill": "#182C53",
+      "border": false,
+      "line_width": 1,
+      "dash": false,
+      "points": [
+        [
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "name": "Natural upper bank 4",
+      "kind": "polygon",
+      "x": 370.2575378797541,
+      "y": 298.2575378797541,
+      "w": 8.48492424049175,
+      "h": 8.48492424049175,
+      "fill": "#182C53",
+      "border": false,
+      "line_width": 1,
+      "dash": false,
+      "points": [
+        [
+          0.175007,
+          1.0
+        ],
+        [
+          1.0,
+          0.175007
+        ],
+        [
+          0.824993,
+          0.0
+        ],
+        [
+          0.0,
+          0.824993
+        ]
+      ]
+    },
+    {
+      "name": "Natural upper bank 5",
+      "kind": "polygon",
+      "x": 376.95,
+      "y": 220.0,
+      "w": 2.1000000000000227,
+      "h": 79.0,
+      "fill": "#182C53",
+      "border": false,
+      "line_width": 1,
+      "dash": false,
+      "points": [
+        [
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "name": "Natural lower bank 1",
+      "kind": "polygon",
+      "x": 53.0,
+      "y": 415.95,
+      "w": 150.0,
+      "h": 2.1000000000000227,
+      "fill": "#182C53",
+      "border": false,
+      "line_width": 1,
+      "dash": false,
+      "points": [
+        [
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "name": "Natural lower bank 2",
+      "kind": "polygon",
+      "x": 201.95,
+      "y": 347.0,
+      "w": 2.1000000000000227,
+      "h": 70.0,
+      "fill": "#182C53",
+      "border": false,
+      "line_width": 1,
+      "dash": false,
+      "points": [
+        [
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "name": "Natural lower bank 3",
+      "kind": "polygon",
+      "x": 202.20979447055777,
+      "y": 338.30857016173803,
+      "w": 8.580411058884465,
+      "h": 9.382859676523935,
+      "fill": "#182C53",
+      "border": false,
+      "line_width": 1,
+      "dash": false,
+      "points": [
+        [
+          0.184188,
+          1.0
+        ],
+        [
+          1.0,
+          0.147381
+        ],
+        [
+          0.815812,
+          0.0
+        ],
+        [
+          0.0,
+          0.852619
+        ]
+      ]
+    },
+    {
+      "name": "Natural lower bank 4",
+      "kind": "polygon",
+      "x": 210.0,
+      "y": 337.95,
+      "w": 161.0,
+      "h": 2.1000000000000227,
+      "fill": "#182C53",
+      "border": false,
+      "line_width": 1,
+      "dash": false,
+      "points": [
+        [
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "name": "Natural lower bank 5",
+      "kind": "polygon",
+      "x": 370.20979447055777,
+      "y": 338.30857016173803,
+      "w": 8.580411058884465,
+      "h": 9.382859676523935,
+      "fill": "#182C53",
+      "border": false,
+      "line_width": 1,
+      "dash": false,
+      "points": [
+        [
+          0.0,
+          0.147381
+        ],
+        [
+          0.815812,
+          1.0
+        ],
+        [
+          1.0,
+          0.852619
+        ],
+        [
+          0.184188,
+          0.0
+        ]
+      ]
+    },
+    {
+      "name": "Natural lower bank 6",
+      "kind": "polygon",
+      "x": 376.95,
+      "y": 347.0,
+      "w": 2.1000000000000227,
+      "h": 70.0,
+      "fill": "#182C53",
+      "border": false,
+      "line_width": 1,
+      "dash": false,
+      "points": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "name": "Natural lower bank 7",
+      "kind": "polygon",
+      "x": 378.0,
+      "y": 415.95,
+      "w": 115.0,
+      "h": 2.1000000000000227,
+      "fill": "#182C53",
+      "border": false,
+      "line_width": 1,
+      "dash": false,
+      "points": [
+        [
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "name": "Regulated water",
+      "kind": "polygon",
+      "x": 594,
+      "y": 267,
+      "w": 452,
+      "h": 150,
+      "fill": "#8BDFFF",
+      "border": false,
+      "line_width": 1,
+      "dash": false,
+      "points": [
+        [
+          0.019912,
+          0.0
+        ],
+        [
+          0.331858,
+          0.0
+        ],
+        [
+          0.331858,
+          0.213333
+        ],
+        [
+          0.347345,
+          0.26
+        ],
+        [
+          0.70354,
+          0.26
+        ],
+        [
+          0.719027,
+          0.213333
+        ],
+        [
+          0.719027,
+          0.08
+        ],
+        [
+          0.977876,
+          0.08
+        ],
+        [
+          0.962389,
+          0.193333
+        ],
+        [
+          0.993363,
+          0.386667
+        ],
+        [
+          0.962389,
+          0.66
+        ],
+        [
+          1.0,
+          0.826667
+        ],
+        [
+          0.973451,
+          1.0
+        ],
+        [
+          0.719027,
+          1.0
+        ],
+        [
+          0.719027,
+          0.533333
+        ],
+        [
+          0.70354,
+          0.48
+        ],
+        [
+          0.347345,
+          0.48
+        ],
+        [
+          0.331858,
+          0.533333
+        ],
+        [
+          0.331858,
+          1.0
+        ],
+        [
+          0.0,
+          1.0
+        ],
+        [
+          0.033186,
+          0.8
+        ],
+        [
+          0.0,
+          0.62
+        ],
+        [
+          0.035398,
+          0.32
+        ],
+        [
+          0.0,
+          0.166667
+        ]
+      ]
+    },
+    {
+      "name": "Regulated upper bank 1",
+      "kind": "polygon",
+      "x": 742.95,
+      "y": 220.0,
+      "w": 2.099999999999909,
+      "h": 79.0,
+      "fill": "#182C53",
+      "border": false,
+      "line_width": 1,
+      "dash": false,
+      "points": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "name": "Regulated upper bank 2",
+      "kind": "polygon",
+      "x": 743.2575378797542,
+      "y": 298.2575378797541,
+      "w": 8.484924240491637,
+      "h": 8.48492424049175,
+      "fill": "#182C53",
+      "border": false,
+      "line_width": 1,
+      "dash": false,
+      "points": [
+        [
+          0.0,
+          0.175007
+        ],
+        [
+          0.824993,
+          1.0
+        ],
+        [
+          1.0,
+          0.824993
+        ],
+        [
+          0.175007,
+          0.0
+        ]
+      ]
+    },
+    {
+      "name": "Regulated upper bank 3",
+      "kind": "polygon",
+      "x": 751.0,
+      "y": 304.95,
+      "w": 161.0,
+      "h": 2.1000000000000227,
+      "fill": "#182C53",
+      "border": false,
+      "line_width": 1,
+      "dash": false,
+      "points": [
+        [
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "name": "Regulated upper bank 4",
+      "kind": "polygon",
+      "x": 911.2575378797542,
+      "y": 298.2575378797541,
+      "w": 8.484924240491637,
+      "h": 8.48492424049175,
+      "fill": "#182C53",
+      "border": false,
+      "line_width": 1,
+      "dash": false,
+      "points": [
+        [
+          0.175007,
+          1.0
+        ],
+        [
+          1.0,
+          0.175007
+        ],
+        [
+          0.824993,
+          0.0
+        ],
+        [
+          0.0,
+          0.824993
+        ]
+      ]
+    },
+    {
+      "name": "Regulated upper bank 5",
+      "kind": "polygon",
+      "x": 917.95,
+      "y": 220.0,
+      "w": 2.099999999999909,
+      "h": 79.0,
+      "fill": "#182C53",
+      "border": false,
+      "line_width": 1,
+      "dash": false,
+      "points": [
+        [
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "name": "Regulated lower bank 1",
+      "kind": "polygon",
+      "x": 594.0,
+      "y": 415.95,
+      "w": 150.0,
+      "h": 2.1000000000000227,
+      "fill": "#182C53",
+      "border": false,
+      "line_width": 1,
+      "dash": false,
+      "points": [
+        [
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "name": "Regulated lower bank 2",
+      "kind": "polygon",
+      "x": 742.95,
+      "y": 347.0,
+      "w": 2.099999999999909,
+      "h": 70.0,
+      "fill": "#182C53",
+      "border": false,
+      "line_width": 1,
+      "dash": false,
+      "points": [
+        [
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "name": "Regulated lower bank 3",
+      "kind": "polygon",
+      "x": 743.2097944705578,
+      "y": 338.30857016173803,
+      "w": 8.580411058884465,
+      "h": 9.382859676523935,
+      "fill": "#182C53",
+      "border": false,
+      "line_width": 1,
+      "dash": false,
+      "points": [
+        [
+          0.184188,
+          1.0
+        ],
+        [
+          1.0,
+          0.147381
+        ],
+        [
+          0.815812,
+          0.0
+        ],
+        [
+          0.0,
+          0.852619
+        ]
+      ]
+    },
+    {
+      "name": "Regulated lower bank 4",
+      "kind": "polygon",
+      "x": 751.0,
+      "y": 337.95,
+      "w": 161.0,
+      "h": 2.1000000000000227,
+      "fill": "#182C53",
+      "border": false,
+      "line_width": 1,
+      "dash": false,
+      "points": [
+        [
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "name": "Regulated lower bank 5",
+      "kind": "polygon",
+      "x": 911.2097944705578,
+      "y": 338.30857016173803,
+      "w": 8.580411058884465,
+      "h": 9.382859676523935,
+      "fill": "#182C53",
+      "border": false,
+      "line_width": 1,
+      "dash": false,
+      "points": [
+        [
+          0.0,
+          0.147381
+        ],
+        [
+          0.815812,
+          1.0
+        ],
+        [
+          1.0,
+          0.852619
+        ],
+        [
+          0.184188,
+          0.0
+        ]
+      ]
+    },
+    {
+      "name": "Regulated lower bank 6",
+      "kind": "polygon",
+      "x": 917.95,
+      "y": 347.0,
+      "w": 2.099999999999909,
+      "h": 70.0,
+      "fill": "#182C53",
+      "border": false,
+      "line_width": 1,
+      "dash": false,
+      "points": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "name": "Regulated lower bank 7",
+      "kind": "polygon",
+      "x": 919.0,
+      "y": 415.95,
+      "w": 115.0,
+      "h": 2.1000000000000227,
+      "fill": "#182C53",
+      "border": false,
+      "line_width": 1,
+      "dash": false,
+      "points": [
+        [
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "name": "Regulated spindle",
+      "kind": "rect",
+      "x": 828.8,
+      "y": 278,
+      "w": 4.4,
+      "h": 24,
+      "fill": "#090C0E",
+      "border": false,
+      "line_width": 1,
+      "dash": false
+    },
+    {
+      "name": "Regulated left grip",
+      "kind": "ellipse",
+      "x": 797,
+      "y": 265,
+      "w": 27,
+      "h": 17,
+      "fill": "#FFFFFF",
+      "border": "#090C0E",
+      "line_width": 2.1,
+      "dash": false
+    },
+    {
+      "name": "Regulated right grip",
+      "kind": "ellipse",
+      "x": 838,
+      "y": 265,
+      "w": 27,
+      "h": 17,
+      "fill": "#FFFFFF",
+      "border": "#090C0E",
+      "line_width": 2.1,
+      "dash": false
+    },
+    {
+      "name": "Regulated handle",
+      "kind": "rect",
+      "x": 816,
+      "y": 270,
+      "w": 30,
+      "h": 7,
+      "fill": "#FFFFFF",
+      "border": "#090C0E",
+      "line_width": 1.8,
+      "dash": false
+    },
+    {
+      "name": "Regulated nut",
+      "kind": "round",
+      "x": 823.5,
+      "y": 265,
+      "w": 15,
+      "h": 17,
+      "fill": "#FFFFFF",
+      "border": "#090C0E",
+      "line_width": 2,
+      "dash": false
+    },
+    {
+      "name": "Regulated housing",
+      "kind": "polygon",
+      "x": 816,
+      "y": 292,
+      "w": 30,
+      "h": 13,
+      "fill": "#FFFFFF",
+      "border": "#090C0E",
+      "line_width": 2,
+      "dash": false,
+      "points": [
+        [
+          0.0,
+          0.769231
+        ],
+        [
+          0.166667,
+          0.0
+        ],
+        [
+          0.833333,
+          0.0
+        ],
+        [
+          1.0,
+          0.769231
+        ],
+        [
+          1.0,
+          1.0
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "name": "Regulated gate plate",
+      "kind": "rect",
+      "x": 827.7,
+      "y": 305,
+      "w": 6.6,
+      "h": 26,
+      "fill": "#A0A5AB",
+      "border": "#182C53",
+      "line_width": 1.1,
+      "dash": false
+    }
+  ],
+  "nodes": [
+    {
+      "id": "Natural upstream name",
+      "kind": "text",
+      "label": "Lake A",
+      "x": 62,
+      "y": 206,
+      "w": 128,
+      "h": 39,
+      "font_size": 28,
+      "font_family": "Times New Roman Italic",
+      "text_color": "#090C0E",
+      "bold": false
+    },
+    {
+      "id": "Natural downstream name",
+      "kind": "text",
+      "label": "Lake B",
+      "x": 382,
+      "y": 206,
+      "w": 112,
+      "h": 39,
+      "font_size": 28,
+      "font_family": "Times New Roman Italic",
+      "text_color": "#090C0E",
+      "bold": false
+    },
+    {
+      "id": "Natural outflow",
+      "kind": "text",
+      "label": "QA_out",
+      "x": 70,
+      "y": 304,
+      "w": 115,
+      "h": 41.85,
+      "font_size": 27,
+      "font_family": "Times New Roman Italic",
+      "text_color": "#090C0E",
+      "bold": false,
+      "runs": [
+        [
+          {
+            "text": "Q"
+          },
+          {
+            "text": "A_out",
+            "baseline": -24000
+          }
+        ]
+      ]
+    },
+    {
+      "id": "Natural inflow",
+      "kind": "text",
+      "label": "QB_in",
+      "x": 385,
+      "y": 304,
+      "w": 100,
+      "h": 41.85,
+      "font_size": 27,
+      "font_family": "Times New Roman Italic",
+      "text_color": "#090C0E",
+      "bold": false,
+      "runs": [
+        [
+          {
+            "text": "Q"
+          },
+          {
+            "text": "B_in",
+            "baseline": -24000
+          }
+        ]
+      ]
+    },
+    {
+      "id": "Natural watercourse",
+      "kind": "text",
+      "label": "River",
+      "x": 233,
+      "y": 264,
+      "w": 116,
+      "h": 40,
+      "font_size": 28,
+      "font_family": "Times New Roman Italic",
+      "text_color": "#090C0E",
+      "bold": false
+    },
+    {
+      "id": "Natural stream 0 origin",
+      "kind": "text",
+      "label": "",
+      "x": 198.8,
+      "y": 322.4,
+      "w": 1.2,
+      "h": 1.2,
+      "font_size": 2,
+      "font_family": "Arial",
+      "text_color": "#252A2B",
+      "bold": false
+    },
+    {
+      "id": "Natural stream 0 destination",
+      "kind": "text",
+      "label": "",
+      "x": 235.0,
+      "y": 322.4,
+      "w": 1.2,
+      "h": 1.2,
+      "font_size": 2,
+      "font_family": "Arial",
+      "text_color": "#252A2B",
+      "bold": false
+    },
+    {
+      "id": "Natural stream 1 origin",
+      "kind": "text",
+      "label": "",
+      "x": 271.79999999999995,
+      "y": 322.4,
+      "w": 1.2,
+      "h": 1.2,
+      "font_size": 2,
+      "font_family": "Arial",
+      "text_color": "#252A2B",
+      "bold": false
+    },
+    {
+      "id": "Natural stream 1 destination",
+      "kind": "text",
+      "label": "",
+      "x": 308.0,
+      "y": 322.4,
+      "w": 1.2,
+      "h": 1.2,
+      "font_size": 2,
+      "font_family": "Arial",
+      "text_color": "#252A2B",
+      "bold": false
+    },
+    {
+      "id": "Natural stream 2 origin",
+      "kind": "text",
+      "label": "",
+      "x": 341.79999999999995,
+      "y": 322.4,
+      "w": 1.2,
+      "h": 1.2,
+      "font_size": 2,
+      "font_family": "Arial",
+      "text_color": "#252A2B",
+      "bold": false
+    },
+    {
+      "id": "Natural stream 2 destination",
+      "kind": "text",
+      "label": "",
+      "x": 378.0,
+      "y": 322.4,
+      "w": 1.2,
+      "h": 1.2,
+      "font_size": 2,
+      "font_family": "Arial",
+      "text_color": "#252A2B",
+      "bold": false
+    },
+    {
+      "id": "Natural heading",
+      "kind": "text",
+      "label": "Natural flow",
+      "x": 50,
+      "y": 132,
+      "w": 454,
+      "h": 51,
+      "font_size": 32,
+      "font_family": "Times New Roman",
+      "text_color": "#090C0E",
+      "bold": true
+    },
+    {
+      "id": "Natural water balance",
+      "kind": "text",
+      "label": "QA_out = QB_in",
+      "x": 39,
+      "y": 435,
+      "w": 477,
+      "h": 46.5,
+      "font_size": 30,
+      "font_family": "Times New Roman Italic",
+      "text_color": "#090C0E",
+      "bold": false,
+      "runs": [
+        [
+          {
+            "text": "Q"
+          },
+          {
+            "text": "A_out",
+            "baseline": -24000
+          },
+          {
+            "text": " = Q"
+          },
+          {
+            "text": "B_in",
+            "baseline": -24000
+          }
+        ]
+      ]
+    },
+    {
+      "id": "Regulated upstream name",
+      "kind": "text",
+      "label": "Lake A",
+      "x": 603,
+      "y": 206,
+      "w": 128,
+      "h": 39,
+      "font_size": 28,
+      "font_family": "Times New Roman Italic",
+      "text_color": "#090C0E",
+      "bold": false
+    },
+    {
+      "id": "Regulated downstream name",
+      "kind": "text",
+      "label": "Lake B",
+      "x": 923,
+      "y": 206,
+      "w": 112,
+      "h": 39,
+      "font_size": 28,
+      "font_family": "Times New Roman Italic",
+      "text_color": "#090C0E",
+      "bold": false
+    },
+    {
+      "id": "Regulated outflow",
+      "kind": "text",
+      "label": "Q′A_out",
+      "x": 611,
+      "y": 304,
+      "w": 115,
+      "h": 41.85,
+      "font_size": 27,
+      "font_family": "Times New Roman Italic",
+      "text_color": "#090C0E",
+      "bold": false,
+      "runs": [
+        [
+          {
+            "text": "Q′"
+          },
+          {
+            "text": "A_out",
+            "baseline": -24000
+          }
+        ]
+      ]
+    },
+    {
+      "id": "Regulated inflow",
+      "kind": "text",
+      "label": "Q′B_in",
+      "x": 926,
+      "y": 304,
+      "w": 100,
+      "h": 41.85,
+      "font_size": 27,
+      "font_family": "Times New Roman Italic",
+      "text_color": "#090C0E",
+      "bold": false,
+      "runs": [
+        [
+          {
+            "text": "Q′"
+          },
+          {
+            "text": "B_in",
+            "baseline": -24000
+          }
+        ]
+      ]
+    },
+    {
+      "id": "Regulated dam name",
+      "kind": "text",
+      "label": "Dam",
+      "x": 774,
+      "y": 197,
+      "w": 117,
+      "h": 37,
+      "font_size": 27,
+      "font_family": "Times New Roman Italic",
+      "text_color": "#090C0E",
+      "bold": false
+    },
+    {
+      "id": "Regulated watercourse",
+      "kind": "text",
+      "label": "River",
+      "x": 774,
+      "y": 346,
+      "w": 116,
+      "h": 40,
+      "font_size": 28,
+      "font_family": "Times New Roman Italic",
+      "text_color": "#090C0E",
+      "bold": false
+    },
+    {
+      "id": "Regulated stream 0 origin",
+      "kind": "text",
+      "label": "",
+      "x": 740.8,
+      "y": 322.4,
+      "w": 1.2,
+      "h": 1.2,
+      "font_size": 2,
+      "font_family": "Arial",
+      "text_color": "#252A2B",
+      "bold": false
+    },
+    {
+      "id": "Regulated stream 0 destination",
+      "kind": "text",
+      "label": "",
+      "x": 777.0,
+      "y": 322.4,
+      "w": 1.2,
+      "h": 1.2,
+      "font_size": 2,
+      "font_family": "Arial",
+      "text_color": "#252A2B",
+      "bold": false
+    },
+    {
+      "id": "Regulated stream 1 origin",
+      "kind": "text",
+      "label": "",
+      "x": 881.8,
+      "y": 322.4,
+      "w": 1.2,
+      "h": 1.2,
+      "font_size": 2,
+      "font_family": "Arial",
+      "text_color": "#252A2B",
+      "bold": false
+    },
+    {
+      "id": "Regulated stream 1 destination",
+      "kind": "text",
+      "label": "",
+      "x": 918.0,
+      "y": 322.4,
+      "w": 1.2,
+      "h": 1.2,
+      "font_size": 2,
+      "font_family": "Arial",
+      "text_color": "#252A2B",
+      "bold": false
+    },
+    {
+      "id": "Regulated heading",
+      "kind": "text",
+      "label": "Dam-controlled flow",
+      "x": 591,
+      "y": 132,
+      "w": 454,
+      "h": 51,
+      "font_size": 32,
+      "font_family": "Times New Roman",
+      "text_color": "#090C0E",
+      "bold": true
+    },
+    {
+      "id": "Regulated water balance",
+      "kind": "text",
+      "label": "Q′A_out = Q′B_in = Qpre + ΔQout",
+      "x": 580,
+      "y": 435,
+      "w": 477,
+      "h": 46.5,
+      "font_size": 30,
+      "font_family": "Times New Roman Italic",
+      "text_color": "#090C0E",
+      "bold": false,
+      "runs": [
+        [
+          {
+            "text": "Q′"
+          },
+          {
+            "text": "A_out",
+            "baseline": -24000
+          },
+          {
+            "text": " = Q′"
+          },
+          {
+            "text": "B_in",
+            "baseline": -24000
+          },
+          {
+            "text": " = Q"
+          },
+          {
+            "text": "pre",
+            "baseline": -24000
+          },
+          {
+            "text": " + ΔQ"
+          },
+          {
+            "text": "out",
+            "baseline": -24000
+          }
+        ]
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "from": "Natural stream 0 origin",
+      "to": "Natural stream 0 destination",
+      "from_side": "right",
+      "to_side": "left",
+      "color": "#090C0E",
+      "width": 3.2,
+      "arrow": true,
+      "route": "straight"
+    },
+    {
+      "from": "Natural stream 1 origin",
+      "to": "Natural stream 1 destination",
+      "from_side": "right",
+      "to_side": "left",
+      "color": "#090C0E",
+      "width": 3.2,
+      "arrow": true,
+      "route": "straight"
+    },
+    {
+      "from": "Natural stream 2 origin",
+      "to": "Natural stream 2 destination",
+      "from_side": "right",
+      "to_side": "left",
+      "color": "#090C0E",
+      "width": 3.2,
+      "arrow": true,
+      "route": "straight"
+    },
+    {
+      "from": "Regulated stream 0 origin",
+      "to": "Regulated stream 0 destination",
+      "from_side": "right",
+      "to_side": "left",
+      "color": "#090C0E",
+      "width": 3.2,
+      "arrow": true,
+      "route": "straight"
+    },
+    {
+      "from": "Regulated stream 1 origin",
+      "to": "Regulated stream 1 destination",
+      "from_side": "right",
+      "to_side": "left",
+      "color": "#090C0E",
+      "width": 3.2,
+      "arrow": true,
+      "route": "straight"
+    }
+  ],
+  "source_note": "The same two lakes and river carry a natural flow and a flow changed by dam operation. The direction stays from A to B. In either case the upstream outflow equals the downstream inflow. The controlled discharge equals the previous flow plus its change. Arrow width and relative water levels are schematic. Team 2417004, Figure 7, PDF page 8. The relations are equations (7) and (8) on that page."
+}

@@ -1,0 +1,69 @@
+{
+  "source_crop_verified_from_archive": true,
+  "source_uses_full_page_raster": true,
+  "source_sha256": "1121feb98d3e0cbcbc3e52172910abeab24dcad5aa428f820e9a7e8991379295",
+  "font_basis": "档案整页为位图，无可抽取的绘图字体名。将同一句标题与九种候选字体比对，DejaVu Sans Regular 位列第一（归一灰度相关约 0.74）。以原始文字墨迹框精调版面，斜放的国家码保留 45° 方向。",
+  "number_of_original_text_spans": 36,
+  "added_text": [],
+  "baseline_paths": 106,
+  "extra_paths": 4,
+  "embedded_face": [
+    "DejaVu Sans Book"
+  ],
+  "raster_objects": 0,
+  "table": "PDF page 11 / printed page 10, Table 1",
+  "percentile_endpoints_transcribed": 36,
+  "medal_counts": [
+    "total",
+    "gold"
+  ],
+  "interval_type": "2.5th and 97.5th percentiles of medal-count simulations",
+  "USA": {
+    "total": [
+      113,
+      142
+    ],
+    "gold": [
+      37,
+      53
+    ]
+  },
+  "bar_centres": "interval midpoint, consistent with visible bar tops; the paper does not tabulate the Monte Carlo means",
+  "max_bar_top_residual_in_fourfold_render_px": 1.896,
+  "reduced_size_type_comparison": {
+    "report_width_px": 1110,
+    "reference": "summed grey ink in the same label regions of the archived original; a ratio of 1 matches the source",
+    "placement": "same column position on a 1600-pt review page for each rendering",
+    "embedding": "DejaVu Sans Regular preserved; selected roles use solid black fill only. Other roles retain original styling.",
+    "changed_roles": [
+      "titles",
+      "axis"
+    ],
+    "ink_ratios": {
+      "MuPDF/titles": {
+        "prior": 0.918,
+        "revised": 0.937
+      },
+      "MuPDF/ticks": {
+        "prior": 0.779,
+        "revised": 0.779
+      },
+      "MuPDF/axis": {
+        "prior": 0.962,
+        "revised": 0.839
+      },
+      "Poppler/titles": {
+        "prior": 1.403,
+        "revised": 0.846
+      },
+      "Poppler/ticks": {
+        "prior": 1.596,
+        "revised": 1.596
+      },
+      "Poppler/axis": {
+        "prior": 1.669,
+        "revised": 0.854
+      }
+    }
+  }
+}

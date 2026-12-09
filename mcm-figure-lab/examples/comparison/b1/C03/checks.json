@@ -1,0 +1,30 @@
+{
+  "case": "C03",
+  "values_checked": 12,
+  "unit": "s",
+  "exports": {
+    "faithful": {
+      "pixel_identical_144dpi": true,
+      "raster_count": 0,
+      "text_spans_overlapping": 0,
+      "outside_text": 0,
+      "fonts": [
+        "TimesNewRomanPSMT"
+      ],
+      "paths": 157,
+      "sha256": "8b1f916dd2153426e7e32d51aeffeccee5e9f94693e8ac97c2b49093e867d860"
+    },
+    "variant": {
+      "pixel_identical_144dpi": true,
+      "raster_count": 0,
+      "text_spans_overlapping": 0,
+      "outside_text": 0,
+      "fonts": [
+        "TimesNewRomanPSMT",
+        "TimesNewRomanPS-BoldMT"
+      ],
+      "paths": 137,
+      "sha256": "a6caa083dfe5d4ec261f728d22c01c711e33113f695daf5ab5522927699117e7"
+    }
+  }
+}

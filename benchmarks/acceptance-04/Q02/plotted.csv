@@ -1,0 +1,38 @@
+record,level,name,upstream_node,downstream_node,relationship_in_source,direction_note
+node,goal,College Coaching Legends,,,,
+node,aspect,Team performance,,,,
+node,measure,Winning percentage,,,,
+node,measure,Stability,,,,
+node,measure,Significant victories,,,,
+node,aspect,Player performance,,,,
+node,measure,Player personal honors,,,,
+node,measure,Draftee number,,,,
+node,aspect,Coach personal prestige,,,,
+node,measure,Coach personal honor,,,,
+node,measure,Clicking rate,,,,
+node,option,Decision option 1,,,,
+node,option,Decision option 2,,,,
+edge,,,College Coaching Legends,Team performance,contributes to overall evaluation,diagram direction: general to specific
+edge,,,College Coaching Legends,Player performance,contributes to overall evaluation,diagram direction: general to specific
+edge,,,College Coaching Legends,Coach personal prestige,contributes to overall evaluation,diagram direction: general to specific
+edge,,,Team performance,Winning percentage,assigned to evaluation dimension,diagram direction: general to specific
+edge,,,Team performance,Stability,assigned to evaluation dimension,diagram direction: general to specific
+edge,,,Team performance,Significant victories,assigned to evaluation dimension,diagram direction: general to specific
+edge,,,Player performance,Player personal honors,assigned to evaluation dimension,diagram direction: general to specific
+edge,,,Player performance,Draftee number,assigned to evaluation dimension,diagram direction: general to specific
+edge,,,Coach personal prestige,Coach personal honor,assigned to evaluation dimension,diagram direction: general to specific
+edge,,,Coach personal prestige,Clicking rate,assigned to evaluation dimension,diagram direction: general to specific
+edge,,,Winning percentage,Decision option 1,assessed on,diagram direction: general to specific
+edge,,,Stability,Decision option 1,assessed on,diagram direction: general to specific
+edge,,,Significant victories,Decision option 1,assessed on,diagram direction: general to specific
+edge,,,Player personal honors,Decision option 1,assessed on,diagram direction: general to specific
+edge,,,Draftee number,Decision option 1,assessed on,diagram direction: general to specific
+edge,,,Coach personal honor,Decision option 1,assessed on,diagram direction: general to specific
+edge,,,Clicking rate,Decision option 1,assessed on,diagram direction: general to specific
+edge,,,Winning percentage,Decision option 2,assessed on,diagram direction: general to specific
+edge,,,Stability,Decision option 2,assessed on,diagram direction: general to specific
+edge,,,Significant victories,Decision option 2,assessed on,diagram direction: general to specific
+edge,,,Player personal honors,Decision option 2,assessed on,diagram direction: general to specific
+edge,,,Draftee number,Decision option 2,assessed on,diagram direction: general to specific
+edge,,,Coach personal honor,Decision option 2,assessed on,diagram direction: general to specific
+edge,,,Clicking rate,Decision option 2,assessed on,diagram direction: general to specific

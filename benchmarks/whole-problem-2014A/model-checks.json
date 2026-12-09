@@ -1,0 +1,25 @@
+{
+  "rows": 384,
+  "mirror_pairs": 192,
+  "same_seed_rerun_sha256": "1b2916df9042f89d086222f2321cc8f804c1c8410e2330ea748b14ba83a4f8c6",
+  "independent_seeds_per_physical_configuration": 8,
+  "interpolated_measurements": 0,
+  "aggregate_checks": "All distance balances, vehicle counts, mirror path aggregates, and occupancy complements passed.",
+  "human_mixed_keep_minus_symmetric": [
+    {
+      "density": 8,
+      "delta_mean_speed_kmh": 8.947031249999997,
+      "delta_gap_forced_slowdowns_per_1000_veh_s": -45.833333333333336
+    },
+    {
+      "density": 20,
+      "delta_mean_speed_kmh": 3.5656874999999975,
+      "delta_gap_forced_slowdowns_per_1000_veh_s": -13.798611111111116
+    },
+    {
+      "density": 36,
+      "delta_mean_speed_kmh": -0.08937500000000043,
+      "delta_gap_forced_slowdowns_per_1000_veh_s": -1.9598765432098801
+    }
+  ]
+}

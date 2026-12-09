@@ -1,0 +1,36 @@
+{
+  "year": "2026",
+  "team": "2627351",
+  "award": "F",
+  "problem": "C",
+  "school": "Hunan University",
+  "source_url": "https://raw.githubusercontent.com/alectimison-maker/2026MCM-ICM_C/main/2627351_submitted_paper.pdf",
+  "award_url": "https://www.contest.comap.com/undergraduate/contests/mcm/contests/2026/results/2026_MCM_Problem_C_Results.pdf",
+  "sha256": "ab837f28944fce38f7677fe833ed89360ff38da754e47f7f406273dfae31bf55",
+  "pdf_page": 11,
+  "printed_page": 10,
+  "figure": "4",
+  "crop": [
+    143,
+    228.5,
+    472,
+    540.6
+  ],
+  "crop_scale": 3,
+  "original_sha256": "95dcd1e61b45147e380e6926ceea4798452349a52950d201759e2dfc9ef45736",
+  "title": "舞蹈比赛中三种淘汰规则的判定",
+  "title_en": "Weekly elimination rules in a dance competition",
+  "reading": "排名、占比两种合分使用相同的评委总分和粉丝份额。模拟的裁判救援先用占比合分圈出最低两人，再从中淘汰评委总分较低者。",
+  "theme_evidence": "原图把相同一周的比赛放入金色排名、粉红占比和绿色裁判救援三个扇区。绿色区绘有裁判席和投票牌，对应在末两人中再按裁判得分决定淘汰。",
+  "data_basis": "按图4转录三种规则、圆形扇区和裁判物象。PDF第11–12页§5.1把周活跃选手和两类得分固定。图4排名区对名次和印为 arg min，但PDF第12页定义第1名最好；第27页以最差合计结果判定淘汰。重绘照录图4，在改进版按正文以最差合计名次表述。裁判救援为论文的反事实简化，非真实裁判自由裁决的规则。",
+  "refinement": "三种规则并排展示。中间占比合分与右侧末两人筛选相连；裁判台与模拟判定同列。将名次的方向显式写为最差综合名次。",
+  "description_en": "Figure 4 compares rank, percentage and a simulated judges’ save. Its rank sector prints arg min, while the paper defines first place as best. The redesign uses the worst combined rank under that convention and connects the percentage score to the bottom-two shortlist.",
+  "faithful_departures": "扇区、缎带、灯泡和裁判席以PPT基本几何重画；公式排印压缩并将裁判救援末位条件写在公式旁。",
+  "verified_award": {
+    "team": "2627351",
+    "designation": "Finalist",
+    "official_pdf": "https://www.contest.comap.com/undergraduate/contests/mcm/contests/2026/results/2026_MCM_Problem_C_Results.pdf#page=15",
+    "pdf_page": 15,
+    "pdf_sha256": "cb408ade21c96a5d0a1487efe821712321591fd8765e4657f4aea6676b003f00"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "year": 2022,
+  "problem": "D",
+  "team": "2218897",
+  "award": "O",
+  "figure": "2",
+  "pdf_page": 5,
+  "source_url": "https://reformship.github.io/pages/3competition/4mcm/MCM%20Outstanding/2022/D/2218897.pdf",
+  "official_url": "https://www.contest.comap.org/undergraduate/contests/mcm/contests/2022/results/2022_ICM%20Problem_D_Results.pdf#page=2",
+  "award_page": 2,
+  "task_url": "https://www.comap.org/membership/member-resources/item/data-paralysis-use-our-analysis",
+  "question_zh": "哪些指标属于流程、技术和人员？",
+  "data_basis_zh": "2022 D 论文图2逐项抄录，流程5项、技术5项、人员6项。原图两组箭头指向中心，人员组指向叶项；正文只用该图说明指标体系。",
+  "figure_type_zh": "定性指标归属树",
+  "caption": "Hierarchical relationship of the key performance indicators",
+  "source_pdf_sha256": "893fe4680ecaaf8be8098082fb4c99f71a8f974c7840e4396681cd21ed6199fe",
+  "award_pdf_sha256": "e2c22211cce45f98b6d2bab323cbc4c6455ba2a83f2e2b40734b4b34bb6876ca",
+  "original_crop_sha256": "cb8ded012d19f92971fc8d481b3e9598f41c6d49acf22521f978f385d1062762",
+  "prior_exposure": "本组新增训练图号"
+}

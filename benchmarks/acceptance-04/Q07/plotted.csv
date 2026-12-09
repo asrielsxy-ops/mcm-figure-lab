@@ -1,0 +1,7 @@
+component,full_scale_distance_pt,baseline_distance_pt,baseline_index,baseline_source,projected_2035_distance_pt,projected_2035_index,projected_2035_source
+Economic,110.58,24.72,2.2,display reading,23.28,2.1,display reading
+Institutional,110.56,45.37,4.1,printed baseline,36.5,3.3,display reading
+Political,110.56,51.98,4.7,display reading,41.77,3.8,display reading
+Environmental,110.58,54.0,4.9,display reading,55.08,5.0,display reading
+Social,110.56,56.72,5.1,printed baseline,42.9,3.9,display reading
+Disaster susceptibility,110.56,23.66,2.1,display reading,20.7,1.9,display reading

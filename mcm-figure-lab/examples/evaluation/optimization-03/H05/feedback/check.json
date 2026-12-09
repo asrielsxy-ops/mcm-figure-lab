@@ -1,0 +1,62 @@
+{
+  "case": "H05",
+  "mode": "post-reveal integrated bars and line",
+  "clusters": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "bar_heights_from_zero": [
+    248,
+    189,
+    130,
+    104,
+    85,
+    78,
+    66,
+    56
+  ],
+  "right_axis_line": [
+    0.41,
+    0.42,
+    0.43,
+    0.37,
+    0.38,
+    0.32,
+    0.32,
+    0.33
+  ],
+  "left_limits": [
+    0.0,
+    300.0
+  ],
+  "right_limits": [
+    0.25,
+    0.45
+  ],
+  "one_frame_with_two_scales": true,
+  "bar_axis": "left",
+  "line_axis": "right",
+  "elbow_k": 4,
+  "printed_peak_k": 4,
+  "before_after_gains": [
+    59,
+    26
+  ],
+  "author_selected_k": 3,
+  "source_note": "Figure 6 prints 0.43 at k=4. The paper selected k=3 in its prose.",
+  "data_sha256": "9f4b362bb0d84ebcc0047357ade1998b86d17d63dda9ddfc13935e8b86e19a76",
+  "size_mm": [
+    160,
+    87
+  ],
+  "vector_paths": 59,
+  "raster_images": 0,
+  "embedded_fonts": true,
+  "all_text_inside_page": true
+}

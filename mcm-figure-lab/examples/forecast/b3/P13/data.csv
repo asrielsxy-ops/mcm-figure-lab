@@ -1,0 +1,8 @@
+index,legend,expected_percent,weight_eq3
+1,1 try,1.0041,1
+2,2 tries,1.3331,3
+3,3 tries,11.9922,5
+4,4 tries,20.8153,6
+5,5 tries,34.4803,7
+6,6 tries,23.8940,9
+7,X,5.7858,11

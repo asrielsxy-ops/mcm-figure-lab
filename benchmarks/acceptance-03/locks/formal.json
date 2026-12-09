@@ -1,0 +1,22 @@
+{
+  "utc": "2026-12-09T04:52:24.734864+00:00",
+  "choices": "8556fe2936673c22fa278e037cfd9ee32309f6ddb0fe69ff96417e048d0ecc25",
+  "drawings": {
+    "Q03": {
+      "caption.md": "a424bbc1c556b2042c90b551ffb3ee98cbe9bfd72bf3bd24165fc2b56e1041b2",
+      "chart.pdf": "6aad08b20c8462828f47b8df8a5ab728ff07f71fc830d789382bdaed1b1fadaf",
+      "chart.png": "413fa98e596e240fb7a8b52f7d502f9d0cd636f3a0d2cedaa41b6ea50b0d307e",
+      "chart.pptx": "a42dcd9cc73e9e2c80e91a710de3ac27d151ac73c70fb11a77f53725024d2cad",
+      "draw.py": "5e00f1c09928d0dcd1b6b198a8f2aa5bb62cd808b2149f908563ba056a54a114",
+      "plotted.csv": "ea4065dbe964de0da8a82a2654ec3d144ac85bb01085baa2a82079e6f8f5320a"
+    },
+    "Q06": {
+      "caption.md": "62f2cb4213b0c184c51e3c1160d0141d658961f66f119d33c5343ec4c6942809",
+      "chart.pdf": "1fa8888b2dc6f21f0c4ddf2b08de38871d1b7cc213746dc483b686b80fa0f39b",
+      "chart.png": "5d3e0f9af7fd1bfe318b2938f158978ebee623e6b237ca7ff628eec887589e45",
+      "chart.pptx": "f97a31029f6b345eebb53976c8322bac116b70612216c87a7a48282d21a8e36f",
+      "draw.py": "4b4eca94694a4de330dd6caf06522dde98b25ce4aa97fa1f4038777f61221a3f",
+      "plotted.csv": "4d85cc5cc79460456375a7b174ff295c2d03f70cac3acf33846ed4293a81896c"
+    }
+  }
+}

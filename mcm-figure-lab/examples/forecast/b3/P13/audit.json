@@ -1,0 +1,26 @@
+{
+  "sum_raw_printed_percentage": "99.3048",
+  "mode_category": "5 tries",
+  "maximum_printed_percent": "34.4803",
+  "printed_weighted_score_in_text": "709.9076",
+  "weighted_check_from_figure": "709.9081",
+  "source_faithful_green_mask_iou_at_1040px": 0.98587,
+  "new_ink_only_within_two_underline_regions": true,
+  "changed_pixels_at_1040px": 549,
+  "font_test": {
+    "method": "Normalized grayscale correlation on trimmed printed ink against regular and bold system font candidates, rescaled to the published bounds.",
+    "34.4803": {
+      "selected": "Calibri Bold",
+      "correlation": 0.932,
+      "next": "Segoe UI Bold",
+      "next_correlation": 0.871
+    },
+    "3 tries": {
+      "selected": "Calibri Regular",
+      "correlation": 0.952,
+      "next": "DejaVu Sans Regular",
+      "next_correlation": 0.823
+    }
+  },
+  "source_values": "Seven printed labels, transcribed retaining four decimal places. Percentage predictions were produced independently; only the angles are normalised."
+}

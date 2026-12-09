@@ -1,0 +1,29 @@
+{
+  "team": "2224178",
+  "year": 2022,
+  "problem": "D",
+  "award": "O",
+  "figure": "9",
+  "pdf_page": 19,
+  "printed_page": 19,
+  "crop": [
+    120.0,
+    633.0,
+    449.0,
+    764.0
+  ],
+  "crop_scale": 3,
+  "source_xref": null,
+  "pdf_sha256": "f8516094e1918942fe1173cbe464749ac05e64ecf4915e267ea24ff0d4c5e609",
+  "source_url": "https://reformship.github.io/pages/3competition/4mcm/MCM%20Outstanding/2022/D/2224178.pdf#page=19",
+  "award_url": "https://www.contest.comap.com/undergraduate/contests/mcm/contests/2022/results/",
+  "data_sha256": "5420f3de8a92e7ab910f9c5470c2ede1fa181927dd3325f2f68ea0e3ac952891",
+  "original_sha256": "4228c945fbb5fe2f4a6340628abc99febb7fc85e72a33b4f95a5bc0e4f5f597c",
+  "chart_type": "流程优化前后的同基线柱形及双状态构成",
+  "evidence": "paper-reported",
+  "question": "港口企业流程优化前后的平均延误分别多少分钟？节省多少分钟、相对原流程降幅多大？",
+  "encoding": "忠实版并列两种原图读法；柱高给平均分钟数，饼的分母为前后两项之和。两图与图例均用蓝色表示优化前、杏色表示优化后。",
+  "data_basis": "柱上原值为 140.167 和 85.98 分钟；同页式 (21) 给出 85.980，正文写明节省 54.187 分钟、下降 38.7%。右饼的 62% 和 38% 由两项之和作分母，后者与相对降幅 38.7% 的分母不同。图在 PDF 第 19 页，图 9 编号与图注在第 20 页。",
+  "reading": "140.167 降至 85.980 分钟，少 54.187 分钟，相对原流程降幅为 38.7%。",
+  "refinement": "定稿采用忠实版。左柱给出两项平均时长，右饼保留原稿的两项占比；饼中 38% 以两项时长之和为分母，原流程的相对降幅约为 38.7%。"
+}

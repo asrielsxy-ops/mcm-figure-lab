@@ -1,0 +1,78 @@
+{
+  "case": "R3",
+  "mode": "Post-reveal layout revision",
+  "figure_size_mm": [
+    160,
+    132
+  ],
+  "main_axes": 2,
+  "detail_axes": 2,
+  "max_data_curves_per_axis": 5,
+  "main_x": [
+    1,
+    150
+  ],
+  "main_y": [
+    0.53,
+    2.77
+  ],
+  "zoom_x": [
+    72,
+    95
+  ],
+  "zoom_y": [
+    0.57,
+    1.91
+  ],
+  "scenarios": {
+    "variable": {
+      "main_curves": 5,
+      "detail_curves": 2,
+      "detail_fields": [
+        "lamprey",
+        "larval_competitor"
+      ],
+      "lamprey_minimum": {
+        "year": 78,
+        "value": 1.199
+      },
+      "recovery_years": 18,
+      "missing_values": {
+        "lamprey": 2,
+        "larval_competitor": 0,
+        "plankton": 1,
+        "adult_competitor": 18,
+        "fish": 19
+      }
+    },
+    "fixed": {
+      "main_curves": 5,
+      "detail_curves": 2,
+      "detail_fields": [
+        "lamprey",
+        "larval_competitor"
+      ],
+      "lamprey_minimum": {
+        "year": 77,
+        "value": 1.651
+      },
+      "recovery_years": 22,
+      "missing_values": {
+        "lamprey": 0,
+        "larval_competitor": 0,
+        "plankton": 0,
+        "adult_competitor": 20,
+        "fish": 0
+      }
+    }
+  },
+  "all_four_panels_match_input_dates_values_missingness_colors": true,
+  "scenarios_share_axes_limits_and_ticks": true,
+  "source_boxes_match_detail_bounds": true,
+  "source_precision": "Digitized original; population values approximate to 0.01.",
+  "input_sha256": {
+    "data.csv": "febbca3e44e1877d56f452604eb351f89807e6710c35fdb21fb9fb3d949958b8",
+    "recovery.csv": "85b61ffabfe88d1ff62935d294fabcae46116673734c112b42c5e9d5ef307df6"
+  },
+  "pdf_sha256": "e719ba326ac694a7ee5df5eedd1faeb32bb6144f85009ed4d75162f4b5d70072"
+}

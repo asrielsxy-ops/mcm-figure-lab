@@ -1,0 +1,28 @@
+{
+  "faithful": {
+    "pdf_sha256": "bf0e79a281e5f5876b24df7364e904750b4370402b7b0629b65b78cd6d53e77f",
+    "reproduced_in_clean_directory_dpi": 144,
+    "vector_polygons": 2,
+    "largest_vertex_error_pdf_points": 0.04858,
+    "checked_reference": "论文矢量多边形的十个顶点",
+    "all_printed_values_present": true,
+    "all_text_within_page": true,
+    "embedded_fonts": [
+      "BSBMHR+PalatinoLinotype-Bold",
+      "CTYUUZ+TimesNewRomanPS-BoldMT"
+    ]
+  },
+  "variant": {
+    "pdf_sha256": "65edc6b585e0782400ab3bf1067158d5d0242db82c737a4aef0458abb7563c63",
+    "reproduced_in_clean_directory_dpi": 144,
+    "vector_polygons": 2,
+    "largest_vertex_error_pdf_points": 0.04858,
+    "checked_reference": "论文矢量多边形的十个顶点",
+    "all_printed_values_present": true,
+    "all_text_within_page": true,
+    "embedded_fonts": [
+      "BSBMHR+PalatinoLinotype-Bold",
+      "CTYUUZ+TimesNewRomanPS-BoldMT"
+    ]
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "case": "Q6",
+  "source_original_sha256": "4eb734f5d9dbfb2d475e70899a5b1c4a82d6ccc2ca5de65609c77533011c2968",
+  "source_page": 20,
+  "source_figure": 15,
+  "source_team": "2417004",
+  "data_sha256": "0063a03bc243d82cbe7fd509a5ae45e3ce65ef7868806bdbd02b84796f4ea224",
+  "four_independent_border_edges": 4,
+  "plot_rectangle_pt": [
+    48.67,
+    10.52,
+    416.05,
+    243.16
+  ],
+  "raster_objects": 0,
+  "vector_paths": 53,
+  "embedded_fonts": [
+    "DejaVuSans"
+  ],
+  "text_bounds_inside_page": true,
+  "smallest_text_pt_at_160mm_width": 8.72,
+  "layout": "单一矩形绘图区，共享降水轴；左蓝刻度表示水位，右红刻度表示满意度。四边框仅描一次。",
+  "colors_and_matching_source_pixel_counts": {
+    "#1F77B4": 2863,
+    "#D62728": 942,
+    "#EAEAF2": 209801
+  },
+  "series": {
+    "water_level": "#1F77B4",
+    "satisfaction": "#D62728",
+    "plot_background": "#EAEAF2"
+  },
+  "grid": "用左轴横网格和共同横轴的竖网格，减少两套水平网格叠印。",
+  "source_scope": "安大略湖 1 月降水试算，未提供积雪与冰塞数据。保留满意度原刻度0.90–1.00；原图单位标签含%，换算方法未释明。",
+  "samples_per_series": 41,
+  "precipitation_range_ml": [
+    800.0,
+    1000.0
+  ],
+  "satisfaction_endpoints": [
+    0.994,
+    0.92
+  ],
+  "water_level_min_m_and_input_ml": [
+    73.82,
+    830.0
+  ],
+  "water_level_max_m_and_input_ml": [
+    76.98,
+    910.0
+  ],
+  "interpolant": "保形三次 Hermite 曲线穿过全部 41 个按图测读值，逐个相邻区间核验无过冲，连续相同的舍入值保持水平。",
+  "independent_rebuild_at_2x_pixel_identical": true,
+  "right_axis_label": "Satisfaction (reported scale)",
+  "right_label_to_ticks_gap_pt": 2.29,
+  "right_label_to_page_gap_pt": 11.38,
+  "chart_sha256": "8cee4841e6ab09eb67ff6313e28d04f68ecf65d54353f26a605a9be170e62ae3"
+}

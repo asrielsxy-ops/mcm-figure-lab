@@ -1,0 +1,11 @@
+series,clockwise_axis,axis_name,published_value,radius_outer_fraction
+upper,1,Economy,0.63,0.79034333
+upper,2,Society,0.58,0.72612065
+upper,3,Environment,0.66,0.82763220
+upper,4,Politics,0.70,0.87771025
+upper,5,OFI,0.69,0.82490415
+lower,1,Economy,0.26,0.31866985
+lower,2,Society,0.35,0.43285022
+lower,3,Environment,0.33,0.40866905
+lower,4,Politics,0.41,0.51664940
+lower,5,OFI,0.38,0.41257780

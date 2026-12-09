@@ -1,0 +1,23 @@
+{
+  "year": 2021,
+  "problem": "F",
+  "team": "2102185",
+  "award": "O",
+  "figure": "6",
+  "pdf_page": 15,
+  "source_url": "https://reformship.github.io/pages/3competition/4mcm/MCM%20Outstanding/2021/F/2102185.pdf",
+  "official_url": "https://www.contest.comap.org/undergraduate/contests/mcm/contests/2021/results/2021_ICM%20Problem_F_Results.pdf#page=2",
+  "award_page": 2,
+  "data_basis_zh": "图 6 逐期抄录四组起止年和 12 项目标，并对照上页第 6.2.1 节。入学率是期末目标，高校数是当期新增；国际学生项沿用各阶段所列增长百分数，正文与图上对人数、比例及基期的表述略有差异，未推算人数或复合增长。",
+  "original_chart": "三个纵向对齐的五年期柱状小图，逐指标独立标尺，共用四个期间横坐标。",
+  "user_assessment": "选型未通过",
+  "original_selection_score_out_of_6": 6,
+  "original_drawing_score_out_of_8": 8,
+  "original_illustration": "正式盲画首稿",
+  "revised_chart": "分阶段实施路线图",
+  "status": "revision_after_unblinding",
+  "source_data_sha256": "6f4863698c46067f2505bd73cb27a0735f8bc74e4c28c884d91f2091b8ee8191",
+  "question": "入学率、每一阶段新进入世界前 500 的高校数和国际学生增长目标，各自在四个五年阶段如何变化？最高目标分别在哪个阶段？",
+  "revision": "同一行对应同一阶段。入学率取期末目标，高校数取期内新增，国际学生增长沿用原文目标。各列最高值加粗。",
+  "reproduce": "python draw.py data.csv out"
+}

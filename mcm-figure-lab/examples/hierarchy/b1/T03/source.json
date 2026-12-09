@@ -1,0 +1,20 @@
+{
+  "year": 2019,
+  "problem": "B",
+  "team": "1908286",
+  "award": "O",
+  "figure": "6",
+  "pdf_page": 13,
+  "source_url": "https://raw.githubusercontent.com/Jackksonns/MCM-ICM-Outstanding-Papers/main/2019/B/1908286.pdf",
+  "official_url": "https://www.contest.comap.org/undergraduate/contests/mcm/contests/2019/results/2019_MCM_Problem_B_Results.pdf#page=2",
+  "award_page": 2,
+  "task_url": "https://www.comap.org/component/zoo/?task=callelement&format=raw&item_id=3364&element=71992483-3d3b-47dc-a146-3c901bdea04f&method=download",
+  "question_zh": "医疗运输和灾后道路调查分别把什么信息放在首位？每类信息由哪些分项构成？",
+  "data_basis_zh": "图6逐项抄录，父级与子级均占各任务完整评分，不应叠加父子或合并两项任务。数值是AHP判断权重；TI公路父项7.19%与子项之和7.12%相差0.07个百分点，超出普通末位舍入可解释的范围。",
+  "figure_type_zh": "自顶向下的权重树，各节点并列标示TI和RI的总体百分数",
+  "caption": "Sections and their weight when determining location using AHP",
+  "source_pdf_sha256": "6e9ca432ea5e6da582039d1b01f1a07eed2f338e76f974645c49db0a08bf7d2a",
+  "award_pdf_sha256": "260114bc1a9960b145ab32c50305b68f18d6d5f740bf125922cba1b10e5b04c1",
+  "original_crop_sha256": "3d2a24214f6ede32d1aa21c3fc38f0ea6281e3ad87be0b2140ec5b860736b017",
+  "prior_exposure": "第四轮混合盲测 Q01"
+}

@@ -1,0 +1,728 @@
+{
+  "canvas": {
+    "width": 1100,
+    "height": 660
+  },
+  "font_family": "Arial",
+  "font_size": 23,
+  "nodes": [
+    {
+      "id": "leaf vein start",
+      "kind": "text",
+      "label": "",
+      "x": 491.45,
+      "y": 95.45,
+      "w": 1.1,
+      "h": 1.1,
+      "font_size": 4,
+      "text_color": "#141818",
+      "bold": false
+    },
+    {
+      "id": "leaf vein end",
+      "kind": "text",
+      "label": "",
+      "x": 522.45,
+      "y": 119.45,
+      "w": 1.1,
+      "h": 1.1,
+      "font_size": 4,
+      "text_color": "#141818",
+      "bold": false
+    },
+    {
+      "id": "leaf vein right start",
+      "kind": "text",
+      "label": "",
+      "x": 529.45,
+      "y": 103.45,
+      "w": 1.1,
+      "h": 1.1,
+      "font_size": 4,
+      "text_color": "#141818",
+      "bold": false
+    },
+    {
+      "id": "leaf vein right end",
+      "kind": "text",
+      "label": "",
+      "x": 553.45,
+      "y": 72.45,
+      "w": 1.1,
+      "h": 1.1,
+      "font_size": 4,
+      "text_color": "#141818",
+      "bold": false
+    },
+    {
+      "id": "level 1 guide start",
+      "kind": "text",
+      "label": "",
+      "x": 283.45,
+      "y": 280.45,
+      "w": 1.1,
+      "h": 1.1,
+      "font_size": 4,
+      "text_color": "#141818",
+      "bold": false
+    },
+    {
+      "id": "level 1 guide end",
+      "kind": "text",
+      "label": "",
+      "x": 761.45,
+      "y": 280.45,
+      "w": 1.1,
+      "h": 1.1,
+      "font_size": 4,
+      "text_color": "#141818",
+      "bold": false
+    },
+    {
+      "id": "level 2 guide start",
+      "kind": "text",
+      "label": "",
+      "x": 283.45,
+      "y": 388.45,
+      "w": 1.1,
+      "h": 1.1,
+      "font_size": 4,
+      "text_color": "#141818",
+      "bold": false
+    },
+    {
+      "id": "level 2 guide end",
+      "kind": "text",
+      "label": "",
+      "x": 761.45,
+      "y": 388.45,
+      "w": 1.1,
+      "h": 1.1,
+      "font_size": 4,
+      "text_color": "#141818",
+      "bold": false
+    },
+    {
+      "id": "level 3 guide start",
+      "kind": "text",
+      "label": "",
+      "x": 283.45,
+      "y": 510.45,
+      "w": 1.1,
+      "h": 1.1,
+      "font_size": 4,
+      "text_color": "#141818",
+      "bold": false
+    },
+    {
+      "id": "level 3 guide end",
+      "kind": "text",
+      "label": "",
+      "x": 761.45,
+      "y": 510.45,
+      "w": 1.1,
+      "h": 1.1,
+      "font_size": 4,
+      "text_color": "#141818",
+      "bold": false
+    },
+    {
+      "id": "origin",
+      "kind": "text",
+      "label": "",
+      "x": 527.45,
+      "y": 163.45,
+      "w": 1.1,
+      "h": 1.1,
+      "font_size": 4,
+      "text_color": "#141818",
+      "bold": false
+    },
+    {
+      "id": "first fork",
+      "kind": "text",
+      "label": "",
+      "x": 527.45,
+      "y": 280.45,
+      "w": 1.1,
+      "h": 1.1,
+      "font_size": 4,
+      "text_color": "#141818",
+      "bold": false
+    },
+    {
+      "id": "left fork",
+      "kind": "text",
+      "label": "",
+      "x": 408.45,
+      "y": 388.45,
+      "w": 1.1,
+      "h": 1.1,
+      "font_size": 4,
+      "text_color": "#141818",
+      "bold": false
+    },
+    {
+      "id": "right fork",
+      "kind": "text",
+      "label": "",
+      "x": 646.45,
+      "y": 388.45,
+      "w": 1.1,
+      "h": 1.1,
+      "font_size": 4,
+      "text_color": "#141818",
+      "bold": false
+    },
+    {
+      "id": "outer left tip",
+      "kind": "text",
+      "label": "",
+      "x": 342.45,
+      "y": 510.45,
+      "w": 1.1,
+      "h": 1.1,
+      "font_size": 4,
+      "text_color": "#141818",
+      "bold": false
+    },
+    {
+      "id": "inner left tip",
+      "kind": "text",
+      "label": "",
+      "x": 477.45,
+      "y": 510.45,
+      "w": 1.1,
+      "h": 1.1,
+      "font_size": 4,
+      "text_color": "#141818",
+      "bold": false
+    },
+    {
+      "id": "inner right tip",
+      "kind": "text",
+      "label": "",
+      "x": 578.45,
+      "y": 510.45,
+      "w": 1.1,
+      "h": 1.1,
+      "font_size": 4,
+      "text_color": "#141818",
+      "bold": false
+    },
+    {
+      "id": "outer right tip",
+      "kind": "text",
+      "label": "",
+      "x": 715.45,
+      "y": 510.45,
+      "w": 1.1,
+      "h": 1.1,
+      "font_size": 4,
+      "text_color": "#141818",
+      "bold": false
+    },
+    {
+      "id": "order 1",
+      "kind": "text",
+      "label": "Order 1",
+      "x": 119,
+      "y": 198,
+      "w": 154,
+      "h": 34,
+      "font_size": 24,
+      "text_color": "#39362E",
+      "bold": true
+    },
+    {
+      "id": "count 1",
+      "kind": "text",
+      "label": "1 link",
+      "x": 119,
+      "y": 232,
+      "w": 154,
+      "h": 26,
+      "font_size": 20,
+      "text_color": "#685D4C",
+      "bold": false
+    },
+    {
+      "id": "order 2",
+      "kind": "text",
+      "label": "Order 2",
+      "x": 119,
+      "y": 312,
+      "w": 154,
+      "h": 34,
+      "font_size": 24,
+      "text_color": "#39362E",
+      "bold": true
+    },
+    {
+      "id": "count 2",
+      "kind": "text",
+      "label": "2 links",
+      "x": 119,
+      "y": 346,
+      "w": 154,
+      "h": 26,
+      "font_size": 20,
+      "text_color": "#685D4C",
+      "bold": false
+    },
+    {
+      "id": "order 3",
+      "kind": "text",
+      "label": "Order 3",
+      "x": 119,
+      "y": 424,
+      "w": 154,
+      "h": 34,
+      "font_size": 24,
+      "text_color": "#39362E",
+      "bold": true
+    },
+    {
+      "id": "count 3",
+      "kind": "text",
+      "label": "4 links",
+      "x": 119,
+      "y": 458,
+      "w": 154,
+      "h": 26,
+      "font_size": 20,
+      "text_color": "#685D4C",
+      "bold": false
+    },
+    {
+      "id": "extension 0 start",
+      "kind": "text",
+      "label": "",
+      "x": 527.45,
+      "y": 280.45,
+      "w": 1.1,
+      "h": 1.1,
+      "font_size": 4,
+      "text_color": "#141818",
+      "bold": false
+    },
+    {
+      "id": "extension 0 end",
+      "kind": "text",
+      "label": "",
+      "x": 570.4613985657613,
+      "y": 233.05781083957788,
+      "w": 1.1,
+      "h": 1.1,
+      "font_size": 4,
+      "text_color": "#141818",
+      "bold": false
+    },
+    {
+      "id": "extension 1 start",
+      "kind": "text",
+      "label": "",
+      "x": 646.45,
+      "y": 388.45,
+      "w": 1.1,
+      "h": 1.1,
+      "font_size": 4,
+      "text_color": "#141818",
+      "bold": false
+    },
+    {
+      "id": "extension 1 end",
+      "kind": "text",
+      "label": "",
+      "x": 689.4613985657613,
+      "y": 341.0578108395779,
+      "w": 1.1,
+      "h": 1.1,
+      "font_size": 4,
+      "text_color": "#141818",
+      "bold": false
+    },
+    {
+      "id": "dimension midpoint",
+      "kind": "text",
+      "label": "",
+      "x": 619.208548924321,
+      "y": 298.9058581296834,
+      "w": 1.1,
+      "h": 1.1,
+      "font_size": 4,
+      "text_color": "#141818",
+      "bold": false
+    },
+    {
+      "id": "dimension end 0",
+      "kind": "text",
+      "label": "",
+      "x": 559.708548924321,
+      "y": 244.9058581296834,
+      "w": 1.1,
+      "h": 1.1,
+      "font_size": 4,
+      "text_color": "#141818",
+      "bold": false
+    },
+    {
+      "id": "dimension end 1",
+      "kind": "text",
+      "label": "",
+      "x": 678.708548924321,
+      "y": 352.9058581296834,
+      "w": 1.1,
+      "h": 1.1,
+      "font_size": 4,
+      "text_color": "#141818",
+      "bold": false
+    },
+    {
+      "id": "length annotation",
+      "kind": "text",
+      "label": "Mean link length ℓ",
+      "x": 654,
+      "y": 232,
+      "w": 273,
+      "h": 44,
+      "font_size": 25,
+      "text_color": "#E72422",
+      "bold": true
+    },
+    {
+      "id": "total length",
+      "kind": "text",
+      "label": "L = (1 + 2 + 4) ℓ = 7ℓ",
+      "x": 319,
+      "y": 552,
+      "w": 460,
+      "h": 57,
+      "font_size": 35,
+      "text_color": "#36352D",
+      "bold": false,
+      "font_family": "Cambria Math"
+    }
+  ],
+  "edges": [
+    {
+      "from": "leaf vein start",
+      "to": "leaf vein end",
+      "route": "straight",
+      "color": "#DBE8BA",
+      "width": 1.1,
+      "arrow": false,
+      "dash": false
+    },
+    {
+      "from": "leaf vein right start",
+      "to": "leaf vein right end",
+      "route": "straight",
+      "color": "#BCD59E",
+      "width": 1.1,
+      "arrow": false,
+      "dash": false
+    },
+    {
+      "from": "level 1 guide start",
+      "to": "level 1 guide end",
+      "route": "straight",
+      "color": "#C4B9A1",
+      "width": 1.2,
+      "arrow": false,
+      "dash": true
+    },
+    {
+      "from": "level 2 guide start",
+      "to": "level 2 guide end",
+      "route": "straight",
+      "color": "#C4B9A1",
+      "width": 1.2,
+      "arrow": false,
+      "dash": true
+    },
+    {
+      "from": "level 3 guide start",
+      "to": "level 3 guide end",
+      "route": "straight",
+      "color": "#C4B9A1",
+      "width": 1.2,
+      "arrow": false,
+      "dash": true
+    },
+    {
+      "from": "origin",
+      "to": "first fork",
+      "route": "straight",
+      "color": "#875726",
+      "width": 5.6,
+      "arrow": false,
+      "dash": false
+    },
+    {
+      "from": "first fork",
+      "to": "left fork",
+      "route": "straight",
+      "color": "#875726",
+      "width": 4.5,
+      "arrow": false,
+      "dash": false
+    },
+    {
+      "from": "first fork",
+      "to": "right fork",
+      "route": "straight",
+      "color": "#875726",
+      "width": 4.5,
+      "arrow": false,
+      "dash": false
+    },
+    {
+      "from": "left fork",
+      "to": "outer left tip",
+      "route": "straight",
+      "color": "#875726",
+      "width": 3.6,
+      "arrow": false,
+      "dash": false
+    },
+    {
+      "from": "left fork",
+      "to": "inner left tip",
+      "route": "straight",
+      "color": "#875726",
+      "width": 3.6,
+      "arrow": false,
+      "dash": false
+    },
+    {
+      "from": "right fork",
+      "to": "inner right tip",
+      "route": "straight",
+      "color": "#875726",
+      "width": 3.6,
+      "arrow": false,
+      "dash": false
+    },
+    {
+      "from": "right fork",
+      "to": "outer right tip",
+      "route": "straight",
+      "color": "#875726",
+      "width": 3.6,
+      "arrow": false,
+      "dash": false
+    },
+    {
+      "from": "extension 0 start",
+      "to": "extension 0 end",
+      "route": "straight",
+      "color": "#ED9451",
+      "width": 1.65,
+      "arrow": false,
+      "dash": true
+    },
+    {
+      "from": "extension 1 start",
+      "to": "extension 1 end",
+      "route": "straight",
+      "color": "#ED9451",
+      "width": 1.65,
+      "arrow": false,
+      "dash": true
+    },
+    {
+      "from": "dimension midpoint",
+      "to": "dimension end 0",
+      "route": "straight",
+      "color": "#E72422",
+      "width": 2.35,
+      "arrow": true,
+      "dash": false
+    },
+    {
+      "from": "dimension midpoint",
+      "to": "dimension end 1",
+      "route": "straight",
+      "color": "#E72422",
+      "width": 2.35,
+      "arrow": true,
+      "dash": false
+    }
+  ],
+  "frames": [
+    {
+      "name": "soil section",
+      "kind": "polygon",
+      "x": 114,
+      "y": 164,
+      "w": 868,
+      "h": 377,
+      "fill": "#FAF6EC",
+      "border": "",
+      "points": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          1.0
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "name": "soil surface",
+      "kind": "polygon",
+      "x": 114,
+      "y": 162,
+      "w": 868,
+      "h": 4,
+      "fill": "#9A8159",
+      "border": "",
+      "points": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          1.0
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "name": "stem",
+      "kind": "polygon",
+      "x": 522,
+      "y": 87,
+      "w": 9,
+      "h": 78,
+      "fill": "#338459",
+      "border": "",
+      "points": [
+        [
+          0.3333333333333333,
+          1.0
+        ],
+        [
+          0.0,
+          0.24358974358974358
+        ],
+        [
+          0.3333333333333333,
+          0.038461538461538464
+        ],
+        [
+          0.6666666666666666,
+          0.0
+        ],
+        [
+          0.7777777777777778,
+          0.34615384615384615
+        ],
+        [
+          1.0,
+          0.9743589743589743
+        ]
+      ]
+    },
+    {
+      "name": "left leaf",
+      "kind": "polygon",
+      "x": 480,
+      "y": 88,
+      "w": 46,
+      "h": 36,
+      "fill": "#65A64C",
+      "border": "",
+      "points": [
+        [
+          1.0,
+          1.0
+        ],
+        [
+          0.6086956521739131,
+          0.8888888888888888
+        ],
+        [
+          0.15217391304347827,
+          0.5
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.41304347826086957,
+          0.027777777777777776
+        ],
+        [
+          0.7391304347826086,
+          0.2222222222222222
+        ],
+        [
+          0.9782608695652174,
+          0.6388888888888888
+        ]
+      ]
+    },
+    {
+      "name": "right leaf",
+      "kind": "polygon",
+      "x": 527,
+      "y": 64,
+      "w": 36,
+      "h": 44,
+      "fill": "#338459",
+      "border": "",
+      "points": [
+        [
+          0.0,
+          1.0
+        ],
+        [
+          0.08333333333333333,
+          0.5227272727272727
+        ],
+        [
+          0.4722222222222222,
+          0.13636363636363635
+        ],
+        [
+          1.0,
+          0.0
+        ],
+        [
+          0.8611111111111112,
+          0.36363636363636365
+        ],
+        [
+          0.6111111111111112,
+          0.7045454545454546
+        ],
+        [
+          0.3055555555555556,
+          0.9090909090909091
+        ]
+      ]
+    }
+  ],
+  "source_note": "2023 A, Team 2303950, Figure 6, PDF page 13. The paper defines mean root connection length in Eq. (27) on page 14. The diagram is schematic."
+}

@@ -1,0 +1,24 @@
+{
+  "team": "2200084",
+  "year": "2022",
+  "problem": "B",
+  "award": "O",
+  "source_url": "https://reformship.github.io/pages/3competition/4mcm/MCM%20Outstanding/2022/B/2200084.pdf",
+  "award_evidence_url": "https://www.contest.comap.com/undergraduate/contests/mcm/contests/2022/results/",
+  "sha256": "dde86de602b3838a62ce83afaa63efd86a73ca80e5c9330b5597feca8cbca4c6",
+  "figure": 13,
+  "pdf_page": 18,
+  "crop": [
+    116,
+    375,
+    493,
+    529
+  ],
+  "crop_scale": 3,
+  "title": "三类需求扰动与供水天数",
+  "reading": "可见平台从 24 天降到 19 天。在 +10% 附近，农业约 20 天，工业仍约 21 天；蓝色人口曲线在此处被遮挡。",
+  "data_basis": "将原稿嵌图按 960 像素宽校准，横轴 −0.2 至 0.2，纵轴 19 至 24 天。按色逐列提取可见片段，遮挡处不给独立读数。过渡位置约 ±0.002，平台约 ±0.05 天。",
+  "refinement": "保留水平段和短过渡，把扰动轴换算成百分数，短图例移出曲线区域。",
+  "data_sha256": "40a4789136c397e73f1f385cf141767ac73136cdb732c3f27cc3d7ac58361ce6",
+  "source_crop_sha256": "2418801cbeb2e0deed6d0363922660fb6614d4b8981ea9937f02662c0cedd0e9"
+}

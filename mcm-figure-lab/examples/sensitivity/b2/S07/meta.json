@@ -1,0 +1,25 @@
+{
+  "year": "2022",
+  "problem": "B",
+  "award": "O",
+  "source_url": "https://reformship.github.io/pages/3competition/4mcm/MCM%20Outstanding/2022/B/2200084.pdf",
+  "award_evidence_url": "https://www.contest.comap.com/undergraduate/contests/mcm/contests/2022/results/",
+  "sha256": "dde86de602b3838a62ce83afaa63efd86a73ca80e5c9330b5597feca8cbca4c6",
+  "team": "2200084",
+  "figure": 14,
+  "pdf_page": 19,
+  "crop": [
+    116,
+    177,
+    493,
+    434
+  ],
+  "crop_scale": 3,
+  "title": "可再生能源技术扰动何时延长供水时间",
+  "reading": "支撑时间先保持 21 天，σ 约在 0.375–0.384 之间从 21 天过渡到 22 天。",
+  "data_basis": "按图 14 的坐标标定蓝线两侧平台及可见斜段，横轴定位约 ±0.002。四个顶点描述图面几何；实际模型的采样步长和精确跳变点未公开。",
+  "refinement": "保留平台和过渡，横轴写成百分数，纵轴标整天。单系列省去重复图例。",
+  "chart": "平台和过渡区间",
+  "data_sha256": "a199f543c98cc9c5272f1ca1504d58c8266449fab7f6e572adb0aa7c234cb0b1",
+  "source_crop_sha256": "0eb9960227743be8f91e4cca1952d04008dbc27d7baca5113fbd0cc5f39fe997"
+}

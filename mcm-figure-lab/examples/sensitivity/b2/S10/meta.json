@@ -1,0 +1,33 @@
+{
+  "team": "2200688",
+  "year": 2022,
+  "problem": "C",
+  "award": "O",
+  "figure": "12",
+  "pdf_page": 20,
+  "printed_page": 20,
+  "crop": [
+    120.5989990234375,
+    71.99856567382812,
+    509.4056701660156,
+    369.5879821777344
+  ],
+  "crop_scale": 4,
+  "sha256": "539549c685d968fb3f64ecd1056b7e41c865b6e52d8604a00a9708ce2d5d6b13",
+  "pdf_sha256": "539549c685d968fb3f64ecd1056b7e41c865b6e52d8604a00a9708ce2d5d6b13",
+  "original_sha256": "4763cb97e5c423b6c39d596f43415cc836042028abff92a4d6d1762e87ddd9e3",
+  "source_url": "https://reformship.github.io/pages/3competition/4mcm/MCM%20Outstanding/2022/C/2200688.pdf#page=20",
+  "award_evidence_url": "https://www.contest.comap.com/undergraduate/contests/mcm/contests/2022/results/",
+  "award_url": "https://www.contest.comap.com/undergraduate/contests/mcm/contests/2022/results/",
+  "source_xref": 150,
+  "question": "黄金与比特币的手续费率一起变化时，模型的期末收益如何变化？在可观测情景范围内，判断哪种费率变化引起更大的收益变化，下降最急的大致区间在哪里。",
+  "title": "交易成本与期末收益",
+  "chart": "双费率的收益响应面",
+  "chart_type": "双费率的收益响应面",
+  "evidence": "digitized + interpolated",
+  "reading": "本次可复核的比特币费率从 0.011% 到 0.197%，期末收益由约 289 千降到约 274 千，约 0.11%–0.12% 附近下降最急。相同的比特币费率下，黄金费率方向的差异小得多。正文的定性描述与图形一致，但随后列举的两项百分数次序与该描述冲突，因此不据此分配精确百分比。",
+  "data_basis": "按七个已知轴框角点拟合三维透视，再由两条可见的黄金费率外边界反解比特币费率和收益。两边界之间按黄金费率线性插值，与图中近直的横向网格一致。两条边界均可见的保守区间为比特币费率 0.00011–0.00197；右轴虽标至 0.003，该区间以外缺少可核图面。收益记至百，普通缓坡约 ±0.2 千、陡降段约 ±1 千，费率约 ±0.00002。未取得作者的模拟输出。",
+  "refinement": "立体收益曲面独占主图区域，保留原视角、网格、纵深和右侧收益色标。",
+  "data_sha256": "aafe16e9223c552fef5de5429653d09adb2769521983e3ebadb4e91e0a90def3",
+  "source_crop_sha256": "4763cb97e5c423b6c39d596f43415cc836042028abff92a4d6d1762e87ddd9e3"
+}

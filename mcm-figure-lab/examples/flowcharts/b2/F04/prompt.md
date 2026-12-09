@@ -1,0 +1,1 @@
+Draw the hiring and reassessment process for a data-analytics department. A measured skills shortage can be addressed through a short-term contract or a direct hire. Staff capability is reassessed after either intervention. Use a branching decision loop so that both alternatives clearly return to the same reassessment.

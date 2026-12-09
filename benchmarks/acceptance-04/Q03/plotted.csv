@@ -1,0 +1,43 @@
+record,regime,source_or_term,target,display_or_signal,meaning
+input,both,F,,,"Current joint environmental, social and economic state."
+input,both,F_prime,,,Rate of change of F; integrating it gives the evolving F.
+input,both,A,,,Maps the current state into its contribution to the rate.
+input,both,U_hat,,,External driving input independent of the plan.
+input,both,B,,,Maps U_hat to the external contribution to the rate.
+input,with plan,G_cA,,,Indirect plan control. Acts on the output of A applied to F.
+input,with plan,U_bA,,,"Direct plan contribution, added to the other rate contributions."
+node,baseline,current_state,,State  F,
+node,baseline,external_input,,Input  Û,
+node,baseline,A,,A,
+node,baseline,B,,B,
+node,baseline,sum,,+,
+node,baseline,integrator,,Integrate,
+node,baseline,evolving_state,,State  F(t),
+edge,baseline,current_state,A,F,Map the current state.
+edge,baseline,external_input,B,U_hat,Map the external input.
+edge,baseline,A,sum,AF,State contribution.
+edge,baseline,B,sum,B U_hat,Retain the external contribution.
+edge,baseline,sum,integrator,F_prime,The sum is the rate of change.
+edge,baseline,integrator,evolving_state,F(t),Integrating the rate from the initial state yields F(t).
+edge,baseline,evolving_state,current_state,F(t),Feed the evolving state back into the state map.
+node,with plan,current_state,,State  F,
+node,with plan,external_input,,Input  Û,
+node,with plan,A,,A,
+node,with plan,B,,B,
+node,with plan,sum,,+,
+node,with plan,integrator,,Integrate,
+node,with plan,evolving_state,,State  F(t),
+node,with plan,indirect_control,,Indirect G_cA,
+node,with plan,direct_control,,Direct U_bA,
+edge,with plan,current_state,A,F,Map the current state.
+edge,with plan,external_input,B,U_hat,Map the external input.
+edge,with plan,A,indirect_control,AF,Apply the indirect control to the state contribution.
+edge,with plan,indirect_control,sum,G_cA(AF),Indirectly controlled state contribution.
+edge,with plan,direct_control,sum,U_bA,Add the direct plan contribution.
+edge,with plan,B,sum,B U_hat,Retain the external contribution.
+edge,with plan,sum,integrator,F_prime,The sum is the rate of change.
+edge,with plan,integrator,evolving_state,F(t),Integrating the rate from the initial state yields F(t).
+edge,with plan,evolving_state,current_state,F(t),Feed the evolving state back into the state map.
+setting,recovery,G_cA,,I,Identity on AF.
+setting,recovery,U_bA,,0,Zero direct contribution.
+setting,recovery,U_hat,,same input,External contribution B U_hat remains in the dynamics.

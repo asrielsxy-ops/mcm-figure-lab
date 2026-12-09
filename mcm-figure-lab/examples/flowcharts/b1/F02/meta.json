@@ -1,0 +1,31 @@
+{
+  "team": "2300336",
+  "year": "2023",
+  "problem": "A",
+  "award": "O",
+  "source_url": "https://reformship.github.io/pages/3competition/4mcm/MCM%20Outstanding/2023/A/2300336.pdf",
+  "award_evidence_url": "https://www.contest.comap.com/undergraduate/contests/mcm/contests/2023/results/",
+  "sha256": "a60d4a334323a380b611d89fcf983b2e5a68352f48b4028ef0144eb5f782a629",
+  "award_url": "https://www.contest.comap.com/undergraduate/contests/mcm/contests/2023/results/",
+  "pdf_sha256": "a60d4a334323a380b611d89fcf983b2e5a68352f48b4028ef0144eb5f782a629",
+  "figure": "4",
+  "pdf_page": 7,
+  "crop": [
+    164.26800537109375,
+    71.9971923828125,
+    447.7220764160156,
+    311.2179870605469
+  ],
+  "crop_scale": 3,
+  "title": "植物群落演替的初始化与稳定判定",
+  "reading": "初态、种间关系、生长和死亡率、生态位特征先后设定；竞争与人为扰动模拟后检验稳定性。尚未稳定时回到竞争阶段，初始化只进行一次。",
+  "data_basis": "以图 4 逐项转录九个节点及“稳定/未稳定”两分支。PDF 第 7–8 页给出物种数 m、环境容量 K、竞争矩阵 C 与生态位宽度向量 L，用于改进版中的参数命名。",
+  "refinement": "以两块可编辑的生态面板区分群落性状与动态演替。初始化从左至右，时间步从右至左；绿色对应群落状态，暖橙专指人为扰动，未稳定分支回到种间竞争。",
+  "core_edges": [
+    "Begin -> initial community -> interactions -> growth and mortality -> niches",
+    "Niches -> interspecific competition -> human disturbance -> stability",
+    "Stable -> end; unstable -> interspecific competition"
+  ],
+  "faithful_departures": "复现保留粉色起止、青色处理与菱形稳定判断和源图 U 形排布。回边的 No 作为可编辑的短转接标签。",
+  "original_sha256": "3ef036b842839a0b137ac0ab6f0258c3ab3be865e9b7a2d7741f1af91974ec72"
+}

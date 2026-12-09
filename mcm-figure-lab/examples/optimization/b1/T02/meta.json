@@ -1,0 +1,60 @@
+{
+  "team": "2207343",
+  "year": 2022,
+  "problem": "A",
+  "award": "O",
+  "figure": "8",
+  "pdf_page": 11,
+  "printed_page": 10,
+  "source_url": "https://reformship.github.io/pages/3competition/4mcm/MCM%20Outstanding/2022/A/2207343.pdf#page=11",
+  "award_url": "https://www.contest.comap.com/undergraduate/contests/mcm/contests/2022/results/",
+  "crop": [
+    313.9249572753906,
+    212.4151611328125,
+    526.5238647460938,
+    342.5490417480469
+  ],
+  "crop_scale": 4,
+  "pdf_sha256": "8113b5de352135711c765c24e4b8460832162893cc3eabc1f6b8de1fe2573e66",
+  "native_size_px": [
+    1057,
+    647
+  ],
+  "native_xref": 332,
+  "question": "自设计时赛路线按路段分配男子计时专项骑手的单位体重功率，在能量消耗约束下最小化全程用时。给出的时间窗为近似读数，功率取自模型的结果表。请呈现策略的执行顺序，指出 C、D、A 三处转弯中何处目标功率最低、大致在什么时段，以及它与直线路段的功率相差多少。",
+  "chart_type": "以时间定位的分段功率阶梯图",
+  "reading": "A 弯约在 1,970–2,000 秒，目标 2.94 W/kg，低于 D 弯的 3.23 和 C 弯的 4.94 W/kg；相对直线 6.5 W/kg，低约 3.6 W/kg。",
+  "data_basis": "功率用同页表 5、6 的印刷值，11 个相邻区间的时间端点从图 8 的阶跃位置估读。采用的是该骑手、该课程条件下的模型策略。",
+  "accuracy": "相邻主要刻度 500 s 约跨 147 像素。横轴按 0 s、2500 s 原生像素 142、878.5 标定，边界精度约 ±5 s。表 5 的平路功率显示到 0.1 W/kg，差值报告到同一精度。",
+  "refinement": "仅将原有 A 弯标签加粗，保留功率阶跃、蓝色、开放坐标轴及原位路段名。",
+  "objective": "最小化总用时，以能量消耗积分等于 0.95 为约束，弯道功率还受转弯条件影响。时间轴仅编码在图中已显示的转弯和地形段。",
+  "source_features": "蓝色分段阶梯，左下原点轴、向内主次刻度、右端秒数、左上单位体重功率与图内地形标签。",
+  "calibration": {
+    "boundaries_native_x_px": [
+      142,
+      198,
+      406.5,
+      499.5,
+      511.5,
+      555.5,
+      564,
+      722.5,
+      731.5,
+      843.5,
+      852.5,
+      965
+    ],
+    "x_ticks_px": [
+      142,
+      878.5
+    ],
+    "time_s": [
+      0,
+      2500
+    ],
+    "values_source": "PDF page 11, Table 5 (time-trial specialist, M) and Table 6",
+    "native_xref": 332
+  },
+  "data_sha256": "9965e9a91718214e990d5c0cd926982dc90adfbe9f19a83c4f1955484b55057e",
+  "original_sha256": "d2cf0d87dc7697a8acca5a01c7beea833d1b1bc614cfbc2fc9f3828201b083de"
+}

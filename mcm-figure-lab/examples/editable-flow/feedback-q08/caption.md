@@ -1,0 +1,1 @@
+Years are cumulative from college entry. An eligible offer leads to the highest available post the resident qualifies for. A worker seeking a better match keeps the current post. Without an offer, the next degree is an option only below a doctorate.

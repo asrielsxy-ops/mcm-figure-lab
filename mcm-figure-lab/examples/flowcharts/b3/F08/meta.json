@@ -1,0 +1,34 @@
+{
+  "year": "2022",
+  "team": "2202171",
+  "problem": "E",
+  "award": "O",
+  "source_url": "https://reformship.github.io/pages/3competition/4mcm/MCM%20Outstanding/2022/E/2202171.pdf",
+  "award_evidence_url": "https://www.contest.comap.com/undergraduate/contests/mcm/contests/2022/results/",
+  "sha256": "94fcfdca691f0520155a9807a1f6912ff52a32dceaa5a797c426b8e03b55609b",
+  "award_url": "https://www.contest.comap.com/undergraduate/contests/mcm/contests/2022/results/",
+  "figure": "2",
+  "pdf_page": 5,
+  "crop": [
+    103.19999694824219,
+    581.6400146484375,
+    491.4000244140625,
+    736.6799926757812
+  ],
+  "crop_scale": 3,
+  "original_sha256": "80be5d993108da8d76460d8b16d0bfdf8496e00ec8a769675701225c3c4adbb9",
+  "title": "森林与林产品之间的碳转移",
+  "title_en": "Carbon transfers in forests and wood products",
+  "reading": "生长把大气碳固定在森林中。采伐把木材送往非燃料产品和燃料产品。呼吸、采伐及加工损失、燃烧、产品腐解使碳回到大气。",
+  "data_basis": "按原稿图 2 及 PDF 第 5 页 4.1 节核对。原图绘有造林与采伐、非燃料与燃料两条去向、双向森林气体交换及三条单向大气排放；文中将林地和林产品合计为系统碳库。图示无定量流量。",
+  "theme_evidence": "树、原木、家具和燃烧的木柴分别是碳的储存或转移环节；实线表碳的去向、虚线表与大气的交换。绿地和棕色加工地块在原图中有明确分工。",
+  "refinement": "组合成水平物质流。上方为共同的大气 CO₂ 库，下方并列林木、原木、家具和薪材。虚线把各处排放接回同一个碳库，实线保留采伐和木材分流。",
+  "faithful_departures": "按原图保留土地剖面、林木、原木、桌柜、火焰及实虚箭头。树木数量与家具细节简化；部分原图斜排或竖排文字改为水平以便在 PPT 内调整。",
+  "core_edges": [
+    "Atmospheric CO₂ → living forest",
+    "Living forest → atmospheric CO₂",
+    "Forest → harvested wood → non-fuel products or fuelwood",
+    "Processing loss, combustion and decay → atmospheric CO₂"
+  ],
+  "prompt_en": "Trace carbon through a forest and its harvested wood products. Show forest uptake and respiration, losses during production, and the distinct routes through durable products or fuel. Choose a physical stock-and-flow diagram, keeping carbon transfers and atmospheric exchange visually distinct."
+}

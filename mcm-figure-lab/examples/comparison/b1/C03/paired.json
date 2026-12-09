@@ -1,0 +1,59 @@
+{
+  "question": "四个骑手条件中，最快与最慢的赛道相差多少，哪个条件差距最小？",
+  "data": "data.csv",
+  "data_sha256": "12e3b7e51cd76c7870d75eab5ccd83f9779cd46d2116af902b561cc461b85f78",
+  "mapping": "每行一个骑手条件，左端为其三条赛道中最快的用时，右端为最慢的用时。水平距离编码极差；行按极差由小到大排列。点形和原系列色共同指向赛道，右列标出极差的秒数。",
+  "choice": "横向极差图既能显示极差排序，又保留最快与最慢对象和它们在共同秒数轴上的位置。两组只差 2 秒，右列数字使它们能精确区分。原题的 12 个数保留在同一张源表。",
+  "results": [
+    {
+      "rider": "Time Trial Specialist",
+      "fastest": [
+        "UCI"
+      ],
+      "slowest": [
+        "Olympic"
+      ],
+      "fastest_s": 3283,
+      "slowest_s": 4001,
+      "gap_s": 718
+    },
+    {
+      "rider": "Men",
+      "fastest": [
+        "UCI"
+      ],
+      "slowest": [
+        "Olympic"
+      ],
+      "fastest_s": 3499,
+      "slowest_s": 4377,
+      "gap_s": 878
+    },
+    {
+      "rider": "Sprinter",
+      "fastest": [
+        "UCI"
+      ],
+      "slowest": [
+        "Olympic"
+      ],
+      "fastest_s": 3492,
+      "slowest_s": 4372,
+      "gap_s": 880
+    },
+    {
+      "rider": "Women",
+      "fastest": [
+        "Olympic"
+      ],
+      "slowest": [
+        "Own design"
+      ],
+      "fastest_s": 2309,
+      "slowest_s": 4303,
+      "gap_s": 1994
+    }
+  ],
+  "reading": "计时赛专家最小（718 s）；男子组 878 s、冲刺型 880 s，二者只差 2 s；女子组最大（1994 s）。",
+  "counting": "同一 C03 训练原图的换问练习，新增独立原图数为零。"
+}

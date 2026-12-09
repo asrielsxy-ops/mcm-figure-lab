@@ -1,0 +1,28 @@
+{
+  "team": "2205329",
+  "year": 2022,
+  "problem": "C",
+  "award": "F",
+  "figure": 13,
+  "pdf_page": 16,
+  "crop": [
+    140,
+    70,
+    455,
+    330
+  ],
+  "crop_scale": 3,
+  "sha256": "922f65e60b4df3cd66e29eb3fc6a348ec7d30795d13092c64853263428ac150d",
+  "award_evidence_url": "https://www.contest.comap.com/undergraduate/contests/mcm/contests/2022/results/2022_MCM_Problem_C_results.pdf#page=5",
+  "source_crop_sha256": "343e2fe80bb7125539a0ba789b5b07fbbc1e7559f2e41a23cc1e8d99c9e83dfb",
+  "printed_page": 16,
+  "source_url": "https://raw.githubusercontent.com/lhj-lhj/2022-MCM-ICM-Finalist/main/2022_02_22_%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%E7%BE%8E%E8%B5%9B%E8%8E%B7%E5%A5%96%E8%AE%BA%E6%96%87.pdf#page=16",
+  "pdf_sha256": "922f65e60b4df3cd66e29eb3fc6a348ec7d30795d13092c64853263428ac150d",
+  "data_sha256": "37ab52a4aff65cf41db1b53a2fdf123fe12415b87f6359362d3f7f88fc02c8f5",
+  "chart": "四种扰动设置的重复模拟轨迹与各组参考水平",
+  "title": "增长率随机扰动对 50 次期末资产结果的影响",
+  "evidence": "digitized_and_printed",
+  "reading": "从 10% 设置到 100% 设置，橙线的参考值从 32,975.8 降到 22,983.8 美元。10% 组反复落在约 3.15 万、3.59 万美元两档；50% 与 100% 组分别标出 8,619.33 与 6,309.03 美元的低读数。100% 组第 38 次约 3.85 万美元，高于原稿第 7 次标出的 35,922.2 美元。黑色提示点只能据其位置解释。",
+  "data_basis": "第 15 页写明单次随机扰动在 −10% 至 +10% 内、每种设置 50 次，第 16 页图 13 的四个标签为 10%、20%、50%、100%，未进一步给出抽样规则。每组两项试次读数及一项橙线参考值按提示框原数转录。其余可辨试次从 PDF 四幅内嵌栅格估读，10%、20%、50%/100% 组分别取整到 50、100、250 美元，并非误差上界。原生像素的纵向间隔约为 17、41、119、120 美元，陡坡或局部遮挡可能有数个像素误差。200 个试次中 178 个估读、8 个印刷值、8 个提示框遮挡和 6 个触及 20% 组的 24,000 美元下界。后两项保留为空。残存折线段只记录近似起止坐标，不能恢复其隐藏顶点；橙线的统计量类型原稿未明说。",
+  "refinement": "沿用忠实版四个面板的高宽、局部纵轴范围、取点框与配色，各面板左上标 ×10⁴。"
+}

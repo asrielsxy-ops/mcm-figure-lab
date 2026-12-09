@@ -1,0 +1,17 @@
+current_state,subsequent_state,condition,source_detail,display_path
+Pre-school,School,starts primary school,age 5,Pre-school -> School
+School,Associate studies,on high-school completion,mandatory initial degree,School -> Associate
+Associate studies,Job search,degree completed,2 cumulative college years,Associate -> graduate bus -> Job search
+Bachelor studies,Job search,degree completed,4 cumulative college years,Bachelor -> graduate bus -> Job search
+Master studies,Job search,degree completed,6 cumulative college years,Master -> graduate bus -> Job search
+Doctoral studies,Job search,degree completed,8 cumulative college years,PhD -> graduate bus -> Job search
+Job search,Working,eligible vacancy found,highest available requirement within education attained,Job search -> Working
+Job search,Unemployed,no eligible offer; remain in labor market,continue searching,Job search -> Unemployed
+Unemployed,Job search,search again,until an eligible offer is found,Unemployed -> Job search
+Job search,Next degree,no eligible offer; return to college,"associate to bachelor, bachelor to master, or master to doctorate","Job search -> pre-PhD return bus -> next of Bachelor, Master, PhD"
+Job search,Unemployed,no eligible offer after doctorate,remain in job search; no further degree,Job search -> Unemployed
+Working,Job search,underemployed and seeking a better match,remain in current job until successful,Working -> Job search
+Working,Unemployed,job loss,annual model probability 0.02,Working -> Unemployed
+Working,Retired,ordinary retirement,around age 70,Working -> Retired
+Working,Out of labor force,leaves work to care for children,classified in same inactive stage as retired,Working -> Childcare exit
+Retired,Death,end of modeled life,approximately age 100,Retired -> Death

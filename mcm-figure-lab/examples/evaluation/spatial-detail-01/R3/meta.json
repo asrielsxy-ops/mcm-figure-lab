@@ -1,0 +1,35 @@
+{
+  "team": "2425397",
+  "year": 2024,
+  "problem": "A",
+  "award": "O",
+  "figure": "18",
+  "pdf_page": 18,
+  "crop_pdf_points": [
+    132,
+    186,
+    482,
+    634
+  ],
+  "scale": 3,
+  "pdf_sha256": "5ee11cefe0f7e7f19472c169bb8b54a4c839dc274d7be20101922f22958de59e",
+  "award_url": "https://www.contest.comap.org/undergraduate/contests/mcm/contests/2024/results/",
+  "source_url": "https://raw.githubusercontent.com/Jackksonns/MCM-ICM-Outstanding-Papers/main/2024/A/2425397.pdf#page=18",
+  "source_crop_sha256": "f95c08258c05eef8bf562d7d4aa6b4860cb24750f6309b8f7d18534fe43a80cf",
+  "approximation": "从原图估读两个情景各 150 年的五个种群。辨认不了的点保留为空，谷底时间容差约一年。恢复时长取同页表 5。",
+  "assessment": {
+    "title": "五个种群受扰后的长期走势和两处低谷",
+    "scope": "整道赛题留出",
+    "task": "比较两种性别比设定下五个种群的长期走势，读出扰动期七鳃鳗的低谷、幼体竞争者的方向及恢复时间。",
+    "result": "可变设定在第 78 年降到约 1.20，固定设定在第 77 年降到约 1.65。幼体竞争者均上升；两种设定分别用 18 和 22 年恢复。",
+    "contrast": "论文按情景分面，每幅配两个内嵌窗。盲画改为按种群分行，灰色标出母图时段，右侧两处细节与左侧对应。逐组对比方便，跨行读量值时需留意不同纵标。",
+    "basis": "从原图估读两个情景各 150 年的五个种群。辨认不了的点保留为空，谷底时间容差约一年。恢复时长取同页表 5。",
+    "scores": [
+      2,
+      2,
+      2,
+      2
+    ],
+    "family": true
+  }
+}

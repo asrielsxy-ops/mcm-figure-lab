@@ -1,0 +1,68 @@
+{
+  "vertices": 320,
+  "years": 20,
+  "programs": 16,
+  "leaders": [
+    "1001",
+    "1001",
+    "1001",
+    "1001",
+    "1001",
+    "1001",
+    "1001",
+    "1001",
+    "1001",
+    "1001",
+    "1001",
+    "1011",
+    "1011",
+    "1011",
+    "1011",
+    "1011",
+    "1011",
+    "1011",
+    "1011",
+    "1011"
+  ],
+  "reproduced_source_palette": [
+    "#1f77b4",
+    "#ff7f0e",
+    "#2ca02c",
+    "#d62728",
+    "#9467bd",
+    "#8c564b",
+    "#e377c2",
+    "#7f7f7f",
+    "#bcbd22",
+    "#17becf",
+    "#0166b2",
+    "#de8f05",
+    "#349966",
+    "#993466",
+    "#666699",
+    "#996633"
+  ],
+  "checked_against_table_4": {
+    "1011": 0.8515,
+    "1001": 0.8433,
+    "0011": 0.8141,
+    "1010": 0.8082,
+    "1000": 0.8038
+  },
+  "max_abs_table_error": 9.154910556996576e-05,
+  "pdf_checks": {
+    "faithful": {
+      "vector_paths": 56,
+      "all_fonts_embedded": true,
+      "width_mm": 160,
+      "text_within_page": true
+    },
+    "variant": {
+      "width_mm": 160,
+      "all_fonts_embedded": true,
+      "text_within_page": true,
+      "vectors_verified_from_export": 320,
+      "report": "feedback/check.json"
+    }
+  }
+}

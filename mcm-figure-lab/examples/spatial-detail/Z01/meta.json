@@ -1,0 +1,44 @@
+{
+  "team": "2214713",
+  "year": "2022",
+  "problem": "C",
+  "award": "F",
+  "figure": "3",
+  "pdf_page": 7,
+  "crop": [
+    141.59,
+    221.3945,
+    470.413,
+    386.92
+  ],
+  "crop_scale": 3,
+  "source_url": "https://raw.githubusercontent.com/rong-hash/MCM_2022/master/2214713.pdf#page=7",
+  "award_url": "https://www.contest.comap.com/undergraduate/contests/mcm/contests/2022/results/2022_MCM_Problem_C_results.pdf#page=11",
+  "pdf_sha256": "6973c8ec4d1282dec8bf32a75195bc4b4ced01d67b0bee4247a49071b6946760",
+  "title": "黄金价格 · 主图内嵌的前 100 日",
+  "technique": "母区实框、角点双引线与左上内嵌图。右下误差率是另一指标，单独设轴。",
+  "evidence": "原图3的黄金价格上半幅。按原生位图单独标定主图、前100日放大窗及误差率窗。全程每3日、前100日逐日取代表位置。被遮盖且两处都读不到的点留空。",
+  "reading": "前100日实际价格与两种预测的走势在全程图内挤在一起。放大后能辨认橙色预测线对短期转折的滞后。",
+  "reproduction_scope": "图3黄金面板的数据估读复现，含主图和两个嵌窗；未纳入下半幅比特币。原稿灰色模型的 PDF 缩写为 past data fitting。",
+  "source_crop_note": "灰色模型预测图3上半幅。纯数字校准以 1200 px 宽预览为坐标：全程 x0=122、x1750=1098.3，y1200=473、y2000=67.9；放大 x0=127.1、x100=659.3，y1150=288.6、y1350=48.1；误差 x0=763、x1750=1129，y0=437、y-0.2=512.7。",
+  "units_note": "轴沿用论文 Gold Price。数据为图面近似，曲线未使用未来信息重新拟合；绘图仅列系列名称。",
+  "original_sha256": "ca22f3a575fbfa653d11a8f769937a2a0caae8719f8f290949984c902f05b435",
+  "previous_ledger_match": false,
+  "data_sha256": "0ab0d9930df751e025c063baf71d8f8fcc6a450efc28c595a97d5c1f2772d905",
+  "rows": 676,
+  "unreadable_cells": {
+    "actual": 18,
+    "gm11": 55,
+    "gm21": 2,
+    "error_gm11": 21,
+    "error_gm21": 0
+  },
+  "qa": {
+    "source_crop_pixel_match": true,
+    "pdf_width_mm": 160,
+    "pdf_images": 0,
+    "embedded_fonts": true,
+    "visible_frames": "opaque solid black",
+    "vector_pdf_sha256": "742e93ae70214fa7ffc3b8e2d49a572137322d74964c42318ab630cc0bb767be"
+  }
+}

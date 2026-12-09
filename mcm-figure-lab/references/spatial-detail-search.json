@@ -1,0 +1,99 @@
+{
+  "corpus": "本地归档 2022–2026 年 O/F 论文，含公开副本；不以该库代替全部获奖论文。",
+  "search_method": "逐页读取原生文本，搜索 zoom、inset、magnified、enlargement、close-up 等，另查既有提取文本，再人工打开命中页和若干相邻图比较。未对全部扫描页 OCR 或逐页目览。 补充检索 detail of section 并在 2207343 的整页核对三个候选页，确认图11和图16的右侧尖尾卡片。",
+  "searched_pdfs": 183,
+  "searched_pdf_pages": 4636,
+  "pages_with_over_100_text_characters": 2738,
+  "keyword_occurrences": 12,
+  "confirmed": [
+    {
+      "id": "Z01",
+      "year": "2022",
+      "award": "F",
+      "team": "2214713",
+      "figure": "3",
+      "pdf_page": 7,
+      "structure": "母区实框、角点双引线与左上内嵌图。右下误差率是另一指标，单独设轴。",
+      "scope": "图3黄金面板的数据估读复现，含主图和两个嵌窗；未纳入下半幅比特币。原稿灰色模型的 PDF 缩写为 past data fitting。"
+    },
+    {
+      "id": "Z02",
+      "year": "2023",
+      "award": "F",
+      "team": "2307381",
+      "figure": "6",
+      "pdf_page": 12,
+      "structure": "原作先给出定位及县域图，再将同形研究分区在右侧放大并标值。新版用两根细引线显式对应右窗，原稿没有引线。",
+      "scope": "局部内容的图面描录及版式迁移，非整图地理复现。保留县域、分区和九个估值；舍去国家定位图，色带由位图分色后简化，仅适用于本例的视觉定位。"
+    }
+  ],
+  "manually_excluded": [
+    {
+      "team": "2212336",
+      "pdf_page": 16,
+      "figure": "16",
+      "reason": "正文的 zoomed in 指另选牛市时间段；未把图16判为同一图上的定位框或放大视窗。"
+    },
+    {
+      "team": "2214713",
+      "pdf_page": 8,
+      "figure": "4",
+      "reason": "并排为黄金与比特币两资产，无相同母区。"
+    },
+    {
+      "team": "2214713",
+      "pdf_page": 7,
+      "figure": "3",
+      "reason": "图3右下误差率窗画了不同的量，不作为第二个放大案例。"
+    }
+  ],
+  "caveat": "两例生成重绘，另两幅为同队地图的版式观察。Z02 新增的两条定位线单独注明。未统计各版式在论文中的频率。",
+  "additional_observed_callouts": [
+    {
+      "team": "2207343",
+      "year": "2022",
+      "problem": "A",
+      "award": "O",
+      "figure": "11",
+      "pdf_page": 12,
+      "section": "#25",
+      "source_url": "https://reformship.github.io/pages/3competition/4mcm/MCM%20Outstanding/2022/A/2207343.pdf#page=12",
+      "award_url": "https://www.contest.comap.com/undergraduate/contests/mcm/contests/2022/results/",
+      "pdf_sha256": "8113b5de352135711c765c24e4b8460832162893cc3eabc1f6b8de1fe2573e66",
+      "crop": [
+        98,
+        416,
+        509,
+        605
+      ],
+      "crop_scale": 3,
+      "crop_sha256": "1c99559efeda53254e07561ea61153f78a224e0d681fb6881c450279131f16ff",
+      "private_crop": "callout-2207343-fig11.png",
+      "structure": "灰色三角尖尾的右侧放大卡片，尖端接到总图的同一路段，框内用斜视和图钉辨认位置。图形表达索引关系及实际视角变化。",
+      "status": "观察原稿，不计数值复现；含第三方卫星图像，公开包以论文来源、页码及定位信息说明。"
+    },
+    {
+      "team": "2207343",
+      "year": "2022",
+      "problem": "A",
+      "award": "O",
+      "figure": "16",
+      "pdf_page": 16,
+      "section": "#24–27",
+      "source_url": "https://reformship.github.io/pages/3competition/4mcm/MCM%20Outstanding/2022/A/2207343.pdf#page=16",
+      "award_url": "https://www.contest.comap.com/undergraduate/contests/mcm/contests/2022/results/",
+      "pdf_sha256": "8113b5de352135711c765c24e4b8460832162893cc3eabc1f6b8de1fe2573e66",
+      "crop": [
+        110,
+        76,
+        500,
+        252
+      ],
+      "crop_scale": 3,
+      "crop_sha256": "ec8c49e572025ec8b7de9b93fe469edf3d90cbb5d76864e36b3b6175657cc61f",
+      "private_crop": "callout-2207343-fig16.png",
+      "structure": "灰色三角尖尾的右侧放大卡片，尖端接到总图的同一路段，框内用斜视和图钉辨认位置。图形表达索引关系及实际视角变化。",
+      "status": "观察原稿，不计数值复现；含第三方卫星图像，公开包以论文来源、页码及定位信息说明。"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+result,original_pct,perturbed_pct,printed_delta_right_scale
+1 try,0,0,0.02
+2 tries,6.0,5.8,0.18
+3 tries,23.3,22.8,0.57
+4 tries,31.5,31.0,0.53
+5 tries,22.2,22.2,0.05
+6 tries,12.1,12.5,0.44
+X,4.5,5.3,0.84

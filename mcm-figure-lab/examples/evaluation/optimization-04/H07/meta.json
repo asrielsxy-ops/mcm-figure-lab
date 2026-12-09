@@ -1,0 +1,28 @@
+{
+  "team": "2605749",
+  "year": 2026,
+  "problem": "B",
+  "award": "O",
+  "figure": "4",
+  "pdf_page": 13,
+  "printed_page": 13,
+  "crop": [
+    72,
+    160.8,
+    524,
+    327.5
+  ],
+  "crop_scale": 3,
+  "pdf_sha256": "6e1aba5ad30763159fd4d768737a69a6c2bd9b21bfb7fad4e1d3dc4f52378dbc",
+  "original_sha256": "a6b7ca75b9601c8758938120fbf81f8319aff39e2da6c3edef5b6af97bfba284",
+  "source_url": "https://raw.githubusercontent.com/Hotpot83/MCM-2025-2026/0c8106d3c5b84b833b249678cfda2f507a9bc2f0/B%20-%20Creating%20a%20Moon%20Colony%20Using%20a%20Space%20Elevator%20System/2605749.pdf#page=13",
+  "award_url": "https://www.contest.comap.org/undergraduate/contests/mcm/contests/2026/results/index.html",
+  "scope": "整道未用赛题留出",
+  "question": "在可行整数工期中读出成本权衡与两项遗憾的最坏值，找出折中工期。",
+  "reading": "128 年的最大遗憾最低，约为 0.578，由成本遗憾决定。所选总成本约 8.154 万亿美元。在 127 年成本遗憾更高，在 129 年工期遗憾更高。",
+  "chart_type": "左右并排的成本—工期与两项遗憾比较，标明不可行域及折中解。",
+  "evidence": "digitized-vector/checked-with-text",
+  "data_basis": "原图两幅坐标各自校准，读出可见区间 109–145 年的 37 个整年候选。原稿正文单列 128 年、8.1541 万亿美元、两项遗憾 0.5588/0.5784，均与图面吻合。",
+  "data_sha256": "772262707b6e8063e0dfcebd13825ce77119add45b2d03bf36a13b23a90b5467",
+  "feedback_revision": "左栏框出与右栏完全相同的坐标范围，每个框由折箭头引到对应的放大图。普通候选使用小实心圆点，线型区分两种遗憾。"
+}

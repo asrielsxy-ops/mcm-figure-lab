@@ -1,0 +1,29 @@
+{
+  "team": "2307381",
+  "year": 2023,
+  "problem": "B",
+  "award": "F",
+  "figure": "12",
+  "pdf_page": 17,
+  "printed_page": 17,
+  "crop": [
+    96.36000061035156,
+    619.2000122070312,
+    498.96002197265625,
+    812.8800048828125
+  ],
+  "crop_scale": 3,
+  "source_xref": 109,
+  "pdf_sha256": "d47cda21e6895d07044c49bde1b887841323cdfd31225efa018f14fbd216723e",
+  "source_url": "https://raw.githubusercontent.com/QiLong25/MCM2023-Problem-B-Finalist/main/2307381.pdf#page=17",
+  "award_url": "https://www.contest.comap.com/undergraduate/contests/mcm/contests/2023/results/2023_MCM_Problem_B_Results.pdf#page=3",
+  "data_sha256": "398508a3a5e6991b165a3268db2b15aca2f330bb18f0ea17aec567e37ffd1e60",
+  "original_sha256": "6b93cf07214de875ebe373087d230c945a203770d018e2cfed0a6f243c5dfb78",
+  "chart_type": "遗传算法各代均值与最高分收敛曲线",
+  "evidence": "digitized",
+  "question": "保护区用地搜索中，种群平均分何时大体追近当代最高分？后半段是否仍有波动？",
+  "encoding": "横轴为迭代代数，纵轴为得分。蓝色星标为当代均值，红色空心圈为当代最高分；两个量始终在同轴，末段放大保持同色同义。",
+  "data_basis": "从第 17 页图 12 的 1,027×494 像素画稿提取 100 代的两项分值，图注在第 18 页。按 0–100 代与 16–22 分的独立刻度校准；均值取蓝星中心，最高分拟合可见红色圆环，遮挡和抗锯齿使估读有约 0.04 分误差。列值取两位小数便于复画。第 29 代及 0.15 分阈值为本次读图检查。",
+  "reading": "首代均值约 16.31，最高约 21.22；约第 29 代均值已逼近当代最高分。第 51–100 代均值仍在约 20.52–21.26 间波动，最高分约 21.26–21.27；此处最高分指当代最高。",
+  "refinement": "同框保留 100 代的种群均分与当代最高分。全图已能看清追近和后半程波动，定稿采用单一坐标框。"
+}

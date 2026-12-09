@@ -1,0 +1,76 @@
+{
+  "team": "2502617",
+  "year": 2025,
+  "problem": "B",
+  "award": "O",
+  "figure": 4,
+  "pdf_page": 9,
+  "printed_page": 9,
+  "source_url": "https://raw.githubusercontent.com/Jackksonns/MCM-ICM-Outstanding-Papers/main/2025/B/2502617.pdf#page=9",
+  "award_url": "https://www.contest.comap.org/undergraduate/contests/mcm/contests/2025/results/",
+  "pdf_sha256": "347af0cbb2aad4e795d4a48e51e27b38893c923e5e0cc92ad1ce3f3b2d14b7b0",
+  "crop": [
+    142,
+    412,
+    468,
+    618
+  ],
+  "crop_scale": 2.6666666666666665,
+  "title": "收入、成本与净收益的关系",
+  "question": "给定旅游客流规模，经济目标的收支平衡区间和最大净收益点在哪里？",
+  "reading": "两处盈亏平衡点约为 0.15 和 1.37 百万人；游客约 0.75 百万时净收益接近峰值，约 160 个图示经济单位。",
+  "data_basis": "沿三条原稿曲线每隔 0.025 百万游客各估读一次，共 61 处。每像素约对应 0.0021 百万游客、1.2 个经济单位。",
+  "refinement": "保留收入与成本之间的可行域填色；改进版给零收益水平加细虚线，在净收益曲线与零线两交点加空心点。",
+  "chart_type": "收入、成本和净收益三线与经济可行域填色",
+  "original_sha256": "62a3ee4402a25f05342fe91c50e4f5be3ab5ebdb514b2fceedf4e39e7a254f93",
+  "data_sha256": "7aff3f97070b92dd11c9d2f3b0fd9ed3d4840e3204139472eecb38458f8555bf",
+  "interpretation": "原图题明示为模型示意。绿色区域仅表示收入高于成本的客流规模；图示峰值只对应经济单目标。不能由这张图确定兼顾社会福利和环境约束的总方案。",
+  "calibration": {
+    "coordinates": "within original.png, pixels from top left",
+    "image_size": [
+      870,
+      550
+    ],
+    "x_zero_y_zero": [
+      110,
+      403
+    ],
+    "px_per_x_unit": 476,
+    "px_per_y_unit": 0.834,
+    "rows": 61,
+    "columns_are_independently_read": true,
+    "unit_note": "The source writes Economic Value (TenM-million US$ without a closing parenthesis. The report leaves amounts in plotted units.",
+    "shading_interpolation": "interpolate the boundaries where revenue equals cost",
+    "max_abs_difference_between_independent_net_and_revenue_minus_cost": 1.8
+  },
+  "qa": {
+    "faithful": {
+      "page_size_mm": [
+        160.0,
+        101.15
+      ],
+      "drawings": 30,
+      "embedded_fonts": [
+        "GSXEAK+STIXGeneral-Bold",
+        "GFPLFE+STIXGeneral-BoldItalic",
+        "BPBCMO+TimesNewRomanPS-BoldMT",
+        "CECFXM+TimesNewRomanPS-BoldMT"
+      ],
+      "vector_only": true
+    },
+    "variant": {
+      "page_size_mm": [
+        160.0,
+        101.15
+      ],
+      "drawings": 33,
+      "embedded_fonts": [
+        "GSXEAK+STIXGeneral-Bold",
+        "GFPLFE+STIXGeneral-BoldItalic",
+        "BPBCMO+TimesNewRomanPS-BoldMT",
+        "CECFXM+TimesNewRomanPS-BoldMT"
+      ],
+      "vector_only": true
+    }
+  }
+}

@@ -1,0 +1,13 @@
+dimension,indicator,printed_percent,source_fill,start_deg_clockwise_from_east,end_deg_clockwise_from_east,geometry_minus_printed_angle_deg
+CS,TR,19,#bb710e,-88.9,-21.013,-0.513
+CS,UP,18,#e08a1a,-21.013,44.025,0.238
+CS,FT,18,#feb57e,44.025,109.013,0.188
+CS,WP,45,#fecdb4,109.013,271.1,0.088
+EV,CW,47,#3c9f93,-89.012,80.275,0.088
+EV,FF,12,#44bdac,80.275,123.375,-0.1
+EV,MH,13,#8ce0d1,123.375,170.137,-0.038
+EV,FL,28,#b3e8e0,170.137,270.988,0.05
+EP,AAW,31,#5769bd,-88.875,22.237,-0.488
+EP,PW,20,#6b7fe2,22.237,94.538,0.3
+EP,RS,33,#a0afff,94.538,213.475,0.137
+EP,ASD,16,#bec7ff,213.475,271.125,0.05

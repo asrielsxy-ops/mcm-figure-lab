@@ -1,0 +1,82 @@
+{
+  "team": "2502617",
+  "year": 2025,
+  "problem": "B",
+  "award": "O",
+  "figure": 7,
+  "pdf_page": 15,
+  "printed_page": 15,
+  "source_url": "https://raw.githubusercontent.com/Jackksonns/MCM-ICM-Outstanding-Papers/main/2025/B/2502617.pdf#page=15",
+  "award_url": "https://www.contest.comap.org/undergraduate/contests/mcm/contests/2025/results/",
+  "pdf_sha256": "347af0cbb2aad4e795d4a48e51e27b38893c923e5e0cc92ad1ce3f3b2d14b7b0",
+  "crop": [
+    71,
+    244,
+    541,
+    375
+  ],
+  "crop_scale": 2.6666666666666665,
+  "title": "旅游方案的三目标权衡",
+  "question": "随着候选旅游方案的经济收益上升，社会收益和环境收益各向哪个方向变化？读出候选两端的大致量级，说明这些数据能否唯一确定推荐方案。",
+  "chart_type": "三目标的三个两两投影散点图，色标表示第三目标",
+  "reading": "沿可见候选带，经济与社会收益同向。两端约从三个目标接近零，到经济 19.3 亿美元、社会 4,800 分、环境 −8,600 碳单位；方案取舍还需偏好。",
+  "data_basis": "按共同经济轴对齐前两幅投影，估读 46 个代表位置。低端点有重叠，记录可见轨迹，不以读点数推算方案数。",
+  "refinement": "保留原有三组横排投影及三套色标，精简分面文字，增大轴刻度与色标字号，便于同页读第三目标。",
+  "interpretation": "原图题称示意求解过程；三目标都取论文写法，环境收益下降代表该目标表现变差。此图不足以证明只有一个推荐点或完整的非支配集合。",
+  "calibration": {
+    "pixel_space": "original.png, top-left origin",
+    "economic_axis_first": [
+      67.1,
+      320.4
+    ],
+    "economic_axis_second": [
+      490.4,
+      742.7
+    ],
+    "social_axis_first": [
+      295.7,
+      32.6
+    ],
+    "environmental_axis_second": [
+      40.5,
+      276.0
+    ],
+    "representative_points": 46,
+    "precision": "round economic to 10 million USD, social to 10 index units, environmental to 50 carbon units. Position uncertainty generally 1–3 px, including overprint."
+  },
+  "original_sha256": "22dedef33c842f8d1d863ab4cb8cb1c04cd8126fd3d1581146a13d0734d82351",
+  "data_sha256": "0004eea14a1e3c51b8d942c162fc5da040239f583f7c26ad25fae9d7cd97b5ef",
+  "qa": {
+    "faithful": {
+      "width_mm": 160.0,
+      "vector_only": true,
+      "embedded_fonts": [
+        "EWGYGK+DejaVuSans",
+        "FGAXJN+DejaVuSans"
+      ],
+      "inside_page": true,
+      "visible_axes_frame_color": "#000000",
+      "solid": true,
+      "opaque": true,
+      "full_data_panels": 3
+    },
+    "variant": {
+      "width_mm": 160.0,
+      "vector_only": true,
+      "embedded_fonts": [
+        "GWEUYG+DejaVuSans",
+        "CPUQYB+DejaVuSans"
+      ],
+      "inside_page": true,
+      "visible_axes_frame_color": "#000000",
+      "solid": true,
+      "opaque": true,
+      "full_data_panels": 3
+    },
+    "third_panel_independent_position_verification": {
+      "points": 46,
+      "within_marker_count": 46,
+      "max_distance_to_visible_marker_px": 0.0
+    }
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "id": "C01",
+  "team": "2314151",
+  "year": 2023,
+  "problem": "C",
+  "award": "O",
+  "figure": 9,
+  "pdf_page": 16,
+  "printed_page": 15,
+  "source_url": "https://reformship.github.io/pages/3competition/4mcm/MCM%20Outstanding/2023/C/2314151.pdf#page=16",
+  "award_url": "https://www.contest.comap.com/undergraduate/contests/mcm/contests/2023/results/",
+  "pdf_sha256": "7cb2b91b831ac5839b6cd9b7a2da56687ed5bf8d650edfba90a356a2d1054fa0",
+  "crop": [
+    72.0,
+    373.84332275390625,
+    315.00677490234375,
+    506.07403564453125
+  ],
+  "source_image_xref": 57,
+  "native_pixels": [
+    1110,
+    604
+  ],
+  "original_sha256": "49c283052bf0ca75e9a56b8945a9d806e0db0449bbd3f7b2b1013f492977b961",
+  "data_sha256": "6dfb855e1aa63d3f9be4dae5be7a04109f70a605dbeeceb95a2da39ab63a8b46",
+  "shared_data": "C01 / C02 逐字节同一 CSV，同一次 Lasso 模型置换重要性分析；Num_1、Num_2、Num_3 按原图图例对应运行编号。",
+  "question": "七项特征中，三轮的最高分各属于谁，哪项的轮间差异最大？",
+  "reading": "按图估读，第一轮去重元音最高，后两轮去重辅音最高。去重元音三轮约为 5.25、3.89 和 2.84，极差最大，约 2.41。",
+  "change": "按三轮平均得分由高到低重排，保留原灰、橙、蓝三组柱和纵网格；压缩长特征名，去掉重复题头。",
+  "data_basis": "三轮得分按论文图 9 的 21 根横条末端测读。每格约 108.607 像素，单像素对应约 0.0092 分；近似数用于重绘。邻图 10 的七个公布均值与条形估读均值最大偏差小于 0.007 分。",
+  "measurement": {
+    "image": "paper Fig. 9",
+    "tick_values": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "tick_centers_px": [
+      427.5,
+      536.5,
+      644.5,
+      753.5,
+      861.5,
+      970.5,
+      1079.5
+    ],
+    "x_origin_px": 427.5357142857145,
+    "px_per_score": 108.60714285714285,
+    "rightmost_fill_pixel_by_data_row_and_run": [
+      [
+        584,
+        580,
+        526
+      ],
+      [
+        511,
+        500,
+        492
+      ],
+      [
+        879,
+        948,
+        832
+      ],
+      [
+        509,
+        536,
+        529
+      ],
+      [
+        997,
+        850,
+        735
+      ],
+      [
+        560,
+        499,
+        499
+      ],
+      [
+        518,
+        469,
+        463
+      ]
+    ],
+    "score_conversion": "(rightmost_fill_pixel + 0.5 - x_origin_px) / px_per_score",
+    "figure_10_uncertainty": "Printed ±; statistic not defined in section 5.4."
+  },
+  "typeface": "DengXian, whole-word visual match; DejaVu Sans fallback"
+}

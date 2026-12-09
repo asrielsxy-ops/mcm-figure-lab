@@ -1,0 +1,479 @@
+{
+  "canvas": {
+    "width": 1100,
+    "height": 660
+  },
+  "font_family": "Times New Roman",
+  "font_size": 22,
+  "colors": {
+    "node": "#FFFFFF",
+    "border": "#B4C1CA",
+    "text": "#343D47",
+    "edge": "#98A1A5"
+  },
+  "nodes": [
+    {
+      "id": "training",
+      "label": "Training set",
+      "x": 329,
+      "y": 49,
+      "w": 380,
+      "h": 68,
+      "kind": "round",
+      "fill": "#CDDEF1",
+      "font_size": 26,
+      "border": "#ACC6E0"
+    },
+    {
+      "id": "model-bank",
+      "label": "",
+      "x": 145,
+      "y": 194,
+      "w": 772,
+      "h": 84,
+      "kind": "rect",
+      "fill": "#FFFFFF",
+      "font_size": 4,
+      "border": "#FFFFFF",
+      "line_width": 0.1
+    },
+    {
+      "id": "new-data",
+      "label": "New\ndata",
+      "x": 956,
+      "y": 174,
+      "w": 110,
+      "h": 118,
+      "kind": "round",
+      "fill": "#CDDEF1",
+      "font_size": 22,
+      "border": "#A9C6E1"
+    },
+    {
+      "id": "model-row",
+      "label": "Classification\nmodels",
+      "x": 6,
+      "y": 203,
+      "w": 135,
+      "h": 64,
+      "kind": "text",
+      "fill": "#FFFFFF",
+      "font_size": 19
+    },
+    {
+      "id": "pred-row",
+      "label": "Predictions",
+      "x": 8,
+      "y": 320,
+      "w": 130,
+      "h": 50,
+      "kind": "text",
+      "fill": "#FFFFFF",
+      "font_size": 19
+    },
+    {
+      "id": "final-row",
+      "label": "Final\nprediction",
+      "x": 10,
+      "y": 539,
+      "w": 126,
+      "h": 64,
+      "kind": "text",
+      "fill": "#FFFFFF",
+      "font_size": 19
+    },
+    {
+      "id": "meta",
+      "label": "",
+      "x": 185,
+      "y": 440,
+      "w": 669,
+      "h": 90,
+      "kind": "triangle_down",
+      "fill": "#CDDEF1",
+      "font_size": 4,
+      "border": "#A7C4DF",
+      "line_width": 1.3
+    },
+    {
+      "id": "meta-label",
+      "label": "Meta-Classifier",
+      "x": 339,
+      "y": 447,
+      "w": 362,
+      "h": 49,
+      "kind": "text",
+      "fill": "#FFFFFF",
+      "font_size": 25
+    },
+    {
+      "id": "out",
+      "label": "",
+      "x": 464,
+      "y": 567,
+      "w": 112,
+      "h": 66,
+      "kind": "hexagon",
+      "fill": "#F5E1DF",
+      "font_size": 24,
+      "border": "#E0C2BE"
+    },
+    {
+      "id": "out-p",
+      "label": "P",
+      "x": 495,
+      "y": 577,
+      "w": 36,
+      "h": 35,
+      "kind": "text",
+      "fill": "#FFFFFF",
+      "font_size": 25
+    },
+    {
+      "id": "out-f",
+      "label": "f",
+      "x": 516,
+      "y": 594,
+      "w": 20,
+      "h": 22,
+      "kind": "text",
+      "fill": "#FFFFFF",
+      "font_size": 16
+    },
+    {
+      "id": "train-verb",
+      "label": "Training",
+      "x": 535,
+      "y": 120,
+      "w": 93,
+      "h": 27,
+      "kind": "text",
+      "fill": "#FFFFFF",
+      "font_size": 17
+    },
+    {
+      "id": "predict-verb",
+      "label": "Prediction",
+      "x": 476,
+      "y": 277,
+      "w": 90,
+      "h": 25,
+      "kind": "text",
+      "fill": "#FFFFFF",
+      "font_size": 17
+    },
+    {
+      "id": "model-1",
+      "label": "Ridge regression",
+      "x": 143,
+      "y": 201,
+      "w": 174,
+      "h": 69,
+      "kind": "round",
+      "fill": "#EEF1DF",
+      "font_size": 20,
+      "border": "#CCCFBE"
+    },
+    {
+      "id": "p1",
+      "label": "P₁",
+      "x": 195,
+      "y": 313,
+      "w": 70,
+      "h": 63,
+      "kind": "ellipse",
+      "fill": "#F5E1DF",
+      "font_size": 23,
+      "border": "#DDBEBE"
+    },
+    {
+      "id": "model-2",
+      "label": "LightGBM",
+      "x": 335,
+      "y": 201,
+      "w": 174,
+      "h": 69,
+      "kind": "round",
+      "fill": "#EEF1DF",
+      "font_size": 20,
+      "border": "#CCCFBE"
+    },
+    {
+      "id": "p2",
+      "label": "P₂",
+      "x": 387,
+      "y": 313,
+      "w": 70,
+      "h": 63,
+      "kind": "ellipse",
+      "fill": "#F5E1DF",
+      "font_size": 23,
+      "border": "#DDBEBE"
+    },
+    {
+      "id": "model-3",
+      "label": "XGBoost",
+      "x": 527,
+      "y": 201,
+      "w": 174,
+      "h": 69,
+      "kind": "round",
+      "fill": "#EEF1DF",
+      "font_size": 20,
+      "border": "#CCCFBE"
+    },
+    {
+      "id": "p3",
+      "label": "P₃",
+      "x": 579,
+      "y": 313,
+      "w": 70,
+      "h": 63,
+      "kind": "ellipse",
+      "fill": "#F5E1DF",
+      "font_size": 23,
+      "border": "#DDBEBE"
+    },
+    {
+      "id": "model-4",
+      "label": "Lasso regression",
+      "x": 719,
+      "y": 201,
+      "w": 174,
+      "h": 69,
+      "kind": "round",
+      "fill": "#EEF1DF",
+      "font_size": 20,
+      "border": "#CCCFBE"
+    },
+    {
+      "id": "p4",
+      "label": "P₄",
+      "x": 771,
+      "y": 313,
+      "w": 70,
+      "h": 63,
+      "kind": "ellipse",
+      "fill": "#F5E1DF",
+      "font_size": 23,
+      "border": "#DDBEBE"
+    },
+    {
+      "id": "fan-branch",
+      "label": "",
+      "x": 518.0,
+      "y": 164,
+      "w": 2,
+      "h": 2,
+      "kind": "rect",
+      "fill": "#98A1A5",
+      "font_size": 4,
+      "border": "#98A1A5",
+      "line_width": 0.1
+    },
+    {
+      "id": "fan-1",
+      "label": "",
+      "x": 229,
+      "y": 164,
+      "w": 2,
+      "h": 2,
+      "kind": "rect",
+      "fill": "#98A1A5",
+      "font_size": 4,
+      "border": "#98A1A5",
+      "line_width": 0.1
+    },
+    {
+      "id": "fan-2",
+      "label": "",
+      "x": 421,
+      "y": 164,
+      "w": 2,
+      "h": 2,
+      "kind": "rect",
+      "fill": "#98A1A5",
+      "font_size": 4,
+      "border": "#98A1A5",
+      "line_width": 0.1
+    },
+    {
+      "id": "fan-3",
+      "label": "",
+      "x": 613,
+      "y": 164,
+      "w": 2,
+      "h": 2,
+      "kind": "rect",
+      "fill": "#98A1A5",
+      "font_size": 4,
+      "border": "#98A1A5",
+      "line_width": 0.1
+    },
+    {
+      "id": "fan-4",
+      "label": "",
+      "x": 805,
+      "y": 164,
+      "w": 2,
+      "h": 2,
+      "kind": "rect",
+      "fill": "#98A1A5",
+      "font_size": 4,
+      "border": "#98A1A5",
+      "line_width": 0.1
+    }
+  ],
+  "edges": [
+    {
+      "from": "model-1",
+      "to": "p1",
+      "from_side": "bottom",
+      "to_side": "top",
+      "route": "straight"
+    },
+    {
+      "from": "p1",
+      "to": "meta",
+      "from_side": "bottom",
+      "to_side": "top",
+      "route": "straight"
+    },
+    {
+      "from": "model-2",
+      "to": "p2",
+      "from_side": "bottom",
+      "to_side": "top",
+      "route": "straight"
+    },
+    {
+      "from": "p2",
+      "to": "meta",
+      "from_side": "bottom",
+      "to_side": "top",
+      "route": "straight"
+    },
+    {
+      "from": "model-3",
+      "to": "p3",
+      "from_side": "bottom",
+      "to_side": "top",
+      "route": "straight"
+    },
+    {
+      "from": "p3",
+      "to": "meta",
+      "from_side": "bottom",
+      "to_side": "top",
+      "route": "straight"
+    },
+    {
+      "from": "model-4",
+      "to": "p4",
+      "from_side": "bottom",
+      "to_side": "top",
+      "route": "straight"
+    },
+    {
+      "from": "p4",
+      "to": "meta",
+      "from_side": "bottom",
+      "to_side": "top",
+      "route": "straight"
+    },
+    {
+      "from": "training",
+      "to": "fan-branch",
+      "from_side": "bottom",
+      "to_side": "top",
+      "route": "straight",
+      "arrow": false,
+      "color": "#98A1A5"
+    },
+    {
+      "from": "fan-1",
+      "to": "model-1",
+      "from_side": "bottom",
+      "to_side": "top",
+      "route": "straight",
+      "color": "#98A1A5"
+    },
+    {
+      "from": "fan-2",
+      "to": "model-2",
+      "from_side": "bottom",
+      "to_side": "top",
+      "route": "straight",
+      "color": "#98A1A5"
+    },
+    {
+      "from": "fan-3",
+      "to": "model-3",
+      "from_side": "bottom",
+      "to_side": "top",
+      "route": "straight",
+      "color": "#98A1A5"
+    },
+    {
+      "from": "fan-4",
+      "to": "model-4",
+      "from_side": "bottom",
+      "to_side": "top",
+      "route": "straight",
+      "color": "#98A1A5"
+    },
+    {
+      "from": "fan-branch",
+      "to": "fan-2",
+      "from_side": "left",
+      "to_side": "right",
+      "route": "straight",
+      "arrow": false,
+      "color": "#98A1A5"
+    },
+    {
+      "from": "fan-2",
+      "to": "fan-1",
+      "from_side": "left",
+      "to_side": "right",
+      "route": "straight",
+      "arrow": false,
+      "color": "#98A1A5"
+    },
+    {
+      "from": "fan-branch",
+      "to": "fan-3",
+      "from_side": "right",
+      "to_side": "left",
+      "route": "straight",
+      "arrow": false,
+      "color": "#98A1A5"
+    },
+    {
+      "from": "fan-3",
+      "to": "fan-4",
+      "from_side": "right",
+      "to_side": "left",
+      "route": "straight",
+      "arrow": false,
+      "color": "#98A1A5"
+    },
+    {
+      "from": "new-data",
+      "to": "model-bank",
+      "from_side": "left",
+      "to_side": "right",
+      "route": "straight",
+      "color": "#8FAFCB"
+    },
+    {
+      "from": "meta",
+      "to": "out",
+      "from_side": "bottom",
+      "to_side": "top",
+      "route": "straight"
+    }
+  ],
+  "frames": [],
+  "source_note": "2023 C | Team 2310767 | Figure 8 | PDF page 13. https://reformship.github.io/pages/3competition/4mcm/MCM%20Outstanding/2023/C/2310767.pdf#page=13"
+}

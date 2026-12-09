@@ -1,0 +1,77 @@
+{
+  "source_crop_verified_from_archive": true,
+  "source_uses_full_page_raster": true,
+  "source_sha256": "69d59304f0f8ef46b2108dc693865152c21ffc043d951927548cf3215ae78ca9",
+  "font_basis": "档案整页为位图，无可抽取的绘图字体名。将标题与九种候选字体按原墨迹框比对，DejaVu Sans Regular 灰度相关约 0.87、最高。PDF 嵌入同一字族，标题、刻度与图例分别按原位排。",
+  "number_of_original_text_spans": 22,
+  "added_text": [
+    "Mode 3"
+  ],
+  "baseline_paths": 36,
+  "extra_paths": 0,
+  "embedded_face": [
+    "DejaVu Sans Book"
+  ],
+  "raster_objects": 0,
+  "estimated_counts_total": 9993,
+  "calibration": "fourfold source crop: y_px = 781.6231 - 0.32161994 × frequency; one pixel ≈ 3.1 draws",
+  "frequency_rounding": "nearest draw after pixel calibration; several draws of reading uncertainty per bin",
+  "mode_from_text_and_reconstructed_bins": 3,
+  "printed_lower_median_upper": [
+    1,
+    4,
+    8
+  ],
+  "lower_median_upper_from_digitized_bins": [
+    1,
+    4,
+    8
+  ],
+  "new_label_qc": {
+    "label": "Mode 3",
+    "new_ink_box_pt": [
+      102.312,
+      18.312,
+      121.0,
+      22.5
+    ],
+    "minimum_clearance_from_new_ink_box_to_other_ink_pt": 2.0,
+    "minimum_clearance_from_native_text_box_to_other_ink_pt": 0.866,
+    "raster_probe_px_per_pt": 16
+  },
+  "reduced_size_type_comparison": {
+    "report_width_px": 1110,
+    "reference": "summed grey ink in the same label regions of the archived original; a ratio of 1 matches the source",
+    "placement": "same column position on a 1600-pt review page for each rendering",
+    "embedding": "DejaVu Sans Regular preserved; selected roles use solid black fill only. Other roles retain original styling.",
+    "changed_roles": [
+      "titles"
+    ],
+    "ink_ratios": {
+      "MuPDF/titles": {
+        "prior": 0.962,
+        "revised": 0.946
+      },
+      "MuPDF/ticks": {
+        "prior": 0.947,
+        "revised": 0.947
+      },
+      "MuPDF/axis": {
+        "prior": 0.73,
+        "revised": 0.73
+      },
+      "Poppler/titles": {
+        "prior": 1.205,
+        "revised": 0.923
+      },
+      "Poppler/ticks": {
+        "prior": 1.216,
+        "revised": 1.216
+      },
+      "Poppler/axis": {
+        "prior": 0.977,
+        "revised": 0.977
+      }
+    }
+  }
+}

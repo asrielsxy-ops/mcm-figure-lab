@@ -1,0 +1,40 @@
+{
+  "page": 8,
+  "figure": "5",
+  "crop_pdf_points": [
+    95,
+    527,
+    320,
+    696
+  ],
+  "pdf_to_pixel_scale": 3,
+  "axes": {
+    "x": [
+      [
+        99,
+        30
+      ],
+      [
+        608,
+        70
+      ]
+    ],
+    "y": [
+      [
+        446,
+        60
+      ],
+      [
+        45,
+        140
+      ]
+    ]
+  },
+  "formula": "x = 30 + (pixel_x-99) × 40/509; day = 60 + (446-pixel_y) × 80/401",
+  "unit": "The figure says Different temperatures; the paper prints no temperature unit for this figure. The ordinate is the day of year.",
+  "origin": "Hand-picked hollow diamond/square centres verified against local original-colored pixels. No original numeric pairs printed on fig.5.",
+  "upstream": "The contest paper cites reference [10], Meng et al., doi:10.1093/pnasnexus/pgac046, for a study of approximately 3,000 urban sites. The 34 markers measured here are only locations on the two trajectories as drawn by the contest team. They do not identify individual study sites, provide a site-level dataset, or establish how the team aggregated the original research. The roughly 20-day separation at a particular displayed temperature is a local graphical readout, not the study-wide mean.",
+  "upstream_url": "https://pubmed.ncbi.nlm.nih.gov/36713313/",
+  "resolution": "Allow about 2 pixels when locating a marker centre, equivalent to 0.16 temperature units and 0.40 day before rounding. Report temperature to 0.1, day to the nearest full day. Use about one day / 0.2 temperature units as a reading tolerance; this is not sampling uncertainty.",
+  "coverage": "Parameters outside a given trace's first/last marker have no shown observations. For example the with-light trace has no shown point at the leftmost two without-light markers, and the without-light trace has none at the rightmost two with-light markers. No extrapolation."
+}

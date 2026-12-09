@@ -1,0 +1,252 @@
+{
+  "canvas": {
+    "width": 1100,
+    "height": 660
+  },
+  "font_family": "Arial",
+  "nodes": [
+    {
+      "id": "wear",
+      "label": "Wear value model",
+      "x": 190,
+      "y": 104,
+      "w": 570,
+      "h": 106,
+      "fill": "#FFFFFF",
+      "border": "#355CAC",
+      "text_color": "#355CAC",
+      "bold": true,
+      "font_size": 35,
+      "line_width": 2.5
+    },
+    {
+      "id": "single",
+      "label": "Single\nwear\nformula",
+      "x": 25,
+      "y": 104,
+      "w": 130,
+      "h": 106,
+      "fill": "#FFFFFF",
+      "border": "#355CAC",
+      "text_color": "#355CAC",
+      "bold": true,
+      "font_size": 22,
+      "line_width": 2.5
+    },
+    {
+      "id": "foot",
+      "label": "Impact\nprobability\nmodel",
+      "x": 796,
+      "y": 104,
+      "w": 124,
+      "h": 106,
+      "fill": "#FFFFFF",
+      "border": "#355CAC",
+      "text_color": "#355CAC",
+      "bold": true,
+      "font_size": 21,
+      "line_width": 2.5
+    },
+    {
+      "id": "q23",
+      "label": "Problems\n2 & 3",
+      "x": 950,
+      "y": 104,
+      "w": 125,
+      "h": 106,
+      "fill": "#FFFFFF",
+      "border": "#318B93",
+      "text_color": "#318B93",
+      "bold": true,
+      "font_size": 22,
+      "line_width": 2.5
+    },
+    {
+      "id": "q1",
+      "label": "Problem\n1",
+      "x": 25,
+      "y": 275,
+      "w": 130,
+      "h": 270,
+      "fill": "#FFFFFF",
+      "border": "#318B93",
+      "text_color": "#318B93",
+      "bold": true,
+      "font_size": 23,
+      "line_width": 2.5
+    },
+    {
+      "id": "q4",
+      "label": "Problem\n4",
+      "x": 190,
+      "y": 275,
+      "w": 126,
+      "h": 270,
+      "fill": "#FFFFFF",
+      "border": "#318B93",
+      "text_color": "#318B93",
+      "bold": true,
+      "font_size": 23,
+      "line_width": 2.5
+    },
+    {
+      "id": "archard",
+      "label": "Archard’s\ntheory",
+      "x": 340,
+      "y": 275,
+      "w": 190,
+      "h": 114,
+      "fill": "#FFFFFF",
+      "border": "#355CAC",
+      "text_color": "#355CAC",
+      "bold": true,
+      "font_size": 23,
+      "line_width": 2.5
+    },
+    {
+      "id": "archie",
+      "label": "Archie’s law",
+      "x": 551,
+      "y": 275,
+      "w": 209,
+      "h": 114,
+      "fill": "#FFFFFF",
+      "border": "#355CAC",
+      "text_color": "#355CAC",
+      "bold": true,
+      "font_size": 23,
+      "line_width": 2.5
+    },
+    {
+      "id": "q8",
+      "label": "Problem\n8",
+      "x": 796,
+      "y": 275,
+      "w": 124,
+      "h": 114,
+      "fill": "#FFFFFF",
+      "border": "#318B93",
+      "text_color": "#318B93",
+      "bold": true,
+      "font_size": 22,
+      "line_width": 2.5
+    },
+    {
+      "id": "q7",
+      "label": "Problem\n7",
+      "x": 340,
+      "y": 433,
+      "w": 190,
+      "h": 112,
+      "fill": "#FFFFFF",
+      "border": "#318B93",
+      "text_color": "#318B93",
+      "bold": true,
+      "font_size": 22,
+      "line_width": 2.5
+    },
+    {
+      "id": "q56",
+      "label": "Problems\n5 & 6",
+      "x": 551,
+      "y": 433,
+      "w": 209,
+      "h": 112,
+      "fill": "#FFFFFF",
+      "border": "#318B93",
+      "text_color": "#318B93",
+      "bold": true,
+      "font_size": 22,
+      "line_width": 2.5
+    }
+  ],
+  "edges": [
+    {
+      "from": "wear",
+      "to": "single",
+      "from_side": "left",
+      "to_side": "right",
+      "route": "straight"
+    },
+    {
+      "from": "wear",
+      "to": "foot",
+      "from_side": "right",
+      "to_side": "left",
+      "route": "straight"
+    },
+    {
+      "from": "single",
+      "to": "q1",
+      "from_side": "bottom",
+      "to_side": "top",
+      "route": "straight"
+    },
+    {
+      "from": "wear",
+      "to": "q4",
+      "from_side": "bottom",
+      "to_side": "top",
+      "route": "straight"
+    },
+    {
+      "from": "wear",
+      "to": "archard",
+      "from_side": "bottom",
+      "to_side": "top",
+      "route": "straight",
+      "arrow": false,
+      "color": "#547ACA",
+      "width": 4
+    },
+    {
+      "from": "wear",
+      "to": "archie",
+      "from_side": "bottom",
+      "to_side": "top",
+      "route": "straight",
+      "arrow": false,
+      "color": "#547ACA",
+      "width": 4
+    },
+    {
+      "from": "archard",
+      "to": "q7",
+      "from_side": "bottom",
+      "to_side": "top",
+      "route": "straight"
+    },
+    {
+      "from": "archie",
+      "to": "q56",
+      "from_side": "bottom",
+      "to_side": "top",
+      "route": "straight"
+    },
+    {
+      "from": "foot",
+      "to": "q23",
+      "from_side": "right",
+      "to_side": "left",
+      "route": "straight"
+    },
+    {
+      "from": "foot",
+      "to": "q8",
+      "from_side": "bottom",
+      "to_side": "top",
+      "route": "straight"
+    },
+    {
+      "from": "archie",
+      "to": "q8",
+      "from_side": "right",
+      "to_side": "left",
+      "route": "straight"
+    }
+  ],
+  "colors": {
+    "edge": "#254C86"
+  },
+  "source_note": "English node labels follow §1.2–1.3 and Figure 2 of team 2524491."
+}

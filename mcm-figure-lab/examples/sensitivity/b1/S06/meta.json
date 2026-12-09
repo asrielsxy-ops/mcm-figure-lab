@@ -1,0 +1,24 @@
+{
+  "team": "2207864",
+  "year": "2022",
+  "problem": "B",
+  "award": "O",
+  "source_url": "https://reformship.github.io/pages/3competition/4mcm/MCM%20Outstanding/2022/B/2207864.pdf",
+  "award_evidence_url": "https://www.contest.comap.com/undergraduate/contests/mcm/contests/2022/results/",
+  "sha256": "05b0d2c3187a908416826363edfd36a76f9e4aa99c88a9f9bb89d4ec8c307676",
+  "figure": 16,
+  "pdf_page": 22,
+  "crop": [
+    149,
+    477,
+    446,
+    684
+  ],
+  "crop_scale": 3,
+  "title": "相同输入减幅下三组水库响应的排序",
+  "reading": "输入减幅从 10% 到 30%，a 的响应由 21.1% 升至 66.3%。在 30% 档，c 为 16.3%，b 为 6.3%；五档均为 a > c > b。",
+  "data_basis": "表 10 给出全部 15 项响应，逐项转录。原图两轴用小数，改进版按相同数值换算为百分数。a、b、c 是原文的三组输入与输出配对。",
+  "refinement": "保持红绿蓝以及线型、标记和共同零点，改用百分数与真实试验档位。",
+  "data_sha256": "0d44fe4a9ae3191828c91302ab219a84ec0160fc080b6314f414f1e8e03f0c02",
+  "source_crop_sha256": "8fc2f4679aa0490009547efa9cb50c4fbc682bf82921ffa5f42dbb5d3e50361c"
+}

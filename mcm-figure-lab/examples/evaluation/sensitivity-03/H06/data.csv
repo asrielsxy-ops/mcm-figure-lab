@@ -1,0 +1,81 @@
+city,overhang_m,annual_EUI_kWh_per_m2_yr
+Singapore,0.0,308
+Singapore,0.3,300
+Singapore,0.6,295
+Singapore,0.9,292
+Singapore,1.2,289
+Singapore,1.5,288
+Singapore,1.8,288
+Singapore,2.0,288
+Miami,0.0,294
+Miami,0.3,283
+Miami,0.6,277
+Miami,0.9,273
+Miami,1.2,270
+Miami,1.5,268
+Miami,1.8,266
+Miami,2.0,
+Cairo,0.0,280
+Cairo,0.3,271
+Cairo,0.6,264
+Cairo,0.9,260
+Cairo,1.2,256
+Cairo,1.5,254
+Cairo,1.8,252
+Cairo,2.0,250
+Shanghai,0.0,324
+Shanghai,0.3,308
+Shanghai,0.6,297
+Shanghai,0.9,290
+Shanghai,1.2,285
+Shanghai,1.5,282
+Shanghai,1.8,279
+Shanghai,2.0,277
+Los Angeles,0.0,276
+Los Angeles,0.3,266
+Los Angeles,0.6,257
+Los Angeles,0.9,252
+Los Angeles,1.2,247
+Los Angeles,1.5,244
+Los Angeles,1.8,242
+Los Angeles,2.0,240
+Tokyo,0.0,316
+Tokyo,0.3,304
+Tokyo,0.6,292
+Tokyo,0.9,
+Tokyo,1.2,280
+Tokyo,1.5,
+Tokyo,1.8,273
+Tokyo,2.0,
+Beijing,0.0,
+Beijing,0.3,304
+Beijing,0.6,293
+Beijing,0.9,284
+Beijing,1.2,279
+Beijing,1.5,275
+Beijing,1.8,271
+Beijing,2.0,
+Madrid,0.0,314
+Madrid,0.3,305
+Madrid,0.6,294
+Madrid,0.9,286
+Madrid,1.2,280
+Madrid,1.5,276
+Madrid,1.8,272
+Madrid,2.0,
+London,0.0,286
+London,0.3,281
+London,0.6,274
+London,0.9,268
+London,1.2,262
+London,1.5,257
+London,1.8,254
+London,2.0,253
+Tromsø,0.0,295
+Tromsø,0.3,292
+Tromsø,0.6,287
+Tromsø,0.9,282
+Tromsø,1.2,277
+Tromsø,1.5,272
+Tromsø,1.8,268
+Tromsø,2.0,

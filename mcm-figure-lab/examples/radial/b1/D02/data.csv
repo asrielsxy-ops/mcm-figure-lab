@@ -1,0 +1,16 @@
+state,sector,parent_start_deg,parent_end_deg,parent_share_approx_percent,source_parent_fill,within_parent_printed_percent,source_child_fill,child_start_deg,child_end_deg
+New Mexico,Residential,-10.17,-8.9575,0.3368,#43485f,35.4,#c3c6bc,-10.17,-9.7408
+New Mexico,Agriculture,-10.17,-8.9575,0.3368,#43485f,1.7,#d8cacb,-9.7408,-9.7202
+New Mexico,Industry,-10.17,-8.9575,0.3368,#43485f,62.9,#ae6751,-9.7202,-8.9575
+Colorado,Residential,-8.9575,4.8375,3.8319,#a4d0f2,43.4,#97d0ee,-8.9575,-2.9705
+Colorado,Agriculture,-8.9575,4.8375,3.8319,#a4d0f2,1.4,#68a0b4,-2.9705,-2.7773
+Colorado,Industry,-8.9575,4.8375,3.8319,#a4d0f2,55.2,#609dca,-2.7773,4.8375
+Arizona,Residential,4.8375,52.1375,13.1389,#7e719f,48.8,#bd9bb6,4.8375,27.9199
+Arizona,Agriculture,4.8375,52.1375,13.1389,#7e719f,0.8,#e4d0cd,27.9199,28.2983
+Arizona,Industry,4.8375,52.1375,13.1389,#7e719f,50.4,#d4c0cc,28.2983,52.1375
+Wyoming,Residential,52.1375,59.4125,2.0208,#c4ac8e,20.4,#6e5259,52.1375,53.6216
+Wyoming,Agriculture,52.1375,59.4125,2.0208,#c4ac8e,2.9,#ddbcb2,53.6216,53.8326
+Wyoming,Industry,52.1375,59.4125,2.0208,#c4ac8e,76.7,#b98770,53.8326,59.4125
+California,Residential,59.4125,349.83,80.6715,#7aa391,37.5,#44766b,59.4125,168.3191
+California,Agriculture,59.4125,349.83,80.6715,#7aa391,1.2,#d3efe3,168.3191,171.8041
+California,Industry,59.4125,349.83,80.6715,#7aa391,61.3,#b2cd98,171.8041,349.83

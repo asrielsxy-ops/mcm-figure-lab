@@ -1,0 +1,79 @@
+{
+  "original_type": "embedded raster",
+  "units": "pixel at original embedded image size",
+  "size": [
+    892,
+    488
+  ],
+  "roles": [
+    {
+      "role": "axis",
+      "sample": "SSE",
+      "source_ink_bbox_px": [
+        10,
+        198,
+        33,
+        246
+      ],
+      "redraw_ink_bbox_px": [
+        10,
+        198,
+        33,
+        246
+      ]
+    },
+    {
+      "role": "axis",
+      "sample": "Number of clusters (n)",
+      "source_ink_bbox_px": [
+        291,
+        447,
+        668,
+        475
+      ],
+      "redraw_ink_bbox_px": [
+        291,
+        447,
+        668,
+        474
+      ]
+    },
+    {
+      "role": "tick",
+      "sample": "3",
+      "source_ink_bbox_px": [
+        293,
+        425,
+        301,
+        440
+      ],
+      "redraw_ink_bbox_px": [
+        293,
+        425,
+        301,
+        440
+      ]
+    },
+    {
+      "role": "tick",
+      "sample": "80000",
+      "source_ink_bbox_px": [
+        47,
+        10,
+        96,
+        25
+      ],
+      "redraw_ink_bbox_px": [
+        47,
+        10,
+        96,
+        25
+      ]
+    }
+  ],
+  "font_basis": "Font names are visual matches to rasterized glyphs, not original PDF font metadata.",
+  "redraw_embedded_faces": [
+    "SimHei Regular"
+  ],
+  "redraw_image_objects": 0
+}

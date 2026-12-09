@@ -1,0 +1,31 @@
+ar_order,indicator,error_pct
+1,Below poverty line,0.79
+2,Below poverty line,0.5
+3,Below poverty line,0.4
+4,Below poverty line,0.08
+5,Below poverty line,0.5
+6,Below poverty line,0.51
+7,Below poverty line,0.55
+8,Below poverty line,0.57
+9,Below poverty line,0.6
+10,Below poverty line,1.07
+1,Undernourishment,1.53
+2,Undernourishment,1.05
+3,Undernourishment,0.79
+4,Undernourishment,0.42
+5,Undernourishment,0.9
+6,Undernourishment,1.13
+7,Undernourishment,1.36
+8,Undernourishment,1.53
+9,Undernourishment,1.56
+10,Undernourishment,2.08
+1,Life expectancy,2.5
+2,Life expectancy,1.79
+3,Life expectancy,1.36
+4,Life expectancy,1.03
+5,Life expectancy,2.08
+6,Life expectancy,2.33
+7,Life expectancy,2.66
+8,Life expectancy,2.74
+9,Life expectancy,2.79
+10,Life expectancy,3.58

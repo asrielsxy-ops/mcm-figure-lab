@@ -1,0 +1,19 @@
+item,published_label,angle_degrees,source_or_role
+Public,7%,25.2,printed integer percentage
+Transportation,5%,18.0,printed integer percentage
+Consumer,5%,18.0,printed integer percentage
+Energy,5%,18.0,printed integer percentage
+Hospitality,4%,14.4,printed integer percentage
+Life science,4%,14.4,printed integer percentage
+Communications,2%,7.2,printed integer percentage
+Media,1%,3.6,printed integer percentage
+Health,1%,3.6,printed integer percentage
+Education,1%,3.6,printed integer percentage
+Displayed-label gap,,3.6,unassigned geometry
+Financial,15%,54.0,printed integer percentage
+Industrial,15%,54.0,printed integer percentage
+Services,14%,50.4,printed integer percentage
+Technology,12%,43.2,printed integer percentage
+Retail,8%,28.8,printed integer percentage
+Entertainment,<1%,,published upper bound only
+Research,<1%,,published upper bound only

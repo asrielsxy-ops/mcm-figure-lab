@@ -1,0 +1,45 @@
+{
+  "pixel_calibration": {
+    "x_0": 59,
+    "x_100": 1006,
+    "y_16": 441,
+    "y_22": 14
+  },
+  "approximate_score_resolution": 0.04,
+  "max_range_among_three_neighboring_pixel_column_estimates_px": 6.5,
+  "first_gap_at_most_0_15": 29,
+  "gen_51_to_100_mean_score_range": [
+    20.52,
+    21.26
+  ],
+  "series_length": 100,
+  "all_means_at_or_below_generation_best": true,
+  "max_distance_to_blue_or_red_native_ink_px": [
+    0.0,
+    3.16
+  ],
+  "semantic_palette": {
+    "mean": "blue asterisk",
+    "current-generation best": "red open circle"
+  },
+  "pdf_checks": {
+    "faithful": {
+      "vector_paths": 249,
+      "all_fonts_embedded": true,
+      "width_mm": 160.0,
+      "text_within_page": true,
+      "standalone_rerender_pixels_equal": true,
+      "text_words": 22,
+      "raster_images": 0
+    },
+    "variant": {
+      "width_mm": 160.0,
+      "all_fonts_embedded": true,
+      "text_within_page": true,
+      "vector_paths": 88,
+      "text_words": 24,
+      "raster_images": 0,
+      "feedback": "同框保留 100 代的种群均分与当代最高分。全图已能看清追近和后半程波动，定稿采用单一坐标框。"
+    }
+  }
+}

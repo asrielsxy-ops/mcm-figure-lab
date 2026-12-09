@@ -1,0 +1,8 @@
+term,regime,model_role
+F,both,"Current joint environmental, social and economic state."
+F_prime,both,Rate of change of F; integrating it gives the evolving F.
+A,both,Maps the current state into its contribution to the rate.
+U_hat,both,External driving input independent of the plan.
+B,both,Maps U_hat to the external contribution to the rate.
+G_cA,with plan,Indirect plan control. Acts on the output of A applied to F.
+U_bA,with plan,"Direct plan contribution, added to the other rate contributions."

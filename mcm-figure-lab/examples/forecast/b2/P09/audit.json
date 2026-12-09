@@ -1,0 +1,49 @@
+{
+  "original_image_pixels": [
+    1026,
+    537
+  ],
+  "comparison_grid": "all PDFs rendered at original illustration size for visual QA",
+  "embedded_fonts": [
+    "Times New Roman Regular"
+  ],
+  "source_rgb_sha256": "3359c53d3a9bacaf6e1f423c249fddf4e5d6dbd46a57bbb0eb2868f42c0dba43",
+  "baseline_to_trial": {
+    "same_page_size": true,
+    "reference_paths": 7,
+    "reference_geometry_missing": 0,
+    "reference_geometry_added": 1,
+    "reference_paths_with_changed_or_removed_paint": 0,
+    "vector_and_text_palette": [
+      "#00B0F0",
+      "#595959",
+      "#767171",
+      "#D9D9D9",
+      "#ED7D31"
+    ],
+    "colors_added": [],
+    "colors_removed": [],
+    "labels_added": [
+      "2077"
+    ],
+    "labels_removed": []
+  },
+  "two_way_curve_pixel_distances_in_chart_area": {
+    "no_reform": {
+      "median_px": 0.0,
+      "p95_px": 1.0,
+      "p99_px": 1.0
+    },
+    "reform": {
+      "median_px": 0.0,
+      "p95_px": 1.0,
+      "p99_px": 1.0
+    }
+  },
+  "unreadable_blue_years": 56,
+  "reported_recovery_year": 2077,
+  "series_2100_approx_billion": {
+    "unchanged_approx_billion": 329.39,
+    "reformed_approx_billion": 392.61
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "title": "遮阳挑檐加深后各城市的能耗强度如何变化",
+  "team": "2603456",
+  "year": 2026,
+  "problem": "E",
+  "award": "O",
+  "figure": "6.1",
+  "pdf_page": 17,
+  "printed_page": 17,
+  "crop": [
+    175.3800048828125,
+    451.95001220703125,
+    419.92999267578125,
+    620.4400024414062
+  ],
+  "crop_scale": 3,
+  "scope": "整篇新论文留出，赛题此前已用",
+  "holdout_level": "paper",
+  "source_url": "https://raw.githubusercontent.com/Hotpot83/MCM-2025-2026/0c8106d3c5b84b833b249678cfda2f507a9bc2f0/E%20-%20Passive%20Solar%20Shading/2603456.pdf#page=17",
+  "award_url": "https://www.contest.comap.org/undergraduate/contests/mcm/contests/2026/results/index.html",
+  "pdf_sha256": "8d074ca8375a99cf3a5362c837e503f035c59a760c51af9e2a45a0c3bdc23c24",
+  "data_sha256": "af7dce0a41d537375d2bf0b71b449e902552f154383168df51349dab46a0afa0",
+  "original_sha256": "d8ac3f3f088510aced5a02b55d5bcdc6c93ae10aa1d343475d8c9e62b0ba9800",
+  "reading": "挑檐从 0 延伸至 2 m，上海由约 324 降至 277，降幅约 47；新加坡约降 20 kWh/(m²·年)。二者在 0.6 与 0.9 m 之间交换排序。2 m 时可辨的低值包括洛杉矶、开罗和伦敦。",
+  "data_basis": "按图中图例的线色识别十座城市，用 240、260、280、300、320 五根纵轴刻度校准 679×468 原始嵌图。在 8 个横向试验位置读取可辨点至整数。遮挡处留空，单次读数约 ±1 kWh/(m²·年)。",
+  "question": "遮阳挑檐加深后各城市的能耗强度如何变化",
+  "chart_type": "十条按城市区分的试验响应曲线，横轴为挑檐长度，纵轴为年度能耗强度。",
+  "evidence": "digitized-raster-calibrated-visible-points",
+  "reviewed_revision": "沿用首次图的十城响应、缺读断线与两条重点曲线。十个城市、两项坐标轴与单位全部用英文。"
+}

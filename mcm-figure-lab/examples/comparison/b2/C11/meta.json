@@ -1,0 +1,64 @@
+{
+  "team": "2314354",
+  "year": 2023,
+  "problem": "E",
+  "award": "O",
+  "figure": 8,
+  "pdf_page": 13,
+  "printed_page": 13,
+  "source_url": "https://reformship.github.io/pages/3competition/4mcm/MCM%20Outstanding/2023/E/2314354.pdf#page=13",
+  "paper_index_url": "https://www.comap.org/membership/member-resources/item/light-pollution",
+  "award_url": "https://www.contest.comap.com/undergraduate/contests/mcm/contests/2023/results/",
+  "pdf_sha256": "6c62d83704e4459184be36e1e4f5f6e130c020025fcd5e39825d0fd11fa81934",
+  "crop": [
+    75,
+    605.65,
+    516,
+    777
+  ],
+  "crop_scale": 3,
+  "pdf_pages": [
+    13,
+    14
+  ],
+  "source_parts": [
+    {
+      "pdf_page": 13,
+      "crop": [
+        75,
+        605.65,
+        516,
+        777
+      ],
+      "crop_scale": 3
+    },
+    {
+      "pdf_page": 14,
+      "crop": [
+        75,
+        57.8,
+        516,
+        226
+      ],
+      "crop_scale": 3
+    }
+  ],
+  "composition": "同一图原跨两页，固定相同横坐标的等比例裁片上下接合，保留单一图例和四个原有地区面板名。",
+  "xref_components": [
+    221,
+    222,
+    223,
+    230,
+    231
+  ],
+  "question": "比较四类地区九项指标的平均水平与目标，找出保护地和农村平均水平最高的指标及城市中绝对降幅最大的指标。",
+  "reading": "保护地、农村均以物种密度最高。城市道路类型从约 0.55 降至约 0.18，相差约 0.37，超过用电约 0.28 和道路密度约 0.24。四个面板的径向刻度分别标为 0.05、0.2、0.2、0.2 的间隔。",
+  "data_basis": "原图没有逐点印刷数值。从 4 个原生嵌入图的圆心、九条射线和环刻度，将两色折线拟合到各轴上以读数。CSV 中三位小数为数字化结果，不代表原模型精度。线条混叠且无法分辨的点留空。原图城市最后一个标签写作 electricity，数据表统一记为 Power consumption。",
+  "accuracy": "72 个位置均核对，57 个可估读位置存入 CSV，15 个无法区分的重叠位置留空。保护地读图分辨率约 ±0.005，其他约 ±0.02；细小差距不作推论。",
+  "source_features": "四图共享青色目标与金黄色平均值，圆形虚线数值环、九条射线和同一指标顺序。保护区刻度更细，每图自有量尺；轴线上只有径向刻度，顶点没有数据标签。",
+  "refinement": "仅给现有径向刻度加窄白底，避免城市双层填色与刻度相碰。保持色值、环、各自量尺及原有分面次序。",
+  "change": "仅给现有径向刻度加窄白底，避免城市双层填色与刻度相碰。保持色值、环、各自量尺及原有分面次序。",
+  "fidelity": "四图共享青色目标与金黄色平均值，圆形虚线数值环、九条射线和同一指标顺序。保护区刻度更细，每图自有量尺；轴线上只有径向刻度，顶点没有数据标签。",
+  "original_sha256": "e4aff7d5136bca1c3a50f08ef3245e10e6f84071d9d2461f5380d81edc09b66b",
+  "data_sha256": "ca23acd102d5a78c7f01c58c310952fe43c4e82e2910917667248dade7f231a5"
+}

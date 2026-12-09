@@ -1,0 +1,67 @@
+{
+  "training": {
+    "source_figures": 43,
+    "kind_counts": {
+      "diagram": 6,
+      "matrix": 2,
+      "pie": 3,
+      "polar": 1,
+      "quantitative": 31
+    },
+    "quantitative_2d_figures": 31,
+    "frame_counts": {
+      "closed": 23,
+      "open": 8
+    },
+    "layout_counts": {
+      "inset": 3,
+      "side_by_side": 7,
+      "single": 20,
+      "stacked": 1
+    },
+    "peer_multipanel_figures": 8,
+    "peer_layout_counts": {
+      "side_by_side": 7,
+      "stacked": 1
+    },
+    "full_background_counts": {
+      "plain": 31
+    },
+    "local_fill_counts": {
+      "interval": 3,
+      "none": 25,
+      "stage": 1,
+      "under_curve": 2
+    },
+    "distinct_papers": 33
+  },
+  "review": {
+    "source_figures": 6,
+    "kind_counts": {
+      "quantitative": 6
+    },
+    "quantitative_2d_figures": 6,
+    "frame_counts": {
+      "closed": 2,
+      "field_edge": 3,
+      "open": 1
+    },
+    "layout_counts": {
+      "side_by_side": 1,
+      "single": 5
+    },
+    "peer_multipanel_figures": 1,
+    "peer_layout_counts": {
+      "side_by_side": 1
+    },
+    "full_background_counts": {
+      "light": 3,
+      "plain": 3
+    },
+    "local_fill_counts": {
+      "none": 5,
+      "seasonal_range": 1
+    },
+    "distinct_papers": 5
+  }
+}

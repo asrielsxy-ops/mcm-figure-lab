@@ -1,0 +1,4 @@
+exponent,volume_min,volume_max,resistivity_ratio_min,resistivity_ratio_max,points_per_axis,wear_coefficient
+1,0.1,10,0.1,1.5,200,1
+2,0.1,10,0.1,1.5,200,1
+3,0.1,10,0.1,1.5,200,1

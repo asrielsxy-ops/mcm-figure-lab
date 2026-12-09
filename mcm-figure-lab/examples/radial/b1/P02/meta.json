@@ -1,0 +1,93 @@
+{
+  "id": "P02",
+  "team": "2310767",
+  "year": 2023,
+  "problem": "C",
+  "award": "O",
+  "figure": 15,
+  "pdf_page": 20,
+  "printed_page": 20,
+  "source_url": "https://reformship.github.io/pages/3competition/4mcm/MCM%20Outstanding/2023/C/2310767.pdf#page=20",
+  "award_url": "https://www.contest.comap.com/undergraduate/contests/mcm/contests/2023/results/",
+  "pdf_sha256": "e13acf9381338c33172cca6838c0a4a7acaec70e95d3e4d1335e009fdcaca793",
+  "crop": [
+    87.8,
+    191.7,
+    513.1,
+    292.45
+  ],
+  "crop_scale": 3,
+  "original_sha256": "3b035fb8e84ae4a99c5138cb4a1aa5a91bf523faf452fab5b3af99b9f699f3a7",
+  "question": "三个预测难度等级内，单词中不同字母个数的组成怎样变化？",
+  "reading": "各等级内五个字母互异的词分别占 99%、98%、26%。第三级中，四个不同字母占 72%，三个不同字母占 2%，均按图面标签。",
+  "change": "保留三张等大的饼左右并排和各自原色，把字母数与百分数直接配对；极窄扇区用一根短引线，避免文字盖住扇区。",
+  "data_basis": "图 15 的三组图例与整数百分数逐项抄录。每幅单独以本难度组为 100%；原文未公布三组样本量。忠实版按像素测得的角宽绘制，改进版按公布百分数绘制。",
+  "denominator": "每个预测难度组中纳入原图统计的词数，按不同字母数量分类。只在组内取份额，不合并推算三组总量。",
+  "source_discrepancy": "邻文把第三级的 26% 描述为重复字母情形；图 15(c) 的图例将 26% 标给五个不同字母。重绘依图中图例与百分数，未据邻文重分配。",
+  "geometry": {
+    "start": "12 o'clock",
+    "direction": "clockwise",
+    "center_px": [
+      341.5,
+      259.5
+    ],
+    "radius_px": 167.5,
+    "calibration": "从嵌入位图相同的圆心，以 8 个半径扫描和原扇区色最近的边界，取边界角的中位数。角宽为像素估读，标签保留原稿整数。",
+    "panels": {
+      "1": {
+        "source_xref": 358,
+        "sample_radii_px": [
+          130,
+          135,
+          140,
+          145,
+          150,
+          152,
+          155,
+          160
+        ],
+        "estimated_clockwise_edges_deg": [
+          4.675
+        ],
+        "largest_across_ring_edge_span_deg": 0.35
+      },
+      "2": {
+        "source_xref": 360,
+        "sample_radii_px": [
+          130,
+          135,
+          140,
+          145,
+          150,
+          152,
+          155,
+          160
+        ],
+        "estimated_clockwise_edges_deg": [
+          7.105
+        ],
+        "largest_across_ring_edge_span_deg": 0.34
+      },
+      "3": {
+        "source_xref": 362,
+        "sample_radii_px": [
+          130,
+          135,
+          140,
+          145,
+          150,
+          152,
+          155,
+          160
+        ],
+        "estimated_clockwise_edges_deg": [
+          6.86,
+          267.725
+        ],
+        "largest_across_ring_edge_span_deg": 0.38
+      }
+    }
+  },
+  "fidelity": "源图每种难度的颜色均不同，面板均有原有分面名和独立图例。原图黑底标签和浅灰投影在忠实版用矢量重建。",
+  "data_sha256": "bffe69b05ae68fd94a222c647e6e4d6f5495d70761806be01e4e65374b05bfce"
+}

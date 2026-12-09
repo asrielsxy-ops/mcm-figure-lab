@@ -1,0 +1,29 @@
+{
+  "team": "2209383",
+  "year": 2022,
+  "problem": "A",
+  "award": "F",
+  "figure": "14",
+  "pdf_page": 17,
+  "crop": [
+    299.1319885253906,
+    563.4793090820312,
+    531.4759521484375,
+    676.8680419921875
+  ],
+  "crop_scale": 3,
+  "pdf_sha256": "472ffd211751dd2591a9e9bd638c6de94de55a8db67a270159c7e779e228fbbf",
+  "original_sha256": "9dcbd009d918bb8f8f3ecdc869c2af9f09a2188899abc41a386292b65603d15a",
+  "source_xref": 48,
+  "source_url": "https://raw.githubusercontent.com/HaoyuWang2001/2022-MCM-A-Finalist/main/2209383_Paper.pdf#page=17",
+  "award_url": "https://www.contest.comap.com/undergraduate/contests/mcm/contests/2022/results/2022_MCM_Problem_A_results.pdf#page=6",
+  "question": "在东京个人计时赛的建议功率方案中，比较三类车手在相同里程的目标功率。冲刺手在哪些区段超过男子计时赛专家？前两次高输出与后两次高输出各约多少瓦？",
+  "printed_page": 16,
+  "chart_type": "三个车手类型的最优功率区段",
+  "evidence": "digitized",
+  "encoding": "同一坐标框中的有序区段各自保持恒定功率，三个类别的颜色在整段路线中相同。",
+  "reading": "冲刺手在约 5.0–10.0、15.9–18.0、27.5–32.0 和 37.0–40.0 km 超过计时赛专家。前两个高输出区段约 530 W，后两个约 500 W；对应专家分别约 515 W、460 W。",
+  "data_basis": "从图 14 的内嵌原图按 0、45 km 与 150、600 W 的刻度线性标定；各平台按同色线中心估读（约 ±2 W）。切换段的中点与路线终点读至 0.1 km，约 ±0.1 km。连接相邻平台时忠实版沿用原稿约 0.1 km 的过渡宽度。",
+  "refinement": "保留三类车手的同框功率计划、原系列色和分段台阶。用两根同色短标签提示冲刺手前后两组高台阶；图例横放，便于对照同一赛段。",
+  "data_sha256": "03886c306e15510eb782ed853dee663373bbcce826d6b8c6532328158fe7faeb"
+}

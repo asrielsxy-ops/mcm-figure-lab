@@ -1,0 +1,10 @@
+management,r_w_c,r_c_w,approx_yield
+Both,0.005,0.002,297
+Both,0.003,0.003,298
+Both,0.002,0.005,297
+Insecticides only,0.005,0.002,160
+Insecticides only,0.003,0.003,199
+Insecticides only,0.002,0.005,218
+Neither,0.005,0.002,262
+Neither,0.003,0.003,276
+Neither,0.002,0.005,285

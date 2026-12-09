@@ -1,0 +1,25 @@
+{
+  "year": "2022",
+  "problem": "C",
+  "award": "O",
+  "source_url": "https://reformship.github.io/pages/3competition/4mcm/MCM%20Outstanding/2022/C/2208834.pdf",
+  "award_evidence_url": "https://www.contest.comap.com/undergraduate/contests/mcm/contests/2022/results/",
+  "sha256": "918015506cdea90929ede6aae59273342d8899cfbcfe0218b379a5bdc00b3ea4",
+  "team": "2208834",
+  "figure": 16,
+  "pdf_page": 19,
+  "crop": [
+    100,
+    449,
+    510,
+    582
+  ],
+  "crop_scale": 3,
+  "title": "交易次数和单笔费率怎样影响保留资产与收益",
+  "reading": "固定 1% 费率时，100 次交易后保留约 37%，500 次后约 0.7%。费率为 5% 时，模型收益约 2.5 万，拟合值约 2.75 万。",
+  "data_basis": "左图按正文式 (32) 的负指数重算；原图框内印成了正指数，与曲线方向相反。右图按两个独立色迹读数至 500，误差约 ±1,000 个图示单位。拟合线遮挡处不单独估值。",
+  "refinement": "保留两条曲线旁的一行模型公式。左图按正文式 (32) 使用负指数，右图保留 α 的比例定义，横轴以百分数显示。",
+  "chart": "固定费率与固定交易假设下的并排响应",
+  "data_sha256": "016cfc6404b14cbbce573d6321251d00e79d2c9201e6c8daa8b7b626245d1de2",
+  "source_crop_sha256": "04e4643d16d387e25874654cbf76ce035bee5b9ff6f3692f1e2131fa0ccb5e9a"
+}

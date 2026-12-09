@@ -1,0 +1,8 @@
+short_label,run_1_approx,run_2_approx,run_3_approx
+Letter frequency sum,1.445,1.408,0.911
+Word commonness,0.773,0.672,0.598
+Distinct consonants,4.161,4.797,3.729
+Consonants,0.755,1.003,0.939
+Distinct vowels,5.248,3.894,2.836
+Vowels,1.224,0.663,0.663
+Date,0.838,0.386,0.331

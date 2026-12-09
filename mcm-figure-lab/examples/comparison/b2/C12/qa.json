@@ -1,0 +1,23 @@
+{
+  "printed_values": 18,
+  "largest_changes": {
+    "total investment": 0.06,
+    "numerical change of tourism": -0.054
+  },
+  "series": {
+    "before": {
+      "count": 9,
+      "max_bar_top_deviation_px": 1,
+      "max_horizontal_edge_deviation_px": 1
+    },
+    "after": {
+      "count": 9,
+      "max_bar_top_deviation_px": 0,
+      "max_horizontal_edge_deviation_px": 1
+    }
+  },
+  "source_raster_size": [
+    1141,
+    671
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "year": "2023",
+  "team": "2300336",
+  "problem": "A",
+  "award": "O",
+  "school": "University of Electronic Science and Technology of China",
+  "source_url": "https://reformship.github.io/pages/3competition/4mcm/MCM%20Outstanding/2023/A/2300336.pdf",
+  "sha256": "a60d4a334323a380b611d89fcf983b2e5a68352f48b4028ef0144eb5f782a629",
+  "award_url": "https://www.contest.comap.com/undergraduate/contests/mcm/contests/2023/results/",
+  "pdf_page": 14,
+  "printed_page": 13,
+  "figure": "10",
+  "crop": [
+    178.4409942626953,
+    323.8489074707031,
+    433.56976318359375,
+    541.260986328125
+  ],
+  "crop_scale": 3,
+  "original_sha256": "4f5c28baa0252ba2d03b01ab23da20d49c28a5ea683168391898be23f2014b26",
+  "title": "植物群落的五阶段演替与退化",
+  "title_en": "Succession and degradation in a plant community",
+  "theme_evidence": "五幅不同形态的植被小图对应有序阶段。成对反向箭头提示演替与退化，下方互补楔形标明竞争和促进作用的相对趋势。",
+  "reading": "沿正向箭头从第1阶段读到第5阶段，看植被外貌与两条宽度趋势的变化；逆向箭头表示群落退化。",
+  "refinement": "改成同一水平地表线上的五幅矢量植被，保留阶段次序、两个方向及定性楔形。",
+  "data_basis": "原稿PDF第14页图10。照片表现群落外貌，图中未指定物种、每阶段持续时间或相互作用系数。",
+  "description_en": "Five vegetation stages run in sequence. Succession and degradation point in opposite directions, while paired wedges indicate how competition and facilitation change along succession.",
+  "faithful_departures": "用原生几何描绘与五张照片相近的植被形态。楔形改用实色；保留序号、色调、箭头和关系的方向。",
+  "verified_award": {
+    "team": "2300336",
+    "designation": "Outstanding Winner",
+    "official_pdf": "https://www.contest.comap.com/undergraduate/contests/mcm/contests/2023/results/2023_MCM_Problem_A_Results.pdf#page=2",
+    "pdf_page": 2,
+    "pdf_sha256": "8195da7c0d84f78f0598c003ff7415f83b40cfb0ab9238b8ad3a2a9a12ce9309"
+  }
+}

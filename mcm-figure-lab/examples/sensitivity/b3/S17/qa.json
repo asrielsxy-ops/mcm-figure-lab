@@ -1,0 +1,19 @@
+{
+  "source_pdf_verified": true,
+  "data_sha256": "93862008c782f97aaa124e5cb904120fd679ac967fbaba5719d83df13a04271b",
+  "source_crop_sha256": "93aef4baf4951e4574fc57ceae1775b7bb42011adfead06798ab88fb26bfa346",
+  "faithful": {
+    "width_mm": 160,
+    "height_mm": 68,
+    "vector_paths": 60,
+    "embedded_fonts": true,
+    "replay_identical_at_144dpi": true
+  },
+  "variant": {
+    "width_mm": 160,
+    "height_mm": 75,
+    "vector_paths": 53,
+    "embedded_fonts": true,
+    "replay_identical_at_144dpi": true
+  }
+}

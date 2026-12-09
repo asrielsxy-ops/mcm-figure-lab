@@ -1,0 +1,32 @@
+{
+  "team": "2310767",
+  "year": "2023",
+  "problem": "C",
+  "award": "O",
+  "source_url": "https://reformship.github.io/pages/3competition/4mcm/MCM%20Outstanding/2023/C/2310767.pdf",
+  "award_evidence_url": "https://www.contest.comap.com/undergraduate/contests/mcm/contests/2023/results/",
+  "sha256": "e13acf9381338c33172cca6838c0a4a7acaec70e95d3e4d1335e009fdcaca793",
+  "award_url": "https://www.contest.comap.com/undergraduate/contests/mcm/contests/2023/results/",
+  "pdf_sha256": "e13acf9381338c33172cca6838c0a4a7acaec70e95d3e4d1335e009fdcaca793",
+  "figure": "8",
+  "pdf_page": 13,
+  "crop": [
+    143,
+    331,
+    449,
+    506
+  ],
+  "crop_scale": 3,
+  "title": "Wordle 尝试次数占比的双层模型融合",
+  "reading": "训练集用于训练 Ridge、LightGBM、XGBoost 和 Lasso，四个基模型各自输出一个预测，元模型据此得到某个尝试次数档的占比。",
+  "data_basis": "图 8 表示一个尝试档的一套双层模型。PDF 第 12–13 页说明七个档分别建模后才归一化，第二层还使用原始特征，元模型取 XGBoost。第 14 页明确给出 EERIE 实例。",
+  "refinement": "输入端用五块素色字母格呈现论文实例 EERIE；训练样本和新词都进入相同的词特征表示。四条基学习器通路在第二层汇合，另标原始特征直接进入元模型，输出明确为单个尝试次数档的占比。",
+  "core_edges": [
+    "Training features → Ridge, LightGBM, XGBoost, Lasso",
+    "Each base learner → its own prediction P1–P4",
+    "Four predictions → meta-model → final prediction",
+    "Text: original features also enter the meta-model"
+  ],
+  "faithful_departures": "保留四个学习器的顺序、训练与预测文字、粉色预测节点、向下漏斗与六边形终点。原稿的柔和阴影改为同色系边线，四条预测线在漏斗中央汇合。新数据的箭头指向整排模型。",
+  "original_sha256": "af2d659ce1e5661c6df3c9d34d1d963225cab868b0d6af551ee5b9b9f102dd9a"
+}

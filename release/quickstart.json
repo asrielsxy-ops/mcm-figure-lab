@@ -1,0 +1,33 @@
+{
+  "python": "3.14.0",
+  "platform": "Windows",
+  "dependencies": {
+    "matplotlib": "3.11.1",
+    "python-pptx": "1.0.2",
+    "PyMuPDF": "1.28.2"
+  },
+  "verified_runtime_files": 927,
+  "industry": {
+    "width_mm": 170.0,
+    "printed_integer_percentage_sum": 99,
+    "separate_upper_bounds": [
+      "Entertainment",
+      "Research"
+    ]
+  },
+  "museum": {
+    "shapes": 3,
+    "bound_connectors": 2
+  },
+  "lifecycle": {
+    "shapes": 44,
+    "bound_connectors": 37,
+    "width_mm": 170.01,
+    "source_transitions": 16
+  },
+  "skill_sha256": "4a7dc0394ee3fed5d511aea3f9060ed462e86cece863e486bf5799d97ee12ce0",
+  "clean_archive_extract": true,
+  "reproducible_zip_sha256_verified": true,
+  "fresh_python_virtual_environment": true,
+  "q08_original_pptx_slide_xml_and_16_rows_verified": true
+}

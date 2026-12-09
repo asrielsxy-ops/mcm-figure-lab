@@ -1,0 +1,36 @@
+{
+  "year": "2022",
+  "team": "2228168",
+  "award": "O",
+  "problem": "B",
+  "school": "Hohai University",
+  "source_url": "https://reformship.github.io/pages/3competition/4mcm/MCM%20Outstanding/2022/B/2228168.pdf",
+  "award_url": "https://www.contest.comap.com/undergraduate/contests/mcm/contests/2022/results/",
+  "sha256": "e5b8ba157ff610e73f4605e4a5a0e396d1405dd1b12f11e7ec5f842b1bdcbf39",
+  "pdf_page": 10,
+  "printed_page": 8,
+  "figure": "5",
+  "crop": [
+    112.5,
+    235.50003051757812,
+    504.94000244140625,
+    435.10003662109375
+  ],
+  "crop_scale": 3,
+  "original_sha256": "3c48d8e02dccedb4d3c444095cbcdf61ed37ef6155c9dd5b54dfdb3a9095ea2c",
+  "title": "两座串联水库的蓄水与放水过程",
+  "title_en": "Water balance in two reservoirs in series",
+  "reading": "沿科罗拉多河追踪来水、Glen Canyon放水流入Lake Mead与Hoover下泄。每座库的降雨向下、蒸发和取水向外，用水位和上下限表示其状态。",
+  "theme_evidence": "原图使用上游和下游两座坝的剖面、水面高低、降雨云和穿坝箭头表达位置与传递。越过第一座坝的水进入第二座水库，然后经下游流向墨西哥。",
+  "data_basis": "PDF第9–10页式（4）至（8）给出两座水库的平衡与水位约束，第11页将发电与水头及流量联系。图5的水面、坝体和箭头均是概念示意，本组没有把位置或箭宽换算成流量。",
+  "refinement": "保留从高到低的河流剖面，给两座水库上色，直接以一支箭头将上游放水接到Mead，另一支表示下泄。取水、蒸发和降雨在各库水面就地辨认，水位上下限仍保留。",
+  "description_en": "The original section locates storage and losses at each reservoir. In the redesign, a continuous arrow carries Glen Canyon releases into Lake Mead; rainfall, evaporation, withdrawals and electricity remain attached to the corresponding pool or dam. Heights and arrow widths are qualitative.",
+  "faithful_departures": "保留上下游剖面、实线水面、上下界虚线和主要箭头；原图弯曲的取水箭头以倾斜直线代替。",
+  "verified_award": {
+    "team": "2228168",
+    "designation": "Outstanding Winner",
+    "official_pdf": "https://www.contest.comap.com/undergraduate/contests/mcm/contests/2022/results/2022_MCM_Problem_B_results.pdf#page=2",
+    "pdf_page": 2,
+    "pdf_sha256": "b1b864d3a7e2cd26d900d79e95b1ab72959d320b9a626fe0c97b1e5d1d560a56"
+  }
+}

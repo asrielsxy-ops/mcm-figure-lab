@@ -1,0 +1,77 @@
+{
+  "figure": {
+    "paper": "2309397",
+    "pdf_page": 13,
+    "figure": 11,
+    "source_kind": "printed_label",
+    "transcribed": [
+      {
+        "outcome": "1",
+        "text": "0%"
+      },
+      {
+        "outcome": "2",
+        "text": "6%"
+      },
+      {
+        "outcome": "3",
+        "text": "22%"
+      },
+      {
+        "outcome": "4",
+        "text": "33%"
+      },
+      {
+        "outcome": "5",
+        "text": "24%"
+      },
+      {
+        "outcome": "6",
+        "text": "12%"
+      },
+      {
+        "outcome": "X",
+        "text": "3%"
+      }
+    ],
+    "display_precision": "whole percentage points; the seven figures total 100. A printed 0% does not establish zero underlying observations."
+  },
+  "geometry": {
+    "source_kind": "visual reference",
+    "observed_tile_units": [
+      0.0,
+      1.0,
+      3.5,
+      5.5,
+      4.0,
+      2.0,
+      0.5
+    ],
+    "example": "The 22% row visually has about 3.5 blocks. The revised chart uses the printed 22% for its width, retaining six-point separators."
+  },
+  "independent_check": {
+    "worksheet": "Sheet1",
+    "url": "https://www.comap.org/membership/member-resources/item/predicting-wordle-results",
+    "sha256": "4a97c0f177dd8a9d16563e88e63be61312da712e3c6793fda98009cd2fa401a9",
+    "checked_rows": 359,
+    "matches": [
+      {
+        "row": 28,
+        "word": "amber",
+        "date": "2022-12-06",
+        "contest": 535,
+        "reported_results": 23509,
+        "printed_percentages": [
+          0,
+          6,
+          22,
+          33,
+          24,
+          12,
+          3
+        ]
+      }
+    ],
+    "inference_limit": "The page does not identify the sample date. A matching row is a cross-check, not proof of the source date or of outcome counts."
+  }
+}

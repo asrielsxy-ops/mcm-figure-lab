@@ -1,0 +1,1791 @@
+{
+  "canvas": {
+    "width": 1100,
+    "height": 660
+  },
+  "font_family": "Arial",
+  "font_size": 21,
+  "colors": {
+    "border": "#344B4B",
+    "edge": "#243F40",
+    "text": "#243938"
+  },
+  "frames": [
+    {
+      "name": "air-reservoir",
+      "kind": "round",
+      "x": 39,
+      "y": 73,
+      "w": 1022,
+      "h": 75,
+      "fill": "#EBF4F3",
+      "border": "#A5C8C6",
+      "line_width": 1.6,
+      "dash": false
+    },
+    {
+      "name": "stand0-st",
+      "kind": "polygon",
+      "x": 149.44,
+      "y": 320.28,
+      "w": 5.1200000000000045,
+      "h": 94.72000000000003,
+      "fill": "#564B32",
+      "border": "",
+      "line_width": 0,
+      "dash": false,
+      "points": [
+        [
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "name": "stand0-canopy0",
+      "kind": "ellipse",
+      "x": 116.16,
+      "y": 329.24,
+      "w": 40.96,
+      "h": 40.96,
+      "fill": "#238C41",
+      "border": "",
+      "line_width": 0,
+      "dash": false
+    },
+    {
+      "name": "stand0-canopy1",
+      "kind": "ellipse",
+      "x": 141.76,
+      "y": 321.56,
+      "w": 43.52,
+      "h": 43.52,
+      "fill": "#238C41",
+      "border": "",
+      "line_width": 0,
+      "dash": false
+    },
+    {
+      "name": "stand0-canopy2",
+      "kind": "ellipse",
+      "x": 126.4,
+      "y": 302.36,
+      "w": 46.08,
+      "h": 46.08,
+      "fill": "#238C41",
+      "border": "",
+      "line_width": 0,
+      "dash": false
+    },
+    {
+      "name": "stand0-canopy3",
+      "kind": "ellipse",
+      "x": 144.32,
+      "y": 349.72,
+      "w": 33.28,
+      "h": 33.28,
+      "fill": "#238C41",
+      "border": "",
+      "line_width": 0,
+      "dash": false
+    },
+    {
+      "name": "stand0-tr",
+      "kind": "polygon",
+      "x": 150.08,
+      "y": 353.56,
+      "w": 3.839999999999975,
+      "h": 61.44,
+      "fill": "#564B32",
+      "border": "",
+      "line_width": 0,
+      "dash": false,
+      "points": [
+        [
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "name": "stand0-branch",
+      "kind": "polygon",
+      "x": 135.30871952905943,
+      "y": 360.35247968603966,
+      "w": 18.022560941881125,
+      "h": 24.815040627920666,
+      "fill": "#564B32",
+      "border": "",
+      "line_width": 0,
+      "dash": false,
+      "points": [
+        [
+          1.0,
+          0.928469
+        ],
+        [
+          0.147735,
+          0.0
+        ],
+        [
+          0.0,
+          0.071531
+        ],
+        [
+          0.852265,
+          1.0
+        ]
+      ]
+    },
+    {
+      "name": "stand0-branch2",
+      "kind": "polygon",
+      "x": 150.79742330527426,
+      "y": 350.15112233313477,
+      "w": 17.765153389451484,
+      "h": 23.45775533373046,
+      "fill": "#564B32",
+      "border": "",
+      "line_width": 0,
+      "dash": false,
+      "points": [
+        [
+          0.135386,
+          1.0
+        ],
+        [
+          1.0,
+          0.072375
+        ],
+        [
+          0.864614,
+          0.0
+        ],
+        [
+          0.0,
+          0.927625
+        ]
+      ]
+    },
+    {
+      "name": "stand1-st",
+      "kind": "polygon",
+      "x": 196.22,
+      "y": 291.14,
+      "w": 5.560000000000002,
+      "h": 102.86000000000001,
+      "fill": "#564B32",
+      "border": "",
+      "line_width": 0,
+      "dash": false,
+      "points": [
+        [
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "name": "stand1-canopy0",
+      "kind": "ellipse",
+      "x": 160.08,
+      "y": 300.87,
+      "w": 44.48,
+      "h": 44.48,
+      "fill": "#238C41",
+      "border": "",
+      "line_width": 0,
+      "dash": false
+    },
+    {
+      "name": "stand1-canopy1",
+      "kind": "ellipse",
+      "x": 187.88,
+      "y": 292.53,
+      "w": 47.26,
+      "h": 47.26,
+      "fill": "#238C41",
+      "border": "",
+      "line_width": 0,
+      "dash": false
+    },
+    {
+      "name": "stand1-canopy2",
+      "kind": "ellipse",
+      "x": 171.2,
+      "y": 271.68,
+      "w": 50.04,
+      "h": 50.04,
+      "fill": "#238C41",
+      "border": "",
+      "line_width": 0,
+      "dash": false
+    },
+    {
+      "name": "stand1-canopy3",
+      "kind": "ellipse",
+      "x": 190.66,
+      "y": 323.11,
+      "w": 36.14,
+      "h": 36.14,
+      "fill": "#238C41",
+      "border": "",
+      "line_width": 0,
+      "dash": false
+    },
+    {
+      "name": "stand1-tr",
+      "kind": "polygon",
+      "x": 196.915,
+      "y": 327.28,
+      "w": 4.170000000000016,
+      "h": 66.72000000000003,
+      "fill": "#564B32",
+      "border": "",
+      "line_width": 0,
+      "dash": false,
+      "points": [
+        [
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "name": "stand1-branch",
+      "kind": "polygon",
+      "x": 180.874312613588,
+      "y": 334.65620840905865,
+      "w": 19.571374772824015,
+      "h": 26.947583181882692,
+      "fill": "#564B32",
+      "border": "",
+      "line_width": 0,
+      "dash": false,
+      "points": [
+        [
+          1.0,
+          0.928469
+        ],
+        [
+          0.147735,
+          0.0
+        ],
+        [
+          0.0,
+          0.071531
+        ],
+        [
+          0.852265,
+          1.0
+        ]
+      ]
+    },
+    {
+      "name": "stand1-branch2",
+      "kind": "polygon",
+      "x": 197.69407687057128,
+      "y": 323.5781719086385,
+      "w": 19.291846258857447,
+      "h": 25.473656182722948,
+      "fill": "#564B32",
+      "border": "",
+      "line_width": 0,
+      "dash": false,
+      "points": [
+        [
+          0.135386,
+          1.0
+        ],
+        [
+          1.0,
+          0.072375
+        ],
+        [
+          0.864614,
+          0.0
+        ],
+        [
+          0.0,
+          0.927625
+        ]
+      ]
+    },
+    {
+      "name": "stand2-st",
+      "kind": "polygon",
+      "x": 244.74,
+      "y": 331.38,
+      "w": 4.519999999999982,
+      "h": 83.62,
+      "fill": "#564B32",
+      "border": "",
+      "line_width": 0,
+      "dash": false,
+      "points": [
+        [
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "name": "stand2-canopy0",
+      "kind": "ellipse",
+      "x": 215.36,
+      "y": 339.29,
+      "w": 36.16,
+      "h": 36.16,
+      "fill": "#238C41",
+      "border": "",
+      "line_width": 0,
+      "dash": false
+    },
+    {
+      "name": "stand2-canopy1",
+      "kind": "ellipse",
+      "x": 237.96,
+      "y": 332.51,
+      "w": 38.419999999999995,
+      "h": 38.419999999999995,
+      "fill": "#238C41",
+      "border": "",
+      "line_width": 0,
+      "dash": false
+    },
+    {
+      "name": "stand2-canopy2",
+      "kind": "ellipse",
+      "x": 224.4,
+      "y": 315.56,
+      "w": 40.67999999999999,
+      "h": 40.67999999999999,
+      "fill": "#238C41",
+      "border": "",
+      "line_width": 0,
+      "dash": false
+    },
+    {
+      "name": "stand2-canopy3",
+      "kind": "ellipse",
+      "x": 240.22,
+      "y": 357.37,
+      "w": 29.379999999999995,
+      "h": 29.379999999999995,
+      "fill": "#238C41",
+      "border": "",
+      "line_width": 0,
+      "dash": false
+    },
+    {
+      "name": "stand2-tr",
+      "kind": "polygon",
+      "x": 245.305,
+      "y": 360.76,
+      "w": 3.3899999999999864,
+      "h": 54.24000000000001,
+      "fill": "#564B32",
+      "border": "",
+      "line_width": 0,
+      "dash": false,
+      "points": [
+        [
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "name": "stand2-branch",
+      "kind": "polygon",
+      "x": 232.2647289592478,
+      "y": 366.7564859728319,
+      "w": 15.910542081504389,
+      "h": 21.907028054336195,
+      "fill": "#564B32",
+      "border": "",
+      "line_width": 0,
+      "dash": false,
+      "points": [
+        [
+          1.0,
+          0.928469
+        ],
+        [
+          0.147735,
+          0.0
+        ],
+        [
+          0.0,
+          0.071531
+        ],
+        [
+          0.852265,
+          1.0
+        ]
+      ]
+    },
+    {
+      "name": "stand2-branch2",
+      "kind": "polygon",
+      "x": 245.93835026168745,
+      "y": 357.75060018472055,
+      "w": 15.683299476625109,
+      "h": 20.70879963055887,
+      "fill": "#564B32",
+      "border": "",
+      "line_width": 0,
+      "dash": false,
+      "points": [
+        [
+          0.135386,
+          1.0
+        ],
+        [
+          1.0,
+          0.072375
+        ],
+        [
+          0.864614,
+          0.0
+        ],
+        [
+          0.0,
+          0.927625
+        ]
+      ]
+    },
+    {
+      "name": "stand3-st",
+      "kind": "polygon",
+      "x": 114.48,
+      "y": 368.76,
+      "w": 3.039999999999992,
+      "h": 56.24000000000001,
+      "fill": "#564B32",
+      "border": "",
+      "line_width": 0,
+      "dash": false,
+      "points": [
+        [
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "name": "stand3-canopy0",
+      "kind": "ellipse",
+      "x": 94.72,
+      "y": 374.08,
+      "w": 24.32,
+      "h": 24.32,
+      "fill": "#4D9D51",
+      "border": "",
+      "line_width": 0,
+      "dash": false
+    },
+    {
+      "name": "stand3-canopy1",
+      "kind": "ellipse",
+      "x": 109.92,
+      "y": 369.52,
+      "w": 25.84,
+      "h": 25.84,
+      "fill": "#4D9D51",
+      "border": "",
+      "line_width": 0,
+      "dash": false
+    },
+    {
+      "name": "stand3-canopy2",
+      "kind": "ellipse",
+      "x": 100.8,
+      "y": 358.12,
+      "w": 27.36,
+      "h": 27.36,
+      "fill": "#4D9D51",
+      "border": "",
+      "line_width": 0,
+      "dash": false
+    },
+    {
+      "name": "stand3-canopy3",
+      "kind": "ellipse",
+      "x": 111.44,
+      "y": 386.24,
+      "w": 19.76,
+      "h": 19.76,
+      "fill": "#4D9D51",
+      "border": "",
+      "line_width": 0,
+      "dash": false
+    },
+    {
+      "name": "stand3-tr",
+      "kind": "polygon",
+      "x": 114.86,
+      "y": 388.52,
+      "w": 2.280000000000001,
+      "h": 36.48000000000002,
+      "fill": "#564B32",
+      "border": "",
+      "line_width": 0,
+      "dash": false,
+      "points": [
+        [
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "name": "stand3-branch",
+      "kind": "polygon",
+      "x": 106.08955222037905,
+      "y": 392.553034813586,
+      "w": 10.7008955592419,
+      "h": 14.733930372827956,
+      "fill": "#564B32",
+      "border": "",
+      "line_width": 0,
+      "dash": false,
+      "points": [
+        [
+          1.0,
+          0.928469
+        ],
+        [
+          0.147735,
+          0.0
+        ],
+        [
+          0.0,
+          0.071531
+        ],
+        [
+          0.852265,
+          1.0
+        ]
+      ]
+    },
+    {
+      "name": "stand3-branch2",
+      "kind": "polygon",
+      "x": 115.2859700875066,
+      "y": 386.49597888529877,
+      "w": 10.548059824986808,
+      "h": 13.928042229402479,
+      "fill": "#564B32",
+      "border": "",
+      "line_width": 0,
+      "dash": false,
+      "points": [
+        [
+          0.135386,
+          1.0
+        ],
+        [
+          1.0,
+          0.072375
+        ],
+        [
+          0.864614,
+          0.0
+        ],
+        [
+          0.0,
+          0.927625
+        ]
+      ]
+    },
+    {
+      "name": "logs-log0",
+      "kind": "polygon",
+      "x": 418.9237417197525,
+      "y": 345.0366852497707,
+      "w": 81.85251656049502,
+      "h": 42.81662950045859,
+      "fill": "#967047",
+      "border": "",
+      "line_width": 0,
+      "dash": false,
+      "points": [
+        [
+          0.0,
+          0.418684
+        ],
+        [
+          0.928255,
+          1.0
+        ],
+        [
+          1.0,
+          0.581316
+        ],
+        [
+          0.071745,
+          0.0
+        ]
+      ]
+    },
+    {
+      "name": "logs-longcut0",
+      "kind": "ellipse",
+      "x": 412.428,
+      "y": 344.568,
+      "w": 18.864,
+      "h": 18.864,
+      "fill": "#967047",
+      "border": "",
+      "line_width": 0,
+      "dash": false
+    },
+    {
+      "name": "logs-cut0",
+      "kind": "ellipse",
+      "x": 488.408,
+      "y": 369.45799999999997,
+      "w": 18.864,
+      "h": 18.864,
+      "fill": "#F5AE58",
+      "border": "#CA8749",
+      "line_width": 1.31,
+      "dash": false
+    },
+    {
+      "name": "logs-ring0",
+      "kind": "ellipse",
+      "x": 493.59560000000005,
+      "y": 374.6456,
+      "w": 8.488800000000001,
+      "h": 8.488800000000001,
+      "fill": "#D5914F",
+      "border": "",
+      "line_width": 0,
+      "dash": false
+    },
+    {
+      "name": "logs-log1",
+      "kind": "polygon",
+      "x": 442.5037417197525,
+      "y": 356.8266852497707,
+      "w": 81.85251656049502,
+      "h": 42.81662950045859,
+      "fill": "#967047",
+      "border": "",
+      "line_width": 0,
+      "dash": false,
+      "points": [
+        [
+          0.0,
+          0.418684
+        ],
+        [
+          0.928255,
+          1.0
+        ],
+        [
+          1.0,
+          0.581316
+        ],
+        [
+          0.071745,
+          0.0
+        ]
+      ]
+    },
+    {
+      "name": "logs-longcut1",
+      "kind": "ellipse",
+      "x": 436.008,
+      "y": 356.358,
+      "w": 18.864,
+      "h": 18.864,
+      "fill": "#967047",
+      "border": "",
+      "line_width": 0,
+      "dash": false
+    },
+    {
+      "name": "logs-cut1",
+      "kind": "ellipse",
+      "x": 511.98799999999994,
+      "y": 381.248,
+      "w": 18.864,
+      "h": 18.864,
+      "fill": "#F5AE58",
+      "border": "#CA8749",
+      "line_width": 1.31,
+      "dash": false
+    },
+    {
+      "name": "logs-ring1",
+      "kind": "ellipse",
+      "x": 517.1755999999999,
+      "y": 386.4356,
+      "w": 8.488800000000001,
+      "h": 8.488800000000001,
+      "fill": "#D5914F",
+      "border": "",
+      "line_width": 0,
+      "dash": false
+    },
+    {
+      "name": "logs-log2",
+      "kind": "polygon",
+      "x": 411.0637417197525,
+      "y": 367.3066852497707,
+      "w": 81.85251656049502,
+      "h": 42.81662950045859,
+      "fill": "#967047",
+      "border": "",
+      "line_width": 0,
+      "dash": false,
+      "points": [
+        [
+          0.0,
+          0.418684
+        ],
+        [
+          0.928255,
+          1.0
+        ],
+        [
+          1.0,
+          0.581316
+        ],
+        [
+          0.071745,
+          0.0
+        ]
+      ]
+    },
+    {
+      "name": "logs-longcut2",
+      "kind": "ellipse",
+      "x": 404.568,
+      "y": 366.83799999999997,
+      "w": 18.864,
+      "h": 18.864,
+      "fill": "#967047",
+      "border": "",
+      "line_width": 0,
+      "dash": false
+    },
+    {
+      "name": "logs-cut2",
+      "kind": "ellipse",
+      "x": 480.548,
+      "y": 391.72799999999995,
+      "w": 18.864,
+      "h": 18.864,
+      "fill": "#F5AE58",
+      "border": "#CA8749",
+      "line_width": 1.31,
+      "dash": false
+    },
+    {
+      "name": "logs-ring2",
+      "kind": "ellipse",
+      "x": 485.73560000000003,
+      "y": 396.9156,
+      "w": 8.488800000000001,
+      "h": 8.488800000000001,
+      "fill": "#D5914F",
+      "border": "",
+      "line_width": 0,
+      "dash": false
+    },
+    {
+      "name": "logs-log3",
+      "kind": "polygon",
+      "x": 456.9137417197525,
+      "y": 372.5466852497707,
+      "w": 81.85251656049508,
+      "h": 42.81662950045859,
+      "fill": "#967047",
+      "border": "",
+      "line_width": 0,
+      "dash": false,
+      "points": [
+        [
+          0.0,
+          0.418684
+        ],
+        [
+          0.928255,
+          1.0
+        ],
+        [
+          1.0,
+          0.581316
+        ],
+        [
+          0.071745,
+          0.0
+        ]
+      ]
+    },
+    {
+      "name": "logs-longcut3",
+      "kind": "ellipse",
+      "x": 450.418,
+      "y": 372.078,
+      "w": 18.864,
+      "h": 18.864,
+      "fill": "#967047",
+      "border": "",
+      "line_width": 0,
+      "dash": false
+    },
+    {
+      "name": "logs-cut3",
+      "kind": "ellipse",
+      "x": 526.398,
+      "y": 396.96799999999996,
+      "w": 18.864,
+      "h": 18.864,
+      "fill": "#F5AE58",
+      "border": "#CA8749",
+      "line_width": 1.31,
+      "dash": false
+    },
+    {
+      "name": "logs-ring3",
+      "kind": "ellipse",
+      "x": 531.5856,
+      "y": 402.1556,
+      "w": 8.488800000000001,
+      "h": 8.488800000000001,
+      "fill": "#D5914F",
+      "border": "",
+      "line_width": 0,
+      "dash": false
+    },
+    {
+      "name": "logs-log4",
+      "kind": "polygon",
+      "x": 429.4037417197525,
+      "y": 384.3366852497707,
+      "w": 81.85251656049502,
+      "h": 42.81662950045859,
+      "fill": "#967047",
+      "border": "",
+      "line_width": 0,
+      "dash": false,
+      "points": [
+        [
+          0.0,
+          0.418684
+        ],
+        [
+          0.928255,
+          1.0
+        ],
+        [
+          1.0,
+          0.581316
+        ],
+        [
+          0.071745,
+          0.0
+        ]
+      ]
+    },
+    {
+      "name": "logs-longcut4",
+      "kind": "ellipse",
+      "x": 422.90799999999996,
+      "y": 383.868,
+      "w": 18.864,
+      "h": 18.864,
+      "fill": "#967047",
+      "border": "",
+      "line_width": 0,
+      "dash": false
+    },
+    {
+      "name": "logs-cut4",
+      "kind": "ellipse",
+      "x": 498.888,
+      "y": 408.758,
+      "w": 18.864,
+      "h": 18.864,
+      "fill": "#F5AE58",
+      "border": "#CA8749",
+      "line_width": 1.31,
+      "dash": false
+    },
+    {
+      "name": "logs-ring4",
+      "kind": "ellipse",
+      "x": 504.0756,
+      "y": 413.9456,
+      "w": 8.488800000000001,
+      "h": 8.488800000000001,
+      "fill": "#D5914F",
+      "border": "",
+      "line_width": 0,
+      "dash": false
+    },
+    {
+      "name": "desk-desktop",
+      "kind": "round",
+      "x": 687,
+      "y": 359,
+      "w": 102.30000000000001,
+      "h": 9.9,
+      "fill": "#C9AD81",
+      "border": "#766049",
+      "line_width": 2.2,
+      "dash": false
+    },
+    {
+      "name": "desk-leg",
+      "kind": "rect",
+      "x": 692.5,
+      "y": 367.8,
+      "w": 7.700000000000001,
+      "h": 46.2,
+      "fill": "#D5BE98",
+      "border": "#766049",
+      "line_width": 1.6500000000000001,
+      "dash": false
+    },
+    {
+      "name": "desk-drawers",
+      "kind": "rect",
+      "x": 740.9,
+      "y": 367.8,
+      "w": 41.800000000000004,
+      "h": 46.2,
+      "fill": "#D2B78F",
+      "border": "#766049",
+      "line_width": 2.2,
+      "dash": false
+    },
+    {
+      "name": "desk-drawer0",
+      "kind": "rect",
+      "x": 743.1,
+      "y": 370.0,
+      "w": 37.400000000000006,
+      "h": 12.100000000000001,
+      "fill": "#E3CAA5",
+      "border": "#766049",
+      "line_width": 1.1,
+      "dash": false
+    },
+    {
+      "name": "desk-handle0",
+      "kind": "rect",
+      "x": 757.4,
+      "y": 374.4,
+      "w": 8.8,
+      "h": 1.7600000000000002,
+      "fill": "#766049",
+      "border": "",
+      "line_width": 0,
+      "dash": false
+    },
+    {
+      "name": "desk-drawer1",
+      "kind": "rect",
+      "x": 743.1,
+      "y": 383.2,
+      "w": 37.400000000000006,
+      "h": 12.100000000000001,
+      "fill": "#E3CAA5",
+      "border": "#766049",
+      "line_width": 1.1,
+      "dash": false
+    },
+    {
+      "name": "desk-handle1",
+      "kind": "rect",
+      "x": 757.4,
+      "y": 387.6,
+      "w": 8.8,
+      "h": 1.7600000000000002,
+      "fill": "#766049",
+      "border": "",
+      "line_width": 0,
+      "dash": false
+    },
+    {
+      "name": "desk-drawer2",
+      "kind": "rect",
+      "x": 743.1,
+      "y": 396.4,
+      "w": 37.400000000000006,
+      "h": 12.100000000000001,
+      "fill": "#E3CAA5",
+      "border": "#766049",
+      "line_width": 1.1,
+      "dash": false
+    },
+    {
+      "name": "desk-handle2",
+      "kind": "rect",
+      "x": 757.4,
+      "y": 400.8,
+      "w": 8.8,
+      "h": 1.7600000000000002,
+      "fill": "#766049",
+      "border": "",
+      "line_width": 0,
+      "dash": false
+    },
+    {
+      "name": "fire-stick0",
+      "kind": "polygon",
+      "x": 927.2214597631757,
+      "y": 398.2026584098946,
+      "w": 72.52708047364854,
+      "h": 21.024683180210843,
+      "fill": "#AB7F4E",
+      "border": "",
+      "line_width": 0,
+      "dash": false,
+      "points": [
+        [
+          0.021469,
+          1.0
+        ],
+        [
+          1.0,
+          0.497258
+        ],
+        [
+          0.978531,
+          0.0
+        ],
+        [
+          0.0,
+          0.502742
+        ]
+      ]
+    },
+    {
+      "name": "fire-end0",
+      "kind": "ellipse",
+      "x": 924.98,
+      "y": 407.96,
+      "w": 9.06,
+      "h": 12.08,
+      "fill": "#E8AE68",
+      "border": "",
+      "line_width": 0,
+      "dash": false
+    },
+    {
+      "name": "fire-stick1",
+      "kind": "polygon",
+      "x": 948.3614597631757,
+      "y": 404.2426584098946,
+      "w": 72.52708047364854,
+      "h": 21.024683180210843,
+      "fill": "#AB7F4E",
+      "border": "",
+      "line_width": 0,
+      "dash": false,
+      "points": [
+        [
+          0.021469,
+          1.0
+        ],
+        [
+          1.0,
+          0.497258
+        ],
+        [
+          0.978531,
+          0.0
+        ],
+        [
+          0.0,
+          0.502742
+        ]
+      ]
+    },
+    {
+      "name": "fire-end1",
+      "kind": "ellipse",
+      "x": 946.12,
+      "y": 414.0,
+      "w": 9.06,
+      "h": 12.08,
+      "fill": "#E8AE68",
+      "border": "",
+      "line_width": 0,
+      "dash": false
+    },
+    {
+      "name": "fireouter",
+      "kind": "polygon",
+      "x": 947.63,
+      "y": 333.96999999999997,
+      "w": 58.889999999999986,
+      "h": 73.99000000000001,
+      "fill": "#EE9925",
+      "border": "",
+      "line_width": 0,
+      "dash": false,
+      "points": [
+        [
+          0.410256,
+          1.0
+        ],
+        [
+          0.051282,
+          0.836735
+        ],
+        [
+          0.0,
+          0.591837
+        ],
+        [
+          0.179487,
+          0.326531
+        ],
+        [
+          0.179487,
+          0.510204
+        ],
+        [
+          0.384615,
+          0.244898
+        ],
+        [
+          0.461538,
+          0.0
+        ],
+        [
+          0.666667,
+          0.367347
+        ],
+        [
+          0.717949,
+          0.571429
+        ],
+        [
+          0.846154,
+          0.387755
+        ],
+        [
+          1.0,
+          0.673469
+        ],
+        [
+          0.897436,
+          0.918367
+        ],
+        [
+          0.717949,
+          1.0
+        ]
+      ]
+    },
+    {
+      "name": "fireinner",
+      "kind": "polygon",
+      "x": 956.9164999999999,
+      "y": 364.3059,
+      "w": 34.74510000000009,
+      "h": 43.65409999999997,
+      "fill": "#FFD445",
+      "border": "",
+      "line_width": 0,
+      "dash": false,
+      "points": [
+        [
+          0.410256,
+          1.0
+        ],
+        [
+          0.051282,
+          0.836735
+        ],
+        [
+          0.0,
+          0.591837
+        ],
+        [
+          0.179487,
+          0.326531
+        ],
+        [
+          0.179487,
+          0.510204
+        ],
+        [
+          0.384615,
+          0.244898
+        ],
+        [
+          0.461538,
+          0.0
+        ],
+        [
+          0.666667,
+          0.367347
+        ],
+        [
+          0.717949,
+          0.571429
+        ],
+        [
+          0.846154,
+          0.387755
+        ],
+        [
+          1.0,
+          0.673469
+        ],
+        [
+          0.897436,
+          0.918367
+        ],
+        [
+          0.717949,
+          1.0
+        ]
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "id": "atmosphere",
+      "label": "Atmospheric CO₂",
+      "x": 402,
+      "y": 86,
+      "w": 300,
+      "h": 42,
+      "kind": "text",
+      "font_size": 27,
+      "text_color": "#2C6667",
+      "bold": true
+    },
+    {
+      "id": "forest-label",
+      "label": "Living forest",
+      "x": 61,
+      "y": 424,
+      "w": 237,
+      "h": 43,
+      "kind": "text",
+      "font_size": 23,
+      "text_color": "#554736",
+      "bold": true
+    },
+    {
+      "id": "logs-label",
+      "label": "Harvested wood",
+      "x": 347,
+      "y": 424,
+      "w": 230,
+      "h": 43,
+      "kind": "text",
+      "font_size": 23,
+      "text_color": "#554736",
+      "bold": true
+    },
+    {
+      "id": "dur-label",
+      "label": "Wood products",
+      "x": 642,
+      "y": 424,
+      "w": 188,
+      "h": 43,
+      "kind": "text",
+      "font_size": 23,
+      "text_color": "#554736",
+      "bold": true
+    },
+    {
+      "id": "fuel-label",
+      "label": "Fuelwood",
+      "x": 882,
+      "y": 424,
+      "w": 199,
+      "h": 43,
+      "kind": "text",
+      "font_size": 23,
+      "text_color": "#554736",
+      "bold": true
+    },
+    {
+      "id": "forest-resp-a",
+      "label": "",
+      "x": 224,
+      "y": 299,
+      "w": 2,
+      "h": 2,
+      "kind": "text",
+      "font_size": 4,
+      "text_color": "#223B37",
+      "bold": false
+    },
+    {
+      "id": "forest-resp-b",
+      "label": "",
+      "x": 224,
+      "y": 148,
+      "w": 2,
+      "h": 2,
+      "kind": "text",
+      "font_size": 4,
+      "text_color": "#223B37",
+      "bold": false
+    },
+    {
+      "id": "production-loss-a",
+      "label": "",
+      "x": 483,
+      "y": 345,
+      "w": 2,
+      "h": 2,
+      "kind": "text",
+      "font_size": 4,
+      "text_color": "#223B37",
+      "bold": false
+    },
+    {
+      "id": "production-loss-b",
+      "label": "",
+      "x": 483,
+      "y": 148,
+      "w": 2,
+      "h": 2,
+      "kind": "text",
+      "font_size": 4,
+      "text_color": "#223B37",
+      "bold": false
+    },
+    {
+      "id": "decay-a",
+      "label": "",
+      "x": 741,
+      "y": 347,
+      "w": 2,
+      "h": 2,
+      "kind": "text",
+      "font_size": 4,
+      "text_color": "#223B37",
+      "bold": false
+    },
+    {
+      "id": "decay-b",
+      "label": "",
+      "x": 741,
+      "y": 148,
+      "w": 2,
+      "h": 2,
+      "kind": "text",
+      "font_size": 4,
+      "text_color": "#223B37",
+      "bold": false
+    },
+    {
+      "id": "combustion-a",
+      "label": "",
+      "x": 977,
+      "y": 333,
+      "w": 2,
+      "h": 2,
+      "kind": "text",
+      "font_size": 4,
+      "text_color": "#223B37",
+      "bold": false
+    },
+    {
+      "id": "combustion-b",
+      "label": "",
+      "x": 977,
+      "y": 148,
+      "w": 2,
+      "h": 2,
+      "kind": "text",
+      "font_size": 4,
+      "text_color": "#223B37",
+      "bold": false
+    },
+    {
+      "id": "uptake-a",
+      "label": "",
+      "x": 130,
+      "y": 148,
+      "w": 2,
+      "h": 2,
+      "kind": "text",
+      "font_size": 4,
+      "text_color": "#223B37",
+      "bold": false
+    },
+    {
+      "id": "uptake-b",
+      "label": "",
+      "x": 130,
+      "y": 317,
+      "w": 2,
+      "h": 2,
+      "kind": "text",
+      "font_size": 4,
+      "text_color": "#223B37",
+      "bold": false
+    },
+    {
+      "id": "upt",
+      "label": "Uptake",
+      "x": 54,
+      "y": 209,
+      "w": 79,
+      "h": 55,
+      "kind": "text",
+      "font_size": 20,
+      "text_color": "#2C6667",
+      "bold": false
+    },
+    {
+      "id": "resp",
+      "label": "Respiration",
+      "x": 238,
+      "y": 209,
+      "w": 126,
+      "h": 55,
+      "kind": "text",
+      "font_size": 20,
+      "text_color": "#2C6667",
+      "bold": false
+    },
+    {
+      "id": "cut-loss",
+      "label": "Processing\nloss",
+      "x": 495,
+      "y": 197,
+      "w": 125,
+      "h": 55,
+      "kind": "text",
+      "font_size": 20,
+      "text_color": "#2C6667",
+      "bold": false
+    },
+    {
+      "id": "prod",
+      "label": "Decay",
+      "x": 748,
+      "y": 208,
+      "w": 87,
+      "h": 55,
+      "kind": "text",
+      "font_size": 20,
+      "text_color": "#2C6667",
+      "bold": false
+    },
+    {
+      "id": "burn",
+      "label": "Combustion",
+      "x": 856,
+      "y": 209,
+      "w": 118,
+      "h": 55,
+      "kind": "text",
+      "font_size": 20,
+      "text_color": "#2C6667",
+      "bold": false
+    },
+    {
+      "id": "cut-a",
+      "label": "",
+      "x": 281,
+      "y": 380,
+      "w": 2,
+      "h": 2,
+      "kind": "text",
+      "font_size": 4,
+      "text_color": "#223B37",
+      "bold": false
+    },
+    {
+      "id": "cut-b",
+      "label": "",
+      "x": 399,
+      "y": 380,
+      "w": 2,
+      "h": 2,
+      "kind": "text",
+      "font_size": 4,
+      "text_color": "#223B37",
+      "bold": false
+    },
+    {
+      "id": "cut-lab",
+      "label": "Harvest",
+      "x": 285,
+      "y": 333,
+      "w": 112,
+      "h": 39,
+      "kind": "text",
+      "font_size": 21,
+      "text_color": "#554736",
+      "bold": false
+    },
+    {
+      "id": "split",
+      "label": "",
+      "x": 461,
+      "y": 533,
+      "w": 2,
+      "h": 2,
+      "kind": "text",
+      "font_size": 4,
+      "text_color": "#223B37",
+      "bold": false
+    },
+    {
+      "id": "durable",
+      "label": "",
+      "x": 735,
+      "y": 533,
+      "w": 2,
+      "h": 2,
+      "kind": "text",
+      "font_size": 4,
+      "text_color": "#223B37",
+      "bold": false
+    },
+    {
+      "id": "fuels",
+      "label": "",
+      "x": 980,
+      "y": 533,
+      "w": 2,
+      "h": 2,
+      "kind": "text",
+      "font_size": 4,
+      "text_color": "#223B37",
+      "bold": false
+    }
+  ],
+  "edges": [
+    {
+      "from": "forest-resp-a",
+      "to": "forest-resp-b",
+      "from_side": "top",
+      "to_side": "bottom",
+      "route": "straight",
+      "color": "#40878A",
+      "width": 2.8,
+      "arrow": true,
+      "dash": true
+    },
+    {
+      "from": "production-loss-a",
+      "to": "production-loss-b",
+      "from_side": "top",
+      "to_side": "bottom",
+      "route": "straight",
+      "color": "#40878A",
+      "width": 2.8,
+      "arrow": true,
+      "dash": true
+    },
+    {
+      "from": "decay-a",
+      "to": "decay-b",
+      "from_side": "top",
+      "to_side": "bottom",
+      "route": "straight",
+      "color": "#40878A",
+      "width": 2.8,
+      "arrow": true,
+      "dash": true
+    },
+    {
+      "from": "combustion-a",
+      "to": "combustion-b",
+      "from_side": "top",
+      "to_side": "bottom",
+      "route": "straight",
+      "color": "#40878A",
+      "width": 2.8,
+      "arrow": true,
+      "dash": true
+    },
+    {
+      "from": "uptake-a",
+      "to": "uptake-b",
+      "from_side": "bottom",
+      "to_side": "top",
+      "route": "straight",
+      "color": "#40878A",
+      "width": 2.8,
+      "arrow": true,
+      "dash": true
+    },
+    {
+      "from": "cut-a",
+      "to": "cut-b",
+      "from_side": "right",
+      "to_side": "left",
+      "route": "straight",
+      "color": "#554736",
+      "width": 3.3,
+      "arrow": true,
+      "dash": false
+    },
+    {
+      "from": "logs-label",
+      "to": "split",
+      "from_side": "bottom",
+      "to_side": "top",
+      "route": "straight",
+      "color": "#554736",
+      "width": 3,
+      "arrow": false,
+      "dash": false
+    },
+    {
+      "from": "split",
+      "to": "durable",
+      "from_side": "right",
+      "to_side": "left",
+      "route": "straight",
+      "color": "#554736",
+      "width": 3,
+      "arrow": false,
+      "dash": false
+    },
+    {
+      "from": "durable",
+      "to": "fuels",
+      "from_side": "right",
+      "to_side": "left",
+      "route": "straight",
+      "color": "#554736",
+      "width": 3,
+      "arrow": false,
+      "dash": false
+    },
+    {
+      "from": "durable",
+      "to": "dur-label",
+      "from_side": "top",
+      "to_side": "bottom",
+      "route": "straight",
+      "color": "#554736",
+      "width": 3,
+      "arrow": true,
+      "dash": false
+    },
+    {
+      "from": "fuels",
+      "to": "fuel-label",
+      "from_side": "top",
+      "to_side": "bottom",
+      "route": "straight",
+      "color": "#554736",
+      "width": 3,
+      "arrow": true,
+      "dash": false
+    }
+  ],
+  "source_note": "2022 E, team 2202171, figure 2, PDF page 5. https://reformship.github.io/pages/3competition/4mcm/MCM%20Outstanding/2022/E/2202171.pdf#page=5"
+}

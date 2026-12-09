@@ -1,0 +1,36 @@
+{
+  "year": "2022",
+  "team": "2216547",
+  "problem": "A",
+  "award": "O",
+  "school": "Huazhong University of Science and Technology",
+  "source_url": "https://reformship.github.io/pages/3competition/4mcm/MCM%20Outstanding/2022/A/2216547.pdf",
+  "sha256": "eb7ec0147ca12e4f3e719608fcd5f4aac7e2fd01e09942943769e790a509f143",
+  "award_url": "https://www.contest.comap.com/undergraduate/contests/mcm/contests/2022/results/",
+  "pdf_page": 7,
+  "printed_page": 6,
+  "figure": "3",
+  "crop": [
+    182.75799560546875,
+    436.72845458984375,
+    409.52545166015625,
+    600.2119750976562
+  ],
+  "crop_scale": 3,
+  "original_sha256": "e4d3f3ce92cab183b97178c7dd04a0c1ef416470eb8bb5cfb6ebbc36b0095dde",
+  "title": "把车手画成可用能量储库",
+  "title_en": "The rider as an energy store",
+  "theme_evidence": "车手的轮廓包住青色储能液位 E(t)，入箭头落到车手、出箭头从车手流出。",
+  "reading": "沿橙箭头读入流和出流。两者之差决定 E(t) 的变化方向。",
+  "refinement": "并排复用同一车手轮廓，给出补充大于消耗、补充小于消耗两个定性情景。青色液位用于对照，箭宽只表现两率的大小关系。",
+  "data_basis": "PDF第7页图3、第8页式(5)–(6)。能量由初值加累计补给再减累计消耗得到；两种液位均为示意。",
+  "description_en": "A cyan fill within the rider represents usable energy. Orange arrows show replenishment and expenditure. The redesign compares accumulation and depletion under the paper’s energy balance.",
+  "faithful_departures": "车手、车架和车轮用可编辑矢量轮廓重绘，人体彩色液位和两个橙色箭头保持原意。",
+  "verified_award": {
+    "team": "2216547",
+    "designation": "Outstanding Winner",
+    "official_pdf": "https://www.contest.comap.com/undergraduate/contests/mcm/contests/2022/results/2022_MCM_Problem_A_results.pdf#page=2",
+    "pdf_page": 2,
+    "pdf_sha256": "f0e75910efb557840118c973c18090e11b06871aec010c72b5aafd1289bdaa31"
+  }
+}

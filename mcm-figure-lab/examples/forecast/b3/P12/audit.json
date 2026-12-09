@@ -1,0 +1,131 @@
+{
+  "pixel_canvas": [
+    800,
+    652
+  ],
+  "mark_count": 128,
+  "overplotting": "Retain all 128 filled vector marks for visual reproduction. Marks may coincide; this is not a count of independent listings.",
+  "min_residual_pair": [
+    247223.8,
+    -71089.8
+  ],
+  "max_residual_pair": [
+    196657.5,
+    107018.6
+  ],
+  "residual_sign": "Taken from the chart. Paper does not state the subtraction order for this plot.",
+  "partition": {
+    "fit": 0.75,
+    "random_holdout": 0.25
+  },
+  "paint_geometry_px": {
+    "points": {
+      "99pct_source_to_redraw_px": 1.0,
+      "99pct_redraw_to_source_px": 0.0
+    },
+    "zero_line": {
+      "99pct_source_to_redraw_px": 0.0,
+      "99pct_redraw_to_source_px": 0.0
+    }
+  },
+  "font_ink_box_px": {
+    "title": {
+      "source_box_px": [
+        295,
+        21,
+        553,
+        39
+      ],
+      "faithful_box_px": [
+        296,
+        20,
+        553,
+        39
+      ]
+    },
+    "xlabel": {
+      "source_box_px": [
+        355,
+        616,
+        498,
+        634
+      ],
+      "faithful_box_px": [
+        355,
+        616,
+        497,
+        635
+      ]
+    },
+    "ylabel": {
+      "source_box_px": [
+        20,
+        259,
+        38,
+        362
+      ],
+      "faithful_box_px": [
+        20,
+        259,
+        38,
+        362
+      ]
+    },
+    "xtick_half": {
+      "source_box_px": [
+        170,
+        585,
+        201,
+        601
+      ],
+      "faithful_box_px": [
+        171,
+        585,
+        201,
+        601
+      ]
+    },
+    "ytick_two": {
+      "source_box_px": [
+        66,
+        302,
+        77,
+        318
+      ],
+      "faithful_box_px": [
+        67,
+        302,
+        77,
+        318
+      ]
+    },
+    "x_exponent": {
+      "source_box_px": [
+        711,
+        614,
+        764,
+        637
+      ],
+      "faithful_box_px": [
+        712,
+        614,
+        765,
+        639
+      ]
+    },
+    "y_exponent": {
+      "source_box_px": [
+        94,
+        21,
+        147,
+        44
+      ],
+      "faithful_box_px": [
+        93,
+        21,
+        146,
+        46
+      ]
+    }
+  }
+}
