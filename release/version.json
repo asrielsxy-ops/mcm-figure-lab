@@ -1,17 +1,17 @@
 {
-  "version": "v0.1-rc1",
-  "frozen_skill_archive_sha256": "4a7dc0394ee3fed5d511aea3f9060ed462e86cece863e486bf5799d97ee12ce0",
-  "runtime_manifest_sha256": "ef1d62e34738948b73bdc79c6ad41d9f4556f10ead2cdcf0165ba35c0030a252",
-  "runtime_files": 927,
+  "version": "v0.2.0",
+  "frozen_skill_archive_sha256": "7f876a8c89e2a59c8244e7ce2cd7240b84a75515edfe6ea39463e845e5ea9021",
+  "runtime_manifest_sha256": "e2895ae866b1d83d0adb03d632b32f19dc1fcc754215536bf7c9009f95320696",
+  "runtime_files": 955,
   "contents_by_extension": {
-    ".csv": 198,
+    ".csv": 200,
     ".json": 318,
     ".jsonl": 1,
-    ".md": 183,
+    ".md": 201,
     ".pptx": 1,
-    ".py": 223,
+    ".py": 231,
     ".txt": 2,
     "dotfile": 1
   },
-  "publication_scope": "Skill instructions, source provenance, redraw scripts, chart data and independent native vector example."
+  "publication_scope": "Skill, provenance, chart selection index, redraw scripts and data, historical tests and independent editable examples. No paper PDFs or source figure crops."
 }

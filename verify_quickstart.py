@@ -56,6 +56,36 @@ def inspect_deck(path):
     return {"shapes": len(shapes), "bound_connectors": len(links)}
 
 
+def check_corner(out):
+    """Compare a single-bend return edge with the original bound elbow."""
+    graph = SKILL / "examples/flowcharts/b1/F02/variant.json"
+    spec = json.loads(graph.read_text(encoding="utf-8-sig"))
+    edge = spec["edges"][-1]
+    assert (edge["from"], edge["to"], edge["route"]) == ("repeat", "compete", "elbow")
+    script = SKILL / "scripts/render_flow_pptx.py"
+    launch(script, graph, out / "elbow.pptx")
+    edge["route"] = "corner"
+    trial = out / "corner.json"
+    trial.write_text(json.dumps(spec, ensure_ascii=False), encoding="utf8")
+    target = out / "corner.pptx"
+    launch(script, trial, target)
+    def slide(path):
+        with ZipFile(path) as package:
+            return package.read("ppt/slides/slide1.xml")
+    xml = slide(target)
+    assert xml.count(b"bentConnector2") == 1
+    assert xml.replace(b"bentConnector2", b"bentConnector3") == slide(out / "elbow.pptx")
+    deck = inspect_deck(target)
+    assert deck["bound_connectors"] == 9
+    edge["to_side"] = "left"
+    invalid = out / "invalid.json"
+    invalid.write_text(json.dumps(spec, ensure_ascii=False), encoding="utf8")
+    proc = subprocess.run([sys.executable, "-B", "-X", "utf8", str(script), str(invalid),
+                           str(out / "invalid.pptx")], capture_output=True, cwd=ROOT)
+    assert proc.returncode != 0 and b"exit horizontally" in proc.stderr
+    return dict(deck, only_bend_changed=True, incompatible_direction_rejected=True)
+
+
 def inspect_chart(folder):
     with Image.open(folder / "chart.png") as im:
         im.verify()
@@ -91,6 +121,7 @@ def main():
            out / "museum.pptx")
     report["museum"] = inspect_deck(out / "museum.pptx")
     assert report["museum"] == {"shapes": 3, "bound_connectors": 2}
+    report["return_edge"] = check_corner(out)
     if args.powerpoint:
         example = SKILL / "examples/editable-flow/feedback-q08"
         lifecycle = out / "lifecycle"

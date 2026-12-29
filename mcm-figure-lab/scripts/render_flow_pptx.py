@@ -166,12 +166,20 @@ def render(spec, destination):
         source_side = edge.get("from_side", sides[0])
         target_side = edge.get("to_side", sides[1])
         kind = edge.get("route", "straight" if is_vertical or abs(dy) < 1 else "elbow")
-        kind = {"straight": MSO_CONNECTOR.STRAIGHT, "elbow": MSO_CONNECTOR.ELBOW,
+        kind = {"straight": MSO_CONNECTOR.STRAIGHT, "elbow": MSO_CONNECTOR.ELBOW, "corner": MSO_CONNECTOR.ELBOW,
                 "curved": MSO_CONNECTOR.CURVE}[kind]
         conn = slide.shapes.add_connector(kind, src.left, src.top, dst.left, dst.top)
         conn.name = f"{src.name} to {dst.name}"
         conn.begin_connect(src, ANCHOR[source_side])
         conn.end_connect(dst, ANCHOR[target_side])
+        if edge.get("route") == "corner":
+            # Single right-angle path: leave a side, enter the top or bottom vertically.
+            # Keep existing elbow routes and all shape/connection IDs unchanged.
+            if (source_side not in ("left", "right") or target_side not in ("top", "bottom")
+                    or (conn.end_x-conn.begin_x)*(1 if source_side=="right" else -1) <= 0
+                    or (conn.end_y-conn.begin_y)*(1 if target_side=="top" else -1) <= 0):
+                raise ValueError("A corner must exit horizontally and approach the target vertically")
+            conn._element.spPr.prstGeom.set("prst", "bentConnector2")
         conn.line.color.rgb = color(edge.get("color", palette["edge"]))
         conn.line.width = px(edge.get("width", 2))
         if edge.get("dash"):

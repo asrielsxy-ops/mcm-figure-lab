@@ -6,6 +6,14 @@
 
 ## 使用
 
+[成对差额与临界值](references/source-precision.md#差额与临界复核)可用 Python 标准库核对。整篇图组可结合[原量对照和题材符号](references/paper-plan.md#从差距追到来源)保留定量信息，区分实际轨迹、阈值与模型延长。
+
+整篇插图可先按[图表分工](references/paper-plan.md)确定问题、证据与正文的衔接。参考[四篇原稿](references/article-cases.md)的跨图处理，按需使用 `scripts/paper_review.py` 对整套 PDF 核对与试排。原图统计范围不变。
+
+Matplotlib 交付可用[随图核验](references/figure-review.md)。从底表独立绑定数值、核对图例与遮挡，导出后按图号追踪输入和文件变动。附可运行示例。原生 PowerPoint 仍在实际渲染后检查分支与连接。
+
+[选图依据](references/chart-choice.md)覆盖 500 个独立图号、148 篇论文、25 道赛题。136 张已复现，364 张仅作原稿观察。查[任务与结构速查表](references/chart-counts.md)或用 Python 标准库运行 `python scripts/chart_evidence.py --task 类别比较 --structure 同量分组`。用 `--list` 列出可查条件，`--check` 核对[逐图编码](references/chart-cases.csv)、复现台账与速查表。训练和盲测前同时核对已见题与历史评测登记。下文的累计数量按各批次当时的进度记录。
+
 [数据来源与精度专项](references/source-precision.md)收录六张训练图的出处、数值来源、作图表和重绘脚本。
 
 [层级与构成专项](references/hierarchy-choice.md)收录六张训练图。五州用水用主饼和明细饼区分分母，救灾信息在树节点内并列两套权重，生态服务按四个父类连接十一项指标，光污染分区用光源、设施和生物解释三种量。每例均保留原图出处、数据、忠实版和最终稿脚本。[六个可复跑案例](examples/hierarchy/b1/README.md)
@@ -43,7 +51,7 @@
 | examples/wordle-interval-choice/ | 从同一组七档预测分别生成点图和区间图，含读图近似汇总值、单位和出处。可在该目录运行 `python render.py --output comparison.pdf` |
 | scripts/render_flow_pptx.py、examples/editable-flow/graph.json | 从外部 JSON 生成节点文字可改、箭头绑定到形状的 PPTX。附自编的三节点汇合示例 |
 
-运行流程图示例可用 `python scripts/render_flow_pptx.py examples/editable-flow/graph.json output.pptx`。Python 3.11 或更新版本可用 `python -m pip install -r requirements.txt` 安装两项绘图依赖。生成器会重读 PPTX，检查每条有向边是否和输入一致。
+运行流程图示例可用 `python scripts/render_flow_pptx.py examples/editable-flow/graph.json output.pptx`。在 Python 3.14 环境中用 `python -m pip install -r requirements.txt` 安装三项直接依赖。生成器会重读 PPTX，检查每条有向边是否和输入一致。
 
 批量定位图题需要额外安装 PyMuPDF（本轮使用 1.28.2）。有本地论文库时，可运行 `python scripts/index_figures.py --archive archive_manifest.csv --year 2023 --problem C --output-dir candidates`。清单中的 PDF 路径以清单所在目录为基准；扫描输出适合保存在本地底稿。
 
